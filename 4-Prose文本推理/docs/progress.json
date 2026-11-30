@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "title": "Prose 文本推理",
+  "subtitle": "C64 · 六类多轮文本 · 输入与输出随场景变化",
+  "metric": "完整请求输出吞吐",
+  "unit": "tok/s",
+  "timezone": "Asia/Shanghai",
+  "points": [
+    {
+      "time": "2026-11-23T20:42:56+08:00",
+      "configuration": "vLLM 0.34 基线",
+      "mechanism": "TP4 / 512MiB workspace",
+      "output_tps": 543.3153098665614,
+      "sources": [
+        "docs/measurements/baseline-v034/result.json"
+      ],
+      "formal_success": 245,
+      "formal_total": 245
+    },
+    {
+      "time": "2026-11-23T22:11:17+08:00",
+      "configuration": "DSpark K4",
+      "mechanism": "投机生成与目标验证",
+      "output_tps": 621.9663974527314,
+      "sources": [
+        "docs/measurements/dspark-k4/result.json"
+      ],
+      "formal_success": 298,
+      "formal_total": 298
+    },
+    {
+      "time": "2026-11-23T23:00:02+08:00",
+      "configuration": "K4 + B12X",
+      "mechanism": "切换 MoE 执行路径",
+      "output_tps": 649.9298217077283,
+      "sources": [
+        "docs/measurements/dspark-k4-b12x/result.json"
+      ],
+      "formal_success": 297,
+      "formal_total": 297
+    },
+    {
+      "time": "2026-11-24T00:14:46+08:00",
+      "configuration": "DSpark K3",
+      "mechanism": "减少单步验证批长度",
+      "output_tps": 705.4235506667425,
+      "sources": [
+        "docs/measurements/dspark-k3-b12x/result.json"
+      ],
+      "formal_success": 301,
+      "formal_total": 301
+    },
+    {
+      "time": "2026-11-24T05:08:03+08:00",
+      "configuration": "DSpark K2",
+      "mechanism": "匹配 Prose 接受长度",
+      "output_tps": 759.8363719490522,
+      "sources": [
+        "docs/measurements/dspark-k2-b12x/result.json"
+      ],
+      "formal_success": 316,
+      "formal_total": 316
+    },
+    {
+      "time": "2026-11-24T07:06:36+08:00",
+      "configuration": "K2 + 分片采样",
+      "mechanism": "按 rank 分摊采样工作",
+      "output_tps": 762.3425404310871,
+      "sources": [
+        "archive/task7/results/dspark-k2-b12x-batch-sharded/c64-seed42/prose-v1/result.json"
+      ],
+      "formal_success": 323,
+      "formal_total": 323
+    }
+  ],
+  "footer": "各阶段均使用 seed 42 / prose-v1；完整请求计时覆盖 TTFT、排队、生成与排空。"
+}

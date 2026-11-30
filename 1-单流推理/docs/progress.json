@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "title": "单流推理",
+  "subtitle": "C1 · 169 输入 / 512 输出 · 前缀缓存命中 0",
+  "metric": "完整请求吞吐中位数",
+  "unit": "tok/s",
+  "timezone": "Asia/Shanghai",
+  "points": [
+    {
+      "time": "2026-11-02T22:48:44+08:00",
+      "configuration": "B12X + K5",
+      "mechanism": "TP4 / graph 1536",
+      "output_tps": 256.83,
+      "sources": [
+        "docs/measurements/perf-stages.json"
+      ],
+      "samples": [
+        254.63,
+        262.73,
+        253.9,
+        262.07,
+        255.51,
+        258.15
+      ],
+      "aggregation": "median",
+      "rounds": 6,
+      "run_label": "b12x_k5_code_v3"
+    },
+    {
+      "time": "2026-11-03T02:18:57+08:00",
+      "configuration": "tiny-decode m8",
+      "mechanism": "验证批 m6 命中 tiny kernel",
+      "output_tps": 267.87,
+      "sources": [
+        "docs/measurements/perf-stages.json"
+      ],
+      "samples": [
+        266.11,
+        266.29,
+        267.4,
+        270.33,
+        268.34,
+        273.73
+      ],
+      "aggregation": "median",
+      "rounds": 6,
+      "run_label": "tiny_decode_m6"
+    },
+    {
+      "time": "2026-11-03T04:37:51+08:00",
+      "configuration": "mHC PDL",
+      "mechanism": "启用程序化依赖启动",
+      "output_tps": 271.695,
+      "sources": [
+        "docs/measurements/perf-stages.json"
+      ],
+      "samples": [
+        270.12,
+        271.25,
+        274.37,
+        272.14,
+        273.28,
+        265.97
+      ],
+      "aggregation": "median",
+      "rounds": 6,
+      "run_label": "mhcpdl"
+    },
+    {
+      "time": "2026-11-03T15:05:14+08:00",
+      "configuration": "indexer N128",
+      "mechanism": "N64→128 对齐投影形状",
+      "output_tps": 279.44,
+      "sources": [
+        "docs/measurements/perf-stages.json"
+      ],
+      "samples": [
+        269.84,
+        279.77,
+        284.74,
+        279.99,
+        279.11,
+        278.08
+      ],
+      "aggregation": "median",
+      "rounds": 6,
+      "run_label": "n128pad_k5"
+    },
+    {
+      "time": "2026-11-04T02:00:00+08:00",
+      "configuration": "同配置六轮实测",
+      "mechanism": "N128 栈 / 运行状态复核",
+      "output_tps": 294.4968452607357,
+      "sources": [
+        "source/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/round_evidence.csv"
+      ],
+      "samples": [
+        294.26368495477146,
+        296.90594813367636,
+        292.39384743728283,
+        294.73000556669996,
+        294.865151501068,
+        289.6903023633798
+      ],
+      "aggregation": "median",
+      "rounds": 6,
+      "time_precision": "day",
+      "code_changed": false
+    }
+  ],
+  "footer": "同一短代码负载；每点六轮中位数，浅色小点为逐轮结果。末点为同配置运行状态观测。"
+}

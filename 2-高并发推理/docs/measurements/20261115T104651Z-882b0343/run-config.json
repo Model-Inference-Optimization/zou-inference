@@ -1,0 +1,27 @@
+{
+  "api_key_source": null,
+  "branch_offset": 1200,
+  "comparison_scope": "task3_engineering_only",
+  "contract": "/home/zoujiarui/aiinfra/task3/configs/workload-contract.json",
+  "corpus_path": "/home/zoujiarui/aiinfra/task3/data/swebench-v1/independent-c128-isl131072.jsonl",
+  "corpus_sha256": "060bbc509f7a2a6c4a0f8d1b5b2816fcddb9e52f56187315c618a860705c89cf",
+  "decode_warmup_tokens": 32,
+  "dp_size": 4,
+  "formal_started_utc": "2026-11-15T10:57:23.143763+00:00",
+  "measurement_source_sha256": {
+    "benchmark_c128.py": "5f7f224d55fc2fef8cfc5a99cb879abbb0b3eceb715519a4c9dbc03388e6b105",
+    "workload-contract.json": "6f5e86a93219b0491805d71eabf0e8e86fa04a2dc1c7f5bd2e2904b073c8f476",
+    "workload.py": "7fd4f35c51ab6fb1ffd79936ec956102e6ded1cd026b1f8c32376d81e486d896"
+  },
+  "model": "deepseek-v4-flash",
+  "prepared_formal_requests": 256,
+  "profile": "swebench-huang-c128-v1",
+  "purpose": "score",
+  "rank_header": "X-data-parallel-rank",
+  "reference_manifest": "results/20261113T224326Z-2acda2de/workload-manifest.json",
+  "run_id": "20261115T104651Z-882b0343",
+  "service_run": "/home/zoujiarui/aiinfra/task3/results/service-runs/20261115T103701Z-tp1-dp4-ep1-b12x-offload96-mbt8448-blk256-logits512m-adapt0",
+  "status": "valid",
+  "url": "http://127.0.0.1:8001/v1/completions",
+  "warmup_reference": null
+}

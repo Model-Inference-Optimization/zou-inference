@@ -4,6 +4,53 @@ DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的单流推�
 
 C1、实际输入 **169 tokens**、输出 **512 tokens**、前缀缓存命中增量为 0。六轮完整请求吞吐中位数 **294.50 tok/s**，均值 **293.81 tok/s**，样本变异系数 **0.84%**；传统 TPOT 倒数约 **302.06 tok/s**。
 
+## 实验进展
+
+![配置与吞吐随实验时间的变化](docs/progress.svg)
+
+| 实验时间（北京时间） | 阶段配置 | 完整请求吞吐中位数 / tok/s |
+|---|---|---:|
+| 11-02 22:48 | [B12X + K5](docs/measurements/perf-stages.json) | 256.83 |
+| 11-03 02:18 | [tiny-decode m8](docs/measurements/perf-stages.json) | 267.87 |
+| 11-03 04:37 | [mHC PDL](docs/measurements/perf-stages.json) | 271.70 |
+| 11-03 15:05 | [indexer N128](docs/measurements/perf-stages.json) | 279.44 |
+| 11-04 | [同配置六轮实测](source/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/round_evidence.csv) | 294.50 |
+
+图中按实验时间排列阶段，节点标注对应配置。图表数据见 [progress.json](docs/progress.json)，原始记录见表内链接。
+
+## Bench 测什么
+
+这个测点模拟**一个用户连续生成代码**：客户端每次只保留一条在途请求，收到完整输出后再发下一条。提示词采用固定短代码语料，经当前模型 tokenizer 与模板处理后为 **169 输入 tokens**；每条请求实际生成 **512 tokens**。
+
+测量对象是短输入下的服务响应与持续生成速度，尤其关注投机解码的 draft→target 验证链、MoE 小批 kernel、模型投影与多卡通信。每轮使用 20 条请求，先做 4 秒预热，再连续测 6 轮；temperature 为 0，使用服务端指标核对前缀缓存命中增量为 0。
+
+```text
+短代码 prompt → prefill / 首 token → K5 draft → target 验证 → 采样与 SSE 输出
+                               ↑               ↓
+                               └──── 生成下一步 ─┘
+```
+
+| 指标 | 计算与含义 |
+|---|---|
+| 完整请求吞吐 | 本轮实际输出 tokens / 从首请求派发至最后请求结束的墙钟时间；当前主指标 |
+| TTFT | 请求派发至首个非空内容块，反映首字等待 |
+| TPOT / decode | 首末内容块间隔除以输出 tokens 减 1；其倒数描述单请求持续生成速度 |
+| 投机接受率 | 接受的草稿 token / 提交的草稿 token，用于分析 K 值及文本对验证效率的影响 |
+| 轮间变化 | 六轮吞吐的中位数、均值与 CV，观察同一配置的运行波动 |
+
+完整请求吞吐包含每条请求的 prefill、TTFT、生成及排空。采用此语料时，**294.50 tok/s 是完整请求吞吐中位数，302.06 tok/s 是传统 TPOT 倒数**。正式结果、语料与 matrix runner 均随本项目提供。
+
+## 优化手段与实测效果
+
+| 改动 | 作用位置与机制 | 实测观察 |
+|---|---|---|
+| tiny-decode m4→m8 | K5 验证对应 m=6；由 M16 动态 tile 转入按 `m × topk = 36` 路由槽组织的 tiny kernel | 同一 session 对照 **253.65→267.87 tok/s，+5.61%** |
+| mHC PDL | 在 mHC 执行链启用 programmatic dependent launch，调整相邻 kernel 的依赖与启动 | 同一 session 对照 **269.60→271.695 tok/s，+0.78%**，接近约 1% 的轮间变化 |
+| indexer N64→N128 | 对 BF16 `weights_proj` 补零并保留有效输出，改变 GEMM tile 对齐形状 | 与当次锚点相比 **268.465→279.44 tok/s，+4.09%**；局部投影微测约 **35.2→15.2μs** |
+| 同配置状态复核 | 保持 tiny-decode、PDL 和 N128，重新记录运行状态 | 六轮完整请求吞吐中位 **294.50 tok/s**、均值 **293.81 tok/s** |
+
+前两类对照及 N128 的轮次数据见 [perf-stages.json](docs/measurements/perf-stages.json)。后续的 294.50 对应同配置运行状态观测；源码保持相同，相关分析见 `037-runtime-state-drift/diagnosis.md`。
+
 ## 优化实现
 
 ### B12X tiny-decode：m4 → m8

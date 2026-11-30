@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "title": "AgentX 长上下文推理",
+  "subtitle": "C64 · AgentX 256K 会话回放 · 1200 秒正式窗口",
+  "metric": "1200 秒窗口输出吞吐",
+  "unit": "tok/s",
+  "timezone": "Asia/Shanghai",
+  "points": [
+    {
+      "time": "2026-11-23T13:13:12+08:00",
+      "configuration": "K4 · CPU KV",
+      "mechanism": "4K checkpoint / 2GiB 激活余量",
+      "output_tps": 1052.6916666666664,
+      "sources": [
+        "results/candidate-cap128-reserve2g-20261123T014437Z-b9b6681e0665/agentx-all-levels/result.json"
+      ],
+      "complete_tps": 1038.3932076598708,
+      "formal_success": 1656,
+      "formal_total": 1656,
+      "cache_hit": 0.9233451776523836
+    },
+    {
+      "time": "2026-11-30T13:09:12+08:00",
+      "configuration": "K5 + ReadyKV",
+      "mechanism": "β4 重算分发 / 共享文件 KV",
+      "output_tps": 1451.615,
+      "sources": [
+        "results/agentx-2000-combo-v2-20261130T042707Z-f4677608/agentx-c64-01/result.json"
+      ],
+      "complete_tps": 1426.8918964156403,
+      "formal_success": 2146,
+      "formal_total": 2146,
+      "cache_hit": 0.9251735445171649
+    },
+    {
+      "time": "2026-11-30T16:53:59+08:00",
+      "configuration": "native PV + tmpfs",
+      "mechanism": "384GiB tmpfs / 有界缺失查询",
+      "output_tps": 1632.7666666666667,
+      "sources": [
+        "results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/result.json"
+      ],
+      "complete_tps": 1565.2618464920174,
+      "formal_success": 2329,
+      "formal_total": 2329,
+      "cache_hit": 0.9445974277442395
+    }
+  ],
+  "footer": "固定 1200 秒窗口与完整批次同时展示；输入长度、输出目标及会话分叉由 trace 决定。",
+  "secondary_metric": "含排空完整请求吞吐"
+}

@@ -73,6 +73,7 @@ def main():
             require(result.returncode == 0, f'Shell syntax failed: {relative}\n{result.stderr}')
             shell_files += 1
     checks = [
+        ['tools/check_progress.py'],
         ['1-单流推理/tools/verify_archive.py', '--bundle-root', '1-单流推理'],
         ['2-高并发推理/container/verify_archive.py', '--root', '2-高并发推理'],
         ['2-高并发推理/container/verify_cpu.py'],

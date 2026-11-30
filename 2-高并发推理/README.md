@@ -4,6 +4,47 @@
 
 这是长历史前缀复用场景的整批吞吐。每条请求输入 **131,072 tokens**，其中 **126,976 cached + 4,096 new**，输出 **1,024 tokens**；128 个独立历史，各发送两次请求。计时从首条正式请求发出，到最后一条正式请求结束，包含 TTFT、排队、处理新输入、decode 和尾部排空。
 
+## 实验进展
+
+![配置与吞吐随实验时间的变化](docs/progress.svg)
+
+| 实验时间（北京时间） | 阶段配置 | 完整请求输出吞吐 / tok/s |
+|---|---|---:|
+| 11-14 06:53 | [DP4 / EP4 · K3](results/20261113T224326Z-2acda2de/summary.json) | 2,316.80 |
+| 11-14 19:38 | [执行路径组合](docs/measurements/20261114T112802Z-539e0fe4/summary.json) | 2,414.75 |
+| 11-14 23:23 | [phase + workspace](docs/measurements/20261114T151338Z-27b6f4fd/summary.json) | 2,640.82 |
+| 11-15 15:28 | [FC1 + packet](docs/measurements/20261115T071743Z-2bff33a3/summary.json) | 2,836.47 |
+| 11-15 18:57 | [balanced cohort](docs/measurements/20261115T104651Z-882b0343/summary.json) | 2,999.67 |
+| 11-15 23:18 | [K4 · batch 8576](results/20261115T150822Z-f37ad671/summary.json) | 3,044.50 |
+
+图中按实验时间排列阶段，节点标注对应配置。图表数据见 [progress.json](docs/progress.json)，原始记录见表内链接。
+
+## Bench 测什么
+
+这个测点模拟**128 个独立长会话并发续写**。每条会话已有接近 128K 的历史，新的请求携带 **131,072 输入 tokens**，其中 **126,976 tokens 命中该会话自身的历史 KV**，再处理 **4,096 个新输入 tokens**，固定生成 **1,024 tokens**。
+
+128 条历史取自固定的 SWE-bench issue/patch token 语料，各自使用独立的首个 256-token block。每条历史发送两次正式请求，共 **256 条**，并发上限 C128。历史准备和 decode 预热先执行，正式计时从第一条请求发出开始，直到这一批全部排空。
+
+```text
+128 条独立历史准备 → decode 预热
+                         ↓
+C128 正式请求：历史 KV 复用 → 4K 新输入 prefill → 1K 生成
+                         ↓
+               请求完成后补发，累计 256 条
+```
+
+测试覆盖长上下文 KV 容量、CPU KV offload、专家并行通信、混合 prefill/decode 调度和多请求生成效率。其缓存比例由固定合同确定：`126976 / 131072 = 96.875%`。
+
+| 指标 | 计算与含义 |
+|---|---|
+| 整批输出吞吐 | `256 × 1024 / 完整正式批次墙钟`，覆盖排队、TTFT、生成和排空 |
+| TTFT P50 / P95 | 新请求处理历史与 suffix 后的首字等待，包含服务排队 |
+| 单请求 decode P50 | 每条请求首末生成间的输出速率，用于观察并发下的用户速度 |
+| E2E P50 / P95 | 请求派发到完成的耗时，反映整体响应及长尾 |
+| 缓存与请求计数 | 逐条检查实际输入、cached tokens、输出和 prompt hash |
+
+runner 使用 `/v1/completions` 直接提交已保存的 token IDs，固定 corpus SHA256 与请求 manifest。当前 **3,044.50 tok/s** 对应 **262,144 输出 tokens / 86.1042 秒**。
+
 ## 结果
 
 | 指标 | 正式记录 |
@@ -58,6 +99,21 @@ sha256: d0750e03054efef10f10d9e0d5ac1d730b085011587bec2947a5d9507d892c80
 - 本地 GPU memory utilization 0.88，max batched tokens 8576；NCCL Simple、16 channels。
 
 入口 `runtime/patches/balanced_k4_packet_20261115/launch.sh` 通过 `runtime/sitecustomize.py` 和 worker-extension 链组合以上实现。完整依赖通过 source-pins、generation manifests 与启动检查数据固定。补丁在服务进程内加载。
+
+## 优化手段与实测效果
+
+在相同的 128 条历史、256 条正式请求和 token 合同下，阶段代表成绩由 **2,316.80 提升到 3,044.50 tok/s（+31.41%）**；完整批次墙钟由 **113.1491 秒缩短到 86.1042 秒**。
+
+| 改动 | 实现机制 | 对应阶段与效果 |
+|---|---|---|
+| FP8 transport + B12X EP | token 按专家归属打包、FP8 AllGather，专家结果经 BF16 ReduceScatter 合并 | 构成 DP4/EP4 的通信与计算基础；K3 阶段为 2,316.80 tok/s |
+| execution pipeline | 整合 query 元数据、DBO 输入对齐、zero-query 和工作区生命周期 | 执行路径组合阶段 2,414.75 tok/s |
+| phase coordination + workspace reuse | 协调 prefill/decode 阶段，复用 gather、draft context、mHC 辅助缓冲 | 组合阶段 2,640.82 tok/s |
+| FC1 register epilogue + packet | 将量化与中间写回融合，减少独立中间处理；在 KV 分配前进行 cohort 准入 | 8,448-token budget 的组合阶段 2,836.47 tok/s |
+| balanced cohort | 根据跨 rank 的可执行状态协调 prefill 配额与整段 suffix 推进 | 相同 K3/8,448 配置下记录 2,999.67 tok/s |
+| K4 + balanced packet | K4 非自适应验证、160 行 graph，配合 8,576-token budget 和 packet/FC1 路径 | 最终完整批次 3,044.50 tok/s |
+
+这些节点记录的是逐步集成后的整套服务。阶段配置、源码指纹与结果保存在 `docs/measurements/` 及 `results/`，表内成绩可沿进展表链接核对。
 
 ## 目录
 

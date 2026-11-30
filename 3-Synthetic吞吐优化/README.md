@@ -2,6 +2,40 @@
 
 DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的固定输入输出吞吐优化。工作负载为 `synthetic-v1`、C64，实际输入 **4,100 tokens**、输出 **1,024 tokens**、缓存命中 **0**。两轮 120 秒窗口输出吞吐均值为 **2,361.225 tok/s**。
 
+## 实验进展
+
+![配置与吞吐随实验时间的变化](docs/progress.svg)
+
+| 实验时间（北京时间） | 阶段配置 | 120 秒窗口输出吞吐 / tok/s |
+|---|---|---:|
+| 11-27 18:32 | [5 秒 cohort](docs/measurements/baseline-004/synthetic-c64-01/result.json) | 2,158.33 |
+| 11-28 02:17 | [10 秒 cohort](docs/measurements/cohort10s-nooffload-001/synthetic-c64-01/result.json) | 2,220.27 |
+| 11-28 03:03 | [30 秒 cohort](source/work/results/cohort30s-001/synthetic-c64-01/result.json) | 2,361.23 |
+
+图中按实验时间排列阶段，节点标注对应配置。图表数据见 [progress.json](docs/progress.json)，原始记录见表内链接。
+
+## Bench 测什么
+
+`synthetic-v1` 测试**持续并发、完整新输入下的生成吞吐**。runner 按固定种子合成文本请求，各请求通过隔离机制保持独立；模板与分词后的实际输入为 **4,100 tokens**，实际输出固定 **1,024 tokens**。C64 表示最多 64 条请求在途，请求完成后继续补发。
+
+此负载每条请求都处理新的输入，正式 usage 中 cached tokens 为 0。它持续制造 prefill 与 decode 混合批，适合观察 cohort admission、投机验证、MoE 批形、跨 rank 同步与通信重叠的效果。
+
+```text
+预热 30 秒 → 正式窗口 120 秒（C64 持续补发） → 排空，最多 120 秒 → 冷却 10 秒
+                           ↓
+              4,100 新输入 → 1,024 输出 → 下一请求
+```
+
+| 指标 | 计算与含义 |
+|---|---|
+| 窗口输出吞吐 | 截止前收到的成功输出 tokens / 120 秒，衡量持续服务的输出能力 |
+| 完整请求吞吐 | 这一批全部成功输出 / 首请求至末请求完成的墙钟，包含尾部排空 |
+| TTFT 均值 / P95 | 调度等待与 prefill 对首字延迟的影响 |
+| TPOT | 并发生成期间的每 token 延迟，观察 batch 与等待策略的取舍 |
+| 实际 usage | 逐条核对 4,100 输入、1,024 输出与零缓存命中 |
+
+Profile 的输入参数为 4,096，最终计数采用模板处理后的 **4,100 实际 tokens**。评测由组织 [inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench) 服务执行，本项目提供提交客户端、服务源码与原始结果。
+
 ## 测量结果
 
 | 轮次 | 120 秒窗口吞吐 / tok/s | 完整请求吞吐 / tok/s | 正式请求成功数 |
@@ -30,6 +64,19 @@ FP8 packet dispatch / AllGatherV 根据本地专家归属映射 token，专家�
 ### 图元数据与工作区
 
 Ragged query metadata 使用真实 query 长度，mixed consensus、zero-query 路径和 DBO token-map 对齐保持批次元数据一致。FullTile attention 按 stream 隔离；gather、draft context 和 mHC 辅助工作区复用，减少中间分配。
+
+## 优化手段与实测效果
+
+| 改动 | 作用机制 | 实测效果 |
+|---|---|---|
+| TP1/DP4/EP4 + K4 | DP 分担请求，EP 处理专家，投机解码减少目标模型逐 token 步数 | 固定负载 5 秒 cohort 基线 **2,158.33 tok/s** |
+| 10 秒 cohort、NCCL 8、关闭 CPU KV | 调整新 prefill 准入节奏与通信配置，移除本负载中的可选主机缓存层 | 四轮窗口均值 **2,220.27 tok/s** |
+| cohort 10→30 秒 | 为不同 rank 的新 prefill 提供更长的组批机会，改善 mixed 批次推进 | 两轮窗口均值 **2,361.225 tok/s**，比上述四轮均值提高 **6.35%** |
+| packet/FC1/metadata 组合 | FP8 dispatch、BF16 combine、FC1 量化写回、真实 query 长度与工作区复用 | 构成这些阶段共同使用的计算与通信路径 |
+
+10 秒四轮的平均 TTFT 为 **3.149 秒**，30 秒两轮为 **3.907 秒**；TPOT 均值由约 **20.46ms 降至 18.80ms**。更充分的合批提高持续生成效率，同时增加首字等待。两组完整请求吞吐均值分别为 **2,245.17** 与 **2,368.12 tok/s**，均包含排空。
+
+相对本轮 5 秒基线，30 秒配置的窗口吞吐提高 **9.40%**。各阶段原始汇总与配置见 [进展数据](docs/progress.json) 的 source 链接。
 
 ## 关键参数
 

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "title": "高并发推理",
+  "subtitle": "C128 · 128K 独立历史 · 4K 新输入 / 1K 输出",
+  "metric": "完整请求输出吞吐",
+  "unit": "tok/s",
+  "timezone": "Asia/Shanghai",
+  "points": [
+    {
+      "time": "2026-11-14T06:53:40.777028+08:00",
+      "configuration": "DP4 / EP4 · K3",
+      "mechanism": "B12X / DBO / FP8 transport",
+      "output_tps": 2316.8018887900694,
+      "sources": [
+        "results/20261113T224326Z-2acda2de/summary.json",
+        "results/20261113T224326Z-2acda2de/combination.json"
+      ],
+      "formal_success": 256,
+      "formal_total": 256,
+      "run_id": "20261113T224326Z-2acda2de"
+    },
+    {
+      "time": "2026-11-14T19:38:26.719564+08:00",
+      "configuration": "执行路径组合",
+      "mechanism": "工作区与 DBO 路径集成",
+      "output_tps": 2414.7527074198943,
+      "sources": [
+        "docs/measurements/20261114T112802Z-539e0fe4/summary.json",
+        "docs/measurements/20261114T112802Z-539e0fe4/combination.json"
+      ],
+      "formal_success": 256,
+      "formal_total": 256,
+      "run_id": "20261114T112802Z-539e0fe4"
+    },
+    {
+      "time": "2026-11-14T23:23:52.493722+08:00",
+      "configuration": "phase + workspace",
+      "mechanism": "跨 rank 协调 / 缓冲复用",
+      "output_tps": 2640.818605214636,
+      "sources": [
+        "docs/measurements/20261114T151338Z-27b6f4fd/summary.json",
+        "docs/measurements/20261114T151338Z-27b6f4fd/combination.json"
+      ],
+      "formal_success": 256,
+      "formal_total": 256,
+      "run_id": "20261114T151338Z-27b6f4fd"
+    },
+    {
+      "time": "2026-11-15T15:28:33.890682+08:00",
+      "configuration": "FC1 + packet",
+      "mechanism": "量化写回融合 / cohort 准入",
+      "output_tps": 2836.473645201696,
+      "sources": [
+        "docs/measurements/20261115T071743Z-2bff33a3/summary.json",
+        "docs/measurements/20261115T071743Z-2bff33a3/combination.json"
+      ],
+      "formal_success": 256,
+      "formal_total": 256,
+      "run_id": "20261115T071743Z-2bff33a3"
+    },
+    {
+      "time": "2026-11-15T18:57:23.143763+08:00",
+      "configuration": "balanced cohort",
+      "mechanism": "协调各 rank 的 prefill 配额",
+      "output_tps": 2999.671843425639,
+      "sources": [
+        "docs/measurements/20261115T104651Z-882b0343/summary.json",
+        "docs/measurements/20261115T104651Z-882b0343/combination.json"
+      ],
+      "formal_success": 256,
+      "formal_total": 256,
+      "run_id": "20261115T104651Z-882b0343"
+    },
+    {
+      "time": "2026-11-15T23:18:43.920170+08:00",
+      "configuration": "K4 · batch 8576",
+      "mechanism": "160 行图 / balanced packet",
+      "output_tps": 3044.4959568328422,
+      "sources": [
+        "results/20261115T150822Z-f37ad671/summary.json",
+        "results/20261115T150822Z-f37ad671/combination.json"
+      ],
+      "formal_success": 256,
+      "formal_total": 256,
+      "run_id": "20261115T150822Z-f37ad671"
+    }
+  ],
+  "footer": "固定 token 语料与 256 条正式请求；每点包含首字等待、生成与排空。标注为对应整套配置。"
+}

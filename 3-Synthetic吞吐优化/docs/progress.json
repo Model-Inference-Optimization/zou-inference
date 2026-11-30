@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "title": "Synthetic 吞吐优化",
+  "subtitle": "C64 · 实际 4100 输入 / 1024 输出 · 缓存命中 0",
+  "metric": "120 秒窗口输出吞吐",
+  "unit": "tok/s",
+  "timezone": "Asia/Shanghai",
+  "points": [
+    {
+      "time": "2026-11-27T18:32:09+08:00",
+      "configuration": "5 秒 cohort",
+      "mechanism": "DP4 / EP4 / K4 基线",
+      "output_tps": 2158.325,
+      "sources": [
+        "docs/measurements/baseline-004/synthetic-c64-01/result.json"
+      ],
+      "samples": [
+        2158.325
+      ],
+      "aggregation": "mean",
+      "rounds": 1,
+      "complete_tps": 2206.128621000294,
+      "formal_success": 297
+    },
+    {
+      "time": "2026-11-28T02:17:55+08:00",
+      "configuration": "10 秒 cohort",
+      "mechanism": "NCCL 8 / 关闭 CPU KV",
+      "output_tps": 2220.2666666666664,
+      "sources": [
+        "docs/measurements/cohort10s-nooffload-001/synthetic-c64-01/result.json",
+        "docs/measurements/cohort10s-nooffload-001/synthetic-c64-02/result.json",
+        "docs/measurements/cohort10s-nooffload-001/synthetic-c64-03/result.json",
+        "docs/measurements/cohort10s-selected-001/synthetic-c64-01/result.json"
+      ],
+      "samples": [
+        2195.8166666666666,
+        2235.025,
+        2223.1,
+        2227.125
+      ],
+      "aggregation": "mean",
+      "rounds": 4,
+      "complete_tps": 2245.1671994178646,
+      "formal_success": 1189
+    },
+    {
+      "time": "2026-11-28T03:03:44+08:00",
+      "configuration": "30 秒 cohort",
+      "mechanism": "更长合批窗口 / K4 保持",
+      "output_tps": 2361.225,
+      "sources": [
+        "source/work/results/cohort30s-001/synthetic-c64-01/result.json",
+        "source/work/results/cohort30s-001/synthetic-c64-02/result.json"
+      ],
+      "samples": [
+        2364.9083333333333,
+        2357.5416666666665
+      ],
+      "aggregation": "mean",
+      "rounds": 2,
+      "complete_tps": 2368.1202083338326,
+      "formal_success": 631
+    }
+  ],
+  "footer": "窗口均值：基线 1 轮、10 秒 4 轮、30 秒 2 轮；浅色小点显示各轮窗口结果。",
+  "secondary_metric": "含排空完整请求吞吐"
+}

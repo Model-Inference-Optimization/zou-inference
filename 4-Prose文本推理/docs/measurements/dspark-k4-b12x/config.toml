@@ -1,0 +1,51 @@
+[api]
+base_url = "https://petite-mrna-instrumental-giant.trycloudflare.com/v1"
+model = "deepseek-v4-flash"
+resolve_addrs = [
+    "104.16.230.132",
+    "104.16.231.132",
+    "2606:4700::6810:e684",
+    "2606:4700::6810:e784",
+]
+
+[api.extra_body]
+temperature = 0.0
+
+[api.extra_body.chat_template_kwargs]
+thinking = false
+
+[workload]
+kind = "dataset"
+think_scale = 0.0
+history = "recorded"
+cache_bust = true
+shared_prefix = 0
+path = "/home/gyr/inferoptim-bench/prose/suite.jsonl"
+
+[load]
+mode = "concurrency"
+concurrency = [
+    64,
+]
+rate = [
+    0.5,
+    1.0,
+    2.0,
+]
+arrival = "poisson"
+max_inflight = 128
+warmup_s = 30.0
+duration_s = 120.0
+drain_s = 120.0
+cooldown_s = 10.0
+seed = 42
+
+[output]
+osl_mode = "exact"
+
+[report]
+json_out = "/home/gyr/inferoptim-bench/var/jobs/be93940cb3c74f2d82133ae3dd3fbe1e/runner.json"
+requests_out = "/home/gyr/inferoptim-bench/var/jobs/be93940cb3c74f2d82133ae3dd3fbe1e/requests.jsonl"
+interval_s = 1.0
+gpus = 4.0
+label = "be93940cb3c74f2d82133ae3dd3fbe1e"

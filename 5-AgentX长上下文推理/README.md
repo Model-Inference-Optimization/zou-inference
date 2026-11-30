@@ -2,6 +2,45 @@
 
 DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的长会话推理优化。采用 TP1 / DP4 / EP4，围绕历史重算、rank 负载不均、KV 加载等待和 sparse MLA prefill 实现请求分发、调度、分层缓存与注意力计算优化。
 
+## 实验进展
+
+![配置与吞吐随实验时间的变化](docs/progress.svg)
+
+| 实验时间（北京时间） | 阶段配置 | 1200 秒窗口输出吞吐 / tok/s |
+|---|---|---:|
+| 11-23 13:13 | [K4 · CPU KV](results/candidate-cap128-reserve2g-20261123T014437Z-b9b6681e0665/agentx-all-levels/result.json) | 1,052.69 |
+| 11-30 13:09 | [K5 + ReadyKV](results/agentx-2000-combo-v2-20261130T042707Z-f4677608/agentx-c64-01/result.json) | 1,451.62 |
+| 11-30 16:53 | [native PV + tmpfs](results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/result.json) | 1,632.77 |
+
+图中按实验时间排列阶段，节点标注对应配置。图表数据见 [progress.json](docs/progress.json)，原始记录见表内链接。
+
+## Bench 测什么
+
+`agentx-256k-v1` 使用 AgentX 256K trace 做**长会话与子任务的性能回放**。runner 根据轨迹中的输入长度、输出目标、历史前缀关系、主任务/子任务拓扑和思考间隔生成请求，提示内容按会话标识合成，保留共享前缀结构。
+
+一条 lane 对应推进中的会话轨迹：主请求读取历史，子任务从某段历史分叉，完成后会话继续推进。C64 是 **64 条会话 lane**；轨迹中的 think time、fan-out/join 和等待会改变实际 HTTP 在途数。本轮正式请求的时间平均并发为 **54.15**。
+
+```text
+会话历史 primer → 每 lane 额外预热 10 条 → 正式回放 1,200 秒
+                                                 ↓
+                    主任务：读历史 → 生成 → 思考 / 派生子任务 → 下一轮
+                                           ↘ 子任务分叉 ↗
+                                                 ↓
+                                      最多排空 300 秒
+```
+
+正式回放设置 `history=recorded`、`primer=true`、`subagents=true`、`think_scale=1`，每条请求按轨迹的 exact target 生成。当前一轮输入为 **141–254,798 tokens**，输出为 **2–59,903 tokens**；正式实际输入加权缓存命中率为 **94.46%**。
+
+| 测量内容 | 反映的系统能力 |
+|---|---|
+| 长历史与中途分叉 | 前缀 checkpoint、历史 KV 保留与跨 rank 复用 |
+| 主任务与子任务共存 | 请求分发、rank 负载与剩余工作量判断 |
+| KV 命中和加载等待 | GPU/CPU/共享缓存层之间的加载与调度 |
+| 长短输出混合 | decode 效率、prefill 干扰及尾部请求推进 |
+| 窗口吞吐、完整吞吐、TTFT/TPOT/E2E | 持续输出能力、排空代价与用户等待 |
+
+窗口输出吞吐按 **截止前输出 tokens / 1,200 秒** 计算；完整请求吞吐计至该批最后一条请求结束。当前分别为 **1,632.77** 与 **1,565.26 tok/s**。评测由组织 [inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench) 的 xbench 回放执行。
+
 ## 性能结果
 
 | 配置 | C64 窗口吞吐 | 完整请求吞吐 | 正式请求成功数 |
@@ -63,6 +102,27 @@ Sparse MLA prefill 使用 source-pinned native transposed-PV 实现，调整 val
 计算栈沿用 FP8 packet dispatch、BF16 ReduceScatter、B12X MoE、FC1 register epilogue 量化写回、ragged query metadata 和工作区复用。DSpark K5 使用 greedy draft，`FULL_DECODE_ONLY` CUDA Graph 最大捕获 **192 验证行**。native DBO 的 decode/prefill 阈值均为 256。
 
 GPU KV sizing 前额外预留 **2GiB transient activation**，indexer 单次调用分配上限为 **256MiB**。
+
+## 优化手段与实测效果
+
+| 阶段 | 主要实现 | 1,200 秒窗口 / tok/s | 含排空完整请求 / tok/s |
+|---|---|---:|---:|
+| K4 基线 | FP8 KV、4K checkpoint、CPU KV 96GiB/rank、2GiB 激活预留 | 1,052.69 | 1,038.39 |
+| K5 + ReadyKV | 重算成本 β4 分发、remaining/ReadyKV prefill、跨 rank buffered 文件 KV | 1,451.62 | 1,426.89 |
+| native PV + tmpfs | sparse MLA value 加载路径、有界缺失探测、384GiB 共享 tmpfs 与累计写入预算 | **1,632.77** | **1,565.26** |
+
+相对 K4 基线，当前窗口吞吐提高 **55.10%**，含排空吞吐提高 **50.74%**。E2E P95 从 **168.895 秒降至 90.640 秒**，TPOT P50 从 **64.803ms 降至 36.307ms**；token 加权缓存命中率由 **92.33% 提高至 94.46%**。
+
+| 实现 | 减少的开销 | 源码入口 |
+|---|---|---|
+| 重算成本分发 | 前缀复用受损后的历史重算、rank 待处理工作不均 | `combo-v2/`、`runtime/candidates/workload_router/` |
+| remaining / ReadyKV | KV 尚未就绪时的等待、长 prefill 对 decode 的干扰 | `task4_agentx_remaining_prefill.py` |
+| K5 + 192 行 graph | 目标验证与重复 kernel launch | `combo-v2/`、`nativepv/` |
+| native transposed PV | sparse MLA prefill 的 value 矩阵加载 | `runtime/patches/task4_attention_second/` |
+| 共享 tmpfs KV | 跨 rank 历史复用的文件 I/O 等待与容量竞争 | `tmpfs384-v1/` |
+| 有界负查询与容量账本 | 缺失文件查询、并发写入的预算超额 | `negative-lookup/`、`tmpfs384-v1/` |
+
+这几个阶段都保留 4K 前缀 checkpoint、原始会话回放和 exact 输出目标；当前配置另外使用 384GiB 主机 tmpfs，资源配置见后文。增益表描述整套服务随阶段的变化。
 
 ## 关键配置
 
