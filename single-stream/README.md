@@ -116,7 +116,7 @@ python3 -I -S -B tools/launch.py \
   --gpus 0,1,2,3 --port "$PORT" --run-dir "$RUN_DIR" --execute
 ```
 
-执行后在新目录保存 `identity.json`、`launch-receipt.json`、`service.log` 与profiles目录。启动工具读取当前小模型文件与明确依赖源码、版本，逐项与归档目标pin比对，差异直接停止。identity只证明启动计划与文件状态；进程启动回执不等于服务就绪、实际权重身份、正确性或性能验收。须等待日志完成模型加载与graphcapture，并独立确认新端点提供目标模型后，才进行压测。
+执行后在新目录保存 `identity.json`、`launch-receipt.json`、`service.log` 与profiles目录。启动工具读取当前四个小模型文件（config、generation_config和两个tokenizer文件）与明确依赖源码、版本，逐项与归档目标pin比对，差异直接停止。identity只证明启动计划与文件状态；进程启动回执不等于服务就绪、实际权重身份、正确性或性能验收。须等待日志完成模型加载与graphcapture，并独立确认新端点提供目标模型后，才进行压测。
 
 实际配置为TP4、**没有EP**、DSparkK5；旧脚本陈旧注释中的K3与131072不是实际参数。historical graph cap1536同时覆盖短prompt prefill；不能只按verify六tokens把图上限缩到48/96。`B12X_MHC_PDL=1`与N128hook应在服务启动前设置。
 

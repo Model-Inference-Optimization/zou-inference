@@ -4,6 +4,7 @@ import argparse
 import datetime as dt
 import hashlib
 import importlib.metadata
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -110,7 +111,13 @@ def readonly_model():
 def execute(archive, result):
     if archive.resolve()!=ROOT or not Path('/.dockerenv').is_file() or os.environ.get('SYN_CANONICAL_CONTAINER')!='1':
         raise RuntimeError('Execute only inside the supplied canonical Docker container')
+    capacity_spec=importlib.util.spec_from_file_location('synthetic_host_capacity',Path(__file__).with_name('check_capacity.py'))
+    capacity_module=importlib.util.module_from_spec(capacity_spec);capacity_spec.loader.exec_module(capacity_module)
+    capacity=capacity_module.check(result['argv'],disk_path=ROOT/'results')
     if not readonly_model():raise RuntimeError('Mount the official model read-only at the canonical path')
+    model_metadata=json.loads(Path(__file__).with_name('model-metadata.json').read_text())
+    for relative,expected_sha in model_metadata.items():
+        if sha(MODEL/relative)!=expected_sha:raise RuntimeError('Official model metadata changed: '+relative)
     dependency_count=check_dependencies()
     versions={name:importlib.metadata.version(name) for name in EXPECTED}
     if versions!=EXPECTED:raise RuntimeError('Pinned installed runtime versions differ')
@@ -129,7 +136,7 @@ def execute(archive, result):
     for value in {result['environment'][key] for key in CACHE_ENV}|{result['environment']['TMPDIR'],str(run/'profiles')}:
         Path(value).mkdir(parents=True,exist_ok=True)
     result.update({'execute':True,'gpu_probed':True,'runtime_versions':versions,
-                   'dependency_sources_verified':dependency_count})
+                   'dependency_sources_verified':dependency_count,'host_capacity_preflight':capacity})
     (run/'launch.json').write_text(json.dumps(result,indent=2)+'\n')
     (run/'config.original.json').write_bytes((archive/CONFIG).read_bytes())
     print(json.dumps({'run':str(run),'service_log':result['service_log']}),flush=True)

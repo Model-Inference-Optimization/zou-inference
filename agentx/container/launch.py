@@ -67,6 +67,9 @@ def execute(root,result):
     identity=json.loads((TASK3/'results/service-runs'/SERVICE/'combination.json').read_text())['runtime_identity']['model_metadata_sha256']
     for rel,want in identity.items():
         if audit.digest(MODEL/rel)!=want:raise RuntimeError('Model metadata differs '+rel)
+    capspec=importlib.util.spec_from_file_location('agentx_capacity_historical',TASK3/'container/check_capacity.py')
+    capacity=importlib.util.module_from_spec(capspec);capspec.loader.exec_module(capacity)
+    result['capacity_preflight']=capacity.check_capacity(cpu_gib_per_rank=96,ranks=4,reserve_gib=64,disk_path=CANONICAL/'results')
     versions={name:importlib.metadata.version(name) for name in EXPECTED}
     if versions!=EXPECTED:raise RuntimeError('Pinned runtime versions differ')
     output=subprocess.check_output(['nvidia-smi','--query-gpu=index,memory.used','--format=csv,noheader,nounits'],text=True,env=result['environment'])

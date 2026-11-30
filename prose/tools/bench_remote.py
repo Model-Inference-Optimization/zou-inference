@@ -17,6 +17,8 @@ from urllib.error import HTTPError
 from urllib.parse import quote,urlsplit
 from urllib.request import Request,urlopen
 
+from audit_result import audit_directory
+
 PROFILE_SHA='6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0'
 RUNNER_SHA='6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392'
 ASSET_SHA='51a9a7fbc18ce21a79ac0bf197ca5a268ef7811f354fbb3979355ade28b33f6c'
@@ -122,7 +124,12 @@ def main(argv=None):
     result=json.loads((a.out/'result.json').read_text());identity=result['benchmark']
     if identity.get('profile')!='prose-v1' or identity.get('profile_sha256')!=PROFILE_SHA or identity.get('runner_sha256')!=RUNNER_SHA or identity.get('assets_sha256',{}).get('prose/suite.jsonl')!=ASSET_SHA:
         raise ValueError('Returned profile/runner/assets differ; downloaded records preserved, no comparable-score claim')
-    print(json.dumps(sanitized({'job':job['id'],'status':status['status'],'valid':result.get('valid'),'directory':str(a.out)},secrets),indent=2))
+    accounting=audit_directory(a.out,expected_loads=['concurrency=64'])
+    save_json(a.out,'audit.json',accounting,secrets,manifest)
+    accepted=status['status']=='completed' and result.get('valid') is True and accounting['accepted']
+    print(json.dumps(sanitized({'job':job['id'],'status':status['status'],'valid':result.get('valid'),'accepted':accepted,'directory':str(a.out)},secrets),indent=2))
+    if not accepted:
+        raise RuntimeError('Benchmark failed, invalid, or failed raw accounting; all downloaded artifacts preserved')
 
 
 if __name__=='__main__':

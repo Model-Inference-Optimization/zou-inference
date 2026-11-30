@@ -18,6 +18,12 @@ def plan(args):
         path=model/name
         if not path.is_file():raise ValueError('Missing model small file: '+str(path))
         files.append({'path':name,'sha256':digest(path),'bytes':path.stat().st_size})
+    historical=json.loads((source/'outputs/reports/032-matrix-baseline-preflight/manifest.json').read_text())['files']['model']
+    if set(historical)!=set(SMALL_MODEL_FILES):raise ValueError('Historical model identity file set changed')
+    for row in files:
+        expected=historical[row['path']]
+        if row['sha256']!=expected['sha256'] or row['bytes']!=expected['size_bytes']:
+            raise ValueError('Official archived model metadata/tokenizer differs: '+row['path'])
     info=metadata(args.python)
     wrong={k:{'wanted':v,'observed':info['versions'].get(k)} for k,v in VERSIONS.items() if (info['versions'].get(k) or '').split('+')[0]!=v}
     if wrong:raise ValueError('Dedicated environment versions differ: '+json.dumps(wrong))

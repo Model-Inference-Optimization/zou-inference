@@ -126,7 +126,13 @@ def model_readonly():
 def execute(root, result):
     if root.resolve() != CANONICAL or not Path('/.dockerenv').is_file() or os.environ.get('C128_CANONICAL_CONTAINER') != '1':
         raise RuntimeError('Execute only in the supplied canonical Docker container')
+    # Standard-library preflight precedes package imports, GPU probes and model init.
+    capacity_spec = importlib.util.spec_from_file_location('c128_host_capacity', Path(__file__).with_name('check_capacity.py'))
+    capacity_module = importlib.util.module_from_spec(capacity_spec)
+    capacity_spec.loader.exec_module(capacity_module)
+    capacity = capacity_module.check(result['command'], disk_path=root / 'results')
     archive_audit = verify_archive(root)
+    subprocess.run([sys.executable, '-I', str(root / 'container/restore_dependencies.py'), '--check'], check=True)
     if not model_readonly():
         raise RuntimeError('Mount the model directory read-only at its canonical path')
     combination = read_json(root / 'results/service-runs' / SERVICE / 'combination.json')
@@ -156,7 +162,8 @@ def execute(root, result):
     (root / 'runtime/cache/fulltile-gate').mkdir(parents=True, exist_ok=True)
     (root / 'results/profiles').mkdir(parents=True, exist_ok=True)
     result.update({'execute': True, 'gpu_probed': True, 'runtime_versions': versions,
-                   'run_directory': str(run), 'source_archive_audit': archive_audit})
+                   'run_directory': str(run), 'source_archive_audit': archive_audit,
+                   'host_capacity_preflight': capacity})
     # Record only explicit tuning environment, never arbitrary inherited keys.
     public = dict(result)
     public['environment'] = {k: v for k, v in result['environment'].items()

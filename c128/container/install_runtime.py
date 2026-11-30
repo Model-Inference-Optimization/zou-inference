@@ -45,6 +45,8 @@ def main():
         subprocess.run([python, '-I', '-m', 'pip', 'install', '--disable-pip-version-check',
                         '--index-url', 'https://pypi.org/simple', '-r', str(requirement)], check=True)
         subprocess.run([python, '-I', '-m', 'pip', 'check'], check=True)
+    # Recreate exact saved native source bytes inside this new image only.
+    subprocess.run([python, '-I', str(ROOT / 'container/restore_dependencies.py')], check=True)
     # Source snapshots/lockfiles are never rewritten by installation.
     print('Installed pinned runtime; GPU initialization and portability remain untested.')
 

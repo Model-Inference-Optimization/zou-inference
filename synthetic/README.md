@@ -85,12 +85,15 @@ venv /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3
 先按仓库 `c128/README.md` 构建固定基础镜像 `zou-c128:be47189f3`，再在本目录构建：
 
 ```bash
+python3 -I container/verify_capacity.py
 docker build -f container/Dockerfile -t zou-synthetic:be47189f3 .
 # 默认仅解析锁定配置并打印计划，不启动服务、不查询 GPU。
 docker run --rm zou-synthetic:be47189f3
 ```
 
-Synthetic 镜像只复制本项目源闭包，不覆盖基础镜像的 task3 源码或 venv。构建期逐一核对归档的上游依赖源与共享 venv；任一 SHA 不同即停止，不能替换版本后沿用原成绩。此容器配方尚未构建或完成 GPU 可移植性验收。
+Synthetic 镜像复制本项目源闭包，并在**新镜像**中按 `container/dependency-manifest.json` 恢复49份归档的native依赖原字节，再逐一核对SHA；不修改宿主机环境。这些native源码全部与归档环境对应distribution RECORD的stock hash一致；38份vLLM源码还与固定官方wheel原字节一致。overlay 的 source-pins 与 generation 守卫保持不变，不能删掉检查或替换版本后沿用原成绩。此容器配方尚未构建或完成 GPU 可移植性验收。
+
+锁定的 `cohort30s-001.json` **没有启用 native CPU KV offload**，因此不分配C128的384GiB host KV。这个项目仍要求启动瞬间物理 `MemAvailable` 和所有可见memory cgroup祖先剩余至少64GiB，独立tmpfs `/dev/shm` 剩余至少8GiB，结果/编译缓存盘至少32GiB。示例16GiB shared memory仅适用于本Synthetic配置，不能套用到启用96GiB/rank host KV的C128/AgentX。启动器同时核对原始官方模型 `config.json`、`generation_config.json`、`model.safetensors.index.json` 的SHA。标准库preflight在GPU探测和模型初始化前执行，容量不足即停止；它不分配内存、不改变挂载，也不是内存预留。
 
 只暴露四张有使用权的空闲物理卡；以下示例为物理 GPU 0–3，CUDA 在容器内使用逻辑 0–3。启动器要求恰好四卡、显存空闲和端口可用，不停止其他工作：
 

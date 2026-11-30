@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "production_files": {
+    "startup/sitecustomize.py": "893896d69fce544a42414f81aaab01244e027e20321d5feb9efb93c3f08890e2",
+    "task4_agentx_recompute_cost.py": "00dc926ef296ddf7d4868dcbe132fa6059044eaf305f0af863fe902791cc2140",
+    "task4_agentx_combo_k5.py": "e7ecbff26cab771f27718f0b348c4226d323ff43acea1fa33b0dd40d396509ac",
+    "task4_agentx_remaining_prefill.py": "eac44aba1558099acc1e58b56bf90e2b07060a49f3152220787b226d90ea5603",
+    "task4_agentx_remaining_prefill_policy.py": "9717f6f4ef964ec2431aedcd6d5bef8337b091346711baec38e30401a7ce4b46",
+    "bootstrap-source-pins.json": "a41793b30095b9e2c8f885d31ef8be93d23d42349f9e3b0e616747c4f25e3206",
+    "build_config.py": "8a1056cc84c38cad655195a23c1a3bc9c659e187efbcda58b9615d21bce063b0"
+  },
+  "cpu_files": {
+    "integration-cpu-evidence.json": "0411f8905a6304598f098a21feaa723b89bee4a0269824d3e2611e357353aed4",
+    "prefill-cpu-evidence.json": "39e78f5d4210587a8161acfae4406e9b63ef36f9545fdc9df142a9fb6a62dcd0",
+    "cpu-evidence.json": "a40aa87d326ff6beb3e618af7aa90ab81a41a48e893a94e5872bf5cb83e4d116",
+    "router-cpu-evidence.json": "ae10ecd3d3ccd39cfc8e9ae28afe524e1e67b3cc6a6434ad61d4e7dc9eb1e5db"
+  },
+  "default_scheduler": "task4_agentx_remaining_prefill.RemainingReadyKVPrefillScheduler",
+  "worker": "task4_agentx_combo_k5.AgentXComboK5WorkerExtension",
+  "source_pin_count": 74,
+  "original_source_count": 69,
+  "native_K5_bound_file_count": 43,
+  "gpu_qualified": false,
+  "formal_score": null,
+  "production_directory": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/combo-v2",
+  "revision_reason": "Fix incompatible diagnostic event API without modifying native telemetry contract"
+}

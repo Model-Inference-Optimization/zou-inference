@@ -9,3 +9,5 @@
 - py_compile passed for both Python tools.
 
 No image build, GPU request, model execution, service launch or real bench submission was performed. Container portability remains unverified.
+
+2026-11-30：新增标准库host/cgroup/shm/disk容量守卫，14组CPU fixture通过，覆盖父cgroup更严格、v1/v2祖先、namespace root、16GiB shm拒绝384GiB KV、无offload参数不虚构预算及非法limit拒绝。没有进行真实内存分配、挂载或GPU探测。新增native依赖原字节恢复仅限新Docker镜像构建，安装后及启动前仍校验SHA；镜像尚未构建。

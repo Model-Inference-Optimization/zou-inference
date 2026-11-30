@@ -1,32 +1,33 @@
 {
   "passed": true,
-  "checks": [
-    "model_and_benchmark_URL_validation_no_userinfo_query_fragment",
-    "Prose_profile_and_continuous_usage_contract_unchanged",
-    "POST_intent_exists_before_one_submission",
-    "all_receipts_and_artifact_bytes_redacted",
-    "artifact_source_and_saved_SHA256_recorded",
-    "ambiguous_POST_no_retry_retains_intent",
-    "prepare_runtime_rejects_historical_paths_and_symlinks",
-    "serve_dryrun_no_Python_or_GPU_execution",
-    "serve_rejects_duplicate_GPU_out_of_scope_GPU_badflag_badport",
-    "serve_busy_port_rejected_with_only_selected_fake_GPU_queries"
-  ],
-  "check_count": 10,
+  "suite": "tools/test_public_tools.py",
+  "test_count": 12,
+  "skipped": 0,
   "CPU_only": true,
   "real_network": false,
   "real_GPU": false,
   "service_started": false,
-  "server_writes": false,
+  "server_writes": "publication wrappers, README and test metadata only; no original source/runtime changes",
+  "checks": [
+    "failed_cancelled_invalid_bad_raw_jobs_rejected_after_artifact_download",
+    "single_POST_with_intent_and_no_timeout_retry",
+    "credentials_redacted_from_receipts_and_artifacts",
+    "HTTP200_stream_error_and_finish_usage_overflow_exactoutput_validation",
+    "nonmeasured_requests_and_summary_accounting_validation",
+    "python_O_does_not_disable_validation",
+    "historical_762_3425404310871_recomputed_with_unknown_window_cache_preserved",
+    "clean_launch_environment_and_per_run_compile_caches",
+    "nonsecret_launch_receipt_with_API_key_added_after_receipt",
+    "dryrun_noPython_noGPU_noFiles",
+    "only_selected_fake_GPU_queries_and_out_of_scope_rejection",
+    "existing_run_directory_rejected"
+  ],
   "files": {
-    "README.md": "0586564239f24b3490a540410abe091e843ecf28c11c814d6bc6378b055d663b",
-    "actual-audit.json": "033099ad7ea4e8c8b29b9adf0b1a1d31e3a9d044210d612f3d9b0dbb098b41ae",
-    "audit_result.py": "9ca243c4a562abaa2f36b21cece786da8b2b264cc1e12c44117bba36fe53a30f",
-    "bench-dryrun.json": "e09c8054babc321c415c22ddbab9a7fdc8d756a36f1b6fde1686caf264e8ce87",
-    "bench_remote.py": "1e396dbf4509f5a31b2c55facf1906ed16002f5f97a7b3b5332b9b07fefb2650",
-    "prepare_runtime.py": "00cc8ec593d94ccc2318fbc32ad00f1f0a4aec1431aea8bb17cfbf8f364ef876",
-    "serve.sh": "3d325583928253ef79a46c6a495607c803ffff49996427e97a651081e8ad0009",
-    "tools-manifest.json": "922426363323636ba7392bd64c39b1252750f1af1b3c0c5ccf0e2051258c7229"
-  },
-  "README_synced": true
+    "README.md": "68724e04016f2859e833624fb1a773e5f682b1b9ac1a28dbe00a53fcfcdca48e",
+    "tools/audit_result.py": "cb1d50a529bfae123fcdb410c21063e8df20acc77ff6615a791c23b7f77f12d4",
+    "tools/bench_remote.py": "d08f01d7ef714d5465d59a4a30f0d28c915feece59275e218fd222ee83f47ebc",
+    "tools/prepare_runtime.py": "00cc8ec593d94ccc2318fbc32ad00f1f0a4aec1431aea8bb17cfbf8f364ef876",
+    "tools/serve.sh": "b9efcf377969de7b6f73c87eb334e390356aed8fdd399780bec0fc29bd1b237a",
+    "tools/test_public_tools.py": "1c719beba767dc240e162be868075a8e1f5f74f6bace676005a452c5021cf2a9"
+  }
 }

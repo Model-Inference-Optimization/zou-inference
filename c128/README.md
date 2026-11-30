@@ -22,7 +22,7 @@
 
 ## 硬件和软件
 
-原实验使用四张 RTX PRO 6000 Blackwell Server Edition，单卡 96GB，驱动 580.173.02。native KV offload 配置为 96GiB，需要足够的可用主机内存。PCIe 拓扑、CPU、内存和 NUMA 配置会影响结果。
+原实验使用四张 RTX PRO 6000 Blackwell Server Edition，单卡 96GB，驱动 580.173.02。native KV offload 配置为 **96GiB / DP rank，四 rank 共 384GiB**；原生共享区域会实际预触页。启动时要求物理 `MemAvailable` 和每个可见 memory cgroup 祖先的剩余额度至少 **448GiB**（384GiB KV + 64GiB 余量），`/dev/shm` 剩余至少 392GiB。PCIe 拓扑、CPU、内存和 NUMA 配置会影响结果。
 
 | 组件 | 固定版本 |
 |---|---|
@@ -83,7 +83,7 @@ data/swebench-v1/                 # 固定 token 语料与 manifest
 容器 model：/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731
 ```
 
-需要 Linux、Docker、NVIDIA Container Toolkit，以及可用的四张 RTX PRO 6000 Blackwell。镜像配方使用 `nvidia/cuda:13.0.0-devel-ubuntu24.04`，安装系统 Python3.12/开发头文件和构建工具，校验固定 vLLM wheel 的 SHA 后按归档 requirements lock 安装。版本锁、源码和结果记录不会被安装过程覆盖。
+需要 Linux、Docker、NVIDIA Container Toolkit，以及可用的四张 RTX PRO 6000 Blackwell。 `--shm-size=448g` 是 tmpfs 容量上限，不会立即占用448GiB，但宿主机及容器内存额度必须满足以上实际余量；不要以16GiB shared memory启动，也不要为适应小内存而改变96GiB/rank配置。镜像配方使用 `nvidia/cuda:13.0.0-devel-ubuntu24.04`，安装系统 Python3.12/开发头文件和构建工具，校验固定 vLLM wheel 的 SHA 后按归档 requirements lock 安装。版本锁、overlay源码和结果记录不会被安装过程覆盖。`container/dependency-sources/` 另保存49份实际native依赖源码；构建时在新镜像venv内按 `dependency-manifest.json` 恢复并校验原字节，之后启动再次逐项校验。这些native源码全部匹配对应distribution RECORD的stock hash，其中38份vLLM源码另匹配固定官方wheel；若安装源码既非stock也非记录的目标SHA，构建拒绝覆盖。原有source-pins/generation守卫不变，不能用删除SHA检查绕过不兼容版本。
 
 **容器配方尚未构建或验证 GPU 可移植性。** 发布前的 CPU 检查只确认归档完整、原成绩算分和 launcher 参数/环境解析；在其他主机得到同样吞吐仍需实际验证。如果官方基础镜像 tag、固定 wheel 或依赖索引不可获取，构建会失败，不会自动替换到其他版本。
 
@@ -93,6 +93,7 @@ data/swebench-v1/                 # 固定 token 语料与 manifest
 # 只读检查归档：全部 SOURCE-MANIFEST SHA、81 个恢复源码 SHA、
 # 256 条正式记录、计时、缓存计数及完整 token 语料；不探测 GPU。
 bash container/prepare_container.sh --check
+python3 -I container/verify_capacity.py
 
 # 显式构建；需要联网和足够磁盘空间。此步骤不启动推理服务。
 bash container/prepare_container.sh --build
@@ -109,13 +110,15 @@ PHYSICAL_GPUS=0,1,2,3
 
 docker run -d --name zou-c128 \
   --gpus "\"device=${PHYSICAL_GPUS}\"" \
-  --shm-size=16g \
+  --shm-size=448g \
   -p 127.0.0.1:8001:8001 \
   --mount "type=bind,src=${MODEL_DIR},dst=/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731,readonly" \
   zou-c128:be47189f3 --execute
 
 docker logs zou-c128
 ```
+
+`--execute` 在任何 GPU 探测和模型初始化前，先用标准库读取 Linux `MemAvailable`、所有可见 v1/v2 memory cgroup 祖先的 limit/current、独立 tmpfs `/dev/shm` 可用容量，以及结果/编译缓存文件系统至少32GiB可用空间；容量不足直接退出，不分配测试内存、不修改挂载。检查只反映启动瞬间的容量，无法为共享宿主机预留内存。
 
 `--execute` 仅在提供的 canonical Docker 容器内生效；离开容器会拒绝启动。服务在容器内绑定 `0.0.0.0`，上面的宿主机端口只发布到 `127.0.0.1`。请保留这个 loopback 端口映射。无需改原来硬编码 GPU4–7 的 `launch.sh`，新 launcher 不执行它：从归档 `command.txt` 读取 argv，静态解析四层已归档环境赋值并与 `combination.json` 核对，然后执行原 vLLM wrapper，由 wrapper 添加原 scheduler。
 
