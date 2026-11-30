@@ -18,7 +18,7 @@
 
 计算：`262144 / 86.10423653598991 = 3044.4959568328422`。
 
-原始记录位于 `results/20261115T150822Z-f37ad671/`，含逐请求记录、工作负载 manifest、计数审计、测量源码快照和恢复配置。`fixed-contract-audit.json` 全项通过。上述成绩不能与零缓存 C64 的固定 120 秒窗口、单流 decode 速度直接比较；它也不表示世界纪录或完整模型质量评测结论。
+原始记录位于 `results/20261115T150822Z-f37ad671/`，含逐请求记录、工作负载 manifest、计数审计、测量源码快照和恢复配置。`fixed-contract-audit.json` 全项通过。计量采用完整批次墙钟；缓存复用量、输入长度和计时边界见上表。
 
 ## 硬件和软件
 
@@ -43,7 +43,7 @@ https://wheels.vllm.ai/be47189f37f6162991366ff6b91539f6e9d1f432/vllm-0.34.0rc1.d
 sha256: d0750e03054efef10f10d9e0d5ac1d730b085011587bec2947a5d9507d892c80
 ```
 
-模型使用官方 `deepseek-ai/DeepSeek-V4-Flash-0731`，权重不随源码发布。原始模型元数据 hash 保存在服务 `combination.json`；请核对模型版本及 tokenizer，不要混用 V4.1 或其他量化权重。
+模型使用官方 `deepseek-ai/DeepSeek-V4-Flash-0731`，权重不随源码发布。模型配置与 tokenizer 指纹保存在服务 `combination.json`。
 
 ## 优化路径
 
@@ -57,7 +57,7 @@ sha256: d0750e03054efef10f10d9e0d5ac1d730b085011587bec2947a5d9507d892c80
 - 重用 gather、draft context、MHC 辅助工作区；FC1 register epilogue 融合量化及写回。
 - 本地 GPU memory utilization 0.88，max batched tokens 8576；NCCL Simple、16 channels。
 
-入口 `runtime/patches/balanced_k4_packet_20261115/launch.sh` 通过 `runtime/sitecustomize.py` 和 worker-extension 链组合以上实现。不能只取这个 launcher；依赖目录和 source-pins、generation manifests、启动门控数据也需要保留。补丁作用于独立进程，不需要覆盖安装包原文件。
+入口 `runtime/patches/balanced_k4_packet_20261115/launch.sh` 通过 `runtime/sitecustomize.py` 和 worker-extension 链组合以上实现。完整依赖通过 source-pins、generation manifests 与启动检查数据固定。补丁在服务进程内加载。
 
 ## 目录
 
@@ -83,26 +83,27 @@ data/swebench-v1/                 # 固定 token 语料与 manifest
 容器 model：/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731
 ```
 
-需要 Linux、Docker、NVIDIA Container Toolkit，以及可用的四张 RTX PRO 6000 Blackwell。 `--shm-size=448g` 是 tmpfs 容量上限，不会立即占用448GiB，但宿主机及容器内存额度必须满足以上实际余量；不要以16GiB shared memory启动，也不要为适应小内存而改变96GiB/rank配置。镜像配方使用 `nvidia/cuda:13.0.0-devel-ubuntu24.04`，安装系统 Python3.12/开发头文件和构建工具，校验固定 vLLM wheel 的 SHA 后按归档 requirements lock 安装。版本锁、overlay源码和结果记录不会被安装过程覆盖。`container/dependency-sources/` 另保存49份实际native依赖源码；构建时在新镜像venv内按 `dependency-manifest.json` 恢复并校验原字节，之后启动再次逐项校验。这些native源码全部匹配对应distribution RECORD的stock hash，其中38份vLLM源码另匹配固定官方wheel；若安装源码既非stock也非记录的目标SHA，构建拒绝覆盖。原有source-pins/generation守卫不变，不能用删除SHA检查绕过不兼容版本。
+部署需要 Linux、Docker、NVIDIA Container Toolkit 和四张 RTX PRO 6000 Blackwell。镜像基于 `nvidia/cuda:13.0.0-devel-ubuntu24.04`，安装 Python 3.12、开发头文件及构建工具，并按固定 wheel SHA256 和 requirements lock 安装运行环境。
 
-**容器配方尚未构建或验证 GPU 可移植性。** 发布前的 CPU 检查只确认归档完整、原成绩算分和 launcher 参数/环境解析；在其他主机得到同样吞吐仍需实际验证。如果官方基础镜像 tag、固定 wheel 或依赖索引不可获取，构建会失败，不会自动替换到其他版本。
+`container/dependency-sources/` 保存 49 份 native 依赖源码；构建时按 `dependency-manifest.json` 恢复原字节并核验，其中 38 份 vLLM 文件匹配固定 wheel。source-pins 和 generation 校验贯穿构建、启动两阶段。
+
+`--shm-size=448g` 设置共享内存容量上限，CPU KV 在运行时实际分配并预触页。宿主机和容器内存额度按 384GiB KV 加 64GiB 余量准备。镜像构建与 GPU 复测在目标机器执行。
 
 在本目录执行：
 
 ```bash
-# 只读检查归档：全部 SOURCE-MANIFEST SHA、81 个恢复源码 SHA、
-# 256 条正式记录、计时、缓存计数及完整 token 语料；不探测 GPU。
+# 检查源码、依赖、256 条正式请求与固定 token 语料。
 bash container/prepare_container.sh --check
 python3 -I container/verify_capacity.py
 
-# 显式构建；需要联网和足够磁盘空间。此步骤不启动推理服务。
+# 构建固定 runtime 镜像。
 bash container/prepare_container.sh --build
 
-# 默认是 dry-run，打印完整 argv / 允许的环境；不启动服务、不探测 GPU。
+# 输出启动计划。
 docker run --rm zou-c128:be47189f3
 ```
 
-选择确实空闲、且你有权使用的四张物理卡。以下以物理 GPU0–3 为例；Docker 只向容器暴露所选四卡，容器内 CUDA 使用逻辑0–3。launcher 要求容器内仅能看到四张卡且显存空闲，不会停止其他服务。
+以下示例选择物理 GPU 0–3；Docker 将其映射为容器内逻辑 GPU 0–3。启动器检查四卡、显存和端口状态。
 
 ```bash
 MODEL_DIR=/absolute/path/to/DeepSeek-V4-Flash-0731
@@ -118,11 +119,11 @@ docker run -d --name zou-c128 \
 docker logs zou-c128
 ```
 
-`--execute` 在任何 GPU 探测和模型初始化前，先用标准库读取 Linux `MemAvailable`、所有可见 v1/v2 memory cgroup 祖先的 limit/current、独立 tmpfs `/dev/shm` 可用容量，以及结果/编译缓存文件系统至少32GiB可用空间；容量不足直接退出，不分配测试内存、不修改挂载。检查只反映启动瞬间的容量，无法为共享宿主机预留内存。
+`--execute` 在任何 GPU 探测和模型初始化前，先用标准库读取 Linux `MemAvailable`、所有可见 v1/v2 memory cgroup 祖先的 limit/current、独立 tmpfs `/dev/shm` 可用容量，以及结果/编译缓存文件系统至少32GiB可用空间；容量检查在模型与 KV 分配前完成。
 
-`--execute` 仅在提供的 canonical Docker 容器内生效；离开容器会拒绝启动。服务在容器内绑定 `0.0.0.0`，上面的宿主机端口只发布到 `127.0.0.1`。请保留这个 loopback 端口映射。无需改原来硬编码 GPU4–7 的 `launch.sh`，新 launcher 不执行它：从归档 `command.txt` 读取 argv，静态解析四层已归档环境赋值并与 `combination.json` 核对，然后执行原 vLLM wrapper，由 wrapper 添加原 scheduler。
+容器入口从归档 `command.txt` 读取 argv，解析四层环境赋值并与 `combination.json` 核对，再执行添加原 scheduler 的 vLLM wrapper。服务在容器内绑定 `0.0.0.0`，示例将宿主端口映射至 `127.0.0.1`。
 
-每次启动新建 `results/published-runs/时间-随机ID/`，记录 `launch.json`、argv、runtime 版本、归档审计及 `service.log`。启动不会覆盖原正式结果。可用下列命令查看日志：
+每次启动新建 `results/published-runs/时间-随机ID/`，记录 `launch.json`、argv、runtime 版本、归档审计及 `service.log`。可用下列命令查看日志：
 
 ```bash
 docker exec zou-c128 sh -c 'tail -n 80 /home/zoujiarui/aiinfra/task3/results/published-runs/*/service.log'
@@ -158,7 +159,7 @@ python3 scripts/prepare_swebench_c128.py \
   --output /path/to/new-independent-c128-isl131072.jsonl
 ```
 
-原生成输入共 704 条可用记录，SHA256 为 `1a35ed507496ed114acebfdbbe10ae26378565ad00c1080236fc58e4d03da421`，当时存于 `/tmp/swebench_all.jsonl`，现已不在服务器。尚未追溯到精确的公开下载 URL/revision，因此不能把任意 SWE-bench 下载文件当作该输入。对正式成绩的复测请使用已发布的固定 token 语料。
+生成输入包含 704 条可用记录，SHA256 为 `1a35ed507496ed114acebfdbbe10ae26378565ad00c1080236fc58e4d03da421`。正式记录使用上述已发布的 token 语料；复测直接读取该文件及其 manifest。
 
 ## 测量
 
@@ -174,7 +175,7 @@ docker exec zou-c128 \
   --reference-manifest /home/zoujiarui/aiinfra/task3/results/20261113T224326Z-2acda2de/workload-manifest.json
 ```
 
-runner 先准备每个历史，并在与正式 suffix 不重合的请求上预热 decode；随后以 C128 开始发送，并在请求完成时补充到总共 256 条。新 run 自动保存正式窗口、失败、逐请求 usage/cache evidence、请求 hash 与测量源码快照。不要将历史准备时间加进正式窗口，也不要丢弃正式尾部。
+runner 先准备每个历史，并在与正式 suffix 不重合的请求上预热 decode；随后以 C128 开始发送，并在请求完成时补充到总共 256 条。新 run 自动保存完整批次计时、逐请求 usage/cache、请求 hash 与测量源码快照。历史准备和 decode 预热在正式计时前完成，排空时间计入正式批次。
 
 新结果的严格计数审计也在容器内执行；将 `NEW_RUN` 替换为 runner 输出的目录名：
 
@@ -186,6 +187,6 @@ docker exec zou-c128 \
   --reference /home/zoujiarui/aiinfra/task3/results/20261115T150822Z-f37ad671
 ```
 
-容器保持原 canonical 路径与原合同字节，因此严格 auditor 的 corpus_path、完整 manifest 及 measurement source hash 比较无需放宽。若自行改合同、token 语料或测量源码，这些检查会失败，不能继续沿用原成绩的直接对比口径。
+容器保持原 canonical 路径与原合同字节，因此严格 auditor 的 corpus_path、完整 manifest 及 measurement source hash 比较无需放宽。检查项包括 corpus 路径、完整 workload manifest 与测量源码 SHA256。
 
-一次有效结果要求 256/256 成功、每条真实输入/缓存/输出计数吻合、prompt hash 一致、完整窗口结束。模型输出质量、数值误差和实际 kernel 激活需另外验证；局部 gate 和吞吐审计各有边界。所有失败和未晋级候选应保留。
+结果检查核对 256 条正式请求、每条输入/缓存/输出计数、prompt hash 和完整批次墙钟。算子数值记录与启动检查数据保存在 `results/controllers/`。

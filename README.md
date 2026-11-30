@@ -1,18 +1,66 @@
 # DeepSeek V4 Flash 四卡推理优化
 
-DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的推理优化。包含单流、高并发和 Synthetic、Prose、AgentX 三种负载的源码、运行配置与实测结果。
+面向 **DeepSeek-V4-Flash-0731** 的推理系统优化，运行于 **4 × NVIDIA RTX PRO 6000 Blackwell Server Edition 96GB**。围绕单请求延迟、长历史高并发、无缓存吞吐和多轮会话，分别实现计算内核、专家并行通信、投机解码、请求调度与分层 KV 缓存优化。
 
-| 编号 | 项目 | 代表成绩 | 测量设置 |
-|---|---|---:|---|
-| 1 | [单流推理](1-单流推理/README.md) | **294.50 tok/s** | C1，169 输入 / 512 输出，六轮中位数，含 TTFT |
-| 2 | [高并发推理](2-高并发推理/README.md) | **3,044.50 tok/s** | C128，131072 输入，其中 126976 缓存 / 4096 新输入，1024 输出 |
-| 3 | [Synthetic 吞吐优化](3-Synthetic吞吐优化/README.md) | **2,361.225 tok/s** | C64，实际 4100 输入 / 1024 输出，缓存命中 0，120 秒窗口两轮均值 |
-| 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **762.34 tok/s** | C64，多轮文本，完整请求吞吐，323 / 323 请求成功 |
-| 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,577.499 tok/s** | C64，1200 秒窗口，2284 / 2287 请求成功 |
+仓库按五种工作负载组织。每个项目包含运行源码、依赖版本、启动入口、测量配置、原始请求记录及结果复算工具。
 
-各行的输入、缓存和计时方式不同，详细参数见项目 README。单流整轮均值为 293.81 tok/s，纯 decode 约 302.06 tok/s；Prose 的固定窗口对照为 542.79 tok/s。
+## 性能结果
 
-## 使用
+| 编号 | 项目 | 输出吞吐 | 工作负载 | 统计方式 |
+|---|---|---:|---|---|
+| 1 | [单流推理](1-单流推理/README.md) | **294.50 tok/s** | C1；169 输入 / 512 输出；前缀缓存命中 0 | 六轮完整请求吞吐中位数，含 TTFT |
+| 2 | [高并发推理](2-高并发推理/README.md) | **3,044.50 tok/s** | C128；131,072 输入 / 1,024 输出；每请求复用 126,976 tokens | 256 条请求完整批次 |
+| 3 | [Synthetic 吞吐优化](3-Synthetic吞吐优化/README.md) | **2,361.225 tok/s** | C64；实际 4,100 输入 / 1,024 输出；缓存命中 0 | 两轮 120 秒窗口均值 |
+| 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **762.34 tok/s** | C64；多轮文本，输入与输出长度随场景变化 | 323 条请求完整批次 |
+| 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,577.499 tok/s** | C64；长历史、多轮与子任务；实际缓存命中率 93.58% | 1,200 秒窗口 |
+
+单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 的独立 120 秒窗口对照记录为 **542.79 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
+
+### 计量定义
+
+**固定窗口输出吞吐**：统计正式窗口截止前收到的输出 tokens，并除以窗口时长。Synthetic 使用 120 秒，AgentX 使用 1,200 秒。
+
+**完整请求输出吞吐**：统计该批请求的成功输出 tokens，除以从首个正式请求派发至最后一个正式请求结束的墙钟时间，包含 TTFT、排队、生成及排空。
+
+**单请求 TPOT**：根据首个与最后一个内容块的时间差、输出 token 数估算每 token 延迟；其倒数用于描述单请求 decode 速度。SSE 内容块可以包含多个 tokens。
+
+## 优化实现
+
+### 单流：缩短投机验证路径
+
+采用 TP4 与 DSpark K5。将 B12X tiny-decode 的路由范围从 `m ≤ 4` 扩展至 `m ≤ 8`，覆盖 K5 对应的小批验证；启用 mHC PDL，并对 indexer `weights_proj` 的输出维度做 N64→128 零填充。源码、补丁前后 SHA256 和六轮测量保存在 [单流项目](1-单流推理/README.md)。
+
+### 高并发：组合专家通信与计算
+
+采用 TP1 / DP4 / EP4，将请求分散到四个 DP rank，通过专家并行执行 MoE。FP8 packet dispatch / AllGather、BF16 ReduceScatter、FC1 register epilogue 量化写回、ragged query metadata 与工作区复用共同组成执行路径。DSpark K4 和完整 decode CUDA Graph 覆盖批量验证；phase/cohort admission 在 KV 分配前协调 prefill。实现见 [高并发项目](2-高并发推理/README.md)。
+
+### Synthetic：控制持续到达时的 prefill 干扰
+
+在并行执行栈上加入 cohort 调度窗口，保持每条请求的完整新输入处理，并将 cohort 年龄上限设为 30 秒。配置使用 8 个 NCCL channels、K4 和 160 行 decode graph，以固定输入输出、零缓存命中的连续负载衡量吞吐。实现见 [Synthetic 项目](3-Synthetic吞吐优化/README.md)。
+
+### Prose：匹配多轮文本的批处理路径
+
+使用独立 vLLM 0.34.0 环境、TP4、FlashInfer 内嵌 B12X、DSpark K2 和 batch-sharded sampling。将 SM120 DSV4 FlashInfer workspace 调整为 512MiB，满足默认 CUDA Graph 捕获所需空间。实现见 [Prose 项目](4-Prose文本推理/README.md)。
+
+### AgentX：减少历史重算与 KV 等待
+
+在 TP1 / DP4 / EP4 上组合重算成本感知请求分发、remaining/ReadyKV prefill 调度、GPU→CPU→共享文件 KV 分层缓存与 sparse MLA native PV 实现。当前配置使用 DSpark K5、192 行验证图、每 rank 96GiB CPU KV，以及有界的文件缺失查询。实现见 [AgentX 项目](5-AgentX长上下文推理/README.md)。
+
+## 软件环境
+
+| 项目 | vLLM | PyTorch / CUDA | FlashInfer / B12X | 部署入口 |
+|---|---|---|---|---|
+| 单流 | 0.32.0 | 2.13.0+cu130 / 13.0 | 0.7.0.post1 / 1.5.1 | 独立 venv、参数化启动器 |
+| 高并发 | `0.34.0rc1.dev302+gbe47189f3` | 2.14.0 / 13.0 | 0.7.3 / 1.5.1 | 固定 runtime 容器 |
+| Synthetic | 同高并发 | 同高并发 | 同高并发 | 高并发基础镜像 + Synthetic 镜像 |
+| Prose | 0.34.0 | 2.14.0+cu130 / 13.0 | 0.7.3 / FlashInfer 内嵌 B12X | 独立 venv、运行时准备工具 |
+| AgentX | 同高并发 | 同高并发 | 同高并发 | 高并发基础镜像 + AgentX 镜像 |
+
+nightly runtime 固定到 vLLM commit `be47189f37f6162991366ff6b91539f6e9d1f432`。项目内保留 requirements lock、wheel 元数据和所需依赖源码快照，构建及启动时核对文件 SHA256。
+
+高并发与 AgentX 的 CPU KV 为 **96GiB/rank × 4 = 384GiB**，启动需要至少 **448GiB 可用主机内存**，容器使用 `--shm-size=448g`。AgentX 的共享文件 KV 在原测量中使用约 185GiB，建议另备至少 256GiB 可用磁盘。Synthetic 当前配置使用 GPU KV。
+
+## 获取与运行
 
 ```bash
 git clone https://github.com/ai4sci-z/zou-inference.git
@@ -20,14 +68,48 @@ cd zou-inference
 python3 -I -S -B tools/check_repository.py
 ```
 
-从 **[开始使用.md](开始使用.md)** 选择项目，按对应 README 安装环境、准备模型、启动服务和运行压测。文件检查和原始结果复算可以直接在 CPU 上运行，具体见 [测试说明.md](测试说明.md)。
+检查工具使用 Python 3.12+ 和 Bash，在 CPU 上核对全部发布文件、源码清单、语法及保存的测量数据。运行步骤见 [开始使用.md](开始使用.md)，检查项目见 [测试说明.md](测试说明.md)。
 
-单流使用独立 vLLM 0.32.0 环境，Prose 使用独立 vLLM 0.34.0 环境；高并发、Synthetic、AgentX 使用固定 nightly runtime。后两者的基础镜像由 `2-高并发推理/` 提供。AgentX 默认启动 1577 配置，包括 native PV、K5 和文件 KV 查询实现。
+高并发、Synthetic 与 AgentX 共用基础镜像；在仓库根目录构建：
 
-## 评测
+```bash
+bash 2-高并发推理/container/prepare_container.sh --build
 
-Synthetic、Prose、AgentX 使用组织私有仓库 **[Model-Inference-Optimization/inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench)**，使用方法见其 [docs/quickstart.md](https://github.com/Model-Inference-Optimization/inferoptim-bench/blob/master/docs/quickstart.md)。同事需要该仓库或现有 bench 服务的访问权限。本仓库提供相应客户端与结果，不重复打包组织 bench。
+docker build -f 3-Synthetic吞吐优化/container/Dockerfile \
+  -t zou-synthetic:be47189f3 3-Synthetic吞吐优化
 
-原仓库：[ai4sci-z/zou-inference](https://github.com/ai4sci-z/zou-inference)；组织 Fork：[Model-Inference-Optimization/zou-inference](https://github.com/Model-Inference-Optimization/zou-inference)。
+docker build -f 5-AgentX长上下文推理/container/Dockerfile \
+  -t zou-agentx:be47189f3 5-AgentX长上下文推理
+```
 
-模型权重、虚拟环境、编译缓存和凭据由使用者自行准备。上游代码许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+按所选项目 README 设置四张 GPU、模型目录和端口，启动对应服务，再执行该负载的客户端。模型使用官方 `deepseek-ai/DeepSeek-V4-Flash-0731` 权重，容器通过只读目录挂载。单流和 Prose 的独立环境安装命令位于各自项目中。
+
+## 评测工具
+
+Synthetic、Prose 与 AgentX 使用组织的 **[inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench)**，部署与调用见该仓库的 [quickstart](https://github.com/Model-Inference-Optimization/inferoptim-bench/blob/master/docs/quickstart.md)。使用者需要组织 bench 仓库或现有服务的访问权限。
+
+| 负载 | Profile | 本仓库客户端 | 认证环境变量 |
+|---|---|---|---|
+| Synthetic | `synthetic-v1` | `3-Synthetic吞吐优化/container/bench_remote.py` | `BENCH_API_TOKEN` |
+| Prose | `prose-v1` | `4-Prose文本推理/tools/bench_remote.py` | `BENCH_API_TOKEN` |
+| AgentX | `agentx-256k-v1` | `5-AgentX长上下文推理/container/bench_remote.py` | `BENCH_TOKEN` |
+
+客户端使用 `BENCH_URL` 连接评测服务，模型地址需从评测机可达；模型启用认证时提供 `MODEL_API_KEY`。每个项目记录对应的 profile、runner 和语料 SHA256，便于固定测试版本。
+
+单流使用项目内 matrix runner 与短代码 prompt；高并发使用项目内 C128 runner 和固定 token 语料。
+
+## 仓库结构
+
+```text
+1-单流推理/               TP4、tiny-decode m8、mHC PDL、indexer padding
+2-高并发推理/             DP/EP、通信与 MoE、长历史 C128、基础镜像
+3-Synthetic吞吐优化/      cohort 调度、零缓存 C64、固定窗口评测
+4-Prose文本推理/          TP4、K2、batch-sharded sampling、多轮文本
+5-AgentX长上下文推理/     工作量分发、ReadyKV、分层 KV、native PV
+licenses/                 上游许可
+tools/                   全仓库检查工具
+```
+
+各项目 `SOURCE-MANIFEST.json` 记录运行源码，`tools-manifest.json` 记录部署和测量工具；根目录 `RELEASE-MANIFEST.json` 覆盖全部发布文件。实验结果包含逐请求计时与 usage、服务配置、日志及结果报告。
+
+原仓库：[ai4sci-z/zou-inference](https://github.com/ai4sci-z/zou-inference) · 组织 Fork：[Model-Inference-Optimization/zou-inference](https://github.com/Model-Inference-Optimization/zou-inference)。上游项目与许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。
