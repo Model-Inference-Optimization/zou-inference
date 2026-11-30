@@ -19,6 +19,17 @@
 固定runnerSHA：
 `6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392`
 
+评测源码在组织私有仓库 [Model-Inference-Optimization/inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench)，同事取得该仓库或现有服务权限后，按其 [使用说明](https://github.com/Model-Inference-Optimization/inferoptim-bench/blob/master/docs/quickstart.md) 使用。这里只提供评测客户端，不重复打包组织 bench。
+
+可先在仓库根目录复算两份已发布账本，不联网或启动模型：
+
+```bash
+python3 -I -S -B synthetic/container/audit_result.py synthetic/source/work/results/cohort30s-001/synthetic-c64-01
+python3 -I -S -B synthetic/container/audit_result.py synthetic/source/work/results/cohort30s-001/synthetic-c64-02
+```
+
+公开客户端会保存全部可取得的工件；任务失败、结果无效、缺件、任意正式/预热请求失败或实际 4100/1024/cache0 与计数不符，均以非零状态退出。成功时保存 `accounting-verified.json`。对应 CPU 回归可运行 `python3 -I -S -B synthetic/container/test_audit_result.py`。
+
 原正式结果位于 `source/work/results/cohort30s-001/synthetic-c64-{01,02}/`。每轮保留result、runner输出、逐请求、日志、HTML、图、TOML、benchmarkmetadata共8项，以及artifact-manifest、profile、终态和指标。`runner.json`是结果，不是官方runner源；离线重测需要取得上述SHA对应的组织runner，不能另写脚本后称同口径。
 
 ## 运行组合

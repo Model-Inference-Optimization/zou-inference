@@ -79,6 +79,8 @@ bash tools/serve.sh --execute
 
 ## Prose 测量合同
 
+评测源码在组织私有仓库 [Model-Inference-Optimization/inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench)，同事取得仓库或现有服务权限后，按其 [使用说明](https://github.com/Model-Inference-Optimization/inferoptim-bench/blob/master/docs/quickstart.md) 准备评测。这里不重复发布组织 bench 的 runner 和语料，实际版本指纹见下文。
+
 负载包含多轮角色对话、续写、文档问答、改写、翻译和头脑风暴，输入和输出长度变化。历史最高轮的正式实际输入为 **302–48,704 tokens**，输出为 **141–1,800 tokens**，所有输出均满足该条请求的 exact target。它不是固定 4100/1024 的 Synthetic。
 
 - Profile：`prose-v1`，SHA256 `6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0`

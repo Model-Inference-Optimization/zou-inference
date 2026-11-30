@@ -147,6 +147,8 @@ docker cp zou-agentx:/home/zoujiarui/aiinfra/task4/results ./agentx-results
 
 ## 使用既有bench服务复测
 
+评测源码在组织私有仓库 [Model-Inference-Optimization/inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench)，同事需要该仓库或现有 bench 服务的访问权限。使用步骤见组织仓库的 [docs/quickstart.md](https://github.com/Model-Inference-Optimization/inferoptim-bench/blob/master/docs/quickstart.md)；这里不重复打包 runner 和轨迹素材。仓库版本和部署 runner 的指纹仍须与下文记录核对。
+
 精确runner和trace资产位于独立bench服务，当前推理服务器账号没有这些文件。`container/bench_remote.py`是标准库远程客户端：读取使用者有权使用的bench服务，先验证profile SHA，显式`--run`才提交；收到结果后再检查runner/trace/TOML和全部合同参数。不发布bench token、模型API Key或private-handoff文件。它不是离线runner。
 
 模型URL必须可由远程bench访问；本机loopback地址通常不能直接交给远程bench。入口的安全代理/可达地址由使用者提供，不应直接把上述未鉴权vLLM端口公开到互联网。

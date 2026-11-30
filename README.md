@@ -2,6 +2,16 @@
 
 本仓库整理 **DeepSeek-V4-Flash-0731** 在四张 RTX PRO 6000 Blackwell 96GB 上的五个推理优化项目。每个项目独立提供源码、配置、中文使用说明、环境记录和原始测量结果。
 
+原项目：[ai4sci-z/zou-inference](https://github.com/ai4sci-z/zou-inference)；组织协作 Fork：[Model-Inference-Optimization/zou-inference](https://github.com/Model-Inference-Optimization/zou-inference)。同事从 **[开始使用.md](开始使用.md)** 进入，包含五项目环境选择、组织 bench 入口和完整复测步骤。
+
+```bash
+git clone https://github.com/ai4sci-z/zou-inference.git
+cd zou-inference
+python3 -I -S -B tools/check_repository.py
+```
+
+上述命令仅校验发布文件、五项目清单、原始成绩和 CPU 工具，不安装依赖或启动模型。
+
 | 项目 | 目录 | 代表成绩 | 测量口径 |
 | --- | --- | ---: | --- |
 | 单流低延迟推理 | [single-stream](single-stream/README.md) | **294.50 tok/s** | 六轮整轮中位数，均值293.81；C1，169输入/512输出，缓存命中0，含TTFT及排空 |
@@ -21,6 +31,6 @@
 
 C128提供固定runtime容器配方；Synthetic与AgentX在它的基础上各自保留原始源码路径和校验。Prose采用独立vLLM0.34.0环境与FlashInfer内嵌B12X。新增运行工具已通过CPU与归档检查；容器配方本次未构建，GPU可移植性和性能需在部署机器验证。
 
-三个bench项目提供对已有授权评测服务的提交客户端、固定profile/runner/assets指纹和完整原始结果。远端runner与AgentX/Prose资产不在本仓库中，完全离线运行需要另行取得对应版本。
+三个bench项目使用组织的 **[inferoptim-bench](https://github.com/Model-Inference-Optimization/inferoptim-bench)**，它是需要访问权限的私有仓库；使用方法见其 [docs/quickstart.md](https://github.com/Model-Inference-Optimization/inferoptim-bench/blob/master/docs/quickstart.md)。本仓库提供提交客户端、固定profile/runner/assets指纹和完整原始结果，不重复发布组织runner及AgentX/Prose资产。同事可使用现有授权服务，或按评测仓库说明准备对应版本，具体见 [开始使用.md](开始使用.md#组织-bench)。
 
 模型权重、虚拟环境本体、编译缓存和凭据不在仓库中。上游版权声明与许可证保留，见 [THIRD_PARTY.md](THIRD_PARTY.md)。

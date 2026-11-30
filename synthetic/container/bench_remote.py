@@ -3,6 +3,7 @@
 import argparse
 import datetime as dt
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -121,11 +122,17 @@ def main():
         (a.out/name).write_bytes(stored)
         manifest[name]={'source_sha256':original,'stored_sha256':hashlib.sha256(stored).hexdigest(),'redacted_or_formatted':data!=stored,'bytes':len(stored)}
     write_json(a.out/'artifact-manifest.json',{'artifacts':manifest,'download_errors':errors},secrets)
+    if errors or set(manifest)!=set(ARTIFACTS):raise ValueError('Incomplete artifacts; all available failure evidence retained')
+    if status.get('status')!='completed':raise ValueError('Job did not complete successfully; failure artifacts retained')
     if not (a.out/'result.json').exists():raise ValueError('Job has no result.json; failure artifacts retained')
     result=json.loads((a.out/'result.json').read_text());validate_result(result)
+    spec=importlib.util.spec_from_file_location('synthetic_raw_audit',Path(__file__).with_name('audit_result.py'))
+    auditor=importlib.util.module_from_spec(spec);spec.loader.exec_module(auditor)
+    accounting=auditor.audit(a.out)
+    write_json(a.out/'accounting-verified.json',accounting,secrets)
     print(json.dumps({'job':job['id'],'status':status['status'],'valid':result.get('valid'),
                      'directory':str(a.out),'artifacts_downloaded':len(manifest),
-                     'note':'Run raw-request accounting audit before accepting throughput/4100-1024-cache0.'},indent=2))
+                     'accounting':accounting},indent=2))
 
 
 if __name__=='__main__':
