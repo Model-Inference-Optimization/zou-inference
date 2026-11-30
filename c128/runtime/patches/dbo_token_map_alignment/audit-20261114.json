@@ -1,0 +1,39 @@
+{
+  "source_error": {
+    "path": "/home/zoujiarui/aiinfra/task3/results/service-runs/20261113T101905Z-tp1-dp4-ep1-b12x-offload96-mbt8192-blk256-logits128m-adapt0/service.log",
+    "line": 889,
+    "timestamp": "2026-11-13 10:33:31",
+    "message": "Misaligned Tensor data on argument #2; expected data alignment=64 bytes",
+    "verified_argument": "positions",
+    "argument_indexing": "zero-based",
+    "indexing_evidence": "nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/tvm_ffi_builder/tvm_ffi_builder.py:2543 initializes ffi_arg_index=0; :2557 increments it; :106 documents argument #0",
+    "correction": "Prior summary attributing this exact failure to token_to_req_indices was incorrect. The second parameter token_to_req_indices is argument #1; positions is #2."
+  },
+  "old_staging_service": {
+    "path": "/home/zoujiarui/aiinfra/task3/results/service-runs/20261113T111945Z-tp1-dp4-ep1-b12x-offload96-mbt8192-blk256-logits128m-adapt0/service.log",
+    "token_map_overlay_line": 9,
+    "b12x_moe_selected_line": 282,
+    "graph_capture_lines": [
+      557,
+      559,
+      561,
+      563
+    ],
+    "api_ready_lines": [
+      822,
+      823,
+      824,
+      825
+    ],
+    "shutdown_line": 826,
+    "validated": "Startup and graph capture only; no associated real-request throughput result found.",
+    "shutdown_timestamp": "2026-11-13 12:30:09"
+  },
+  "new_overlay": {
+    "path": "/home/zoujiarui/aiinfra/task3/runtime/patches/dbo_token_map_alignment/alignment.py",
+    "flag": "TASK3_DBO_ALIGN_TOKEN_MAPS=1",
+    "cpu_contract": "10/10 tests passed; gpu_initialized=false",
+    "status": "Opt-in ready for GPU integration, not a confirmed repair for the historical positions-alignment error.",
+    "existing_positions_and_slots_overlay": "Preserved, SHA256 ec22b05dc2529e2dda9d0a7beb7086d38f1d983eb1f70f7536c3e239bfc805f4"
+  }
+}

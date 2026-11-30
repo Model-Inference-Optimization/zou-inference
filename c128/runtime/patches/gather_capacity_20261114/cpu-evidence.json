@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "CUDA_initialized": false,
+  "tensor_cases": "role sharing, active lease isolation, shape reuse, owner isolation, bounded eviction",
+  "event_cases": "same-stream release retained; cross-producer wait before reuse; query is nonblocking",
+  "sequence_limit": "Actual CPU tensor replay with scaled widths; not a performance claim",
+  "legacy": {
+    "fallbacks": 832,
+    "status": {
+      "allocations": 20,
+      "reuses": 300,
+      "live_collision": 0,
+      "budget_fallback": 832,
+      "leases": 320,
+      "cross_stream_waits": 0,
+      "cached_bytes": 8388608,
+      "active_leases": 0,
+      "slots": 20
+    }
+  },
+  "candidate": {
+    "fallbacks": 0,
+    "status": {
+      "allocations": 163,
+      "reuses": 989,
+      "leases": 1152,
+      "live_collision": 0,
+      "budget_fallback": 0,
+      "cross_stream_waits": 0,
+      "nonblocking_evictions": 97,
+      "requested_bytes": 98515040,
+      "legacy_capacity_bytes": 613416960,
+      "peak_cached_bytes": 8386560,
+      "cached_bytes": 8255488,
+      "active_leases": 0,
+      "slots": 66,
+      "owner_domains": 6,
+      "capacity_policy": "actual bytes, quarter-octave best fit",
+      "max_cached_bytes": 8388608
+    }
+  }
+}

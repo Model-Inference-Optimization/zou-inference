@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "basis": "Coordinator-approved adjustment after synchronous self-repeat disproved output bitwise determinism; original project numerical limits unchanged",
+  "supersedes": "QUALIFICATION_CONTRACT.v1.json",
+  "required_exact": [
+    "transported payload/scales/route IDs/weights",
+    "nonowner one_active partials zero",
+    "distinct simultaneous ubatch workspace and partial pointers",
+    "rank-identical collective order"
+  ],
+  "project_numerical_limits": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "additional_allclose": {
+    "rtol": 0.01,
+    "atol": 0.002,
+    "role": "diagnostic only; synchronous own repeats violate it"
+  },
+  "noise_check": "Compare same-shape same-input synchronized self repeats, graph self repeats, and cross-path partial/output errors; no evidence of material amplification is required for limited experimental admission",
+  "current_admission": {
+    "scope": "controlled comboB canary/screen only, not full-model/all-shape qualification",
+    "shape": "DP4 rank rows 32 each; global rows128; H4096/I2048/E256 localE64/topk6; workspace lane0; ubatch layers1/2; BF16+FP8",
+    "source_evidence": "results/20261113-oneactive-noise-01",
+    "repeats": 3,
+    "input_route_scale_exact": true,
+    "workspace_alias_absent": true,
+    "nonowner_cpu_snapshot_zero": true,
+    "limitations": "Three repetitions, one rank-size pattern, and synthetic prepared weights. Full-model canary and full workload still required."
+  }
+}

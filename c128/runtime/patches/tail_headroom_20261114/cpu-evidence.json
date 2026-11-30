@@ -1,0 +1,67 @@
+{
+  "CPU_only": true,
+  "actual_scheduler_clamp": "num_new_tokens = min(num_new_tokens, self.max_model_len - request.num_computed_tokens - self.num_sampled_tokens_per_step)",
+  "boundary_rows": [
+    {
+      "computed": 132091,
+      "old_query": 4,
+      "new_query": 4,
+      "old_rows": 128,
+      "new_rows": 128,
+      "old_phase_mode": "FULL",
+      "headroom_phase_mode": "FULL",
+      "best_varlen_mode": "FULL"
+    },
+    {
+      "computed": 132092,
+      "old_query": 3,
+      "new_query": 4,
+      "old_rows": 127,
+      "new_rows": 128,
+      "old_phase_mode": "NONE",
+      "headroom_phase_mode": "FULL",
+      "best_varlen_mode": "FULL"
+    },
+    {
+      "computed": 132093,
+      "old_query": 2,
+      "new_query": 4,
+      "old_rows": 126,
+      "new_rows": 128,
+      "old_phase_mode": "NONE",
+      "headroom_phase_mode": "FULL",
+      "best_varlen_mode": "FULL"
+    },
+    {
+      "computed": 132094,
+      "old_query": 1,
+      "new_query": 4,
+      "old_rows": 125,
+      "new_rows": 128,
+      "old_phase_mode": "NONE",
+      "headroom_phase_mode": "FULL",
+      "best_varlen_mode": "FULL"
+    }
+  ],
+  "occupancy_cases": 93,
+  "new_capacity": 132099,
+  "original_capacity": 132096,
+  "request_contract_unchanged": true,
+  "original_stop_check_preserves_1024": true,
+  "max_tokens": 1024,
+  "min_tokens": 1024,
+  "formal_requests": 256,
+  "concurrency": 128,
+  "max_extra_KV_blocks_per_request": 1,
+  "block_tokens": 256,
+  "GPU_canary_required": true,
+  "tail_causality_not_yet_trace_verified": true,
+  "source_sha256": {
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py": "7dada16d9fe3e72a00da95dd4949c3b705d47b58056077fa0defd582ea593a45",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/worker/gpu/cudagraph_utils.py": "ff3e61e2a309cf900bd7b07e736614f64715b5de2608b2b558513e7916b3f548",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/worker/utils.py": "0b25e1706b3eb8b9bb7c6f75431a2478ed0d9f92ac3b1843f7b46280c161165b",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/core/sched/utils.py": "b6583424b6da15000545cd926ec887ee591bae8a56e6734b8ddf8f9e8f90cc4b",
+    "/home/zoujiarui/aiinfra/task3/scripts/benchmark_c128.py": "5f7f224d55fc2fef8cfc5a99cb879abbb0b3eceb715519a4c9dbc03388e6b105",
+    "/home/zoujiarui/aiinfra/task3/configs/workload-contract.json": "6f5e86a93219b0491805d71eabf0e8e86fa04a2dc1c7f5bd2e2904b073c8f476"
+  }
+}

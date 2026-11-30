@@ -1,0 +1,35 @@
+{
+  "candidate": "fused packet M16 FC1 warp-contiguous register quantization",
+  "status": "CPU_source_only_GPU_gate_pending",
+  "active_source_modified": false,
+  "supported_global_M": [
+    384,
+    512
+  ],
+  "source_sha256": {
+    "/home/zoujiarui/aiinfra/task3/runtime/patches/packed_fp8_transport_research/fused/packet_dynamic.py": "ead9c44dd912330f91e1c085b62befbfd7fa415d5799b1bbe8cea70224a95e07",
+    "/home/zoujiarui/aiinfra/task3/runtime/patches/packed_fp8_transport_research/fused/packet_silu.py": "efa1c74f13947e6e01f8e06f30b80288276233b12137d79485f58aa3ddc365d7",
+    "/home/zoujiarui/aiinfra/task3/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py": "0e3721cff6ae8ac92614d4c2c9754587642f7cf20de54d1f78ec19587c499693"
+  },
+  "output_sha256": {
+    "packet_dynamic.py": "65b405ca53760d4add4f86bffc47871fbaa5006f47c3567c992b3bad41c0383e",
+    "packet_silu.py": "efa1c74f13947e6e01f8e06f30b80288276233b12137d79485f58aa3ddc365d7",
+    "packet_impl.py": "9dbcdb26084c32124fecfcfebbe2e66dc45a8abba1435a8f2842edb081f04cad"
+  },
+  "changes": [
+    "FC1 N8 fragment ownership becomes contiguous N32 per warp",
+    "BF16-rounded activation stays in registers",
+    "quad max and native UE8M0/E4M3 replace BF16 shared roundtrip",
+    "FC2, source packet, routing, atomics, weights and grid policy unchanged",
+    "independent torch custom-op and compiler cache namespaces"
+  ],
+  "auxiliary_sha256": {
+    "register_quant.py": "6ccbf7b9eb8bd83250a300915734fb941abf2d5a900b1d69e43e8d729a20cc1a",
+    "entry.py": "9154464cf0884f8dcee9a244fafaebd0f3a8dc997e403823d249115cfda69178",
+    "layout_probe.py": "6d02527b03364f6329fc5e23a9574a5a4a562fea2169c16d10236800b13d293d",
+    "gpu_gate.py": "8d890fbb8ebd348a160f13f093fc1d3b51f1260b6da111bc0ed9864e9bc4fb95",
+    "verify_cpu.py": "74efdc36e78caca1f8db9dad688fa7b5873881078d392360d2387c38f6b503f2",
+    "build_candidate.py": "62ff4c316c24ff4f866c948c74566f347db6d0d1e7eaba53406c9295d3baad0f"
+  },
+  "CPU_validation": "passed: 252 numeric byte cases; 17 row-tail write-cover cases; source and real imports"
+}

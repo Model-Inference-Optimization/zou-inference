@@ -1,0 +1,1150 @@
+{
+  "scope": "read_only_server_20261130; no GPU/service/bench; not exhaustive globalproof",
+  "model": "DeepSeek-V4-Flash-0731",
+  "code_files": [
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/scripts/start-b12x-n128pad.sh",
+      "suggested_bundle_path": "task1-agent/scripts/start-b12x-n128pad.sh",
+      "role": "historical launch; hardcodes physicalGPU4-7, DO NOT EXECUTE under current GPU0123-only assignment",
+      "size_bytes": 1478,
+      "sha256": "a581207f661feff6bd6c0b3e3957cd0f62fd220027a13d2408ceb68053a74f1d"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/patch_n128/sitecustomize.py",
+      "suggested_bundle_path": "task1-agent/patch_n128/sitecustomize.py",
+      "role": "active indexer N64to128 import-hook patch",
+      "size_bytes": 3183,
+      "sha256": "a9f82a3b7337948572292697deedc1b361e7a1934c854dc260bfed47d2e62932"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/archive/tiny_decode.py.anchor.bak",
+      "suggested_bundle_path": "task1-agent/archive/tiny_decode.py.anchor.bak",
+      "role": "pre-m8 original for exact diff",
+      "size_bytes": 23170,
+      "sha256": "39893d9c8241136cd92a197358d721448e0a12846cb6c72327c5e663b96df3db"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/archive/impl.py.anchor.bak",
+      "suggested_bundle_path": "task1-agent/archive/impl.py.anchor.bak",
+      "role": "pre-m8 original for exact diff",
+      "size_bytes": 524643,
+      "sha256": "fdd204b790df0e237f52f1c2a754cc4e0433b701a7aacc20d8a0896c34a7b49e"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/matrix/matrix_run.py",
+      "suggested_bundle_path": "task1-agent/matrix/matrix_run.py",
+      "role": "exact historical runner SHA",
+      "size_bytes": 48334,
+      "sha256": "e40a659483fa88a48049f47738794a1bca3842c81199257e49166d74dc3bf43a"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/matrix/matrix_client.py",
+      "suggested_bundle_path": "task1-agent/matrix/matrix_client.py",
+      "role": "exact historical client SHA",
+      "size_bytes": 32074,
+      "sha256": "aa02d9cb557a413c1894a511482df735bcb9e81d4ec96a0653c9090a165faf46"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/matrix/matrix_monitor.py",
+      "suggested_bundle_path": "task1-agent/matrix/matrix_monitor.py",
+      "role": "exact historical monitor SHA",
+      "size_bytes": 15376,
+      "sha256": "8330c3137c75d0fbfbc487292cd3834c2fe60183d511179bd240bd30c9d9757b"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/matrix/prepare_corpora.py",
+      "suggested_bundle_path": "task1-agent/matrix/prepare_corpora.py",
+      "role": "exact historical corpus builder SHA",
+      "size_bytes": 16313,
+      "sha256": "96c0112e5e1bfb078054ed613c17149ce1c012453810ad3802d80ea1713ddac1"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/matrix/report_campaign.py",
+      "suggested_bundle_path": "task1-agent/matrix/report_campaign.py",
+      "role": "raw evidence recomputation/report",
+      "size_bytes": 25339,
+      "sha256": "92d85af3c5ff7af5a165bf133a63368780128aacf6d6e80e4e01263143357c07"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/scripts/perf.py",
+      "suggested_bundle_path": "task1-agent/scripts/perf.py",
+      "role": "older perf runner, data lives task1 not task1-agent",
+      "size_bytes": 45520,
+      "sha256": "103a7bb838e4047994d4dd3dac7c151edd4003472dc4f03a641b9da5a28a2e98"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/matrix/snapshot_sota.py",
+      "suggested_bundle_path": "task1-agent/matrix/snapshot_sota.py",
+      "role": "read-only snapshot/provenance helper; do not run against unrelated live service",
+      "size_bytes": 28535,
+      "sha256": "0335b264011ca1515f6afa65c48d8ae31935abfe463d92b32c6c366176fb252d"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/moe/_shared/kernels/tiny_decode.py",
+      "suggested_bundle_path": "dependency-sources/b12x/moe/_shared/kernels/tiny_decode.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 23170,
+      "sha256": "d0c67d706e02a5624df3ce7d58abb8d0c6e60ff40ac3acdf84cb12e4fc79e6ea",
+      "historical_sha256": "d0c67d706e02a5624df3ce7d58abb8d0c6e60ff40ac3acdf84cb12e4fc79e6ea",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/moe/fused_moe/_impl.py",
+      "suggested_bundle_path": "dependency-sources/b12x/moe/fused_moe/_impl.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 524643,
+      "sha256": "dfaa551a00443a3a94dacc3ca6052c48ea718ac50551a1c339c38feb9c579b78",
+      "historical_sha256": "dfaa551a00443a3a94dacc3ca6052c48ea718ac50551a1c339c38feb9c579b78",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/norm/mhc/_preparation.py",
+      "suggested_bundle_path": "dependency-sources/b12x/norm/mhc/_preparation.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 21003,
+      "sha256": "0fe091a58e484e305896a055fea6f60966fb04c55f8af87c1db9b3787ad06c03",
+      "historical_sha256": "0fe091a58e484e305896a055fea6f60966fb04c55f8af87c1db9b3787ad06c03",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/norm/mhc/_tuning.py",
+      "suggested_bundle_path": "dependency-sources/b12x/norm/mhc/_tuning.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 22574,
+      "sha256": "ec4283968c300b2b5afb701db98ceb85f8d41da917307a212eaf5bd8acb06a11",
+      "historical_sha256": "ec4283968c300b2b5afb701db98ceb85f8d41da917307a212eaf5bd8acb06a11",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/dspark.py",
+      "suggested_bundle_path": "dependency-sources/vllm/models/deepseek_v4/nvidia/dspark.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 24779,
+      "sha256": "0d1a55c7a188e7ed61f3369def82873a8660ad6e6d576392032f36cfe4510f85",
+      "historical_sha256": "0d1a55c7a188e7ed61f3369def82873a8660ad6e6d576392032f36cfe4510f85",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/model.py",
+      "suggested_bundle_path": "dependency-sources/vllm/models/deepseek_v4/nvidia/model.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 74944,
+      "sha256": "c4472e9b8cd6529724fd056b948e0da8675b544ad8d2a3afa98d7a8e1dd985aa",
+      "historical_sha256": "c4472e9b8cd6529724fd056b948e0da8675b544ad8d2a3afa98d7a8e1dd985aa",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/attention.py",
+      "suggested_bundle_path": "dependency-sources/vllm/models/deepseek_v4/attention.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 45394,
+      "sha256": "896da67731ead60c3278625173005d8e586c22290c20e7348249212124c29dba",
+      "historical_sha256": "896da67731ead60c3278625173005d8e586c22290c20e7348249212124c29dba",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/compressor.py",
+      "suggested_bundle_path": "dependency-sources/vllm/models/deepseek_v4/compressor.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 19948,
+      "sha256": "5a20631846031656185b50d60787750dd6080700bcc339c298ce15be39bd2303",
+      "historical_sha256": "5a20631846031656185b50d60787750dd6080700bcc339c298ce15be39bd2303",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/quant_config.py",
+      "suggested_bundle_path": "dependency-sources/vllm/models/deepseek_v4/quant_config.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 8044,
+      "sha256": "25c626458953ac6f294c76c8398949b760e135adbfe482bff3744c1b962e7b7c",
+      "historical_sha256": "25c626458953ac6f294c76c8398949b760e135adbfe482bff3744c1b962e7b7c",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py",
+      "suggested_bundle_path": "dependency-sources/vllm/v1/core/kv_cache_manager.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 40009,
+      "sha256": "d08315437c6b07040d1b7e12d7bd7d6e966c976a286f05a9788098cfdd9754c7",
+      "historical_sha256": "d08315437c6b07040d1b7e12d7bd7d6e966c976a286f05a9788098cfdd9754c7",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py",
+      "suggested_bundle_path": "dependency-sources/vllm/v1/core/kv_cache_coordinator.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 43771,
+      "sha256": "efd7193391197c555ebc0c8f2b593a6c4cb5b7da2978cd57414c0b71170f5971",
+      "historical_sha256": "efd7193391197c555ebc0c8f2b593a6c4cb5b7da2978cd57414c0b71170f5971",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_utils.py",
+      "suggested_bundle_path": "dependency-sources/vllm/v1/core/kv_cache_utils.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 111612,
+      "sha256": "af4164bca819f1cdc416077522a7019936fd38a523a482283eb91b08dae0e57a",
+      "historical_sha256": "af4164bca819f1cdc416077522a7019936fd38a523a482283eb91b08dae0e57a",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/single_type_kv_cache_manager.py",
+      "suggested_bundle_path": "dependency-sources/vllm/v1/core/single_type_kv_cache_manager.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 117082,
+      "sha256": "fe38816a388bb5b615231f621adc208e3893d20349865d041cc4f646d4d89b0a",
+      "historical_sha256": "fe38816a388bb5b615231f621adc208e3893d20349865d041cc4f646d4d89b0a",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/config/cache.py",
+      "suggested_bundle_path": "dependency-sources/vllm/config/cache.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 18043,
+      "sha256": "d37db21e7a6a1b477a580b54d90011d8708c4e7f6e3903221432d9a39830559b",
+      "historical_sha256": "d37db21e7a6a1b477a580b54d90011d8708c4e7f6e3903221432d9a39830559b",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/config/scheduler.py",
+      "suggested_bundle_path": "dependency-sources/vllm/config/scheduler.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 16149,
+      "sha256": "2fb86b1572a4925be59f304d13b4f6ec03d496b67a7c4abbb976ecda2232839a",
+      "historical_sha256": "2fb86b1572a4925be59f304d13b4f6ec03d496b67a7c4abbb976ecda2232839a",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/engine/arg_utils.py",
+      "suggested_bundle_path": "dependency-sources/vllm/engine/arg_utils.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 139040,
+      "sha256": "c10281277fd9a90dc8b22670db4f1af53708c5caa2aefee7aa861fa579329219",
+      "historical_sha256": "c10281277fd9a90dc8b22670db4f1af53708c5caa2aefee7aa861fa579329219",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/torch/version.py",
+      "suggested_bundle_path": "dependency-sources/torch/version.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 317,
+      "sha256": "d7662da37d4b8b037c81e7ae20381a43893b379facf17988a6d4f17a93265140",
+      "historical_sha256": "d7662da37d4b8b037c81e7ae20381a43893b379facf17988a6d4f17a93265140",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/patch_n128/sitecustomize.py",
+      "suggested_bundle_path": "dependency-sources/patch_n128/sitecustomize.py",
+      "role": "historical dependency source; exactpath read not venv scan",
+      "size_bytes": 3183,
+      "sha256": "a9f82a3b7337948572292697deedc1b361e7a1934c854dc260bfed47d2e62932",
+      "historical_sha256": "a9f82a3b7337948572292697deedc1b361e7a1934c854dc260bfed47d2e62932",
+      "historical_match": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/norm/mhc/_kernels.py",
+      "role": "MHC PDL source dependency; current pin only, missing from historical manifest",
+      "suggested_bundle_path": "dependency-sources/b12x/norm/mhc/_kernels.py",
+      "size_bytes": 215346,
+      "sha256": "91a574e16dcdc978716f87f5deb49d2682442258653b4f8fefcf1236a4dccc06"
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/config.json",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/config.json",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 2114,
+      "sha256": "c28c0d63d4878954547feee8a86404f8f82fd0cda5e0a1145550d1fef55023bf"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/run.json",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/run.json",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 785,
+      "sha256": "3d0e0e6de52492cffcd5722568d729250a81dce864a71e14d93334704a358a68"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/summary.csv",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/summary.csv",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 1333,
+      "sha256": "2958affcd936014bfc739a2b7bd4e3b03fcd1b348085479447ec997177a278ca"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/round_evidence.csv",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/round_evidence.csv",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 1573,
+      "sha256": "21a0ddbbf897f59d12f068030b3558cbdac91bd0e33c31cfb495e6384a2c985d"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/plan.jsonl",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/plan.jsonl",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 293,
+      "sha256": "71ab3523addcd512d6db10584b408ab11a0bdacb93baaaa6d10a4c8fe16bafda"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/drift-review.json",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/drift-review.json",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 158,
+      "sha256": "b55ab3e4734bb4d88debfcf8cb390a91128d34fe5c38d1f4830272f097a777f7"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/inputs.json",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/inputs.json",
+      "role": "six-round high-state short-code matched-anchor evidence",
+      "size_bytes": 600,
+      "sha256": "5a4126dfd7fc2b0e132ad1403a26c553a548f2242ce061052e05bb0bafd088d7"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-001-04f13800e75b4eebb75a2c0430cf62d8.json.gz",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-001-04f13800e75b4eebb75a2c0430cf62d8.json.gz",
+      "role": "raw six-round per-request SSE/duration/usage/cache evidence",
+      "size_bytes": 537503,
+      "sha256": "239fe2f21a2aeb342c72f7cd867e25989f105f3ab632a9aedb5133a15d6dfeb9"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-002-170e1e8b2fad40b79800256ca4dbfd69.json.gz",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-002-170e1e8b2fad40b79800256ca4dbfd69.json.gz",
+      "role": "raw six-round per-request SSE/duration/usage/cache evidence",
+      "size_bytes": 537029,
+      "sha256": "3b2f2d811b89526ce2c105e3c939ec49fd5e71fbf6f60713173bde497ca06d67"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-003-4abff4dc22f3485cbcb0c1a7dba71eaf.json.gz",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-003-4abff4dc22f3485cbcb0c1a7dba71eaf.json.gz",
+      "role": "raw six-round per-request SSE/duration/usage/cache evidence",
+      "size_bytes": 539474,
+      "sha256": "a89a303786f03345f70d1028f30a4939cba59fac6972415cfcadc3d4956f7b1e"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-004-5076c8b138a8443fb0d46ddd1c07890a.json.gz",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-004-5076c8b138a8443fb0d46ddd1c07890a.json.gz",
+      "role": "raw six-round per-request SSE/duration/usage/cache evidence",
+      "size_bytes": 537186,
+      "sha256": "6d36c24cf616deb42d433a831c137cc66660ae49188cf5e89c91c32fe1a318c1"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-005-b8bc985f10fe4866887e59abc592af3f.json.gz",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-005-b8bc985f10fe4866887e59abc592af3f.json.gz",
+      "role": "raw six-round per-request SSE/duration/usage/cache evidence",
+      "size_bytes": 536850,
+      "sha256": "247b4cad3783968a94beb30ec85167c353726d2e193dd1350349552ac1729590"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-006-fec484c19a384cd0b6ffae04f5b69f39.json.gz",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-006-fec484c19a384cd0b6ffae04f5b69f39.json.gz",
+      "role": "raw six-round per-request SSE/duration/usage/cache evidence",
+      "size_bytes": 550269,
+      "sha256": "494545886ec860c9bc6c79c541b3f8fe7d8e904e4340d79df60e7ceb22eb533f"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/032-matrix-baseline-preflight/manifest.json",
+      "suggested_bundle_path": "task1-agent/outputs/reports/032-matrix-baseline-preflight/manifest.json",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 29637,
+      "sha256": "43e8fc2816fcba971e791bbd90dcc1c771dc4feda8bfd94b9bc08f3947ec46bd"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/037-runtime-state-drift/diagnosis.md",
+      "suggested_bundle_path": "task1-agent/outputs/reports/037-runtime-state-drift/diagnosis.md",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 10319,
+      "sha256": "a0b7e524d312d1c261fe9a4035665a4f198a301887bbd42693828f7a4bd4b628"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/040-restart-drift-isolation.md",
+      "suggested_bundle_path": "task1-agent/outputs/reports/040-restart-drift-isolation.md",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 3398,
+      "sha256": "ab1de721a6ed1fb747480c5e9c04ca4b60db4a7dffc4b3321b527abfca59d3c2"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/023-longrun-log.md",
+      "suggested_bundle_path": "task1-agent/outputs/reports/023-longrun-log.md",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 14211,
+      "sha256": "19292b742397e1746204da040f02ce1a6b85b2d787bb510dfc0cbe8ebf5357a1"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/035-candidate-screening/SCREENING.md",
+      "suggested_bundle_path": "task1-agent/outputs/reports/035-candidate-screening/SCREENING.md",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 6511,
+      "sha256": "2a1a60e16205ac9345cef88a6404c48d89236f0a5fe1c0646215b5ead234a311"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/workloads/sota-matrix-v1/anchor.jsonl",
+      "suggested_bundle_path": "task1-agent/outputs/bench/workloads/sota-matrix-v1/anchor.jsonl",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 430,
+      "sha256": "89b1acd023a6ea9cdebc636d94aea440f27f3b188361ea19866129429f56448e"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/anchor/summary.csv",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/anchor/summary.csv",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 1333,
+      "sha256": "b9dd2835cc74bc738e84fd59248cdd72fb1168f72b8902c0ac8d9af76c26977e"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/anchor/run.json",
+      "suggested_bundle_path": "task1-agent/outputs/bench/sota-baseline-20261103/anchor/run.json",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 785,
+      "sha256": "8fda4118aa048dc12b82aadabb744f89e6af5b6075d4048f4b8be9c555fa205d"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/v2/anchor_measure/summary.csv",
+      "suggested_bundle_path": "task1-agent/v2/anchor_measure/summary.csv",
+      "role": "provenance/context/control; raw supersedes report labels",
+      "size_bytes": 1331,
+      "sha256": "d0309b9c1a60b1847348fc8ef3d03d903919c8b2fb657cd624e9b56e8decf704"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1/outputs/bench/runs.csv",
+      "suggested_bundle_path": "task1/outputs/bench/runs.csv",
+      "role": "old perf CSV contains n128pad279.44 median and predictable316.45 median; nominal input_len1024 not actual token count",
+      "size_bytes": 151099,
+      "sha256": "9847261104a8275fa42d6532b6abec1b5072ad32c396b10c1632a106543263ea"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/v2/run_gap_600_1107-0446/cases/fcc7d34c49cd2637dcd25e5e/formal-001-9dd456148c5f4bd5bbf5e11b74257976.json.gz",
+      "role": "differentworkload cold C1 singlelongoutput screen",
+      "suggested_bundle_path": "task1-agent/v2/run_gap_600_1107-0446/cases/fcc7d34c49cd2637dcd25e5e/formal-001-9dd456148c5f4bd5bbf5e11b74257976.json.gz",
+      "size_bytes": 5415449,
+      "sha256": "93c7dcf82531a085d382012e58ad72e40ccd6d6e12484886041e316b0ffa41af"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/v2/run_gap_600_1107-0446/config.json",
+      "role": "differentworkload config",
+      "suggested_bundle_path": "task1-agent/v2/run_gap_600_1107-0446/config.json",
+      "size_bytes": 5534,
+      "sha256": "bdd13c2bdccfd8464b16f16f1823daae1421aa33454fb8a0d552b2734696adf4"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/v2/run_gap_600_1107-0446/cases/fcc7d34c49cd2637dcd25e5e/inputs.json",
+      "role": "differentworkload inputs",
+      "suggested_bundle_path": "task1-agent/v2/run_gap_600_1107-0446/cases/fcc7d34c49cd2637dcd25e5e/inputs.json",
+      "size_bytes": 4106,
+      "sha256": "4bfc69fafdf2d826e35ceb4391b29b69cf40eee3164b6c63322cd897c8a94adf"
+    }
+  ],
+  "historical_config": {
+    "served_model_name": "deepseek-v4-flash",
+    "model_path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+    "max_model_len": 163840,
+    "tensor_parallel_size": 4,
+    "expert_parallel": false,
+    "moe_backend": "b12x",
+    "kv_cache_dtype": "fp8",
+    "indexer_kv_dtype": "fp8",
+    "flashinfer_autotune_disabled": true,
+    "gpu_memory_utilization": 0.9,
+    "speculative_config": {
+      "method": "dspark",
+      "num_speculative_tokens": 5
+    },
+    "compilation_config": {
+      "max_cudagraph_capture_size": 1536
+    },
+    "max_num_batched_tokens": 8192,
+    "max_num_seqs": 1024,
+    "max_num_seqs_provenance": "installed arg_utils.get_batch_defaults + owned GPU memory/name + API context; not runtime RPC",
+    "enable_prefix_caching": true,
+    "kv_cache_size_tokens": 739875,
+    "num_gpu_blocks": 33065,
+    "cache_config_block_size": 4,
+    "effective_attention_block_size": 256,
+    "kv_group_block_sizes": [
+      64,
+      64,
+      256,
+      4,
+      8
+    ],
+    "scheduler_block_size": 256,
+    "cache_hit_alignment_tokens": 256,
+    "cache_hit_alignment_provenance": "startup group LCM; source requires aligned Mamba to permit sub-block hits; model has no Mamba"
+  },
+  "historical_versions": {
+    "transformers": "5.19.0",
+    "triton": "3.7.1",
+    "tokenizers": "0.23.3",
+    "vllm": "0.32.0",
+    "torch": "2.13.0",
+    "flashinfer-python": "0.7.0.post1",
+    "b12x": "1.5.1",
+    "torch_version": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "torch_git_version": "cf30153c4c131c8164ee7798e5022d810682e2cb"
+  },
+  "historical_fingerprint": {
+    "model_revision": "1e0570591583c8e4f85a83d1c94ffcbe19e63aa80e47f18d2035024864568e9a",
+    "framework_revision": "36c2fb8aa45fc7675f321f5e21ac4c2db6e8242cc21cb910eca467c4fe99b406",
+    "launch_config": "05bc80f09123c585cc08ba7048824e067d0ca7961bf7dfefeecf50b401f5d586",
+    "config_fingerprint": "b44f299385c644337493a6ed1f49ecb45e0ecec786bd6e30be3b69d541cc6330"
+  },
+  "rounds": [
+    {
+      "file": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-001-04f13800e75b4eebb75a2c0430cf62d8.json.gz",
+      "sha256": "239fe2f21a2aeb342c72f7cd867e25989f105f3ab632a9aedb5133a15d6dfeb9",
+      "round": 1,
+      "n_requests": 20,
+      "n_failed": 0,
+      "actual_input_tokens_each": 169,
+      "actual_output_tokens_each": 512,
+      "output_tokens": 10240,
+      "wall_s": 34.79872143099783,
+      "window_output_tps_recomputed": 294.26368495477146,
+      "legacy_tpot_ms_recomputed": 3.304448966328747,
+      "legacy_decode_tps_recomputed": 302.62231621358734,
+      "last_output_conventional_tpot_ms_mean": 3.3041903282706615,
+      "ttft_mean_ms_recomputed": 50.72405110986438,
+      "ttft_p50_ms_reported": 50.70188350509852,
+      "first_chunk_exact_requests": 0,
+      "cache": {
+        "hit_ratio": 0.0,
+        "verified": true,
+        "errors": []
+      },
+      "server_prefix_hits_delta": 0.0,
+      "stopping_policy": {
+        "mode": "fixed_requests",
+        "max_admission_duration_s": 300,
+        "min_duration_s": null,
+        "min_successful_requests": null,
+        "check_interval_s": null,
+        "target_requests": 20,
+        "request_timeout_s": 180,
+        "stability": "not_established_by_stopping_rule"
+      },
+      "started_monotonic": 473414.885554557,
+      "ended_monotonic": 473449.684275988
+    },
+    {
+      "file": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-002-170e1e8b2fad40b79800256ca4dbfd69.json.gz",
+      "sha256": "3b2f2d811b89526ce2c105e3c939ec49fd5e71fbf6f60713173bde497ca06d67",
+      "round": 2,
+      "n_requests": 20,
+      "n_failed": 0,
+      "actual_input_tokens_each": 169,
+      "actual_output_tokens_each": 512,
+      "output_tokens": 10240,
+      "wall_s": 34.48903622297803,
+      "window_output_tps_recomputed": 296.90594813367636,
+      "legacy_tpot_ms_recomputed": 3.2748978130050994,
+      "legacy_decode_tps_recomputed": 305.35303911738964,
+      "last_output_conventional_tpot_ms_mean": 3.2746309977445804,
+      "ttft_mean_ms_recomputed": 50.39767705311533,
+      "ttft_p50_ms_reported": 50.219780998304486,
+      "first_chunk_exact_requests": 0,
+      "cache": {
+        "hit_ratio": 0.0,
+        "verified": true,
+        "errors": []
+      },
+      "server_prefix_hits_delta": 0.0,
+      "stopping_policy": {
+        "mode": "fixed_requests",
+        "max_admission_duration_s": 300,
+        "min_duration_s": null,
+        "min_successful_requests": null,
+        "check_interval_s": null,
+        "target_requests": 20,
+        "request_timeout_s": 180,
+        "stability": "not_established_by_stopping_rule"
+      },
+      "started_monotonic": 473455.880855915,
+      "ended_monotonic": 473490.369892138
+    },
+    {
+      "file": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-003-4abff4dc22f3485cbcb0c1a7dba71eaf.json.gz",
+      "sha256": "a89a303786f03345f70d1028f30a4939cba59fac6972415cfcadc3d4956f7b1e",
+      "round": 3,
+      "n_requests": 20,
+      "n_failed": 0,
+      "actual_input_tokens_each": 169,
+      "actual_output_tokens_each": 512,
+      "output_tokens": 10240,
+      "wall_s": 35.02125673898263,
+      "window_output_tps_recomputed": 292.39384743728283,
+      "legacy_tpot_ms_recomputed": 3.326731141085496,
+      "legacy_decode_tps_recomputed": 300.5953765394173,
+      "last_output_conventional_tpot_ms_mean": 3.3264874403092484,
+      "ttft_mean_ms_recomputed": 50.45749159762636,
+      "ttft_p50_ms_reported": 50.24831500486471,
+      "first_chunk_exact_requests": 0,
+      "cache": {
+        "hit_ratio": 0.0,
+        "verified": true,
+        "errors": []
+      },
+      "server_prefix_hits_delta": 0.0,
+      "stopping_policy": {
+        "mode": "fixed_requests",
+        "max_admission_duration_s": 300,
+        "min_duration_s": null,
+        "min_successful_requests": null,
+        "check_interval_s": null,
+        "target_requests": 20,
+        "request_timeout_s": 180,
+        "stability": "not_established_by_stopping_rule"
+      },
+      "started_monotonic": 473496.55642394,
+      "ended_monotonic": 473531.577680679
+    },
+    {
+      "file": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-004-5076c8b138a8443fb0d46ddd1c07890a.json.gz",
+      "sha256": "6d36c24cf616deb42d433a831c137cc66660ae49188cf5e89c91c32fe1a318c1",
+      "round": 4,
+      "n_requests": 20,
+      "n_failed": 0,
+      "actual_input_tokens_each": 169,
+      "actual_output_tokens_each": 512,
+      "output_tokens": 10240,
+      "wall_s": 34.74366303597344,
+      "window_output_tps_recomputed": 294.73000556669996,
+      "legacy_tpot_ms_recomputed": 3.3001785278078826,
+      "legacy_decode_tps_recomputed": 303.0139101790478,
+      "last_output_conventional_tpot_ms_mean": 3.299953639741947,
+      "ttft_mean_ms_recomputed": 50.17199554131366,
+      "ttft_p50_ms_reported": 50.00905998167582,
+      "first_chunk_exact_requests": 0,
+      "cache": {
+        "hit_ratio": 0.0,
+        "verified": true,
+        "errors": []
+      },
+      "server_prefix_hits_delta": 0.0,
+      "stopping_policy": {
+        "mode": "fixed_requests",
+        "max_admission_duration_s": 300,
+        "min_duration_s": null,
+        "min_successful_requests": null,
+        "check_interval_s": null,
+        "target_requests": 20,
+        "request_timeout_s": 180,
+        "stability": "not_established_by_stopping_rule"
+      },
+      "started_monotonic": 473537.99973614,
+      "ended_monotonic": 473572.743399176
+    },
+    {
+      "file": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-005-b8bc985f10fe4866887e59abc592af3f.json.gz",
+      "sha256": "247b4cad3783968a94beb30ec85167c353726d2e193dd1350349552ac1729590",
+      "round": 5,
+      "n_requests": 20,
+      "n_failed": 0,
+      "actual_input_tokens_each": 169,
+      "actual_output_tokens_each": 512,
+      "output_tokens": 10240,
+      "wall_s": 34.727738927002065,
+      "window_output_tps_recomputed": 294.865151501068,
+      "legacy_tpot_ms_recomputed": 3.298720471021481,
+      "legacy_decode_tps_recomputed": 303.1478443792906,
+      "last_output_conventional_tpot_ms_mean": 3.298468431103619,
+      "ttft_mean_ms_recomputed": 50.05750360433012,
+      "ttft_p50_ms_reported": 50.001196534140036,
+      "first_chunk_exact_requests": 0,
+      "cache": {
+        "hit_ratio": 0.0,
+        "verified": true,
+        "errors": []
+      },
+      "server_prefix_hits_delta": 0.0,
+      "stopping_policy": {
+        "mode": "fixed_requests",
+        "max_admission_duration_s": 300,
+        "min_duration_s": null,
+        "min_successful_requests": null,
+        "check_interval_s": null,
+        "target_requests": 20,
+        "request_timeout_s": 180,
+        "stability": "not_established_by_stopping_rule"
+      },
+      "started_monotonic": 473578.94309678,
+      "ended_monotonic": 473613.670835707
+    },
+    {
+      "file": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a/cases/a0bd535d6ee295c2a2f406bd/formal-006-fec484c19a384cd0b6ffae04f5b69f39.json.gz",
+      "sha256": "494545886ec860c9bc6c79c541b3f8fe7d8e904e4340d79df60e7ceb22eb533f",
+      "round": 6,
+      "n_requests": 20,
+      "n_failed": 0,
+      "actual_input_tokens_each": 169,
+      "actual_output_tokens_each": 512,
+      "output_tokens": 10240,
+      "wall_s": 35.348093865963165,
+      "window_output_tps_recomputed": 289.6903023633798,
+      "legacy_tpot_ms_recomputed": 3.358488380517118,
+      "legacy_decode_tps_recomputed": 297.75300275001297,
+      "last_output_conventional_tpot_ms_mean": 3.3582308806295353,
+      "ttft_mean_ms_recomputed": 50.58996470179409,
+      "ttft_p50_ms_reported": 50.35462600062601,
+      "first_chunk_exact_requests": 0,
+      "cache": {
+        "hit_ratio": 0.0,
+        "verified": true,
+        "errors": []
+      },
+      "server_prefix_hits_delta": 0.0,
+      "stopping_policy": {
+        "mode": "fixed_requests",
+        "max_admission_duration_s": 300,
+        "min_duration_s": null,
+        "min_successful_requests": null,
+        "check_interval_s": null,
+        "target_requests": 20,
+        "request_timeout_s": 180,
+        "stability": "not_established_by_stopping_rule"
+      },
+      "started_monotonic": 473619.86543175,
+      "ended_monotonic": 473655.213525616
+    }
+  ],
+  "short_code_anchor_aggregate": {
+    "window_mean": 293.8081566594797,
+    "window_median": 294.4968452607357,
+    "CV_sample_pct": 0.8437567880372202,
+    "legacy_decode_from_mean_tpot": 302.06209789944035,
+    "fixed_window": false,
+    "include_TTFT": true,
+    "max_inflight": 1,
+    "state": "unattributed runtime-state highcluster, not new patch causal gain"
+  },
+  "old_perf_label_groups": {
+    "n128pad_k5": {
+      "n_rounds": 6,
+      "window_tps_mean": 278.5883333333333,
+      "window_tps_median": 279.44,
+      "rounds": [
+        {
+          "ts": "2026-11-03 07:01:16",
+          "run": "1",
+          "out_tps": "269.84",
+          "duration_s": "37.9",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.61",
+          "ttft_mean": "52.0",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "792232",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:02:04",
+          "run": "2",
+          "out_tps": "279.77",
+          "duration_s": "36.6",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.48",
+          "ttft_mean": "51.3",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "102914",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:02:51",
+          "run": "3",
+          "out_tps": "284.74",
+          "duration_s": "36.0",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.42",
+          "ttft_mean": "50.6",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "5719",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:03:38",
+          "run": "4",
+          "out_tps": "279.99",
+          "duration_s": "36.6",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.48",
+          "ttft_mean": "50.4",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "56899",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:04:26",
+          "run": "5",
+          "out_tps": "279.11",
+          "duration_s": "36.7",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.49",
+          "ttft_mean": "50.8",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "467572",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:05:14",
+          "run": "6",
+          "out_tps": "278.08",
+          "duration_s": "36.8",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.5",
+          "ttft_mean": "50.8",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "890090",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        }
+      ]
+    },
+    "n128pad_confirm": {
+      "n_rounds": 6,
+      "window_tps_mean": 276.90666666666664,
+      "window_tps_median": 276.895,
+      "rounds": [
+        {
+          "ts": "2026-11-03 07:48:29",
+          "run": "1",
+          "out_tps": "272.11",
+          "duration_s": "37.6",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.58",
+          "ttft_mean": "51.3",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "260698",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:49:16",
+          "run": "2",
+          "out_tps": "278.0",
+          "duration_s": "36.8",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.5",
+          "ttft_mean": "51.1",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "234446",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:50:04",
+          "run": "3",
+          "out_tps": "274.01",
+          "duration_s": "37.4",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.56",
+          "ttft_mean": "51.0",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "31087",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:50:51",
+          "run": "4",
+          "out_tps": "280.96",
+          "duration_s": "36.4",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.47",
+          "ttft_mean": "51.2",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "811375",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:51:38",
+          "run": "5",
+          "out_tps": "280.57",
+          "duration_s": "36.5",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.47",
+          "ttft_mean": "51.1",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "830635",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-03 07:52:26",
+          "run": "6",
+          "out_tps": "275.79",
+          "duration_s": "37.1",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.53",
+          "ttft_mean": "51.0",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "861110",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        }
+      ]
+    },
+    "single_w1_post": {
+      "n_rounds": 3,
+      "window_tps_mean": 278.8466666666667,
+      "window_tps_median": 278.18,
+      "rounds": [
+        {
+          "ts": "2026-11-09 10:22:35",
+          "run": "1",
+          "out_tps": "277.22",
+          "duration_s": "36.9",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.51",
+          "ttft_mean": "51.5",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "270529",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-09 10:23:22",
+          "run": "2",
+          "out_tps": "281.14",
+          "duration_s": "36.4",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.46",
+          "ttft_mean": "51.1",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "107384",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-09 10:24:10",
+          "run": "3",
+          "out_tps": "278.18",
+          "duration_s": "36.8",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.5",
+          "ttft_mean": "51.5",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "740625",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        }
+      ]
+    },
+    "single_w3_post": {
+      "n_rounds": 3,
+      "window_tps_mean": 317.62666666666667,
+      "window_tps_median": 316.45,
+      "rounds": [
+        {
+          "ts": "2026-11-09 10:19:01",
+          "run": "1",
+          "out_tps": "327.18",
+          "duration_s": "31.3",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "2.96",
+          "ttft_mean": "50.7",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "602380",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-09 10:19:44",
+          "run": "2",
+          "out_tps": "316.45",
+          "duration_s": "32.4",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.07",
+          "ttft_mean": "49.1",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "470544",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-09 10:20:28",
+          "run": "3",
+          "out_tps": "309.25",
+          "duration_s": "33.1",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.14",
+          "ttft_mean": "49.6",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "283632",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        }
+      ]
+    },
+    "k5_w3": {
+      "n_rounds": 3,
+      "window_tps_mean": 299.0833333333333,
+      "window_tps_median": 307.96,
+      "rounds": [
+        {
+          "ts": "2026-11-02 15:30:03",
+          "run": "1",
+          "out_tps": "271.46",
+          "duration_s": "37.7",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.59",
+          "ttft_mean": "51.0",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "306027",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-02 15:30:47",
+          "run": "2",
+          "out_tps": "307.96",
+          "duration_s": "33.3",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.15",
+          "ttft_mean": "51.2",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "575316",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        },
+        {
+          "ts": "2026-11-02 15:31:30",
+          "run": "3",
+          "out_tps": "317.83",
+          "duration_s": "32.2",
+          "prompts": "20",
+          "failed": "0",
+          "tpot_mean": "3.05",
+          "ttft_mean": "51.3",
+          "input_len": "1024",
+          "output_len": "512",
+          "seed": "86052",
+          "cfg_start": "9b45e09be1eb",
+          "cfg_args": "15af1425125b",
+          "self": "103a7bb838e4"
+        }
+      ]
+    }
+  },
+  "unresolved": [
+    "ExactfirstSSEchunktokencount absent, so decode is conventionalapproximation",
+    "No promised rerun of highstate293.8; samecode later275-279",
+    "Historical launchGPU4-7mustnotbeexecutednow",
+    "Versionstrings+selectedfilesnotcompletewheel/buildlock",
+    "Raw old perf perrequest JSONs notlocated in reviewed retained directories",
+    "No exhaustive allworkroots/globalSOTA proof"
+  ],
+  "long_cold_singleflow": {
+    "condition": {
+      "isl_tokens": 256,
+      "osl_tokens": 8192,
+      "content": "code",
+      "concurrency": 1,
+      "cache_state": "cold",
+      "arrival": {
+        "mode": "closed-loop",
+        "rate": null
+      },
+      "generation": {
+        "temperature": 0.0,
+        "top_p": 1.0
+      }
+    },
+    "summary": {
+      "output_tps": 306.87773813057873,
+      "output_tokens": 130745,
+      "wall_duration_s": 426.0491516799666,
+      "successful": 16,
+      "completed": 16,
+      "first_chunk_exact_requests": 15,
+      "legacy_decode_tps": 307.63495659322757,
+      "prefix_hit_ratio": 0.0
+    },
+    "input_min_max": [
+      256,
+      256
+    ],
+    "output_min_max": [
+      7865,
+      8192
+    ],
+    "cache": {
+      "hit_ratio": 0.0,
+      "verified": true,
+      "errors": []
+    },
+    "stopping_policy": {
+      "mode": "adaptive_minima",
+      "max_admission_duration_s": 600,
+      "min_duration_s": 200,
+      "min_successful_requests": 15,
+      "check_interval_s": 10,
+      "target_requests": null,
+      "request_timeout_s": 1200,
+      "stability": "not_established_by_stopping_rule"
+    }
+  }
+}

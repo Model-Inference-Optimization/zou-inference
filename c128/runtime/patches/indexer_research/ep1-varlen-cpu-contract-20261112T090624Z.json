@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "profile": "vllm-nightly-be47189f3-ep4-local-attention",
+  "EP0_regression_preserved": true,
+  "config_rejections": 15,
+  "runtime_rank_partitions_checked": 4,
+  "runtime_group_rejections": 4,
+  "rank_local_queries": [
+    {
+      "rank": 0,
+      "local_queries": 128,
+      "local_requests": 32
+    },
+    {
+      "rank": 1,
+      "local_queries": 8,
+      "local_requests": 3
+    },
+    {
+      "rank": 2,
+      "local_queries": 0,
+      "local_requests": 3
+    },
+    {
+      "rank": 3,
+      "local_queries": 10,
+      "local_requests": 4
+    }
+  ],
+  "idle_rank_persistent_dummy_executed": true,
+  "other_rank_buffers_unchanged": true,
+  "real_build_AST_compiled": true,
+  "source_files": 15,
+  "source_sha256": {
+    "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+    "v1/attention/ops/metadata.py": "84c0d0f0d1a6147720caaa21a5da473656e6346731c94b469123639a165b645f",
+    "model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+    "model_executor/layers/indexer_topk.py": "a40cb7da281c1e1690f97fa5edbe762f6d601b4ecd4e9562e1d105a6318f6587",
+    "utils/deep_gemm.py": "e1374206aa0f943a3ef3f69b6c7739e0872670624c386bb51eacd417fe7fef86",
+    "third_party/deep_gemm/_C.py": "17d10da82da55d9eab32902c4fbcba5dbac0cbb32c480f772ddc3585237e40d7",
+    "third_party/deep_gemm/include/deep_gemm/impls/sm120_fp8_paged_mqa_logits.cuh": "bbf7f7fb397adaa54bcf16eff299cb340edc380b1f0fe0c2b5a23c604454804e",
+    "third_party/deep_gemm/include/deep_gemm/scheduler/sm120_paged_mqa_logits.cuh": "6d11444e533a7adeaacc760eee73841df1198b260b1c71e28cdc0aa240636b89",
+    "third_party/deep_gemm/_C_extension.abi3.so": "78f743004a9cdb6e90e01ac8acd9586084f7491587a4ddec881e66e641167157",
+    "models/deepseek_v4/nvidia/model.py": "f711e9ae79e06bdf58e435a90d47bdd0e29d5833c829221bd0072118586d81c9",
+    "model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py": "7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a",
+    "v1/worker/gpu/attn_utils.py": "6dad71363ac7d0035eb67d7d66dc65bb0a9b9e44fedc845f05e9589d63797215",
+    "v1/worker/worker_base.py": "66bd8acb2e022c2f916807db17d01bbadaad7973e1024e0597724eb20a7dc3b7",
+    "v1/worker/gpu/model_runner.py": "3d5b41570da45f995ab8f748bf5b650e1dc8599f7a453547d5bb8a0c3f26f004",
+    "v1/worker/gpu_worker.py": "df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4"
+  },
+  "boundary": {
+    "sequence_parallel": false,
+    "attention_then_moe": [
+      [
+        804,
+        "attn"
+      ],
+      [
+        829,
+        "ffn"
+      ]
+    ],
+    "indexer_expert_ownership_attributes": [],
+    "query_ownership": "rank_local_request_id",
+    "moe_transport": "post_attention_AgRs_prepare_finalize",
+    "idle_rank": "local_zero_query_dummy_has_zero_context_no_remote_KV"
+  },
+  "torch_or_vllm_imported": false,
+  "gpu_correctness_validated": false,
+  "profile_sha256": "838ed57a113f6ebfba8782d69ec11ca56a7d57dc2f8d113fcd61de0418f69be2",
+  "files_sha256": {
+    "sm120_varlen_b12x_ep1_k3_nightly_be47189f3.py": "838ed57a113f6ebfba8782d69ec11ca56a7d57dc2f8d113fcd61de0418f69be2",
+    "verify_ep1_varlen_cpu_contract.py": "2faf274259fa181423485480089199665b39e5cc38c6dcb79fdc6154a0cb67fa",
+    "sm120_varlen_overlay_core.py": "abd4ed0bce2c31322b3f744a27bc95b6c610bcb4cf0aeb37affda5975ac7cedf",
+    "sm120_varlen_b12x_ep0_k3_nightly_be47189f3.py": "74805b9888d0618c761ccce9a49b5abfdd924ddcea683f2b89e2cba6b7249b2c",
+    "gpu_canary_nightly_be47189f3.py": "77ceb9640ca83990cefa8db55d3a777990bee9d7b7725f1498110ce3fc0fa972"
+  }
+}

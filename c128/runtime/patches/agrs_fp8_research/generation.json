@@ -1,0 +1,18 @@
+{
+  "status": "source_generated_not_gpu_compiled",
+  "fc1_quant_regions_replaced": 4,
+  "input_layout": "uint8[M,K] E4M3 + uint8[M,K/32] UE8M0",
+  "fc2": "unchanged native intrinsic",
+  "upstream_sha256": {
+    "/home/zoujiarui/aiinfra/task3/runtime/patches/b12x_research/fusion_research/task3_dynamic_mapped.py": "35eab4b397ec9884d0cdb44490ea58225f015998eafdc480b1d1531662844a46",
+    "/home/zoujiarui/aiinfra/task3/runtime/patches/b12x_research/fusion_research/task3_silu_mapped.py": "a94cba85936c5e61dcd0dec4cc366269c9afce01754d226a7e1279a1e8cf70c0",
+    "/home/zoujiarui/aiinfra/task3/runtime/patches/b12x_research/fusion_research/task3_fusion_impl.py": "b645afd126c9b9f88631900b8ee5800209d4522d9255fe5cf5f1ffdf7313e2d9",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/moe/fused_moe/_impl.py": "fdd204b790df0e237f52f1c2a754cc4e0433b701a7aacc20d8a0896c34a7b49e",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b"
+  },
+  "output_sha256": {
+    "task3_fp8_dynamic.py": "e4e20b10ca829f86ff39d73fa0b884a32399a1e3031ddf32714540de954a4f82",
+    "task3_fp8_silu.py": "6b80d77a508ff33f1ee64397f7a7f8aeb439ffbd63f696c0574c07610fd4c381",
+    "task3_fp8_impl.py": "fb716ca1bdf366b8e8501344e2b20bea4e8ea424544957240e1a421d98d476b9"
+  }
+}

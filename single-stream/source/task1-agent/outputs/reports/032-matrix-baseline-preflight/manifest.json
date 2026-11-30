@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-11-03T11:40:54.302497+00:00",
+  "base_url": "http://127.0.0.1:8001",
+  "service": {
+    "pid": 3508210,
+    "starttime_ticks": 43467230,
+    "boot_id": "59c00899-b378-4405-a1c8-c97b99a4bd78",
+    "started_at": "2026-11-03T07:12:35.300000+00:00",
+    "argv": [
+      "/home/zoujiarui/aiinfra/.venv/bin/python",
+      "/home/zoujiarui/aiinfra/.venv/bin/vllm",
+      "serve",
+      "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+      "--served-model-name",
+      "deepseek-v4-flash",
+      "--trust-remote-code",
+      "--tensor-parallel-size",
+      "4",
+      "--moe-backend",
+      "b12x",
+      "--no-enable-flashinfer-autotune",
+      "--compilation-config",
+      "{\"max_cudagraph_capture_size\": 1536}",
+      "--attention_config.indexer_kv_dtype",
+      "fp8",
+      "--kv-cache-dtype",
+      "fp8",
+      "--max-model-len",
+      "163840",
+      "--gpu-memory-utilization",
+      "0.90",
+      "--speculative-config",
+      "{\"method\":\"dspark\",\"num_speculative_tokens\":5}",
+      "--profiler-config",
+      "{\"profiler\":\"torch\",\"torch_profiler_dir\":\"/home/zoujiarui/aiinfra/task1-agent/outputs/prof\"}",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "8001"
+    ],
+    "env": {
+      "B12X_MHC_PDL": "1",
+      "VIRTUAL_ENV": "/home/zoujiarui/aiinfra/.venv",
+      "CUDA_VISIBLE_DEVICES": "4,5,6,7",
+      "PYTHONPATH": "/home/zoujiarui/aiinfra/task1-agent/patch_n128",
+      "LD_LIBRARY_PATH": "/usr/local/cuda-13.0/lib64:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ompi4/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/sharp/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/hcoll/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib/ucc:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib/ucx:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib:/usr/local/cuda-13.0/lib64",
+      "C_INCLUDE_PATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+      "CPATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include"
+    },
+    "cli": {
+      "model": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+      "served-model-name": "deepseek-v4-flash",
+      "trust-remote-code": true,
+      "tensor-parallel-size": "4",
+      "moe-backend": "b12x",
+      "no-enable-flashinfer-autotune": true,
+      "compilation-config": "{\"max_cudagraph_capture_size\": 1536}",
+      "attention_config.indexer_kv_dtype": "fp8",
+      "kv-cache-dtype": "fp8",
+      "max-model-len": "163840",
+      "gpu-memory-utilization": "0.90",
+      "speculative-config": "{\"method\":\"dspark\",\"num_speculative_tokens\":5}",
+      "profiler-config": "{\"profiler\":\"torch\",\"torch_profiler_dir\":\"/home/zoujiarui/aiinfra/task1-agent/outputs/prof\"}",
+      "host": "0.0.0.0",
+      "port": "8001"
+    },
+    "executable": "/usr/bin/python3.12",
+    "cwd": "/home/zoujiarui/aiinfra/task1-agent",
+    "children": [
+      {
+        "role": "EngineCore",
+        "pid": 3508577,
+        "ppid": 3508210,
+        "starttime_ticks": 43468263,
+        "env": {
+          "LD_LIBRARY_PATH": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/usr/local/cuda-13.0/lib64:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ompi4/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/sharp/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/hcoll/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib/ucc:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib/ucx:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib:/usr/local/cuda-13.0/lib64",
+          "C_INCLUDE_PATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "CPATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include"
+        }
+      },
+      {
+        "role": "Worker_TP0",
+        "pid": 3508918,
+        "ppid": 3508577,
+        "starttime_ticks": 43469010,
+        "env": {
+          "LD_LIBRARY_PATH": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/usr/local/cuda-13.0/lib64:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ompi4/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/sharp/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/hcoll/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib/ucc:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib/ucx:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib:/usr/local/cuda-13.0/lib64",
+          "C_INCLUDE_PATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "CPATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "OMP_NUM_THREADS": "48"
+        }
+      },
+      {
+        "role": "Worker_TP1",
+        "pid": 3508919,
+        "ppid": 3508577,
+        "starttime_ticks": 43469010,
+        "env": {
+          "LD_LIBRARY_PATH": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/usr/local/cuda-13.0/lib64:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ompi4/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/sharp/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/hcoll/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib/ucc:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib/ucx:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib:/usr/local/cuda-13.0/lib64",
+          "C_INCLUDE_PATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "CPATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "OMP_NUM_THREADS": "48"
+        }
+      },
+      {
+        "role": "Worker_TP2",
+        "pid": 3508920,
+        "ppid": 3508577,
+        "starttime_ticks": 43469010,
+        "env": {
+          "LD_LIBRARY_PATH": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/usr/local/cuda-13.0/lib64:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ompi4/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/sharp/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/hcoll/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib/ucc:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib/ucx:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib:/usr/local/cuda-13.0/lib64",
+          "C_INCLUDE_PATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "CPATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "OMP_NUM_THREADS": "48"
+        }
+      },
+      {
+        "role": "Worker_TP3",
+        "pid": 3508921,
+        "ppid": 3508577,
+        "starttime_ticks": 43469010,
+        "env": {
+          "LD_LIBRARY_PATH": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/cv2/../../lib64:/usr/local/cuda-13.0/lib64:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ompi4/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/sharp/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/hcoll/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib/ucc:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucc/lib:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib/ucx:/opt/hpcx-v2.26-gcc-doca_ofed-ubuntu24.04-cuda13-x86_64/ucx/lib:/usr/local/cuda-13.0/lib64",
+          "C_INCLUDE_PATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "CPATH": "/home/zoujiarui/.local/pydev/usr/include/python3.12:/home/zoujiarui/.local/pydev/usr/include",
+          "OMP_NUM_THREADS": "48"
+        }
+      }
+    ]
+  },
+  "actual_config": {
+    "served_model_name": "deepseek-v4-flash",
+    "model_path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+    "max_model_len": 163840,
+    "tensor_parallel_size": 4,
+    "expert_parallel": false,
+    "moe_backend": "b12x",
+    "kv_cache_dtype": "fp8",
+    "indexer_kv_dtype": "fp8",
+    "flashinfer_autotune_disabled": true,
+    "gpu_memory_utilization": 0.9,
+    "speculative_config": {
+      "method": "dspark",
+      "num_speculative_tokens": 5
+    },
+    "compilation_config": {
+      "max_cudagraph_capture_size": 1536
+    },
+    "max_num_batched_tokens": 8192,
+    "max_num_seqs": 1024,
+    "max_num_seqs_provenance": "installed arg_utils.get_batch_defaults + owned GPU memory/name + API context; not runtime RPC",
+    "enable_prefix_caching": true,
+    "kv_cache_size_tokens": 739875,
+    "num_gpu_blocks": 33065,
+    "cache_config_block_size": 4,
+    "effective_attention_block_size": 256,
+    "kv_group_block_sizes": [
+      64,
+      64,
+      256,
+      4,
+      8
+    ],
+    "scheduler_block_size": 256,
+    "cache_hit_alignment_tokens": 256,
+    "cache_hit_alignment_provenance": "startup group LCM; source requires aligned Mamba to permit sub-block hits; model has no Mamba"
+  },
+  "cache_config_metric": {
+    "_block_size_resolved": "True",
+    "block_size": "4",
+    "cache_dtype": "fp8",
+    "cache_hit_alignment_tokens": "None",
+    "effective_attention_block_size": "256",
+    "enable_mamba_shared_prefix_checkpoint": "False",
+    "enable_prefix_caching": "True",
+    "engine": "0",
+    "gpu_memory_utilization": "0.9",
+    "hash_block_size": "None",
+    "is_attention_free": "False",
+    "kv_cache_dtype_skip_layers": "[]",
+    "kv_cache_layout": "None",
+    "kv_cache_max_concurrency": "4.515842665938268",
+    "kv_cache_memory_bytes": "None",
+    "kv_cache_size_tokens": "739875",
+    "kv_offloading_backend": "native",
+    "kv_offloading_size": "None",
+    "kv_sharing_fast_prefill": "False",
+    "mamba_block_size": "None",
+    "mamba_cache_dtype": "auto",
+    "mamba_cache_mode": "none",
+    "mamba_page_size_padded": "None",
+    "mamba_ssm_cache_dtype": "auto",
+    "num_cpu_blocks": "None",
+    "num_gpu_blocks": "33065",
+    "num_gpu_blocks_override": "None",
+    "prefix_cache_retention_interval": "0",
+    "prefix_caching_hash_algo": "sha256",
+    "prefix_match_unit": "None",
+    "replayssm_buffer_len": "16",
+    "skip_page_size_padded": "None",
+    "sliding_window": "128",
+    "swa_bounded_replay": "True",
+    "use_kda_recoverssm": "False",
+    "use_replayssm": "False",
+    "user_specified_block_size": "False"
+  },
+  "metrics": {
+    "vllm:spec_decode_num_drafts_total": 567325.0,
+    "vllm:spec_decode_num_draft_tokens_total": 2836625.0,
+    "vllm:spec_decode_num_accepted_tokens_total": 1247000.0,
+    "vllm:spec_decode_num_accepted_tokens_per_pos_total": 1247000.0,
+    "vllm:estimated_flops_per_gpu_total": 0.0,
+    "vllm:estimated_read_bytes_per_gpu_total": 0.0,
+    "vllm:estimated_write_bytes_per_gpu_total": 0.0,
+    "vllm:num_requests_running": 0.0,
+    "vllm:num_requests_waiting": 0.0,
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:prefix_cache_queries_total": 591396.0,
+    "vllm:prefix_cache_hits_total": 0.0,
+    "vllm:external_prefix_cache_queries_total": 0.0,
+    "vllm:external_prefix_cache_hits_total": 0.0,
+    "vllm:mm_cache_queries_total": 0.0,
+    "vllm:mm_cache_hits_total": 0.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:prompt_tokens_total": 591396.0,
+    "vllm:prompt_tokens_by_source_total": 591396.0,
+    "vllm:prompt_tokens_cached_total": 0.0,
+    "vllm:prompt_tokens_cached_by_source_total": 0.0,
+    "vllm:generation_tokens_total": 1812480.0,
+    "vllm:request_success_total": 3540.0,
+    "vllm:admission_rejections_total": 0.0
+  },
+  "gpu_snapshot": [
+    {
+      "index": "4",
+      "uuid": "GPU-9748da1e-49c1-fe2f-8a09-dd72c049ece5",
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "memory.total": "97887",
+      "memory.used": "91877",
+      "utilization.gpu": "0",
+      "power.draw": "91.25",
+      "temperature.gpu": "34",
+      "driver_version": "580.173.02"
+    },
+    {
+      "index": "5",
+      "uuid": "GPU-5365293c-3b54-17d5-beab-e4202f0156eb",
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "memory.total": "97887",
+      "memory.used": "91877",
+      "utilization.gpu": "0",
+      "power.draw": "90.79",
+      "temperature.gpu": "35",
+      "driver_version": "580.173.02"
+    },
+    {
+      "index": "6",
+      "uuid": "GPU-8b294fa6-2cc9-6289-f68e-af5bc05f0fea",
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "memory.total": "97887",
+      "memory.used": "91877",
+      "utilization.gpu": "0",
+      "power.draw": "92.73",
+      "temperature.gpu": "34",
+      "driver_version": "580.173.02"
+    },
+    {
+      "index": "7",
+      "uuid": "GPU-265d0a54-d9bb-b8e2-8db5-db69c2c21788",
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "memory.total": "97887",
+      "memory.used": "91877",
+      "utilization.gpu": "0",
+      "power.draw": "91.03",
+      "temperature.gpu": "35",
+      "driver_version": "580.173.02"
+    }
+  ],
+  "gpu_processes": [
+    {
+      "gpu_uuid": "GPU-9748da1e-49c1-fe2f-8a09-dd72c049ece5",
+      "pid": 3508918,
+      "used_gpu_memory_mib": "91866"
+    },
+    {
+      "gpu_uuid": "GPU-5365293c-3b54-17d5-beab-e4202f0156eb",
+      "pid": 3508919,
+      "used_gpu_memory_mib": "91866"
+    },
+    {
+      "gpu_uuid": "GPU-8b294fa6-2cc9-6289-f68e-af5bc05f0fea",
+      "pid": 3508920,
+      "used_gpu_memory_mib": "91866"
+    },
+    {
+      "gpu_uuid": "GPU-265d0a54-d9bb-b8e2-8db5-db69c2c21788",
+      "pid": 3508921,
+      "used_gpu_memory_mib": "91866"
+    }
+  ],
+  "versions": {
+    "transformers": "5.19.0",
+    "triton": "3.7.1",
+    "tokenizers": "0.23.3",
+    "vllm": "0.32.0",
+    "torch": "2.13.0",
+    "flashinfer-python": "0.7.0.post1",
+    "b12x": "1.5.1",
+    "torch_version": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "torch_git_version": "cf30153c4c131c8164ee7798e5022d810682e2cb"
+  },
+  "files": {
+    "model": {
+      "config.json": {
+        "path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731/config.json",
+        "sha256": "6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023",
+        "size_bytes": 1888,
+        "mtime_ns": 1793267473846177097
+      },
+      "generation_config.json": {
+        "path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731/generation_config.json",
+        "sha256": "5fccff80f55a4d455bbe516bdd552edf3e9623df95e99fbf2a3c3389fdf91af0",
+        "size_bytes": 170,
+        "mtime_ns": 1793267473968178018
+      },
+      "tokenizer.json": {
+        "path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731/tokenizer.json",
+        "sha256": "8f9f37ca37fdc4f5fd36d5cf4d3b0e8392edb4e894fd10cc0d70b4957c8633cf",
+        "size_bytes": 6367146,
+        "mtime_ns": 1793267807954702996
+      },
+      "tokenizer_config.json": {
+        "path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731/tokenizer_config.json",
+        "sha256": "6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547",
+        "size_bytes": 801,
+        "mtime_ns": 1793267807940702890
+      }
+    },
+    "framework": {
+      "b12x/moe/_shared/kernels/tiny_decode.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/moe/_shared/kernels/tiny_decode.py",
+        "sha256": "d0c67d706e02a5624df3ce7d58abb8d0c6e60ff40ac3acdf84cb12e4fc79e6ea",
+        "size_bytes": 23170,
+        "mtime_ns": 1793642027653214971
+      },
+      "b12x/moe/fused_moe/_impl.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/moe/fused_moe/_impl.py",
+        "sha256": "dfaa551a00443a3a94dacc3ca6052c48ea718ac50551a1c339c38feb9c579b78",
+        "size_bytes": 524643,
+        "mtime_ns": 1793676315365296558
+      },
+      "b12x/norm/mhc/_preparation.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/norm/mhc/_preparation.py",
+        "sha256": "0fe091a58e484e305896a055fea6f60966fb04c55f8af87c1db9b3787ad06c03",
+        "size_bytes": 21003,
+        "mtime_ns": 1793487270325346106
+      },
+      "b12x/norm/mhc/_tuning.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/b12x/norm/mhc/_tuning.py",
+        "sha256": "ec4283968c300b2b5afb701db98ceb85f8d41da917307a212eaf5bd8acb06a11",
+        "size_bytes": 22574,
+        "mtime_ns": 1793487270325346106
+      },
+      "vllm/models/deepseek_v4/nvidia/dspark.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/dspark.py",
+        "sha256": "0d1a55c7a188e7ed61f3369def82873a8660ad6e6d576392032f36cfe4510f85",
+        "size_bytes": 24779,
+        "mtime_ns": 1793661450952519524
+      },
+      "vllm/models/deepseek_v4/nvidia/model.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/model.py",
+        "sha256": "c4472e9b8cd6529724fd056b948e0da8675b544ad8d2a3afa98d7a8e1dd985aa",
+        "size_bytes": 74944,
+        "mtime_ns": 1793268570865497462
+      },
+      "vllm/models/deepseek_v4/attention.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/attention.py",
+        "sha256": "896da67731ead60c3278625173005d8e586c22290c20e7348249212124c29dba",
+        "size_bytes": 45394,
+        "mtime_ns": 1793268570862497439
+      },
+      "vllm/models/deepseek_v4/compressor.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/compressor.py",
+        "sha256": "5a20631846031656185b50d60787750dd6080700bcc339c298ce15be39bd2303",
+        "size_bytes": 19948,
+        "mtime_ns": 1793268570862497439
+      },
+      "vllm/models/deepseek_v4/quant_config.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/models/deepseek_v4/quant_config.py",
+        "sha256": "25c626458953ac6f294c76c8398949b760e135adbfe482bff3744c1b962e7b7c",
+        "size_bytes": 8044,
+        "mtime_ns": 1793268570862497439
+      },
+      "vllm/v1/core/kv_cache_manager.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py",
+        "sha256": "d08315437c6b07040d1b7e12d7bd7d6e966c976a286f05a9788098cfdd9754c7",
+        "size_bytes": 40009,
+        "mtime_ns": 1793268571111499369
+      },
+      "vllm/v1/core/kv_cache_coordinator.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py",
+        "sha256": "efd7193391197c555ebc0c8f2b593a6c4cb5b7da2978cd57414c0b71170f5971",
+        "size_bytes": 43771,
+        "mtime_ns": 1793268571111499369
+      },
+      "vllm/v1/core/kv_cache_utils.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/kv_cache_utils.py",
+        "sha256": "af4164bca819f1cdc416077522a7019936fd38a523a482283eb91b08dae0e57a",
+        "size_bytes": 111612,
+        "mtime_ns": 1793268571111499369
+      },
+      "vllm/v1/core/single_type_kv_cache_manager.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/v1/core/single_type_kv_cache_manager.py",
+        "sha256": "fe38816a388bb5b615231f621adc208e3893d20349865d041cc4f646d4d89b0a",
+        "size_bytes": 117082,
+        "mtime_ns": 1793268571111499369
+      },
+      "vllm/config/cache.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/config/cache.py",
+        "sha256": "d37db21e7a6a1b477a580b54d90011d8708c4e7f6e3903221432d9a39830559b",
+        "size_bytes": 18043,
+        "mtime_ns": 1793268570780496804
+      },
+      "vllm/config/scheduler.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/config/scheduler.py",
+        "sha256": "2fb86b1572a4925be59f304d13b4f6ec03d496b67a7c4abbb976ecda2232839a",
+        "size_bytes": 16149,
+        "mtime_ns": 1793268570781496811
+      },
+      "vllm/engine/arg_utils.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/vllm/engine/arg_utils.py",
+        "sha256": "c10281277fd9a90dc8b22670db4f1af53708c5caa2aefee7aa861fa579329219",
+        "size_bytes": 139040,
+        "mtime_ns": 1793268570796496928
+      },
+      "torch/version.py": {
+        "path": "/home/zoujiarui/aiinfra/.venv/lib/python3.12/site-packages/torch/version.py",
+        "sha256": "d7662da37d4b8b037c81e7ae20381a43893b379facf17988a6d4f17a93265140",
+        "size_bytes": 317,
+        "mtime_ns": 1793268566552464031
+      },
+      "active_sitecustomize": {
+        "path": "/home/zoujiarui/aiinfra/task1-agent/patch_n128/sitecustomize.py",
+        "sha256": "a9f82a3b7337948572292697deedc1b361e7a1934c854dc260bfed47d2e62932",
+        "size_bytes": 3183,
+        "mtime_ns": 1793688226635416722
+      }
+    }
+  },
+  "fingerprint": {
+    "model_revision": "1e0570591583c8e4f85a83d1c94ffcbe19e63aa80e47f18d2035024864568e9a",
+    "framework_revision": "36c2fb8aa45fc7675f321f5e21ac4c2db6e8242cc21cb910eca467c4fe99b406",
+    "launch_config": "05bc80f09123c585cc08ba7048824e067d0ca7961bf7dfefeecf50b401f5d586",
+    "config_fingerprint": "b44f299385c644337493a6ed1f49ecb45e0ecec786bd6e30be3b69d541cc6330"
+  },
+  "config_fingerprint": "b44f299385c644337493a6ed1f49ecb45e0ecec786bd6e30be3b69d541cc6330",
+  "sota_validation": {
+    "health_200": true,
+    "gpu_mask_4_5_6_7": true,
+    "pdl_enabled": true,
+    "worker_pdl_no_observed_conflict": true,
+    "worker_pythonpath_no_observed_conflict": true,
+    "four_workers_present_on_allowed_gpus": true,
+    "n128pad_pythonpath": true,
+    "n128pad_loaded_log": true,
+    "tiny_decode_m8_kernel": true,
+    "tiny_decode_m8_route": true,
+    "tiny_decode_not_disabled": true,
+    "tp4_no_ep": true,
+    "b12x_backend": true,
+    "dspark_k5": true,
+    "cudagraph_1536": true,
+    "model_limit_agrees": true
+  },
+  "startup_log": {
+    "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/vllm-serve.log",
+    "observed_prefix_bytes": 411152,
+    "evidence": [
+      {
+        "line": 17,
+        "text": "(APIServer pid=3508210) INFO 11-03 07:12:44 [scheduler.py:307] Chunked prefill is enabled with max_num_batched_tokens=8192."
+      },
+      {
+        "line": 23,
+        "text": "(EngineCore pid=3508577) INFO 11-03 07:12:53 [core.py:133] Initializing a V1 LLM engine (v0.32.0) with config: model='/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731', speculative_config=SpeculativeConfig(method='dspark', model='/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731', num_spec_tokens=5), tokenizer='/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731', skip_tokenizer_init=False, tokenizer_mode=deepseek_v4, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=163840, download_dir=None, load_format=auto, tensor_parallel_size=4, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=deepseek_v4_fp8, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=fp8, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=deepseek-v4-flash, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['+quant_fp8', 'all', '+quant_fp8'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512, 528, 544, 560, 576, 592, 608, 624, 640, 656, 672, 688, 704, 720, 736, 752, 768, 784, 800, 816, 832, 848, 864, 880, 896, 912, 928, 944, 960, 976, 992, 1008, 1024, 1040, 1056, 1072, 1088, 1104, 1120, 1136, 1152, 1168, 1184, 1200, 1216, 1232, 1248, 1264, 1280, 1296, 1312, 1328, 1344, 1360, 1376, 1392, 1408, 1424, 1440, 1456, 1472, 1488, 1504, 1520, 1536], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 1536, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='b12x', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)"
+      },
+      {
+        "line": 493,
+        "text": "(Worker_TP0 pid=3508918) INFO 11-03 07:24:04 [gpu_worker.py:759] Available KV cache memory: 30.86 GiB"
+      },
+      {
+        "line": 496,
+        "text": "(EngineCore pid=3508577) INFO 11-03 07:24:05 [kv_cache_utils.py:2327] GPU KV cache size: 739,875 tokens, Maximum concurrency for 163,840 tokens per request: 4.52x"
+      },
+      {
+        "line": 497,
+        "text": "(EngineCore pid=3508577) INFO 11-03 07:24:05 [kv_cache_utils.py:853] kv cache group sizes (64, 64, 256, 4, 8)"
+      },
+      {
+        "line": 498,
+        "text": "(EngineCore pid=3508577) INFO 11-03 07:24:05 [kv_cache_utils.py:854] kv lcm block sizes 256"
+      },
+      {
+        "line": 64,
+        "text": "[n128pad] wrapped weights_proj out=64 pad=128 prefix=model.layers.2.attn.indexer"
+      }
+    ]
+  },
+  "limits": {
+    "max_model_len": 163840,
+    "max_num_seqs": 1024,
+    "max_num_seqs_provenance": "installed arg_utils.get_batch_defaults + owned GPU memory/name + API context; not runtime RPC",
+    "max_num_batched_tokens": 8192,
+    "kv_cache_size_tokens": 739875,
+    "cache_hit_alignment_tokens": 256,
+    "warm_input_min_tokens_for_nonzero_hit": 257,
+    "warm_isl_256_possible": false,
+    "warm_hit_upper_bound_formula": "floor((input_tokens - 1) / alignment) * alignment / input_tokens",
+    "kv_concurrency_is_exclusion_rule": false,
+    "kv_concurrency_note": "KV-token capacity is a workload-dependent residency estimate; sharing, compressed/SWA groups and queuing prevent treating capacity/sequence_length as a strict request-concurrency limit."
+  },
+  "limitations": [
+    "Hashes identify installed files on disk, not a byte-for-byte introspection of Python objects already loaded into the live engine.",
+    "Worker /proc/environ omits CUDA_VISIBLE_DEVICES, PDL and PYTHONPATH in this process setup; missing fields are unknown, not false. Parent launch environment, patch-load logs and worker presence on GPUs 4-7 provide complementary evidence.",
+    "max_num_seqs is inferred from the installed source default and device facts because the server exposes no scheduler config RPC.",
+    "No model weight shards were read or hashed; model_revision fingerprints small configuration/tokenizer files only.",
+    "No generation, tokenization, cache reset, profiling, restart or GPU compute was performed."
+  ]
+}

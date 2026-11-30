@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-15T05:01:43.135025+00:00",
+  "native_protocol_source": "/home/zoujiarui/aiinfra/task3/runtime/patches/phase_coord_20261114/coordinator.py",
+  "sha256": "00201729b09832c14d1ef9fdcd32b203a6f3e411b541e205a7a74b09347ff89f",
+  "changes": {
+    "from .policy import Decision, REASONS, Snapshot, choose": "from phase_coord_20261114.policy import Decision, REASONS, Snapshot, choose",
+    "class SharedCoordinator:": "class CohortAdmissionCoordinator:",
+    "not 0 <= max_wait_ms <= 1000": "not 0 <= max_wait_ms <= 10000",
+    "from .cohort_policy import choose_cohort": "from .policy import choose_cohort",
+    "b\"T3PHASW1\"": "b\"T3COHRT2\""
+  },
+  "hypothesis": "fewer underfilled mixed phases; no GPU or quality gain established"
+}

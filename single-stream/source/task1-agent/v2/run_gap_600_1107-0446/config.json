@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "server": {
+    "url": "http://127.0.0.1:8001",
+    "model": "deepseek-v4-flash",
+    "tokenizer_path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+    "max_model_len": 163840,
+    "cache_salt_supported": true,
+    "fingerprint": {
+      "model_revision": "1e0570591583c8e4f85a83d1c94ffcbe19e63aa80e47f18d2035024864568e9a",
+      "framework_revision": "36c2fb8aa45fc7675f321f5e21ac4c2db6e8242cc21cb910eca467c4fe99b406",
+      "launch_config": "76072e9890613b4157988349e35ef56dca3b3bc70bc99b5249eeb4e3ad13217f",
+      "config_fingerprint": "cac9432d219ded430b482d523692928d6266f81affcd5751f556bb42051898ce"
+    },
+    "tokenizer_kind": "deepseek_v4",
+    "cache_alignment_tokens": 256,
+    "verified_manifest": "/home/zoujiarui/aiinfra/task1-agent/v2/snapshot-auto-1107-0446/manifest.json",
+    "kv_pool_tokens": 740390,
+    "arrival_inflight_factor": 2,
+    "decode_tps_hint": 300.0,
+    "prefill_tps_hint": 11300.0,
+    "lean_ladder": true,
+    "open_arrival_isl": [],
+    "open_arrival_osl": [
+      512
+    ]
+  },
+  "axes": {
+    "isl_tokens": [
+      256,
+      2048,
+      8192,
+      131072
+    ],
+    "osl_tokens": [
+      2048,
+      8192
+    ],
+    "content": [
+      "code",
+      "chat"
+    ],
+    "concurrency": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      96,
+      128,
+      192,
+      256,
+      384,
+      512,
+      640,
+      700
+    ],
+    "cache_state": [
+      "cold",
+      "warm"
+    ],
+    "arrival": [
+      {
+        "mode": "closed-loop",
+        "rate": null
+      },
+      {
+        "mode": "poisson",
+        "rate": 1
+      },
+      {
+        "mode": "poisson",
+        "rate": 4
+      },
+      {
+        "mode": "poisson",
+        "rate": 16
+      }
+    ]
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "generation_axes": {},
+  "corpora": {
+    "code": {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/workloads/sota-matrix-v1/code/isl{isl}.jsonl"
+    },
+    "math": {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/workloads/sota-matrix-v1/math/isl{isl}.jsonl"
+    },
+    "chat": {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/workloads/sota-matrix-v1/chat/isl{isl}.jsonl"
+    }
+  },
+  "measurement": {
+    "duration_s": 600,
+    "warmup_duration_s": 10,
+    "warmup_rounds": 0,
+    "repeats": 1,
+    "max_requests": 5000,
+    "timeout_s": 1200,
+    "window_s": 10,
+    "min_requests": 15,
+    "continuous_usage": true,
+    "isl_tolerance_tokens": 0,
+    "seed": 20261103,
+    "compress_artifacts": true,
+    "min_duration_s": 200,
+    "check_interval_s": 10
+  },
+  "isolation": {
+    "quiet_s": 3,
+    "idle_timeout_s": 300,
+    "poll_s": 1,
+    "cooldown_s": 0,
+    "max_start_temp_c": null,
+    "gpu_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "gpu_interval_s": 1,
+    "metrics_interval_s": 1,
+    "min_warm_hit_ratio": 0.5
+  },
+  "execution": {
+    "order": "lexical",
+    "seed": 20261103
+  },
+  "baseline_notes": {
+    "scope": "缺口补测 tier=600 秒：ISL [256, 2048, 8192, 131072] × OSL [2048, 8192]，仅闭环，并发由 KV 池 740390 自动裁剪。窗口 600 秒保证每点 >=15 请求。",
+    "corpus_distribution": "synthetic technical tasks grounded in local public-library source and documentation; not production traffic",
+    "warmup": "anchor and cache pilot completed; first use of uncalibrated shapes remains exploratory until independent repeats",
+    "stability": "minimum sample attainment does not establish stability; independent repeats required",
+    "timeout_policy": "180s total per request including queue/prefill; 120s maximum admission; 300s server-idle verification",
+    "cache_evidence": "2048-token paired run observed cold hits=0, warm hit ratio=0.875 on current SOTA",
+    "runtime_epoch": {
+      "id": "sota-runtime-epoch2-20261103",
+      "reason": "Confirmed unexplained runtime drift; no service restart or configuration change",
+      "previous_run_dir": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/matrix",
+      "previous_run_identity": "cdde45e435782ab63d238f4c9ea7e8309d3804ab680ffd63effd35f4787f4b92",
+      "previous_anchor_tps": 277.3692219687779,
+      "reference_anchor_dir": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/sota-baseline-20261103/control/post-screening-20261103-six-round-a",
+      "reference_anchor_summary": {
+        "window_mean": 293.8081566594797,
+        "window_sample_cv_pct": 0.8437567880372202,
+        "legacy_decode": 302.06209789944035,
+        "drift_pct": 5.926733533741646
+      },
+      "reference_timestamp_utc": "2026-11-03T18:10:01.336736+00:00",
+      "last_passed_previous_guard": "guard-0012",
+      "transition_batches": [
+        13,
+        14,
+        15
+      ],
+      "allocator_event_utc": "2026-11-03T17:04:36Z",
+      "allocator_speed_causality": "unproven",
+      "diagnostic_capture": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/034-current-sota-trace/20261103T180534Z/capture.json",
+      "aggregation": "Keep epochs separate; no throughput scaling or pooling of previous outcomes into this run",
+      "old_control": "Preserve original STOP, state, schedule, reference and raw evidence",
+      "start_gate": "Trace review and post-isolated-screening original169/512 guard must pass before controller start",
+      "scope": "All 12852 legal points remain declared. Old points get no completed credit in this epoch; first 12 paired-condition bridge points are prioritized."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "scope": "limited four-rank packet operator and graph admission; existing project numerical tolerance",
+  "ranks": 4,
+  "cases_per_rank": 20,
+  "transport_fields_bit_exact": true,
+  "graph_changed_input_and_eager_interleave_checked": true,
+  "native_DBO_threads_qualified_by_this_gate": false,
+  "full_model_quality_established": false,
+  "project_limits": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "noise_statistics": [
+    {
+      "kind": "native_self",
+      "stage": "partial",
+      "n": 5760,
+      "l2_median": 0.0067228334955871105,
+      "l2_max": 0.014906419441103935,
+      "cosine_min": 0.999796986579895
+    },
+    {
+      "kind": "native_self",
+      "stage": "rs_output",
+      "n": 5760,
+      "l2_median": 0.009056993294507265,
+      "l2_max": 0.015082661993801594,
+      "cosine_min": 0.9998775124549866
+    },
+    {
+      "kind": "candidate_self",
+      "stage": "partial",
+      "n": 5760,
+      "l2_median": 0.006721450248733163,
+      "l2_max": 0.014956501312553883,
+      "cosine_min": 0.9997947216033936
+    },
+    {
+      "kind": "candidate_self",
+      "stage": "rs_output",
+      "n": 5760,
+      "l2_median": 0.009052968584001064,
+      "l2_max": 0.015131954103708267,
+      "cosine_min": 0.9998779296875
+    },
+    {
+      "kind": "cross_path",
+      "stage": "partial",
+      "n": 17280,
+      "l2_median": 0.0067250283900648355,
+      "l2_max": 0.015055472031235695,
+      "cosine_min": 0.999794065952301
+    },
+    {
+      "kind": "cross_path",
+      "stage": "rs_output",
+      "n": 17280,
+      "l2_median": 0.009060557931661606,
+      "l2_max": 0.015165343880653381,
+      "cosine_min": 0.9998765587806702
+    },
+    {
+      "kind": "graph_eager",
+      "stage": "partial",
+      "n": 7680,
+      "l2_median": 0.006724895676597953,
+      "l2_max": 0.014939308166503906,
+      "cosine_min": 0.9997944831848145
+    },
+    {
+      "kind": "graph_eager",
+      "stage": "rs_output",
+      "n": 7680,
+      "l2_median": 0.009064523503184319,
+      "l2_max": 0.01516900584101677,
+      "cosine_min": 0.9998773336410522
+    }
+  ],
+  "noise_review": "Cross-path L2 median and maximum track native self-repeat noise; not bitwise output equivalence.",
+  "source": "/home/zoujiarui/aiinfra/task3/runtime/patches/balanced_k4_packet_20261115/gpu-gate-20261115/project-gate-summary.json",
+  "source_sha256": "34843594f0f445099d0268696cfe730e498c44ecb27913332a4e1bc4f813ba81",
+  "utc": "2026-11-15T14:43:24.644691+00:00"
+}

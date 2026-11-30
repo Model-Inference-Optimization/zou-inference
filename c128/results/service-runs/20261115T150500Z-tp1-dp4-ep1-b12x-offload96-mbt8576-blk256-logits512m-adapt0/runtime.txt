@@ -1,0 +1,18 @@
+run_id=20261115T150500Z-tp1-dp4-ep1-b12x-offload96-mbt8576-blk256-logits512m-adapt0
+started_utc=2026-11-15T15:05:09Z
+runtime=/home/zoujiarui/aiinfra/task3/runtime/patches/balanced_k4_20261115/vllm-wrapper.sh
+vllm_version=0.34.0rc1.dev302+gbe47189f3
+model=/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731
+cuda_visible_devices=4,5,6,7
+engine_ready_timeout_s=1800
+cuda_module_loading=EAGER
+deep_gemm_warmup=full
+pythonpath=/home/zoujiarui/aiinfra/task3/runtime:/home/zoujiarui/aiinfra/task3/runtime/patches
+cpath=/home/zoujiarui/aiinfra/task3/runtime/python-dev/root/usr/include/python3.12:/home/zoujiarui/aiinfra/task3/runtime/python-dev/root/usr/include
+worker_cls=
+worker_extension=balanced_k4_packet_20261115.extension.BalancedK4PacketWorkerExtension
+flashinfer_autotune_dir=default
+4, NVIDIA RTX PRO 6000 Blackwell Server Edition, GPU-0f37f094-5084-e460-7fa1-38e707fa1067, 580.173.02, 97887 MiB
+5, NVIDIA RTX PRO 6000 Blackwell Server Edition, GPU-466799b5-c9d6-a39a-9821-5fa475036494, 580.173.02, 97887 MiB
+6, NVIDIA RTX PRO 6000 Blackwell Server Edition, GPU-30393759-2abb-77c2-02ae-c024d426f127, 580.173.02, 97887 MiB
+7, NVIDIA RTX PRO 6000 Blackwell Server Edition, GPU-0aebcf55-b616-1ecb-594e-8edd4c69e7f1, 580.173.02, 97887 MiB

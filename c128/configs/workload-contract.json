@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "name": "independent-long-history-c128",
+  "status": "contract_only_not_executed",
+  "hardware": {
+    "gpu_ids": [4, 5, 6, 7],
+    "gpu_count": 4
+  },
+  "model": {
+    "required_family": "DeepSeek-V4-Flash-0731",
+    "default_read_only_path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+    "revision": null,
+    "quantization": null
+  },
+  "workload": {
+    "independent_histories": 128,
+    "history_tokens_per_user": 131072,
+    "reused_prefix_tokens_per_request": 126976,
+    "new_input_tokens_per_request": 4096,
+    "output_tokens_per_request": 1024,
+    "formal_requests": 256,
+    "max_inflight_requests": 128,
+    "admission": "initial_128_then_replenish_on_completion",
+    "shared_prefix_between_users": false,
+    "transport": "openai_completions_token_ids",
+    "sampling": {
+      "temperature": 0,
+      "seed": 20261104,
+      "min_tokens": 1024,
+      "max_tokens": 1024,
+      "ignore_eos": true
+    },
+    "content_profile": {
+      "profile": "swebench-huang-c128-v1",
+      "source": "SWE-bench modified prompts with real issue and patch evidence",
+      "external_distribution_status": "aligned_to_huang_zhiyang_corpus_on_server",
+      "external_content_type": "SWE-bench repository issue and patch evidence",
+      "task3_engineering_profile": "swebench-huang-c128-v1",
+      "corpus_path": "/home/zoujiarui/aiinfra/task3/data/swebench-v1/independent-c128-isl131072.jsonl",
+      "corpus_manifest_path": "/home/zoujiarui/aiinfra/task3/data/swebench-v1/independent-c128-isl131072.manifest.json",
+      "comparison_gate": "same_modified_swebench_corpus_128_histories_required_for_direct_comparison"
+    }
+  },
+  "formal_timing": {
+    "start": "immediately_before_the_first_formal_request_is_sent",
+    "end": "after_the_last_formal_request_completes",
+    "includes": [
+      "queueing",
+      "ttft",
+      "new_input_processing",
+      "decode",
+      "final_batch_tail"
+    ],
+    "excludes": [
+      "model_loading",
+      "engine_compilation",
+      "engine_warmup",
+      "history_preparation"
+    ]
+  },
+  "metrics": {
+    "primary": {
+      "name": "aggregate_output_tokens_per_second_including_ttft",
+      "formula": "sum(successful_completion_tokens) / complete_formal_wall_seconds"
+    },
+    "secondary": {
+      "name": "per_request_decode_tokens_per_second_excluding_ttft",
+      "report": ["p5", "p50", "p95"],
+      "formula_must_be_pinned_by_the_benchmark_implementation": true
+    },
+    "latency": ["ttft_p50_seconds", "ttft_p95_seconds", "e2e_p50_seconds", "e2e_p95_seconds"]
+  },
+  "validity": {
+    "require_all_formal_requests_successful": true,
+    "require_actual_token_counts": true,
+    "require_per_request_cache_evidence": true,
+    "require_no_unrelated_gpu_workload": true,
+    "require_versioned_engine_and_launch_config": true,
+    "require_raw_evidence_preserved": true
+  },
+  "competition": {
+    "task3_sota_definition": "highest_valid_primary_score_from_a_task3_owned_configuration",
+    "external_same_contract_target_output_tps": 3262.11,
+    "external_configuration_is_in_scope": false,
+    "aligned_dimensions": [
+      "workload_shape",
+      "formal_timing",
+      "success_criteria",
+      "metric_formulas"
+    ]
+  },
+  "engine_selection": {
+    "selected": null,
+    "parallel_layout": null,
+    "kv_placement": null,
+    "scheduler": null,
+    "speculative_decoding": null
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement a typed Python LRU cache with TTL and locking. Use the references to justify design choices, and include pytest tests for expiry and concurrent updates.\n\nReference excerpts follow. The final excerpt may end mid-document.\n\n\n--- numpy/_typing/_dtype_like.py:1 (file) ---\nfrom collections.abc import Sequence  # noqa: F811\nfrom typing import (\n    Any,\n    Protocol,\n    TypeAlias,\n    TypedDict,\n    TypeVar,\n    runtime_checkable,\n)\n\nimport numpy as np\n\nfrom ._char_codes import (\n    _BoolCodes,\n    _BytesCodes,\n    _ComplexFloatingCodes,\n    _DT64Codes,\n    _FloatingCodes,\n    _NumberCodes,\n    _ObjectCodes,\n    _SignedIntegerCodes,\n    _StrCodes,\n    _"
+      }
+    ],
+    "hash": "fcd5d613cb2e48c06f355fbef08870263c3b3db4fde9d43db41923d14beb7b91",
+    "line": 1,
+    "prompt_tokens": 256
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement a typed bounded priority work queue with cancellation and stable ordering. Use the references below, document invariants, and include pytest edge-case tests.\n\nReference excerpts follow. The final excerpt may end mid-document.\n\n\n--- numpy/_typing/_nbit.py:1 (file) ---\n\"\"\"A module with the precisions of platform-specific `~numpy.number`s.\"\"\"\n\nfrom typing import TypeAlias\n\nfrom ._nbit_base import _8Bit, _16Bit, _32Bit, _64Bit, _96Bit, _128Bit\n\n# To-be replaced with a `npt.NBitBase` subclass by numpy's mypy plugin\n_NBitByte: TypeAlias = _8Bit\n_NBitShort: TypeAlias = _16Bit\n_NBitIntC: TypeAlias = _32Bit\n_N"
+      }
+    ],
+    "hash": "efb9d9f562ac3c48c733f307f6f4e39012b633f71294f712964ab2de31ca3df3",
+    "line": 2,
+    "prompt_tokens": 256
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement a typed streaming statistics accumulator with merge support. Use the references below, discuss numerical accuracy, and include pytest tests.\n\nReference excerpts follow. The final excerpt may end mid-document.\n\n\n--- python-stdlib/statistics.py:1 (file) ---\n\"\"\"\nBasic statistics module.\n\nThis module provides functions for calculating statistics of data, including\naverages, variance, and standard deviation.\n\nCalculating averages\n--------------------\n\n==================  ==================================================\nFunction            Description\n==================  ==================================================\nmean                Arithmetic mean (average) of data.\nfmean               Fast, floating point arithmetic mean.\ngeometric_mean      Geometric mean of data.\nharmonic_mean       Harmonic mean of data.\nmedian              Median (middle value) of data.\nmedian_low          Low median of data.\nmedian_high         High median of data.\nmedian_grouped      Median"
+      }
+    ],
+    "hash": "b111008e5eab1d6fcfd0c70532cc17f15ad12b90956781fa8d248f3e7ba9cfa2",
+    "line": 3,
+    "prompt_tokens": 256
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement a typed record-processing pipeline with validation, grouping, and deterministic output. Use the references below and include pytest tests for malformed records.\n\nReference excerpts follow. The final excerpt may end mid-document.\n\n\n--- numpy/linalg/__init__.py:1 (file) ---\n\"\"\"\n``numpy.linalg``\n================\n\nThe NumPy linear algebra functions rely on BLAS and LAPACK to provide efficient\nlow level implementations of standard linear algebra algorithms. Those\nlibraries may be provided by NumPy itself using C versions of a subset of their\nreference implementations but, when possible, highly optimized libraries that\ntake advantage of specialized processor functionality are preferred. Examples\nof such libraries are OpenBLAS, MKL (TM), and ATLAS. Because those libraries\nare multithreaded and processor dependent, environmental variables and external"
+      }
+    ],
+    "hash": "07ee4186bb3579c9c2264d54e0e707b70ba45fafbbba3f77b12b3b063dead32c",
+    "line": 4,
+    "prompt_tokens": 256
+  }
+]
