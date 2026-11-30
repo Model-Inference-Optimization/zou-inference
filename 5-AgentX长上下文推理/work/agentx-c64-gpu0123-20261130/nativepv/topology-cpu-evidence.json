@@ -1,0 +1,30 @@
+{
+  "actual_adapter_predicate_executed": true,
+  "native_EP_flattening": true,
+  "cases": [
+    {
+      "TP": 1,
+      "DP": 4,
+      "EP": 4,
+      "adapter_accepts": true,
+      "attention_local_heads": 64,
+      "indexer_heads_per_rank": 64
+    },
+    {
+      "TP": 2,
+      "DP": 2,
+      "EP": 4,
+      "adapter_accepts": false,
+      "attention_local_heads": 32,
+      "indexer_heads_per_rank": 64
+    },
+    {
+      "TP": 4,
+      "DP": 1,
+      "EP": 4,
+      "adapter_accepts": false,
+      "attention_local_heads": 16,
+      "indexer_heads_per_rank": 64
+    }
+  ]
+}

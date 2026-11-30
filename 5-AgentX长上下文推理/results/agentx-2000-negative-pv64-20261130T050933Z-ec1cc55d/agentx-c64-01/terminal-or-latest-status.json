@@ -1,0 +1,69 @@
+{
+  "id": "a456ecf831c84470b4edad93334ee14e",
+  "status": "completed",
+  "created": 1796016120.247428,
+  "updated": 1796018166.610621,
+  "spec": {
+    "url": "https://vip-counties-labs-removed.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "agentx-256k-v1",
+    "suite": "agentx",
+    "agentx_dataset": "256k",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_requests_per_lane": 10,
+    "warmup_timeout_s": 1800.0,
+    "duration_s": 1200.0,
+    "drain_s": 300.0,
+    "cooldown_s": 30.0,
+    "think_scale": 1.0,
+    "output_mode": "exact",
+    "continuous_usage": true,
+    "gpus": 4,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "progress": {
+    "phase": "complete",
+    "model": "deepseek-v4-flash",
+    "backend": "xbench",
+    "points_total": 1,
+    "points_completed": 1,
+    "load": "concurrency=64",
+    "point_index": 0,
+    "dropped_arrivals": 0,
+    "elapsed_s": 2042.20879493,
+    "inflight": 0,
+    "requests_finished": 3006,
+    "requests_ok": 2284,
+    "warmup_elapsed_s": 702.168839406,
+    "artifacts_ready": true
+  },
+  "error": null,
+  "links": {
+    "self": "/v1/jobs/a456ecf831c84470b4edad93334ee14e",
+    "result": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/result",
+    "cancel": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/cancel"
+  },
+  "artifacts": {
+    "result.json": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/result.json",
+    "runner.json": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/runner.json",
+    "requests.jsonl": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/requests.jsonl",
+    "runner.log": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/runner.log",
+    "chart.png": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/chart.png",
+    "report.html": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/report.html",
+    "config.toml": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/config.toml",
+    "benchmark.json": "/v1/jobs/a456ecf831c84470b4edad93334ee14e/artifacts/benchmark.json"
+  }
+}

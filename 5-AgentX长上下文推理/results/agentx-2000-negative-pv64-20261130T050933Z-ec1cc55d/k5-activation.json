@@ -1,0 +1,698 @@
+{
+  "all_four": true,
+  "markers": [
+    {
+      "GPU_qualified": false,
+      "changes": [
+        {
+          "compiled_source_sha256": "4894b6efd75f243afd775d7b3b4f05c160213937df26b9e7e109b94f28895eab",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "eligible",
+          "replacements": [
+            {
+              "anchor": "m.max_model_len in (132099, 327680)",
+              "count": 1
+            },
+            {
+              "anchor": "(\"dspark\",4)",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "6f9bb903073f2c8264c2c955eb19e572aaa957937504a104d4579b4acb3f80b8",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "make_manager_init",
+          "replacements": [
+            {
+              "anchor": "max(decode_query_lens)!=5",
+              "count": 1
+            },
+            {
+              "anchor": "target K4 graph manager",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "ee830d489e870d0cf9c69ec1af6ea33ba50905c5dc1a46773fb12a7671e9a2a7",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "DBO K4 nonadaptive",
+              "count": 1
+            },
+            {
+              "anchor": "_supports_native_decode(5)",
+              "count": 1
+            },
+            {
+              "anchor": "self.vllm_config,5)",
+              "count": 1
+            },
+            {
+              "anchor": "up to 160, query bound 5",
+              "count": 1
+            },
+            {
+              "anchor": "fixed K4 DFlash",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "fd2e61153f71c7323aee2a82005d3bca9fcb47d38e4a6be15412c5e7b9871c3d",
+          "module": "balanced_k4_20261115.mixed_overlay",
+          "name": "install_worker",
+          "replacements": [
+            {
+              "anchor": "spec.num_speculative_tokens != 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 required\"",
+              "count": 1
+            },
+            {
+              "anchor": "\"speculative_tokens\": 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"pure_decode_max_rows\": 160",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 mixed candidate only reviewed",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b8ec55677a85c52996c275a7bb327f842c9da79cef59278d4f1dd90fe495149f",
+          "module": "balanced_k4_20261115.mixed_policy",
+          "name": "decide",
+          "replacements": [
+            {
+              "anchor": "max(counts) <= 160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "4469351d2bb8859224609b846faec08b77b66b6295788546c1d97a1155896881",
+          "module": "balanced_k4_20261115.ragged_policy",
+          "name": "plan",
+          "replacements": [
+            {
+              "anchor": "max(counts)<=160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b03216532121693be978f4a6719a945c29eee870eec9563b244b4def4ba5a500",
+          "module": "balanced_k4_20261115.binding",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "\"speculative_tokens\":4",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_query_bound\":5",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_max_rows\":160",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "combo_gpu_qualified": false,
+      "combo_scheduler": "task4_agentx_remaining_prefill.RemainingReadyKVPrefillScheduler",
+      "combo_worker": "task4_agentx_combo_native_pv.AgentXComboNativePVWorkerExtension",
+      "draft": "native DSpark and DFlash graph code unchanged",
+      "generation": "agentx-2000-negative-pv64-20261130T050933Z-ec1cc55d",
+      "max_model_len": 327680,
+      "max_num_seqs": 32,
+      "max_target_decode_rows": 192,
+      "native_source_pins": {
+        "config/compilation.py": "01fc2b87924c0be62a755e0f7e42b411e02e9660b85101a4efede63e2fd53d3c",
+        "config/vllm.py": "cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8",
+        "model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "models/deepseek_v4/nvidia/flashinfer_sparse.py": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+        "runtime/patches/dbo_varlen_research/zero_query_nightly.py": "eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2",
+        "runtime/patches/indexer_research/sm120_varlen_overlay_core.py": "abd4ed0bce2c31322b3f744a27bc95b6c610bcb4cf0aeb37affda5975ac7cedf",
+        "runtime/patches/moe_fp8_packet_regquant_20261114/integration.py": "f3baa4ef7475fb526f3e897468cb782337608830ca0d2b4af50519172c53066b",
+        "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+        "v1/attention/backends/mla/sparse_swa.py": "bd694cc1b54b9ec30ed8a047093961a6efdda5ee057b6798903e0e31cbbd62db",
+        "v1/attention/backends/utils.py": "d57305419b17f5e64aefe96d8f358fc1ed75f1d725be692ededfdd1c3af8e048",
+        "v1/attention/ops/metadata.py": "84c0d0f0d1a6147720caaa21a5da473656e6346731c94b469123639a165b645f",
+        "v1/worker/gpu/attn_utils.py": "6dad71363ac7d0035eb67d7d66dc65bb0a9b9e44fedc845f05e9589d63797215",
+        "v1/worker/gpu/cudagraph_utils.py": "ff3e61e2a309cf900bd7b07e736614f64715b5de2608b2b558513e7916b3f548",
+        "v1/worker/gpu/dp_utils.py": "7e4755b4d6ea47c777dfdd4db1446129bc24872db8e06ad6b18b5a0636eed39f",
+        "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54",
+        "v1/worker/gpu/model_runner.py": "3d5b41570da45f995ab8f748bf5b650e1dc8599f7a453547d5bb8a0c3f26f004",
+        "v1/worker/gpu/spec_decode/dflash/cudagraph.py": "9a2d104488844b947da66adbce5f562fea1483919d2222ff22cfef5106af1d74",
+        "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+        "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+        "v1/worker/gpu/spec_decode/speculator.py": "4160aace85d4e3cba260bc4c4747d77470d37bb8d776064b567db9d12d6cb574",
+        "v1/worker/ubatch_utils.py": "ef5593a6cd2f18e70e47213b0d0b9a0ab084e98d5cfde4c39cc02a493f59851c",
+        "v1/worker/utils.py": "0b25e1706b3eb8b9bb7c6f75431a2478ed0d9f92ac3b1843f7b46280c161165b"
+      },
+      "original_k5_source_sha256": "551fd61009192856103d236d8fc6e9de76ef75145aeb0bbe08be058f52c82ffc",
+      "packet_catalogue": "unchanged selected K4 catalogue through640; q6 global768 separate FP8 fallback",
+      "pid": 2011449,
+      "profile": "task4-agentx-k5-context320k-v1",
+      "rank": 0,
+      "retains_indexer_call_cap": true,
+      "scheduler_budget": 8576,
+      "small_decode_packet_policy": "original separate FP8 fallback for unselected bins including768",
+      "source_manifest_sha256": "5a8e9b7b957985f5b6b912144865bac2bb3a472844a3e0696513564a8e747fe8",
+      "speculative_tokens": 5,
+      "target_query_bound": 6
+    },
+    {
+      "GPU_qualified": false,
+      "changes": [
+        {
+          "compiled_source_sha256": "4894b6efd75f243afd775d7b3b4f05c160213937df26b9e7e109b94f28895eab",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "eligible",
+          "replacements": [
+            {
+              "anchor": "m.max_model_len in (132099, 327680)",
+              "count": 1
+            },
+            {
+              "anchor": "(\"dspark\",4)",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "6f9bb903073f2c8264c2c955eb19e572aaa957937504a104d4579b4acb3f80b8",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "make_manager_init",
+          "replacements": [
+            {
+              "anchor": "max(decode_query_lens)!=5",
+              "count": 1
+            },
+            {
+              "anchor": "target K4 graph manager",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "ee830d489e870d0cf9c69ec1af6ea33ba50905c5dc1a46773fb12a7671e9a2a7",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "DBO K4 nonadaptive",
+              "count": 1
+            },
+            {
+              "anchor": "_supports_native_decode(5)",
+              "count": 1
+            },
+            {
+              "anchor": "self.vllm_config,5)",
+              "count": 1
+            },
+            {
+              "anchor": "up to 160, query bound 5",
+              "count": 1
+            },
+            {
+              "anchor": "fixed K4 DFlash",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "fd2e61153f71c7323aee2a82005d3bca9fcb47d38e4a6be15412c5e7b9871c3d",
+          "module": "balanced_k4_20261115.mixed_overlay",
+          "name": "install_worker",
+          "replacements": [
+            {
+              "anchor": "spec.num_speculative_tokens != 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 required\"",
+              "count": 1
+            },
+            {
+              "anchor": "\"speculative_tokens\": 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"pure_decode_max_rows\": 160",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 mixed candidate only reviewed",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b8ec55677a85c52996c275a7bb327f842c9da79cef59278d4f1dd90fe495149f",
+          "module": "balanced_k4_20261115.mixed_policy",
+          "name": "decide",
+          "replacements": [
+            {
+              "anchor": "max(counts) <= 160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "4469351d2bb8859224609b846faec08b77b66b6295788546c1d97a1155896881",
+          "module": "balanced_k4_20261115.ragged_policy",
+          "name": "plan",
+          "replacements": [
+            {
+              "anchor": "max(counts)<=160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b03216532121693be978f4a6719a945c29eee870eec9563b244b4def4ba5a500",
+          "module": "balanced_k4_20261115.binding",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "\"speculative_tokens\":4",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_query_bound\":5",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_max_rows\":160",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "combo_gpu_qualified": false,
+      "combo_scheduler": "task4_agentx_remaining_prefill.RemainingReadyKVPrefillScheduler",
+      "combo_worker": "task4_agentx_combo_native_pv.AgentXComboNativePVWorkerExtension",
+      "draft": "native DSpark and DFlash graph code unchanged",
+      "generation": "agentx-2000-negative-pv64-20261130T050933Z-ec1cc55d",
+      "max_model_len": 327680,
+      "max_num_seqs": 32,
+      "max_target_decode_rows": 192,
+      "native_source_pins": {
+        "config/compilation.py": "01fc2b87924c0be62a755e0f7e42b411e02e9660b85101a4efede63e2fd53d3c",
+        "config/vllm.py": "cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8",
+        "model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "models/deepseek_v4/nvidia/flashinfer_sparse.py": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+        "runtime/patches/dbo_varlen_research/zero_query_nightly.py": "eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2",
+        "runtime/patches/indexer_research/sm120_varlen_overlay_core.py": "abd4ed0bce2c31322b3f744a27bc95b6c610bcb4cf0aeb37affda5975ac7cedf",
+        "runtime/patches/moe_fp8_packet_regquant_20261114/integration.py": "f3baa4ef7475fb526f3e897468cb782337608830ca0d2b4af50519172c53066b",
+        "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+        "v1/attention/backends/mla/sparse_swa.py": "bd694cc1b54b9ec30ed8a047093961a6efdda5ee057b6798903e0e31cbbd62db",
+        "v1/attention/backends/utils.py": "d57305419b17f5e64aefe96d8f358fc1ed75f1d725be692ededfdd1c3af8e048",
+        "v1/attention/ops/metadata.py": "84c0d0f0d1a6147720caaa21a5da473656e6346731c94b469123639a165b645f",
+        "v1/worker/gpu/attn_utils.py": "6dad71363ac7d0035eb67d7d66dc65bb0a9b9e44fedc845f05e9589d63797215",
+        "v1/worker/gpu/cudagraph_utils.py": "ff3e61e2a309cf900bd7b07e736614f64715b5de2608b2b558513e7916b3f548",
+        "v1/worker/gpu/dp_utils.py": "7e4755b4d6ea47c777dfdd4db1446129bc24872db8e06ad6b18b5a0636eed39f",
+        "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54",
+        "v1/worker/gpu/model_runner.py": "3d5b41570da45f995ab8f748bf5b650e1dc8599f7a453547d5bb8a0c3f26f004",
+        "v1/worker/gpu/spec_decode/dflash/cudagraph.py": "9a2d104488844b947da66adbce5f562fea1483919d2222ff22cfef5106af1d74",
+        "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+        "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+        "v1/worker/gpu/spec_decode/speculator.py": "4160aace85d4e3cba260bc4c4747d77470d37bb8d776064b567db9d12d6cb574",
+        "v1/worker/ubatch_utils.py": "ef5593a6cd2f18e70e47213b0d0b9a0ab084e98d5cfde4c39cc02a493f59851c",
+        "v1/worker/utils.py": "0b25e1706b3eb8b9bb7c6f75431a2478ed0d9f92ac3b1843f7b46280c161165b"
+      },
+      "original_k5_source_sha256": "551fd61009192856103d236d8fc6e9de76ef75145aeb0bbe08be058f52c82ffc",
+      "packet_catalogue": "unchanged selected K4 catalogue through640; q6 global768 separate FP8 fallback",
+      "pid": 2011447,
+      "profile": "task4-agentx-k5-context320k-v1",
+      "rank": 2,
+      "retains_indexer_call_cap": true,
+      "scheduler_budget": 8576,
+      "small_decode_packet_policy": "original separate FP8 fallback for unselected bins including768",
+      "source_manifest_sha256": "5a8e9b7b957985f5b6b912144865bac2bb3a472844a3e0696513564a8e747fe8",
+      "speculative_tokens": 5,
+      "target_query_bound": 6
+    },
+    {
+      "GPU_qualified": false,
+      "changes": [
+        {
+          "compiled_source_sha256": "4894b6efd75f243afd775d7b3b4f05c160213937df26b9e7e109b94f28895eab",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "eligible",
+          "replacements": [
+            {
+              "anchor": "m.max_model_len in (132099, 327680)",
+              "count": 1
+            },
+            {
+              "anchor": "(\"dspark\",4)",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "6f9bb903073f2c8264c2c955eb19e572aaa957937504a104d4579b4acb3f80b8",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "make_manager_init",
+          "replacements": [
+            {
+              "anchor": "max(decode_query_lens)!=5",
+              "count": 1
+            },
+            {
+              "anchor": "target K4 graph manager",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "ee830d489e870d0cf9c69ec1af6ea33ba50905c5dc1a46773fb12a7671e9a2a7",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "DBO K4 nonadaptive",
+              "count": 1
+            },
+            {
+              "anchor": "_supports_native_decode(5)",
+              "count": 1
+            },
+            {
+              "anchor": "self.vllm_config,5)",
+              "count": 1
+            },
+            {
+              "anchor": "up to 160, query bound 5",
+              "count": 1
+            },
+            {
+              "anchor": "fixed K4 DFlash",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "fd2e61153f71c7323aee2a82005d3bca9fcb47d38e4a6be15412c5e7b9871c3d",
+          "module": "balanced_k4_20261115.mixed_overlay",
+          "name": "install_worker",
+          "replacements": [
+            {
+              "anchor": "spec.num_speculative_tokens != 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 required\"",
+              "count": 1
+            },
+            {
+              "anchor": "\"speculative_tokens\": 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"pure_decode_max_rows\": 160",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 mixed candidate only reviewed",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b8ec55677a85c52996c275a7bb327f842c9da79cef59278d4f1dd90fe495149f",
+          "module": "balanced_k4_20261115.mixed_policy",
+          "name": "decide",
+          "replacements": [
+            {
+              "anchor": "max(counts) <= 160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "4469351d2bb8859224609b846faec08b77b66b6295788546c1d97a1155896881",
+          "module": "balanced_k4_20261115.ragged_policy",
+          "name": "plan",
+          "replacements": [
+            {
+              "anchor": "max(counts)<=160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b03216532121693be978f4a6719a945c29eee870eec9563b244b4def4ba5a500",
+          "module": "balanced_k4_20261115.binding",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "\"speculative_tokens\":4",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_query_bound\":5",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_max_rows\":160",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "combo_gpu_qualified": false,
+      "combo_scheduler": "task4_agentx_remaining_prefill.RemainingReadyKVPrefillScheduler",
+      "combo_worker": "task4_agentx_combo_native_pv.AgentXComboNativePVWorkerExtension",
+      "draft": "native DSpark and DFlash graph code unchanged",
+      "generation": "agentx-2000-negative-pv64-20261130T050933Z-ec1cc55d",
+      "max_model_len": 327680,
+      "max_num_seqs": 32,
+      "max_target_decode_rows": 192,
+      "native_source_pins": {
+        "config/compilation.py": "01fc2b87924c0be62a755e0f7e42b411e02e9660b85101a4efede63e2fd53d3c",
+        "config/vllm.py": "cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8",
+        "model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "models/deepseek_v4/nvidia/flashinfer_sparse.py": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+        "runtime/patches/dbo_varlen_research/zero_query_nightly.py": "eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2",
+        "runtime/patches/indexer_research/sm120_varlen_overlay_core.py": "abd4ed0bce2c31322b3f744a27bc95b6c610bcb4cf0aeb37affda5975ac7cedf",
+        "runtime/patches/moe_fp8_packet_regquant_20261114/integration.py": "f3baa4ef7475fb526f3e897468cb782337608830ca0d2b4af50519172c53066b",
+        "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+        "v1/attention/backends/mla/sparse_swa.py": "bd694cc1b54b9ec30ed8a047093961a6efdda5ee057b6798903e0e31cbbd62db",
+        "v1/attention/backends/utils.py": "d57305419b17f5e64aefe96d8f358fc1ed75f1d725be692ededfdd1c3af8e048",
+        "v1/attention/ops/metadata.py": "84c0d0f0d1a6147720caaa21a5da473656e6346731c94b469123639a165b645f",
+        "v1/worker/gpu/attn_utils.py": "6dad71363ac7d0035eb67d7d66dc65bb0a9b9e44fedc845f05e9589d63797215",
+        "v1/worker/gpu/cudagraph_utils.py": "ff3e61e2a309cf900bd7b07e736614f64715b5de2608b2b558513e7916b3f548",
+        "v1/worker/gpu/dp_utils.py": "7e4755b4d6ea47c777dfdd4db1446129bc24872db8e06ad6b18b5a0636eed39f",
+        "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54",
+        "v1/worker/gpu/model_runner.py": "3d5b41570da45f995ab8f748bf5b650e1dc8599f7a453547d5bb8a0c3f26f004",
+        "v1/worker/gpu/spec_decode/dflash/cudagraph.py": "9a2d104488844b947da66adbce5f562fea1483919d2222ff22cfef5106af1d74",
+        "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+        "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+        "v1/worker/gpu/spec_decode/speculator.py": "4160aace85d4e3cba260bc4c4747d77470d37bb8d776064b567db9d12d6cb574",
+        "v1/worker/ubatch_utils.py": "ef5593a6cd2f18e70e47213b0d0b9a0ab084e98d5cfde4c39cc02a493f59851c",
+        "v1/worker/utils.py": "0b25e1706b3eb8b9bb7c6f75431a2478ed0d9f92ac3b1843f7b46280c161165b"
+      },
+      "original_k5_source_sha256": "551fd61009192856103d236d8fc6e9de76ef75145aeb0bbe08be058f52c82ffc",
+      "packet_catalogue": "unchanged selected K4 catalogue through640; q6 global768 separate FP8 fallback",
+      "pid": 2011448,
+      "profile": "task4-agentx-k5-context320k-v1",
+      "rank": 1,
+      "retains_indexer_call_cap": true,
+      "scheduler_budget": 8576,
+      "small_decode_packet_policy": "original separate FP8 fallback for unselected bins including768",
+      "source_manifest_sha256": "5a8e9b7b957985f5b6b912144865bac2bb3a472844a3e0696513564a8e747fe8",
+      "speculative_tokens": 5,
+      "target_query_bound": 6
+    },
+    {
+      "GPU_qualified": false,
+      "changes": [
+        {
+          "compiled_source_sha256": "4894b6efd75f243afd775d7b3b4f05c160213937df26b9e7e109b94f28895eab",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "eligible",
+          "replacements": [
+            {
+              "anchor": "m.max_model_len in (132099, 327680)",
+              "count": 1
+            },
+            {
+              "anchor": "(\"dspark\",4)",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "6f9bb903073f2c8264c2c955eb19e572aaa957937504a104d4579b4acb3f80b8",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "make_manager_init",
+          "replacements": [
+            {
+              "anchor": "max(decode_query_lens)!=5",
+              "count": 1
+            },
+            {
+              "anchor": "target K4 graph manager",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "ee830d489e870d0cf9c69ec1af6ea33ba50905c5dc1a46773fb12a7671e9a2a7",
+          "module": "balanced_k4_20261115.overlay",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "DBO K4 nonadaptive",
+              "count": 1
+            },
+            {
+              "anchor": "_supports_native_decode(5)",
+              "count": 1
+            },
+            {
+              "anchor": "self.vllm_config,5)",
+              "count": 1
+            },
+            {
+              "anchor": "up to 160, query bound 5",
+              "count": 1
+            },
+            {
+              "anchor": "fixed K4 DFlash",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "fd2e61153f71c7323aee2a82005d3bca9fcb47d38e4a6be15412c5e7b9871c3d",
+          "module": "balanced_k4_20261115.mixed_overlay",
+          "name": "install_worker",
+          "replacements": [
+            {
+              "anchor": "spec.num_speculative_tokens != 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 required\"",
+              "count": 1
+            },
+            {
+              "anchor": "\"speculative_tokens\": 4",
+              "count": 1
+            },
+            {
+              "anchor": "\"pure_decode_max_rows\": 160",
+              "count": 1
+            },
+            {
+              "anchor": "\"K4 mixed candidate only reviewed",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b8ec55677a85c52996c275a7bb327f842c9da79cef59278d4f1dd90fe495149f",
+          "module": "balanced_k4_20261115.mixed_policy",
+          "name": "decide",
+          "replacements": [
+            {
+              "anchor": "max(counts) <= 160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "4469351d2bb8859224609b846faec08b77b66b6295788546c1d97a1155896881",
+          "module": "balanced_k4_20261115.ragged_policy",
+          "name": "plan",
+          "replacements": [
+            {
+              "anchor": "max(counts)<=160",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "compiled_source_sha256": "b03216532121693be978f4a6719a945c29eee870eec9563b244b4def4ba5a500",
+          "module": "balanced_k4_20261115.binding",
+          "name": "install",
+          "replacements": [
+            {
+              "anchor": "\"speculative_tokens\":4",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_query_bound\":5",
+              "count": 1
+            },
+            {
+              "anchor": "\"decode_max_rows\":160",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "combo_gpu_qualified": false,
+      "combo_scheduler": "task4_agentx_remaining_prefill.RemainingReadyKVPrefillScheduler",
+      "combo_worker": "task4_agentx_combo_native_pv.AgentXComboNativePVWorkerExtension",
+      "draft": "native DSpark and DFlash graph code unchanged",
+      "generation": "agentx-2000-negative-pv64-20261130T050933Z-ec1cc55d",
+      "max_model_len": 327680,
+      "max_num_seqs": 32,
+      "max_target_decode_rows": 192,
+      "native_source_pins": {
+        "config/compilation.py": "01fc2b87924c0be62a755e0f7e42b411e02e9660b85101a4efede63e2fd53d3c",
+        "config/vllm.py": "cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8",
+        "model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "models/deepseek_v4/nvidia/flashinfer_sparse.py": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+        "runtime/patches/dbo_varlen_research/zero_query_nightly.py": "eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2",
+        "runtime/patches/indexer_research/sm120_varlen_overlay_core.py": "abd4ed0bce2c31322b3f744a27bc95b6c610bcb4cf0aeb37affda5975ac7cedf",
+        "runtime/patches/moe_fp8_packet_regquant_20261114/integration.py": "f3baa4ef7475fb526f3e897468cb782337608830ca0d2b4af50519172c53066b",
+        "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+        "v1/attention/backends/mla/sparse_swa.py": "bd694cc1b54b9ec30ed8a047093961a6efdda5ee057b6798903e0e31cbbd62db",
+        "v1/attention/backends/utils.py": "d57305419b17f5e64aefe96d8f358fc1ed75f1d725be692ededfdd1c3af8e048",
+        "v1/attention/ops/metadata.py": "84c0d0f0d1a6147720caaa21a5da473656e6346731c94b469123639a165b645f",
+        "v1/worker/gpu/attn_utils.py": "6dad71363ac7d0035eb67d7d66dc65bb0a9b9e44fedc845f05e9589d63797215",
+        "v1/worker/gpu/cudagraph_utils.py": "ff3e61e2a309cf900bd7b07e736614f64715b5de2608b2b558513e7916b3f548",
+        "v1/worker/gpu/dp_utils.py": "7e4755b4d6ea47c777dfdd4db1446129bc24872db8e06ad6b18b5a0636eed39f",
+        "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54",
+        "v1/worker/gpu/model_runner.py": "3d5b41570da45f995ab8f748bf5b650e1dc8599f7a453547d5bb8a0c3f26f004",
+        "v1/worker/gpu/spec_decode/dflash/cudagraph.py": "9a2d104488844b947da66adbce5f562fea1483919d2222ff22cfef5106af1d74",
+        "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+        "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+        "v1/worker/gpu/spec_decode/speculator.py": "4160aace85d4e3cba260bc4c4747d77470d37bb8d776064b567db9d12d6cb574",
+        "v1/worker/ubatch_utils.py": "ef5593a6cd2f18e70e47213b0d0b9a0ab084e98d5cfde4c39cc02a493f59851c",
+        "v1/worker/utils.py": "0b25e1706b3eb8b9bb7c6f75431a2478ed0d9f92ac3b1843f7b46280c161165b"
+      },
+      "original_k5_source_sha256": "551fd61009192856103d236d8fc6e9de76ef75145aeb0bbe08be058f52c82ffc",
+      "packet_catalogue": "unchanged selected K4 catalogue through640; q6 global768 separate FP8 fallback",
+      "pid": 2011450,
+      "profile": "task4-agentx-k5-context320k-v1",
+      "rank": 3,
+      "retains_indexer_call_cap": true,
+      "scheduler_budget": 8576,
+      "small_decode_packet_policy": "original separate FP8 fallback for unselected bins including768",
+      "source_manifest_sha256": "5a8e9b7b957985f5b6b912144865bac2bb3a472844a3e0696513564a8e747fe8",
+      "speculative_tokens": 5,
+      "target_query_bound": 6
+    }
+  ],
+  "router_marker_present": true
+}

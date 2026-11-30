@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECTS = ('single-stream', 'c128', 'synthetic', 'agentx', 'prose')
+PROJECTS = ('1-单流推理', '2-高并发推理', '3-Synthetic吞吐优化', '4-Prose文本推理', '5-AgentX长上下文推理')
 
 
 def require(condition, message):
@@ -73,22 +73,23 @@ def main():
             require(result.returncode == 0, f'Shell syntax failed: {relative}\n{result.stderr}')
             shell_files += 1
     checks = [
-        ['single-stream/tools/verify_archive.py', '--bundle-root', 'single-stream'],
-        ['c128/container/verify_archive.py', '--root', 'c128'],
-        ['c128/container/verify_cpu.py'],
-        ['c128/container/verify_capacity.py'],
-        ['synthetic/container/verify_capacity.py'],
-        ['synthetic/container/test_audit_result.py'],
-        ['synthetic/container/launch.py', '--root', 'synthetic/source/work'],
-        ['synthetic/container/bench_remote.py', '--model-url', 'http://127.0.0.1:18011/v1'],
-        ['agentx/container/verify_latest.py', '--root', 'agentx'],
-        ['agentx/container/verify_latest_cpu.py'],
-        ['agentx/container/verify_cpu.py'],
-        ['agentx/container/launch_latest.py', '--root', 'agentx'],
-        ['agentx/container/bench_remote.py', '--model-url', 'http://127.0.0.1:8001/v1', '--levels', 'c64'],
-        ['prose/tools/test_public_tools.py'],
-        ['prose/tools/audit_result.py', 'prose/archive/task7/results/dspark-k2-b12x-batch-sharded/c64-seed42/prose-v1'],
-        ['prose/tools/bench_remote.py', '--model-url', 'http://127.0.0.1:18007/v1'],
+        ['1-单流推理/tools/verify_archive.py', '--bundle-root', '1-单流推理'],
+        ['2-高并发推理/container/verify_archive.py', '--root', '2-高并发推理'],
+        ['2-高并发推理/container/verify_cpu.py'],
+        ['2-高并发推理/container/verify_capacity.py'],
+        ['3-Synthetic吞吐优化/container/verify_capacity.py'],
+        ['3-Synthetic吞吐优化/container/test_audit_result.py'],
+        ['3-Synthetic吞吐优化/container/launch.py', '--root', '3-Synthetic吞吐优化/source/work'],
+        ['3-Synthetic吞吐优化/container/bench_remote.py', '--model-url', 'http://127.0.0.1:18011/v1'],
+        ['5-AgentX长上下文推理/container/verify_peak.py', '--root', '5-AgentX长上下文推理'],
+        ['5-AgentX长上下文推理/container/test_peak.py'],
+        ['5-AgentX长上下文推理/container/verify_latest_cpu.py'],
+        ['5-AgentX长上下文推理/container/verify_cpu.py'],
+        ['5-AgentX长上下文推理/container/launch_peak.py', '--root', '5-AgentX长上下文推理'],
+        ['5-AgentX长上下文推理/container/bench_remote.py', '--model-url', 'http://127.0.0.1:8001/v1', '--levels', 'c64'],
+        ['4-Prose文本推理/tools/test_public_tools.py'],
+        ['4-Prose文本推理/tools/audit_result.py', '4-Prose文本推理/archive/task7/results/dspark-k2-b12x-batch-sharded/c64-seed42/prose-v1'],
+        ['4-Prose文本推理/tools/bench_remote.py', '--model-url', 'http://127.0.0.1:18007/v1'],
     ]
     # No credentials are passed to any dry-run or CPU fixture.
     env = {key: value for key, value in os.environ.items()

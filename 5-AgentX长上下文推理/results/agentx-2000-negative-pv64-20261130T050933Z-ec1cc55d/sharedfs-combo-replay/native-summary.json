@@ -1,0 +1,218 @@
+{
+  "checks": {
+    "source_prime_cold": true,
+    "fresh_salt_cold": true,
+    "cross_rank_within_common_prefix": true,
+    "same_rank_reuses_prime": true,
+    "cross_rank_reuses_shared_prefix": true,
+    "cross_rank_is_cold": false,
+    "all_ranks_wrote_prime_to_fs": true,
+    "all_ranks_read_from_fs": true,
+    "all_ranks_report_disk_cache_hits": true,
+    "no_fs_promote_or_cascade_failures": true
+  },
+  "passed_cache_checks": true,
+  "prime_fs_counter_deltas": {
+    "0": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 0,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 632217600,
+      "disk_cached_tokens": 0
+    },
+    "1": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 0,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 632217600,
+      "disk_cached_tokens": 0
+    },
+    "2": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 0,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 632217600,
+      "disk_cached_tokens": 0
+    },
+    "3": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 0,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 632217600,
+      "disk_cached_tokens": 0
+    }
+  },
+  "cross_rank_fs_counter_deltas": {
+    "0": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 26091520,
+      "disk_cached_tokens": 57344
+    },
+    "1": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 26091520,
+      "disk_cached_tokens": 57344
+    },
+    "2": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 26091520,
+      "disk_cached_tokens": 57344
+    },
+    "3": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 26091520,
+      "disk_cached_tokens": 57344
+    }
+  },
+  "replay_fs_counter_deltas": {
+    "0": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 1151037440,
+      "disk_cached_tokens": 57344
+    },
+    "1": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 1151037440,
+      "disk_cached_tokens": 57344
+    },
+    "2": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 1151037440,
+      "disk_cached_tokens": 57344
+    },
+    "3": {
+      "promotion_job_failures_total": 0,
+      "read_bytes_total": 246865920,
+      "cascade_job_failures_total": 0,
+      "write_bytes_total": 1151037440,
+      "disk_cached_tokens": 57344
+    }
+  },
+  "output_comparisons": [
+    {
+      "source_rank": 0,
+      "target_rank": 1,
+      "cross_matches_isolated": true
+    },
+    {
+      "source_rank": 1,
+      "target_rank": 2,
+      "cross_matches_isolated": true
+    },
+    {
+      "source_rank": 2,
+      "target_rank": 3,
+      "cross_matches_isolated": true
+    },
+    {
+      "source_rank": 3,
+      "target_rank": 0,
+      "cross_matches_isolated": true
+    }
+  ],
+  "cross_rank": [
+    {
+      "rank": 1,
+      "input_tokens": 58368,
+      "cached_tokens": 57344,
+      "ttft_s": 1.173389693023637,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 2,
+      "input_tokens": 58368,
+      "cached_tokens": 57344,
+      "ttft_s": 1.1732831939589232,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 3,
+      "input_tokens": 58368,
+      "cached_tokens": 57344,
+      "ttft_s": 1.1631785950157791,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 0,
+      "input_tokens": 58368,
+      "cached_tokens": 57344,
+      "ttft_s": 1.7364699780009687,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    }
+  ],
+  "same_rank": [
+    {
+      "rank": 0,
+      "input_tokens": 66560,
+      "cached_tokens": 65536,
+      "ttft_s": 0.7887995911296457,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 1,
+      "input_tokens": 66560,
+      "cached_tokens": 65536,
+      "ttft_s": 0.7807383809704334,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 2,
+      "input_tokens": 66560,
+      "cached_tokens": 65536,
+      "ttft_s": 0.7856100369244814,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 3,
+      "input_tokens": 66560,
+      "cached_tokens": 65536,
+      "ttft_s": 0.7632817919366062,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    }
+  ],
+  "fresh_salt": [
+    {
+      "rank": 1,
+      "input_tokens": 58368,
+      "cached_tokens": 0,
+      "ttft_s": 7.8820070321671665,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 2,
+      "input_tokens": 58368,
+      "cached_tokens": 0,
+      "ttft_s": 7.882406578864902,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 3,
+      "input_tokens": 58368,
+      "cached_tokens": 0,
+      "ttft_s": 7.869141929084435,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    },
+    {
+      "rank": 0,
+      "input_tokens": 58368,
+      "cached_tokens": 0,
+      "ttft_s": 7.8703884400893,
+      "output_sha256": "258d6a1fe04dd43724bc4ce21a081f734576a0ec9d864dfe6a1128f3e9f0aac1"
+    }
+  ],
+  "cross_rank_cached_tokens": 229376
+}

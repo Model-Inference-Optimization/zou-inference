@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "backend": "xbench",
+  "valid": true,
+  "request": {
+    "url": "https://vip-counties-labs-removed.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "agentx-256k-v1",
+    "suite": "agentx",
+    "agentx_dataset": "256k",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_requests_per_lane": 10,
+    "warmup_timeout_s": 1800.0,
+    "duration_s": 1200.0,
+    "drain_s": 300.0,
+    "cooldown_s": 30.0,
+    "think_scale": 1.0,
+    "output_mode": "exact",
+    "continuous_usage": true,
+    "gpus": 4,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "benchmark": {
+    "profile": "agentx-256k-v1",
+    "profile_sha256": "ffaee4ffce903607faa750dd8d0ab93657395e6f12d8d8fe6e04fe517828d004",
+    "profile_overrides": {
+      "concurrency": [
+        64
+      ],
+      "continuous_usage": true
+    },
+    "parameters": {
+      "suite": "agentx",
+      "agentx_dataset": "256k",
+      "mode": "concurrency",
+      "concurrency": [
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800.0,
+      "duration_s": 1200.0,
+      "drain_s": 300.0,
+      "cooldown_s": 30.0,
+      "think_scale": 1.0,
+      "output_mode": "exact",
+      "continuous_usage": true,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42
+    },
+    "parameters_sha256": "e84a07d8725192e10c5e3576c6f2118f3be98df4760d221fcf2091796822cd51",
+    "assets_sha256": {
+      "agentx/data/traces_256k.jsonl": "e39cd2ff3eba21d4a3664be51da743ac3d2149a1933898cafc7bfeac8147eeef",
+      "agentx/agentx.toml": "dbbafe3600433470fd15c3133c940ce66237d6dfc20be209c13624a830e89a7c"
+    },
+    "runner_sha256": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392",
+    "fingerprint": "b3a526e5d34e1bf82eb7ce809109783a0165ca1f6cdae6034784a526442c8716"
+  },
+  "warnings": [
+    "AgentX lightweight replay via upstream xbench; results use xbench metrics, not official AgentX harness scores",
+    "concurrency=64: 3 failed requests (http_error=1, request_timeout=2), included in cohort duration; latency and decode-speed percentiles use successful requests only"
+  ],
+  "metric_notes": {
+    "throughput": "Successful request tokens / (last measured request end - first measured request dispatch); includes failed tails and drain time",
+    "output_tps_window": "Output tokens received before the cutoff from successful measured requests / configured measurement seconds. Unknown if the cutoff count cannot be determined.",
+    "ttft": "Dispatch to first nonempty content/reasoning chunk, seconds",
+    "tpot": "(Last content chunk time - first content chunk time) / (server completion_tokens - 1), seconds/token",
+    "decode_tps": "1 / TPOT; requests with at least 8 output tokens; p95 is the speed met by 95% (ordinary P5)",
+    "unknown_usage": "null aggregates mean unknown, not zero; raw request *_usage_known flags identify missing counts",
+    "itl": "Chunk-based estimate, not exact per-token latency when a chunk contains multiple tokens"
+  },
+  "cache_isolation": {
+    "enabled": true,
+    "namespace": "620800a5b612512bba782379a0b7627b",
+    "points": [
+      {
+        "load": "concurrency=64",
+        "point_index": 0,
+        "scope": "29c0776301c58ab9"
+      }
+    ]
+  },
+  "config": {
+    "api": {
+      "api_key": "***",
+      "base_url": "https://vip-counties-labs-removed.trycloudflare.com/v1",
+      "continuous_usage": true,
+      "endpoint": "chat",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "thinking": false
+        },
+        "temperature": 0.0
+      },
+      "headers": {},
+      "model": "deepseek-v4-flash",
+      "resolve_addrs": [
+        "104.16.230.132",
+        "104.16.231.132",
+        "2606:4700::6810:e684",
+        "2606:4700::6810:e784"
+      ],
+      "sub_model": "",
+      "timeout_s": 3600.0
+    },
+    "load": {
+      "arrival": "poisson",
+      "concurrency": [
+        64
+      ],
+      "cooldown_s": 30.0,
+      "drain_s": 300.0,
+      "duration_s": 1200.0,
+      "max_inflight": 128,
+      "max_requests": 0,
+      "mode": "concurrency",
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "seed": 42,
+      "warmup_requests_per_lane": 10,
+      "warmup_s": 0.0,
+      "warmup_timeout_s": 1800.0
+    },
+    "output": {
+      "max_osl": 0,
+      "natural_cap": 0,
+      "osl_mode": "exact",
+      "send_min_tokens": true
+    },
+    "report": {
+      "gpus": 4.0,
+      "interval_s": 1.0,
+      "json_out": "/home/gyr/inferoptim-bench/var/jobs/a456ecf831c84470b4edad93334ee14e/runner.json",
+      "label": "a456ecf831c84470b4edad93334ee14e",
+      "percentiles": [
+        50.0,
+        75.0,
+        90.0,
+        95.0,
+        99.0
+      ],
+      "requests_out": "/home/gyr/inferoptim-bench/var/jobs/a456ecf831c84470b4edad93334ee14e/requests.jsonl"
+    },
+    "sla": {
+      "checks": [],
+      "goodput": []
+    },
+    "workload": {
+      "block_tokens": 64,
+      "cache_bust": true,
+      "cache_namespace": "620800a5b612512bba782379a0b7627b",
+      "history": "recorded",
+      "isl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 1024.0
+      },
+      "kind": "agentx",
+      "max_isl": 0,
+      "max_traces": 0,
+      "min_main_requests": 2,
+      "osl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 256.0
+      },
+      "path": "/home/gyr/inferoptim-bench/agentx/data/traces_256k.jsonl",
+      "primer": true,
+      "scenario_weights": {},
+      "scenarios": [],
+      "shared_prefix": 0.0,
+      "start_ratio_max": 0.75,
+      "start_ratio_min": 0.25,
+      "subagents": true,
+      "think_cap_s": 300.0,
+      "think_scale": 1.0
+    }
+  },
+  "generated_unix": 1796018165,
+  "points": [
+    {
+      "agg": {
+        "avg_concurrency": 55.964923325946025,
+        "cache_hit": 0.9357648921178924,
+        "cache_usage_requests": 2284.0,
+        "drain_elapsed_s": 140.60832032500002,
+        "dropped_arrivals": 0.0,
+        "error_rate": 0.0013117621337997377,
+        "finish_length_frac": 1.0,
+        "input_tps": 142104.51147277077,
+        "input_usage_requests": 2284.0,
+        "measurement_duration_s": 1200.0,
+        "output_tps": 1558.0555164716038,
+        "output_tps_per_gpu": 389.51387911790096,
+        "output_tps_window": 1577.4991666666667,
+        "output_usage_requests": 2284.0,
+        "overflow_rate": 0.0,
+        "primer_requests": 79.0,
+        "req_rate": 1.703705150433272,
+        "total_tps": 143662.56698924236,
+        "total_tps_per_gpu": 35915.64174731059,
+        "uncached_input_tps": 9128.098624987626,
+        "warmup_elapsed_s": 702.168839406,
+        "warmup_requests": 640.0
+      },
+      "by_tag": {
+        "agentx-main": {
+          "cache_hit": 0.9601028574081213,
+          "e2e_p95": 135.06357029,
+          "isl_mean": 120286.12128418549,
+          "n": 841.0,
+          "osl_mean": 1234.8906064209275,
+          "tpot_p50": 0.03356771019795758,
+          "tpot_p95": 0.05871288848466258,
+          "ttft_p50": 5.138403806,
+          "ttft_p95": 15.571329513
+        },
+        "agentx-sub": {
+          "cache_hit": 0.9082085310959489,
+          "e2e_p95": 66.44794535239997,
+          "isl_mean": 61916.669438669436,
+          "n": 1443.0,
+          "osl_mean": 727.7879417879418,
+          "tpot_p50": 0.04019692392970522,
+          "tpot_p95": 0.06199486346614738,
+          "ttft_p50": 4.548445134,
+          "ttft_p95": 15.620515501799995
+        }
+      },
+      "context_overflow": 0,
+      "dist": {
+        "decode_tps": {
+          "max": 3075467.234266729,
+          "mean": 2134.0620707678754,
+          "min": 7.090281222558138,
+          "n": 2279,
+          "p": {
+            "p50": 26.33001887222033,
+            "p75": 20.969890954934723,
+            "p90": 17.836637056391695,
+            "p95": 16.324236854388506,
+            "p99": 13.96318064992132
+          }
+        },
+        "e2e": {
+          "max": 1011.753829883,
+          "mean": 32.80088596007926,
+          "min": 1.790992126,
+          "n": 2284,
+          "p": {
+            "p50": 19.728380299500003,
+            "p75": 34.81751233425,
+            "p90": 60.65553897160005,
+            "p95": 94.22541728139998,
+            "p99": 222.11776498990045
+          }
+        },
+        "eff_tps": {
+          "max": 147.95347684255745,
+          "mean": 20.211969382911487,
+          "min": 0.16305361015964903,
+          "n": 2284,
+          "p": {
+            "p50": 18.007340949798163,
+            "p75": 12.497026910997416,
+            "p90": 8.977331953136115,
+            "p95": 6.780605578737412,
+            "p99": 2.8281448781455234
+          }
+        },
+        "isl": {
+          "max": 254799.0,
+          "mean": 83409.09894921191,
+          "min": 142.0,
+          "n": 2284,
+          "p": {
+            "p50": 73360.5,
+            "p75": 116942.25,
+            "p90": 165244.1,
+            "p95": 202915.84999999995,
+            "p99": 245145.05000000002
+          }
+        },
+        "itl": {
+          "max": 15.682856559753418,
+          "mean": 0.02904021327391964,
+          "min": 1.0780768633367188e-07,
+          "n": 2085721,
+          "p": {
+            "p50": 0.006506319623440504,
+            "p75": 0.014424122869968414,
+            "p90": 0.09573753923177719,
+            "p95": 0.14996960759162903,
+            "p99": 0.3258846700191498
+          }
+        },
+        "itl_max": {
+          "max": 15.682856559753418,
+          "mean": 0.9285931741759562,
+          "min": 3.251538487347716e-07,
+          "n": 2284,
+          "p": {
+            "p50": 0.8548965454101562,
+            "p75": 1.1066235601902008,
+            "p90": 1.4842820644378663,
+            "p95": 1.8133379578590385,
+            "p99": 2.859692885875704
+          }
+        },
+        "osl": {
+          "max": 59903.0,
+          "mean": 914.5100700525394,
+          "min": 2.0,
+          "n": 2284,
+          "p": {
+            "p50": 351.0,
+            "p75": 786.5,
+            "p90": 1687.1000000000008,
+            "p95": 3286.4499999999966,
+            "p99": 9439.940000000013
+          }
+        },
+        "tpot": {
+          "max": 0.19144390725000004,
+          "mean": 0.03904923091599617,
+          "min": 3.251538461727185e-07,
+          "n": 2284,
+          "p": {
+            "p50": 0.037965340815072954,
+            "p75": 0.04770177978762961,
+            "p90": 0.056102194051406665,
+            "p95": 0.061342412748272936,
+            "p99": 0.07271702130000281
+          }
+        },
+        "ttft": {
+          "max": 53.213085807,
+          "mean": 6.240625938125658,
+          "min": 1.136743302,
+          "n": 2284,
+          "p": {
+            "p50": 4.7417012035,
+            "p75": 6.5822633687500005,
+            "p90": 11.031745522100003,
+            "p95": 15.618647682199997,
+            "p99": 29.99059025584002
+          }
+        }
+      },
+      "error_rate": 0.0013117621337997377,
+      "errors_by_kind": {
+        "http_error": 1,
+        "request_timeout": 2
+      },
+      "errors_top": [
+        [
+          "http 520: error code: 520\n",
+          1
+        ],
+        [
+          "send: error sending request; caused by: client error (SendRequest); caused by: connection error; caused by: Connection t",
+          1
+        ],
+        [
+          "stream: error decoding response body; caused by: request or response body error; caused by: error reading a body from co",
+          1
+        ]
+      ],
+      "label": "a456ecf831c84470b4edad93334ee14e",
+      "load": "concurrency=64",
+      "requests_err": 3,
+      "requests_ok": 2284,
+      "requests_sent": 2287,
+      "sla": [],
+      "sla_pass": true,
+      "window_s": 1340.6075572519999
+    }
+  ]
+}
