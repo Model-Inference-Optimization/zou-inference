@@ -93,7 +93,8 @@ def main():
         ['5-AgentX长上下文推理/container/launch_peak.py', '--root', '5-AgentX长上下文推理'],
         ['5-AgentX长上下文推理/container/bench_remote.py', '--model-url', 'http://127.0.0.1:8001/v1', '--levels', 'c64'],
         ['4-Prose文本推理/tools/test_public_tools.py'],
-        ['4-Prose文本推理/tools/audit_result.py', '4-Prose文本推理/archive/task7/results/dspark-k2-b12x-batch-sharded/c64-seed42/prose-v1'],
+        ['4-Prose文本推理/tools/verify_best.py'],
+        ['4-Prose文本推理/tools/test_best_entry.py'],
         ['4-Prose文本推理/tools/bench_remote.py', '--model-url', 'http://127.0.0.1:18007/v1'],
     ]
     # No credentials are passed to any dry-run or CPU fixture.

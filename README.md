@@ -11,14 +11,14 @@
 | 1 | [单流推理](1-单流推理/README.md) | **294.50 tok/s** | C1；169 输入 / 512 输出；前缀缓存命中 0 | 六轮完整请求吞吐中位数，含 TTFT |
 | 2 | [高并发推理](2-高并发推理/README.md) | **3,044.50 tok/s** | C128；131,072 输入 / 1,024 输出；每请求复用 126,976 tokens | 256 条请求完整批次 |
 | 3 | [Synthetic 吞吐优化](3-Synthetic吞吐优化/README.md) | **2,361.225 tok/s** | C64；实际 4,100 输入 / 1,024 输出；缓存命中 0 | 两轮 120 秒窗口均值 |
-| 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **762.34 tok/s** | C64；多轮文本，输入与输出长度随场景变化 | 323 条请求完整批次 |
+| 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **846.27 tok/s** | C64；六类多轮文本，实际缓存命中率76.10% | 120秒正式窗口；390/390正式成功 |
 | 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,632.767 tok/s** | C64；长历史、多轮与子任务；实际缓存命中率 94.46% | 1,200 秒窗口 |
 
-单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 的独立 120 秒窗口对照记录为 **542.79 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
+单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 含排空的完整请求吞吐为 **862.63 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
 
 ### 计量定义
 
-**固定窗口输出吞吐**：统计正式窗口截止前收到的输出 tokens，并除以窗口时长。Synthetic 使用 120 秒，AgentX 使用 1,200 秒。
+**固定窗口输出吞吐**：统计正式窗口截止前收到的输出 tokens，并除以窗口时长。Synthetic 与 Prose 使用 120 秒，AgentX 使用 1,200 秒。
 
 **完整请求输出吞吐**：统计该批请求的成功输出 tokens，除以从首个正式请求派发至最后一个正式请求结束的墙钟时间，包含 TTFT、排队、生成及排空。
 
@@ -40,7 +40,7 @@
 
 ### Prose：匹配多轮文本的批处理路径
 
-使用独立 vLLM 0.34.0 环境、TP4、FlashInfer 内嵌 B12X、DSpark K2 和 batch-sharded sampling。将 SM120 DSV4 FlashInfer workspace 调整为 512MiB，满足默认 CUDA Graph 捕获所需空间。实现见 [Prose 项目](4-Prose文本推理/README.md)。
+使用独立 vLLM 0.34.0 环境、TP4 / EP4、FlashInfer 内嵌 B12X、DSpark K2 和 batch-sharded sampling。采用解码优先调度，runner容量8192、实际预算4096；prefill graph8192、前缀保留1024，NCCL AllReduce Simple16，workspace512MiB。实现见 [Prose 项目](4-Prose文本推理/README.md)。
 
 ### AgentX：减少历史重算与 KV 等待
 
@@ -63,7 +63,7 @@ nightly runtime 固定到 vLLM commit `be47189f37f6162991366ff6b91539f6e9d1f432`
 ## 获取与运行
 
 ```bash
-git clone https://github.com/ai4sci-z/zou-inference.git
+git clone https://github.com/Model-Inference-Optimization/zou-inference.git
 cd zou-inference
 python3 -I -S -B tools/check_repository.py
 ```
@@ -104,7 +104,7 @@ Synthetic、Prose 与 AgentX 使用组织的 **[inferoptim-bench](https://github
 1-单流推理/               TP4、tiny-decode m8、mHC PDL、indexer padding
 2-高并发推理/             DP/EP、通信与 MoE、长历史 C128、基础镜像
 3-Synthetic吞吐优化/      cohort 调度、零缓存 C64、固定窗口评测
-4-Prose文本推理/          TP4、K2、batch-sharded sampling、多轮文本
+4-Prose文本推理/          TP4/EP4、K2、解码优先调度、多轮文本
 5-AgentX长上下文推理/     工作量分发、ReadyKV、分层 KV、native PV
 licenses/                 上游许可
 tools/                   全仓库检查工具

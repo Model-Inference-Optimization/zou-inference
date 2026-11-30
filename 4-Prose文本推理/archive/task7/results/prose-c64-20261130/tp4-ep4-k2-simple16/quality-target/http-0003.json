@@ -1,0 +1,258 @@
+{
+  "sequence": 3,
+  "route": "/v1/chat/completions",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "max_tokens": 24,
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "return_token_ids": true,
+    "cache_salt": "quality-target-fda6d447745e4dab93693f7be502bce8-normal",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 17 multiplied by 23? Give only the integer."
+      }
+    ],
+    "chat_template_kwargs": {
+      "thinking": false
+    },
+    "logprobs": true,
+    "top_logprobs": 5
+  },
+  "started": 1796056655.4348903,
+  "status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-8f055021b161048f\",\"object\":\"chat.completion\",\"created\":1796056655,\"model\":\"deepseek-v4-flash\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"476\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":{\"content\":[{\"token\":\"476\",\"logprob\":-1.4815752506256104,\"bytes\":[52,55,54],\"top_logprobs\":[{\"token\":\"476\",\"logprob\":-1.4815752506256104,\"bytes\":[52,55,54]},{\"token\":\"357\",\"logprob\":-1.9815752506256104,\"bytes\":[51,53,55]},{\"token\":\"119\",\"logprob\":-1.9815752506256104,\"bytes\":[49,49,57]},{\"token\":\"238\",\"logprob\":-2.1065752506256104,\"bytes\":[50,51,56]},{\"token\":\"391\",\"logprob\":-2.8565752506256104,\"bytes\":[51,57,49]}]},{\"token\":\"<｜end▁of▁sentence｜>\",\"logprob\":-0.0017729768296703696,\"bytes\":[60,239,189,156,101,110,100,226,150,129,111,102,226,150,129,115,101,110,116,101,110,99,101,239,189,156,62],\"top_logprobs\":[{\"token\":\"<｜end▁of▁sentence｜>\",\"logprob\":-0.0017729768296703696,\"bytes\":[60,239,189,156,101,110,100,226,150,129,111,102,226,150,129,115,101,110,116,101,110,99,101,239,189,156,62]},{\"token\":\"391\",\"logprob\":-7.501772880554199,\"bytes\":[51,57,49]},{\"token\":\".\",\"logprob\":-8.1267728805542,\"bytes\":[46]},{\"token\":\"</think>\",\"logprob\":-8.7517728805542,\"bytes\":[60,47,116,104,105,110,107,62]},{\"token\":\"*\",\"logprob\":-8.8767728805542,\"bytes\":[42]}]}]},\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":[24211,1],\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-tp4-ep-8d586d81\",\"usage\":{\"prompt_tokens\":18,\"total_tokens\":20,\"completion_tokens\":2,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_tokens\":0,\"multimodal_tokens\":null},\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":[0,128803,3085,344,223,1002,20945,513,223,1349,33,19825,1353,270,9132,16,128804,128822],\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "response": {
+    "id": "chatcmpl-8f055021b161048f",
+    "object": "chat.completion",
+    "created": 1796056655,
+    "model": "deepseek-v4-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "476",
+          "refusal": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": {
+          "content": [
+            {
+              "token": "476",
+              "logprob": -1.4815752506256104,
+              "bytes": [
+                52,
+                55,
+                54
+              ],
+              "top_logprobs": [
+                {
+                  "token": "476",
+                  "logprob": -1.4815752506256104,
+                  "bytes": [
+                    52,
+                    55,
+                    54
+                  ]
+                },
+                {
+                  "token": "357",
+                  "logprob": -1.9815752506256104,
+                  "bytes": [
+                    51,
+                    53,
+                    55
+                  ]
+                },
+                {
+                  "token": "119",
+                  "logprob": -1.9815752506256104,
+                  "bytes": [
+                    49,
+                    49,
+                    57
+                  ]
+                },
+                {
+                  "token": "238",
+                  "logprob": -2.1065752506256104,
+                  "bytes": [
+                    50,
+                    51,
+                    56
+                  ]
+                },
+                {
+                  "token": "391",
+                  "logprob": -2.8565752506256104,
+                  "bytes": [
+                    51,
+                    57,
+                    49
+                  ]
+                }
+              ]
+            },
+            {
+              "token": "<｜end▁of▁sentence｜>",
+              "logprob": -0.0017729768296703696,
+              "bytes": [
+                60,
+                239,
+                189,
+                156,
+                101,
+                110,
+                100,
+                226,
+                150,
+                129,
+                111,
+                102,
+                226,
+                150,
+                129,
+                115,
+                101,
+                110,
+                116,
+                101,
+                110,
+                99,
+                101,
+                239,
+                189,
+                156,
+                62
+              ],
+              "top_logprobs": [
+                {
+                  "token": "<｜end▁of▁sentence｜>",
+                  "logprob": -0.0017729768296703696,
+                  "bytes": [
+                    60,
+                    239,
+                    189,
+                    156,
+                    101,
+                    110,
+                    100,
+                    226,
+                    150,
+                    129,
+                    111,
+                    102,
+                    226,
+                    150,
+                    129,
+                    115,
+                    101,
+                    110,
+                    116,
+                    101,
+                    110,
+                    99,
+                    101,
+                    239,
+                    189,
+                    156,
+                    62
+                  ]
+                },
+                {
+                  "token": "391",
+                  "logprob": -7.501772880554199,
+                  "bytes": [
+                    51,
+                    57,
+                    49
+                  ]
+                },
+                {
+                  "token": ".",
+                  "logprob": -8.1267728805542,
+                  "bytes": [
+                    46
+                  ]
+                },
+                {
+                  "token": "</think>",
+                  "logprob": -8.7517728805542,
+                  "bytes": [
+                    60,
+                    47,
+                    116,
+                    104,
+                    105,
+                    110,
+                    107,
+                    62
+                  ]
+                },
+                {
+                  "token": "*",
+                  "logprob": -8.8767728805542,
+                  "bytes": [
+                    42
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": [
+          24211,
+          1
+        ],
+        "routed_experts": null,
+        "weight_versions": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+    "usage": {
+      "prompt_tokens": 18,
+      "total_tokens": 20,
+      "completion_tokens": 2,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "completion_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": [
+      0,
+      128803,
+      3085,
+      344,
+      223,
+      1002,
+      20945,
+      513,
+      223,
+      1349,
+      33,
+      19825,
+      1353,
+      270,
+      9132,
+      16,
+      128804,
+      128822
+    ],
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "finished": 1796056655.4902227
+}

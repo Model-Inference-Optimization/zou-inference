@@ -1,0 +1,45 @@
+{
+  "kind": "target-only-continuation-canary",
+  "started": 1796056655.1338928,
+  "method": "Each independent request permits exactly one target output token; no disable-MTP field.",
+  "benchmark": false,
+  "max_tokens": 24,
+  "cases": [
+    {
+      "label": "multiply",
+      "prompt": "What is 17 multiplied by 23? Give only the integer.",
+      "expected": "391"
+    },
+    {
+      "label": "square",
+      "prompt": "What is 12 multiplied by 12? Give only the integer.",
+      "expected": "144"
+    },
+    {
+      "label": "subtract",
+      "prompt": "What is 1000 minus 237? Give only the integer.",
+      "expected": "763"
+    },
+    {
+      "label": "copy",
+      "prompt": "Return only this exact marker: Q7M-314159-Z",
+      "expected": "Q7M-314159-Z"
+    }
+  ],
+  "source_evidence": {
+    "sha256": {
+      "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/entrypoints/openai/chat_completion/protocol.py": "d1d70aa07cf612bedaee779fab90949655e38ebc1d36a62ad90800ba9ca408ed",
+      "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/entrypoints/openai/chat_completion/serving.py": "e1963254a29c630dfc558a1b8e7d0e3f2e3c6843f34984f96207032102d166bf",
+      "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/entrypoints/openai/completion/protocol.py": "4df392bd500ecef0a642f33b60c4a442301db5d5c34e68abf264ae4cdd36d41b",
+      "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/entrypoints/openai/completion/serving.py": "3463559f3c5ec227be1a006539782f916db45968fcb4e69b0394ce051014b9f3",
+      "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py": "8f5bd5d0a4ee344d23466fdb842716042673f6c9a081d5c80bae565a9d514b41"
+    },
+    "contract_checks": {
+      "chat_token_ids": true,
+      "completion_token_ids": true,
+      "completion_integer_prompt": true,
+      "scheduler_last_token_drafts_unused": true
+    }
+  },
+  "finished": 1796056656.4266312
+}

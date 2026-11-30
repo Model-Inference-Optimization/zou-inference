@@ -1,0 +1,36 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "tensor_parallel_size": 4,
+  "data_parallel_size": 1,
+  "expert_parallel_size": 4,
+  "moe_backend": "b12x",
+  "speculative_config": {
+    "method": "dspark",
+    "num_speculative_tokens": 2
+  },
+  "enable_batch_sharded_sampling": true,
+  "all2all_backend": "allgather_reducescatter",
+  "scheduler_class": "prose_tuning_scheduler.TunableDecodeFirstScheduler",
+  "runner_max_num_batched_tokens": 8192,
+  "scheduler_control": {
+    "interval": 1,
+    "token_budget": 4096,
+    "long_prefill_threshold": 0,
+    "cache_window": 0
+  },
+  "compilation_config": {
+    "mode": 0,
+    "cudagraph_mode": "FULL_AND_PIECEWISE",
+    "max_prefill_cudagraph_capture_tokens": 8192
+  },
+  "prefix_cache_retention_interval": 1024,
+  "environment": {
+    "VLLM_USE_BREAKABLE_CUDAGRAPH": "1",
+    "NCCL_PROTO": "AllReduce:Simple",
+    "NCCL_MIN_NCHANNELS": "16",
+    "NCCL_MAX_NCHANNELS": "16"
+  },
+  "enable_force_include_usage": true,
+  "enable_prompt_tokens_details": true,
+  "continuous_usage": false
+}

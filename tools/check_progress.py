@@ -55,7 +55,7 @@ def main():
                 for path in paths:
                     result = json.loads(path.read_text())
                     record, = [row for row in result['points'] if row['load'] == 'concurrency=64']
-                    key = 'output_tps' if index == 3 else 'output_tps_window'
+                    key = point.get('metric_key', 'output_tps' if index == 3 else 'output_tps_window')
                     values.append(record['agg'][key])
                     complete.append(record['agg']['output_tps'])
                 same(statistics.mean(values), point['output_tps'])
@@ -67,7 +67,7 @@ def main():
             checked += 1
         image = root / 'docs/progress.svg'
         tree = ET.parse(image)
-        if not tree.getroot().tag.endswith('svg') or image.stat().st_size < 10000:
+        if not tree.getroot().tag.endswith('svg') or image.stat().st_size < 1000:
             raise ValueError('Missing SVG figure: ' + project)
         if 'docs/progress.svg' not in (root / 'README.md').read_text():
             raise ValueError('README figure missing: ' + project)

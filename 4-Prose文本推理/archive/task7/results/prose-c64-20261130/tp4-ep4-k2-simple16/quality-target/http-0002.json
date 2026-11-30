@@ -1,0 +1,117 @@
+{
+  "sequence": 2,
+  "route": "/v1/completions",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "prompt": [
+      0,
+      128803,
+      3085,
+      344,
+      223,
+      1002,
+      20945,
+      513,
+      223,
+      1349,
+      33,
+      19825,
+      1353,
+      270,
+      9132,
+      16,
+      128804,
+      128822,
+      23005
+    ],
+    "add_special_tokens": false,
+    "max_tokens": 1,
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "return_token_ids": true,
+    "logprobs": 5,
+    "cache_salt": "quality-target-fda6d447745e4dab93693f7be502bce8-chain"
+  },
+  "started": 1796056655.3923078,
+  "status": 200,
+  "raw_response": "{\"id\":\"cmpl-a52a4c0d57d523b2\",\"object\":\"text_completion\",\"created\":1796056655,\"model\":\"deepseek-v4-flash\",\"choices\":[{\"index\":0,\"text\":\"\",\"logprobs\":{\"text_offset\":[0],\"token_logprobs\":[-3.135155202471651e-05],\"tokens\":[\"<｜end▁of▁sentence｜>\"],\"top_logprobs\":[{\"<｜end▁of▁sentence｜>\":-3.135155202471651e-05,\".\":-10.625031471252441,\"</think>\":-12.375031471252441,\"</\":-12.750031471252441,\"```\":-17.125030517578125}]},\"finish_reason\":\"stop\",\"stop_reason\":null,\"token_ids\":[1],\"prompt_logprobs\":null,\"prompt_token_ids\":[0,128803,3085,344,223,1002,20945,513,223,1349,33,19825,1353,270,9132,16,128804,128822,23005],\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-tp4-ep-8d586d81\",\"usage\":{\"prompt_tokens\":19,\"total_tokens\":20,\"completion_tokens\":1,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_tokens\":null,\"multimodal_tokens\":null},\"completion_tokens_details\":null},\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "response": {
+    "id": "cmpl-a52a4c0d57d523b2",
+    "object": "text_completion",
+    "created": 1796056655,
+    "model": "deepseek-v4-flash",
+    "choices": [
+      {
+        "index": 0,
+        "text": "",
+        "logprobs": {
+          "text_offset": [
+            0
+          ],
+          "token_logprobs": [
+            -3.135155202471651e-05
+          ],
+          "tokens": [
+            "<｜end▁of▁sentence｜>"
+          ],
+          "top_logprobs": [
+            {
+              "<｜end▁of▁sentence｜>": -3.135155202471651e-05,
+              ".": -10.625031471252441,
+              "</think>": -12.375031471252441,
+              "</": -12.750031471252441,
+              "```": -17.125030517578125
+            }
+          ]
+        },
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": [
+          1
+        ],
+        "prompt_logprobs": null,
+        "prompt_token_ids": [
+          0,
+          128803,
+          3085,
+          344,
+          223,
+          1002,
+          20945,
+          513,
+          223,
+          1349,
+          33,
+          19825,
+          1353,
+          270,
+          9132,
+          16,
+          128804,
+          128822,
+          23005
+        ],
+        "routed_experts": null,
+        "weight_versions": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+    "usage": {
+      "prompt_tokens": 19,
+      "total_tokens": 20,
+      "completion_tokens": 1,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "created_cache_tokens": null,
+        "multimodal_tokens": null
+      },
+      "completion_tokens_details": null
+    },
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "finished": 1796056655.4345803
+}

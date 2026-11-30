@@ -1,0 +1,150 @@
+{
+  "sequence": 4,
+  "route": "/v1/chat/completions",
+  "request": {
+    "model": "deepseek-v4-flash",
+    "max_tokens": 1,
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "return_token_ids": true,
+    "cache_salt": "quality-target-1fd09474d5b547bcbece16480b59c804-chain",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 12 multiplied by 12? Give only the integer."
+      }
+    ],
+    "chat_template_kwargs": {
+      "thinking": false
+    },
+    "logprobs": true,
+    "top_logprobs": 5
+  },
+  "started": 1796056655.4911656,
+  "status": 200,
+  "raw_response": "{\"id\":\"chatcmpl-ae9ccf880f72fb42\",\"object\":\"chat.completion\",\"created\":1796056655,\"model\":\"deepseek-v4-flash\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"144\",\"refusal\":null,\"audio\":null,\"function_call\":null,\"reasoning\":null},\"logprobs\":{\"content\":[{\"token\":\"144\",\"logprob\":-0.0007005859515629709,\"bytes\":[49,52,52],\"top_logprobs\":[{\"token\":\"144\",\"logprob\":-0.0007005859515629709,\"bytes\":[49,52,52]},{\"token\":\"108\",\"logprob\":-8.750700950622559,\"bytes\":[49,48,56]},{\"token\":\"84\",\"logprob\":-8.750700950622559,\"bytes\":[56,52]},{\"token\":\"192\",\"logprob\":-8.875700950622559,\"bytes\":[49,57,50]},{\"token\":\"12\",\"logprob\":-9.250700950622559,\"bytes\":[49,50]}]}]},\"finish_reason\":\"length\",\"stop_reason\":null,\"token_ids\":[9775],\"routed_experts\":null,\"weight_versions\":null}],\"service_tier\":null,\"system_fingerprint\":\"vllm-0.34.0-tp4-ep-8d586d81\",\"usage\":{\"prompt_tokens\":18,\"total_tokens\":19,\"completion_tokens\":1,\"prompt_tokens_details\":{\"cached_tokens\":0,\"created_cache_tokens\":0,\"multimodal_tokens\":null},\"completion_tokens_details\":null},\"prompt_logprobs\":null,\"prompt_token_ids\":[0,128803,3085,344,223,736,20945,513,223,736,33,19825,1353,270,9132,16,128804,128822],\"prompt_text\":null,\"kv_transfer_params\":null,\"ec_transfer_params\":null,\"metrics\":null}",
+  "response": {
+    "id": "chatcmpl-ae9ccf880f72fb42",
+    "object": "chat.completion",
+    "created": 1796056655,
+    "model": "deepseek-v4-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "144",
+          "refusal": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": {
+          "content": [
+            {
+              "token": "144",
+              "logprob": -0.0007005859515629709,
+              "bytes": [
+                49,
+                52,
+                52
+              ],
+              "top_logprobs": [
+                {
+                  "token": "144",
+                  "logprob": -0.0007005859515629709,
+                  "bytes": [
+                    49,
+                    52,
+                    52
+                  ]
+                },
+                {
+                  "token": "108",
+                  "logprob": -8.750700950622559,
+                  "bytes": [
+                    49,
+                    48,
+                    56
+                  ]
+                },
+                {
+                  "token": "84",
+                  "logprob": -8.750700950622559,
+                  "bytes": [
+                    56,
+                    52
+                  ]
+                },
+                {
+                  "token": "192",
+                  "logprob": -8.875700950622559,
+                  "bytes": [
+                    49,
+                    57,
+                    50
+                  ]
+                },
+                {
+                  "token": "12",
+                  "logprob": -9.250700950622559,
+                  "bytes": [
+                    49,
+                    50
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "finish_reason": "length",
+        "stop_reason": null,
+        "token_ids": [
+          9775
+        ],
+        "routed_experts": null,
+        "weight_versions": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+    "usage": {
+      "prompt_tokens": 18,
+      "total_tokens": 19,
+      "completion_tokens": 1,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "completion_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": [
+      0,
+      128803,
+      3085,
+      344,
+      223,
+      736,
+      20945,
+      513,
+      223,
+      736,
+      33,
+      19825,
+      1353,
+      270,
+      9132,
+      16,
+      128804,
+      128822
+    ],
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "finished": 1796056655.535918
+}

@@ -1,0 +1,42 @@
+{
+  "prose-v1": {
+    "profile_sha256": "6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0",
+    "submission": {
+      "profile": "prose-v1",
+      "url": "https://petite-mrna-instrumental-giant.trycloudflare.com/v1",
+      "model": "deepseek-v4-flash",
+      "gpus": 4,
+      "concurrency": [
+        64
+      ],
+      "seed": 42
+    },
+    "effective_parameters": {
+      "suite": "prose",
+      "mode": "concurrency",
+      "concurrency": [
+        64
+      ],
+      "rate": [
+        0.5,
+        1,
+        2
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 30,
+      "duration_s": 120,
+      "drain_s": 120,
+      "cooldown_s": 10,
+      "think_scale": 0,
+      "output_mode": "exact",
+      "thinking": false,
+      "temperature": 0,
+      "seed": 42,
+      "profile": "prose-v1",
+      "url": "https://petite-mrna-instrumental-giant.trycloudflare.com/v1",
+      "model": "deepseek-v4-flash",
+      "gpus": 4
+    }
+  }
+}

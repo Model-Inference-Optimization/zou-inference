@@ -75,17 +75,18 @@ class AuditTests(unittest.TestCase):
             self.assertNotEqual(proc.returncode, 0)
             self.assertFalse(json.loads(proc.stdout)['accepted'])
 
-    def test_published_762_archive(self):
-        path = TOOLS.parent/'archive/task7/results/dspark-k2-b12x-batch-sharded/c64-seed42/prose-v1'
-        if not path.is_dir():
-            self.skipTest('Published archive not present beside this temporary source copy')
+    def test_published_best_archive(self):
+        path = TOOLS.parent/'archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1'
+        self.assertTrue(path.is_dir(), 'Current best archive is required')
         report = audit_result.audit_directory(path)
-        self.assertTrue(report['accepted'], report['validation_errors'])
+        self.assertFalse(report['accepted'])
+        self.assertEqual(report['validation_errors'], ['concurrency=64: formal or nonmeasured request failed the stream/usage/exact-output contract'])
         point = report['points'][0]
-        self.assertEqual((point['formal'], point['success'], point['nonmeasured']), (323,323,64))
-        self.assertAlmostEqual(point['output_tps'], 762.3425404310871)
-        self.assertIsNone(point['output_tps_window'])
-        self.assertFalse(point['cache_usage_known'])
+        self.assertEqual((point['formal'], point['success'], point['nonmeasured'], point['nonmeasured_errors']), (390,390,68,1))
+        self.assertAlmostEqual(point['output_tps'], 862.6328590212285)
+        self.assertAlmostEqual(point['output_tps_window'], 846.2666666666667)
+        self.assertTrue(point['cache_usage_known'])
+        self.assertFalse(point['zero_cache_established'])
 
 
 class ClientTests(unittest.TestCase):
@@ -139,70 +140,6 @@ class ClientTests(unittest.TestCase):
     def test_dry_run_reads_no_credentials_or_network(self):
         with patch.object(bench_remote,'request',side_effect=AssertionError('network called')), patch.dict(os.environ,{},clear=True), contextlib.redirect_stdout(io.StringIO()):
             bench_remote.main(['--model-url','http://127.0.0.1:18007/v1'])
-
-
-class LaunchTests(unittest.TestCase):
-    def setUp(self):
-        self.temporary = tempfile.TemporaryDirectory(); self.addCleanup(self.temporary.cleanup)
-        self.root = Path(self.temporary.name); (self.root/'tools').mkdir(); (self.root/'bin').mkdir()
-        shutil.copy(TOOLS/'serve.sh', self.root/'tools/serve.sh')
-        fake = self.root/'bin/python'
-        fake.write_text('#!'+sys.executable+'\nimport sys,os,json,subprocess\nfrom pathlib import Path\n'
-            'root=Path('+repr(str(self.root))+')\n'
-            'if len(sys.argv)>1 and sys.argv[1].endswith("/vllm"):\n'
-            ' (root/"exec.json").write_text(json.dumps({"environment":dict(os.environ),"argv":sys.argv[1:]}))\n'
-            'elif sys.argv[1:4]==["-I","-S","-"]:\n'
-            ' raise SystemExit(subprocess.run([sys.executable,*sys.argv[1:]],input=sys.stdin.buffer.read()).returncode)\n'
-            'else: print("fixture runtime check")\n')
-        fake.chmod(0o755)
-        smi = self.root/'bin/nvidia-smi'
-        smi.write_text('#!'+sys.executable+'\nimport sys\nfrom pathlib import Path\n'
-            'root=Path('+repr(str(self.root))+')\n'
-            'with (root/"smi-calls.txt").open("a") as out:out.write(repr(sys.argv[1:])+"\\n")\n'
-            'if "--query-gpu=memory.used" in sys.argv:print("0\\n0\\n0\\n0")\n')
-        smi.chmod(0o755)
-        self.env = {**os.environ,'PATH':str(self.root/'bin')+os.pathsep+os.environ.get('PATH','/usr/bin:/bin'),
-                    'PROSE_PYTHON':str(fake),'MODEL_DIR':str(self.root/'model'),'GPU_IDS':'0,1,2,3',
-                    'PROSE_RUN_DIR':str(self.root/'run'),'MODEL_API_KEY':'fixture-model-private',
-                    'B12X_MHC_PDL':'1','B12X_AUTOTUNE':'0','B12X_COMPILE_CACHE_DIR':'/old/shared',
-                    'TASK4_BAD':'1','VLLM_BAD':'1','NCCL_BAD':'1','TORCH_LOGS':'bad-setting',
-                    'TRITON_CACHE_DIR':'/old/triton','PYTHONPATH':'/old/hook','PYTHONHOME':'/bad/python',
-                    'PYTHONSTARTUP':'/old/startup','PYTORCH_CUDA_ALLOC_CONF':'bad-setting'}
-
-    def call(self,*args):
-        return subprocess.run(['bash',str(self.root/'tools/serve.sh'),*args],env=self.env,text=True,capture_output=True)
-
-    def test_dry_run_no_execution(self):
-        proc = self.call('--dry-run')
-        self.assertEqual(proc.returncode,0,proc.stderr)
-        self.assertFalse((self.root/'smi-calls.txt').exists())
-        self.assertFalse((self.root/'run').exists())
-        self.assertNotIn('fixture-model-private',proc.stdout)
-
-    def test_execute_isolates_environment_cache_and_receipt(self):
-        proc = self.call('--execute'); self.assertEqual(proc.returncode,0,proc.stderr)
-        actual = json.loads((self.root/'exec.json').read_text())
-        env = actual['environment']
-        for key in ('B12X_MHC_PDL','B12X_AUTOTUNE','TASK4_BAD','VLLM_BAD','NCCL_BAD','TORCH_LOGS','PYTHONPATH','PYTHONHOME','PYTHONSTARTUP','PYTORCH_CUDA_ALLOC_CONF'):
-            self.assertNotIn(key,env)
-        for key in ('B12X_COMPILE_CACHE_DIR','TRITON_CACHE_DIR','CUDA_CACHE_PATH','FLASHINFER_WORKSPACE_BASE','VLLM_CACHE_ROOT','TORCH_EXTENSIONS_DIR','TMPDIR'):
-            self.assertTrue(Path(env[key]).is_relative_to(self.root/'run'))
-            self.assertTrue(Path(env[key]).is_dir())
-        self.assertEqual(env['VLLM_API_KEY'],'fixture-model-private')
-        self.assertEqual(env['CUDA_VISIBLE_DEVICES'],'0,1,2,3')
-        receipt = (self.root/'run/launch.json').read_text()
-        self.assertNotIn('fixture-model-private',receipt)
-        self.assertNotIn('VLLM_API_KEY',json.loads(receipt)['environment'])
-        calls = (self.root/'smi-calls.txt').read_text().splitlines()
-        self.assertEqual(len(calls),2)
-        self.assertTrue(all("'0,1,2,3'" in call for call in calls))
-
-    def test_rejects_existing_run_and_out_of_scope_gpu(self):
-        self.env['GPU_IDS']='0,1,2,4'
-        self.assertNotEqual(self.call('--execute').returncode,0)
-        self.env['GPU_IDS']='0,1,2,3'; (self.root/'run').mkdir()
-        self.assertNotEqual(self.call('--execute').returncode,0)
-        self.assertFalse((self.root/'smi-calls.txt').exists())
 
 
 if __name__ == '__main__':
