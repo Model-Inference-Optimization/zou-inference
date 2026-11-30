@@ -9154,13 +9154,13 @@
     },
     {
       "path": "5-AgentX长上下文推理/README.md",
-      "bytes": 10479,
-      "sha256": "9c84b0c9d13059d514eb896c9da50c2737e6d343b1c035ffc143063a602f0f12"
+      "bytes": 11509,
+      "sha256": "0bbf508fe9ea9550a5f40d694232d213f9582d2137ba073d68c8ce80dcf11c34"
     },
     {
       "path": "5-AgentX长上下文推理/SOURCE-MANIFEST.json",
-      "bytes": 325654,
-      "sha256": "7b1eee3fdb293d1e478afc0c1bed3a3c1de71169c36c3a349f9afdb7c30b7671"
+      "bytes": 348888,
+      "sha256": "2cbf7a875a43625c837e9483085aef419b91da66abc86c3e83ebb76b078a81df"
     },
     {
       "path": "5-AgentX长上下文推理/configs/agentx-2000-combo-v2-20261130T042707Z-f4677608.json",
@@ -9171,6 +9171,11 @@
       "path": "5-AgentX长上下文推理/configs/agentx-2000-negative-pv64-20261130T050933Z-ec1cc55d.json",
       "bytes": 21154,
       "sha256": "900b377d97db1c83b7ef9d07c43706e2d7fb68a1d9838f4450af02746b016326"
+    },
+    {
+      "path": "5-AgentX长上下文推理/configs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15.json",
+      "bytes": 20393,
+      "sha256": "5db768701bcdf4ba7839a489c9fd5b716de16a107860bcedacbe7cf67432e793"
     },
     {
       "path": "5-AgentX长上下文推理/configs/agentx-peak006-prefillinterval8-prefilltail6144-u87-20261127.json",
@@ -9189,8 +9194,8 @@
     },
     {
       "path": "5-AgentX长上下文推理/container/Dockerfile",
-      "bytes": 497,
-      "sha256": "955a7f344bcb01867c8b1d077340d0999426480925db1ae84befe319163bae0c"
+      "bytes": 494,
+      "sha256": "aa25611bfadf6803a22e71c7b51ea9ea520a054d26725af49aa3a6bb8bed7f4e"
     },
     {
       "path": "5-AgentX长上下文推理/container/bench_remote.py",
@@ -9223,6 +9228,11 @@
       "sha256": "7722432e018257f334bf53a6faa7d588b2ffcbb8ad84c22239a173e1a28d3785"
     },
     {
+      "path": "5-AgentX长上下文推理/container/launch_tmpfs.py",
+      "bytes": 7430,
+      "sha256": "b05ccfad271e8d9793b053b72ebd75d5c5ca19338e868aee8d27d6cc85e7177c"
+    },
+    {
       "path": "5-AgentX长上下文推理/container/native-wheel-evidence.json",
       "bytes": 7566,
       "sha256": "dd600d655cf7bb89050f0f8d782e00d754daef94b714c80f3a930a848d92bf4c"
@@ -9231,6 +9241,11 @@
       "path": "5-AgentX长上下文推理/container/test_peak.py",
       "bytes": 3349,
       "sha256": "92111fbfec70cd6ccf93e52ec71c4f1ee2de880d60e7c84a96eea3e61dd75a0b"
+    },
+    {
+      "path": "5-AgentX长上下文推理/container/test_tmpfs.py",
+      "bytes": 3797,
+      "sha256": "924210ee8f98df76c3ce000b2a6f19b29aa5d01c542d19c06bb2630122ccd8b6"
     },
     {
       "path": "5-AgentX长上下文推理/container/verify_archive.py",
@@ -9256,6 +9271,11 @@
       "path": "5-AgentX长上下文推理/container/verify_peak.py",
       "bytes": 7839,
       "sha256": "6eade6afc00c64680e46680c2ed7d860540542d66e09a66c31cc6177e6e0f03f"
+    },
+    {
+      "path": "5-AgentX长上下文推理/container/verify_tmpfs.py",
+      "bytes": 7851,
+      "sha256": "93c8572805106019f9d34db36e54c669a798e77b4507bcd60e3519c01ab6ca47"
     },
     {
       "path": "5-AgentX长上下文推理/docs/agentx-accepted-performance-20261123.md",
@@ -9621,6 +9641,241 @@
       "path": "5-AgentX长上下文推理/results/agentx-2000-negative-pv64-20261130T050933Z-ec1cc55d/source-manifest.json",
       "bytes": 383883,
       "sha256": "87b63be1c6b5b549066f3de265ab31ee559e0e95f96c2860b5a9da65f6f96411"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/accounting-verified.json",
+      "bytes": 325,
+      "sha256": "0f089f7e246d647f9738d5846166f30676125cb24cbccf73d8889cead32ab067"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/artifact-manifest.json",
+      "bytes": 2055,
+      "sha256": "99f0337acde755d925bfbf52003f308834adddcd00f62c5ee9dfa4bcbf5638d0"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/benchmark.json",
+      "bytes": 1233,
+      "sha256": "989ae72ad87ace74ab0930dea03d40b40602ac33ef650a7cf16e67b160fed647"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/chart.png",
+      "bytes": 144651,
+      "sha256": "05364b256281425f377680d46cce8d611b5961120f9a33d2d6a223efe182ebad"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/collection-status.json",
+      "bytes": 112,
+      "sha256": "f570560d3b3ffea395ef07190a608ad8b3015739747654737a4f51d067d6e8fc"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/config.toml",
+      "bytes": 1723,
+      "sha256": "50ea17863bdc8ee43911d0db50d1ff9bb1e6bbe5746248c0cc7824e6be8e0441"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/contract-check.json",
+      "bytes": 547,
+      "sha256": "defb483a2b83646581090d4a761ec1da6d2277966fa948feaea30ab3a495e026"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/report.html",
+      "bytes": 196856,
+      "sha256": "bd40e27dd2708d99dcc0666f5368b65bcd4fc38f848f22f61b81ef4a8461999a"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/requests.jsonl",
+      "bytes": 2053986,
+      "sha256": "c9cf7730f35740a3d9bcae4870efea0db4f3984dffba1c620f85dcdbd4cf9886"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/result.json",
+      "bytes": 13602,
+      "sha256": "66206e15dcf5e6ecc16b92ccdede11ff37babc2a583f598c9758d62b476c25b7"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/runner.json",
+      "bytes": 5664,
+      "sha256": "02703bb9efc1b87810c9a733d9173f5966b109ae035bf59f704c6ba685ab76f5"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/runner.log",
+      "bytes": 505286,
+      "sha256": "c3d80c205651661638efdf5daf4919541289a6290b5cfd561b55ee4d5de83003"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/service-lock-after.json",
+      "bytes": 362,
+      "sha256": "bd492120931d87b7eac412c80a420c02d39eaa385989a19527858e7d82257589"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/service-lock.json",
+      "bytes": 362,
+      "sha256": "bd492120931d87b7eac412c80a420c02d39eaa385989a19527858e7d82257589"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/submission-intent.json",
+      "bytes": 622,
+      "sha256": "7c2581c858415bea39cec26852ec3f08f05783aa679b2fbe8c57484c45371265"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/submission.json",
+      "bytes": 855,
+      "sha256": "d0feaf9dcf258c820e5da510d578ab42944cb1e369948f84b83737a3ccd55e6a"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/agentx-c64-01/terminal-or-latest-status.json",
+      "bytes": 2181,
+      "sha256": "4784e1f4dc7634c71e6dee00a90bd554af5bc486ea5a55d5c22a1e5249ae7e15"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/effective-config.json",
+      "bytes": 20393,
+      "sha256": "5db768701bcdf4ba7839a489c9fd5b716de16a107860bcedacbe7cf67432e793"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/initial-gate-controller.log",
+      "bytes": 7621,
+      "sha256": "82cdedd4d771363e1054c406bdd0f2b280ce647b79e4256da8d8556d8299949e"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/initial-qualification-complete.json",
+      "bytes": 82,
+      "sha256": "8456acc164b5320994a90e6d97fe9e634010702ba5c53629b38d1bce5329e977"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/k5-activation.json",
+      "bytes": 30074,
+      "sha256": "5008c934cb1a1c1d3ccfd6d239fbf8aa109a028c97287274e4bb2bb4006da91c"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/launch.json",
+      "bytes": 733,
+      "sha256": "34b0d0c84b85c5bfa18b367a313e3e96884844ab899a3cf061825ea82274cb3a"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/native-pv-activation.json",
+      "bytes": 51987,
+      "sha256": "6002949df5d8dfc451a7b09527643c4a7304c437476f3316379b2649babe284a"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/helper-source-lock.json",
+      "bytes": 359,
+      "sha256": "4167e5353916d842066e59e6bd7e67654be197896cd7a726d3f64c19ef2e6620"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/manifest.json",
+      "bytes": 490801,
+      "sha256": "f356f29389311519133a8d0e39702d44e0d515852688287400288c9f28a0082e"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/positive-gate-reference.json",
+      "bytes": 310,
+      "sha256": "7f8543e1bd686ffc52f942a8d6fd87dc7f245b74fc04889107cc6ffa10d4ca3f"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/qualification.json",
+      "bytes": 1756,
+      "sha256": "247a5113474faca3e5de21e07c81c8fdcd07bd778eff1ea49f225549da031dda"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/requests.jsonl",
+      "bytes": 1592,
+      "sha256": "94688e8d60826384f6ef6f12b53b26e4cf7922df65bd78d52d661ac7e003a106"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/samples.jsonl",
+      "bytes": 873,
+      "sha256": "198dc476c01a55c904201d561a8c01b216b380d5d1347f7e3e7348963b655a90"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/service-lock-after.json",
+      "bytes": 4597,
+      "sha256": "51d662f34e8007cbcf43fd94eea58ce8b135b4000bb60931ce796ab47bbbce92"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/negative-cold-gate/service-lock-before.json",
+      "bytes": 4597,
+      "sha256": "51d662f34e8007cbcf43fd94eea58ce8b135b4000bb60931ce796ab47bbbce92"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/ready-identity.json",
+      "bytes": 362,
+      "sha256": "bd492120931d87b7eac412c80a420c02d39eaa385989a19527858e7d82257589"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/service.log.gz",
+      "bytes": 669093,
+      "sha256": "416de7a8958b6fa49a7230d13907f734c0f83af5b0523a3d99058088ff36b2ac"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/helper-manifest.json",
+      "bytes": 867,
+      "sha256": "2716b56da04718ec49f5e8a79e005c06748c1e1cf7b2c71cfd3bbd4e71ab8b35"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/manifest.json",
+      "bytes": 493,
+      "sha256": "0438b2c9488c6adef94e5a6900e96b579e2ad148bf2d6115d7dc34cb42367613"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/native-summary.json",
+      "bytes": 6068,
+      "sha256": "07dd46183245cb6552ea5a69bbcfe4060f5d42d9529bdab662098008e9217422"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/qualification.json",
+      "bytes": 1260,
+      "sha256": "9bb75de01b501a993341c2af76c894744543f1f0f5b479848aae047eef6a00fc"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/requests.jsonl",
+      "bytes": 11912,
+      "sha256": "e9445644c8712623ef35588fd9fac596dc2f2a21072cba14a943f52c4c45f24b"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/samples.jsonl",
+      "bytes": 845,
+      "sha256": "ceca6bd27f1612d21d9272ae78672ef3a27341826ee5c4058f336c717880a4a8"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/service-lock-after.json",
+      "bytes": 4597,
+      "sha256": "51d662f34e8007cbcf43fd94eea58ce8b135b4000bb60931ce796ab47bbbce92"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/service-lock-before.json",
+      "bytes": 4597,
+      "sha256": "51d662f34e8007cbcf43fd94eea58ce8b135b4000bb60931ce796ab47bbbce92"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/summary.json",
+      "bytes": 6068,
+      "sha256": "07dd46183245cb6552ea5a69bbcfe4060f5d42d9529bdab662098008e9217422"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-combo-replay/tier-metrics.jsonl",
+      "bytes": 125681,
+      "sha256": "03942cb0ec89a9b0986613cb7c6cb8bda9942b32e7b86aec770469bf9f59d363"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/sharedfs-pair.json",
+      "bytes": 356,
+      "sha256": "50b4986e49872d2ba02c5924e9ae53d2cf5834e802c5baf42752d3fc29ab7543"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/source-manifest.json",
+      "bytes": 384904,
+      "sha256": "2c7e18cc5888eb87234791db0827c94a9228c55eb5e915d3e9a48a63b31eb536"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/tmpfs-mount-receipt.json",
+      "bytes": 4360,
+      "sha256": "782e0ae259223ed87ebf17d115878e7cf42a2dcac2e83991149ca42cb7192113"
+    },
+    {
+      "path": "5-AgentX长上下文推理/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/tmpfs-observations.jsonl",
+      "bytes": 320377,
+      "sha256": "af9e9bcf60efb5353d5dbaa798aa92a6e0176257e6cff19754f6a0f64ba89822"
     },
     {
       "path": "5-AgentX长上下文推理/results/agentx-peak006-prefillinterval8-prefilltail6144-u87-20261127/agentx-all-levels-historical/artifact-manifest.json",
@@ -10341,6 +10596,11 @@
       "path": "5-AgentX长上下文推理/runtime/native-sources/vllm/v1/kv_offload/file_mapper.py",
       "bytes": 5348,
       "sha256": "c1edb0a15924c2d84c2a784094c2da7e14a26c3a12389b6dfcfaf1de20e7b474"
+    },
+    {
+      "path": "5-AgentX长上下文推理/runtime/native-sources/vllm/v1/kv_offload/tiering/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "5-AgentX长上下文推理/runtime/native-sources/vllm/v1/kv_offload/tiering/async_lookup.py",
@@ -13168,9 +13428,14 @@
       "sha256": "3846239bc48bc6d5010e109a12bfa27c87210f19db40a1df13a385647e7316de"
     },
     {
+      "path": "5-AgentX长上下文推理/tmpfs-source-manifest.json",
+      "bytes": 145670,
+      "sha256": "28f8cf903bcb6734f3c25612a4595d14ddaa2b2d88d74e00a7152d57ffcc191c"
+    },
+    {
       "path": "5-AgentX长上下文推理/tools-manifest.json",
-      "bytes": 4680,
-      "sha256": "1fc99a688d0cc7dca032a1bb0c27a717833069314f88333f3158a35c24b71eb1"
+      "bytes": 5281,
+      "sha256": "60e038346bf6edd1b40b79237897fe94973797ed55ed8c4d25eac3152aa98267"
     },
     {
       "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/cache-candidates/runtime/patches/task4_agentx_buffered_fs.py",
@@ -13273,6 +13538,46 @@
       "sha256": "6505dade116732f1d628eb30b760dbfb7bf492ae75d784b2ddfae0254a6ec912"
     },
     {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/parent-config.json",
+      "bytes": 19660,
+      "sha256": "da1cc7435bb6bba3c8d4e261e5c9c8caad01bb48b5c3877e40a5c70848ef4a72"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/prepare_config.py",
+      "bytes": 3795,
+      "sha256": "c9a0068a0a9f637418f0649041a90433b40bbc8bb8332d94af61f209d8ebdff4"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/prepare_owner.py",
+      "bytes": 1492,
+      "sha256": "6205ee89a39466246fb88e5e08879010d78b6e0a9e027a45beeff7ef08639228"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/source-pins.json",
+      "bytes": 2043,
+      "sha256": "3cdf75855bb06a5a023dc2ee1535a82189499e0cc9e3fb6b9f00e3d182cdccd7"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/task4_agentx_own_tmpfs.py",
+      "bytes": 3732,
+      "sha256": "3d3690da458f77c54f5eb096cbe33a3a85c4866c3c74859859ac76914dfd8f91"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/task4_agentx_tmpfs_guard.py",
+      "bytes": 5378,
+      "sha256": "0089517340cfbd43dfa2613254fc78651ff94954b3c7fc9c21e94f22b384da00"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/task4_agentx_tmpfs_preflight.py",
+      "bytes": 9309,
+      "sha256": "a977bafcb53468ab3f4fce260cb590b216d320cbc13b7413d499f09c59fe49c0"
+    },
+    {
+      "path": "5-AgentX长上下文推理/work/agentx-c64-gpu0123-20261130/tmpfs384-v1/test_cpu.py",
+      "bytes": 5924,
+      "sha256": "d3c5db849209a99b10aa5bad304e3a9a3e25aa0f699e3192a08a5f1438e43fe3"
+    },
+    {
       "path": "5-AgentX长上下文推理/work/peak006-nccl-ab/audit_agentx_c64_ledger.py",
       "bytes": 12601,
       "sha256": "771ab3839bca3be7cf365b0bc3b26cb5099868fdc04b021df964aca3ec671283"
@@ -13339,8 +13644,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8568,
-      "sha256": "5da4a48be415b231419f5d06051a8136f52ec295d8a5ba0f12cb22aa9e63105f"
+      "bytes": 8630,
+      "sha256": "1d8f69f8103417665c67c67be9cbfd5ef18d44c0fe7f81f17e9f4c03b593c9d2"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -13359,18 +13664,18 @@
     },
     {
       "path": "tools/check_repository.py",
-      "bytes": 6330,
-      "sha256": "87b3ffe4ef02036be33227bf568b88f273cf68f24c126560194b29bd0f971da6"
+      "bytes": 6703,
+      "sha256": "993fb993ffe36b27a722c50f51d703d981a3ed23472b879188fcbd6d53d1386a"
     },
     {
       "path": "开始使用.md",
-      "bytes": 3589,
-      "sha256": "6ea313b62915ed5ffec9918501750ac7d88ff78a03da04836d1921405ba787ff"
+      "bytes": 3622,
+      "sha256": "c3bead29a6415ca8448b90f30205f2c398f74ffac881741f4d88d180872d9442"
     },
     {
       "path": "测试说明.md",
       "bytes": 1252,
-      "sha256": "ba2cd49bc53814c44f2beed3e9e0cf2fa56a63660b826a10435f5a8630690140"
+      "sha256": "7e2a02a2da268d757757ed5f4725cce95f956c2a5371b76c9af8028b14485ed7"
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "run": "agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15",
+  "config": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/configs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15.json",
+  "root": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+  "owner": {
+    "magic": "agentx-own-tmpfs-kv-v1",
+    "run": "agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15",
+    "root": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+    "uid": 1002,
+    "device": 47,
+    "mount_id": 304,
+    "mount_bytes": 412316860416,
+    "file_cap_bytes": 390842023936,
+    "block_bytes": 1003520,
+    "config_sha256": "5127cada341de68ce0ff9ab84ff1b18fce91f9eb6decfed099958072a917aaa4",
+    "nonce": "e85877899c2e4ab39115fca4c23c4a3d"
+  },
+  "snapshot": {
+    "unix": 1796026394.5333693,
+    "memory": {
+      "MemTotal": 1843153874944,
+      "MemAvailable": 1403787149312,
+      "Shmem": 412467707904,
+      "SwapTotal": 0,
+      "SwapFree": 0
+    },
+    "cgroup": {
+      "kind": "v2",
+      "process": "self",
+      "cgroup": "0::/user.slice/user-1002.slice/session-109015.scope\n",
+      "ancestors": [
+        {
+          "path": "/sys/fs/cgroup/user.slice/user-1002.slice/session-109015.scope",
+          "current": 13475840,
+          "max": null,
+          "high": null,
+          "headroom": null,
+          "events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          }
+        },
+        {
+          "path": "/sys/fs/cgroup/user.slice/user-1002.slice",
+          "current": 743101456384,
+          "max": null,
+          "high": null,
+          "headroom": null,
+          "events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          }
+        },
+        {
+          "path": "/sys/fs/cgroup/user.slice",
+          "current": 1093154394112,
+          "max": null,
+          "high": null,
+          "headroom": null,
+          "events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          }
+        },
+        {
+          "path": "/sys/fs/cgroup",
+          "root_unlimited": true
+        }
+      ],
+      "headroom": null,
+      "mount_namespace": "mnt:[4026531841]"
+    },
+    "target": {
+      "path": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+      "realpath": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+      "uid": 1002,
+      "device": 47,
+      "total": 412316860416,
+      "available": 412316860416,
+      "inodes": 999999,
+      "mount": {
+        "id": 304,
+        "root": "/",
+        "path": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+        "options": [
+          "rw",
+          "nosuid",
+          "nodev",
+          "noexec",
+          "relatime"
+        ],
+        "fs": "tmpfs",
+        "source": "tmpfs",
+        "super_options": [
+          "rw",
+          "size=402653184k",
+          "nr_inodes=1000000",
+          "mode=700",
+          "uid=1002",
+          "gid=1002",
+          "inode64"
+        ]
+      }
+    }
+  },
+  "admission": {
+    "passed": true,
+    "effective_available": 1403787149312,
+    "required": 1133871366144,
+    "mount_bytes": 412316860416,
+    "new_primary_bytes": 412316860416,
+    "preserved_headroom_bytes": 274877906944,
+    "extra_bytes": 34359738368,
+    "swap_total": 0,
+    "swap_is_not_capacity": true,
+    "note": "Fresh launch uses new_primary_gib384 after old own service has stopped; already prefaulted same generation recheck uses0. Never assume old384will be reclaimed without measuring."
+  },
+  "config_sha256": "5127cada341de68ce0ff9ab84ff1b18fce91f9eb6decfed099958072a917aaa4",
+  "repeat_of": "/home/zoujiarui/aiinfra/task4/results/agentx-2000-tmpfs384-swa4096-20261130T074116Z-7a1eb58a"
+}

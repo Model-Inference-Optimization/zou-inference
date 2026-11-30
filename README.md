@@ -12,7 +12,7 @@
 | 2 | [高并发推理](2-高并发推理/README.md) | **3,044.50 tok/s** | C128；131,072 输入 / 1,024 输出；每请求复用 126,976 tokens | 256 条请求完整批次 |
 | 3 | [Synthetic 吞吐优化](3-Synthetic吞吐优化/README.md) | **2,361.225 tok/s** | C64；实际 4,100 输入 / 1,024 输出；缓存命中 0 | 两轮 120 秒窗口均值 |
 | 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **762.34 tok/s** | C64；多轮文本，输入与输出长度随场景变化 | 323 条请求完整批次 |
-| 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,577.499 tok/s** | C64；长历史、多轮与子任务；实际缓存命中率 93.58% | 1,200 秒窗口 |
+| 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,632.767 tok/s** | C64；长历史、多轮与子任务；实际缓存命中率 94.46% | 1,200 秒窗口 |
 
 单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 的独立 120 秒窗口对照记录为 **542.79 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
 
@@ -44,7 +44,7 @@
 
 ### AgentX：减少历史重算与 KV 等待
 
-在 TP1 / DP4 / EP4 上组合重算成本感知请求分发、remaining/ReadyKV prefill 调度、GPU→CPU→共享文件 KV 分层缓存与 sparse MLA native PV 实现。当前配置使用 DSpark K5、192 行验证图、每 rank 96GiB CPU KV，以及有界的文件缺失查询。实现见 [AgentX 项目](5-AgentX长上下文推理/README.md)。
+在 TP1 / DP4 / EP4 上组合重算成本感知请求分发、remaining/ReadyKV prefill 调度、GPU→CPU→共享 tmpfs KV 分层缓存与 sparse MLA native PV 实现。当前配置使用 DSpark K5、192 行验证图、每 rank 96GiB CPU KV 和独立的 384GiB 共享 tmpfs；正式 2,329 条请求全部成功。实现见 [AgentX 项目](5-AgentX长上下文推理/README.md)。
 
 ## 软件环境
 
@@ -58,7 +58,7 @@
 
 nightly runtime 固定到 vLLM commit `be47189f37f6162991366ff6b91539f6e9d1f432`。项目内保留 requirements lock、wheel 元数据和所需依赖源码快照，构建及启动时核对文件 SHA256。
 
-高并发与 AgentX 的 CPU KV 为 **96GiB/rank × 4 = 384GiB**，启动需要至少 **448GiB 可用主机内存**，容器使用 `--shm-size=448g`。AgentX 的共享文件 KV 在原测量中使用约 185GiB，建议另备至少 256GiB 可用磁盘。Synthetic 当前配置使用 GPU KV。
+高并发与 AgentX 的 CPU KV 为 **96GiB/rank × 4 = 384GiB**，容器使用 `--shm-size=448g`。高并发启动需要至少 **448GiB 可用主机内存**；AgentX 当前配置另设 **384GiB tmpfs**，按 CPU KV、tmpfs 与运行余量合计需要 **1,056GiB 可用内存**。Synthetic 当前配置使用 GPU KV。
 
 ## 获取与运行
 

@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "checks": {
+    "two_requests": true,
+    "exact_shapes": true,
+    "complete_outputs": true,
+    "cold_cache_zero": true,
+    "fs_lookup_executed": true,
+    "no_positive_lookup_hits": true,
+    "expected_retry_behavior": true,
+    "matched_parent_full_outputs_equal": true
+  },
+  "mode": "negative",
+  "per_request_fs_deltas": [
+    {
+      "chunk_queries_total": 1.0,
+      "chunk_hits_total": 0.0,
+      "lookup_async_delay_seconds_count": 0.0,
+      "lookup_async_delay_seconds_sum": 0.0,
+      "lookup_sync_delay_seconds_count": 1.0,
+      "lookup_sync_delay_seconds_sum": 0.000112087931483984
+    },
+    {
+      "chunk_queries_total": 1.0,
+      "chunk_hits_total": 0.0,
+      "lookup_async_delay_seconds_count": 0.0,
+      "lookup_async_delay_seconds_sum": 0.0,
+      "lookup_sync_delay_seconds_count": 1.0,
+      "lookup_sync_delay_seconds_sum": 0.00011616596020758152
+    }
+  ],
+  "interpretation": "negative: resolved FS MISS queries without a RETRY-to-resolved sample; native positive transfer gate separately required",
+  "performance_claim": null,
+  "matched_parent_comparison": [
+    {
+      "input_sha256": "85e012fa5173def7ee752ff751377e696569f54cf5d2ce354e7c47945329c46d",
+      "parent_TTFT_s": 0.7768763450440019,
+      "candidate_TTFT_s": 0.7146927290596068,
+      "parent_elapsed_s": 0.8814241231884807,
+      "candidate_elapsed_s": 0.8066027769818902,
+      "output_ids_equal": true
+    },
+    {
+      "input_sha256": "713a87a37e83827f48fb2671b4c718b8cb3d4cf607ea517fcebbbe420e16d340",
+      "parent_TTFT_s": 3.0703274791594595,
+      "candidate_TTFT_s": 2.836164193926379,
+      "parent_elapsed_s": 3.161480475217104,
+      "candidate_elapsed_s": 2.9183500078506768,
+      "output_ids_equal": true
+    }
+  ]
+}
