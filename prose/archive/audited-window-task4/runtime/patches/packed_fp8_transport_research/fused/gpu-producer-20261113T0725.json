@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "actual_GPU_quant_bitwise": true,
+  "source_oracle": "/home/zoujiarui/aiinfra/task4/runtime/patches/agrs_fp8_research/source_quant.py",
+  "native_source_sha256": "a11207b4c0ef91b29dbb8835a29d05b7afab3d2feaffad668b3cf18501ce65be",
+  "producer_sha256": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+  "cases": [
+    {
+      "rows": 0,
+      "id_dtype": "torch.int32",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": false,
+      "two_stream_isolation": false
+    },
+    {
+      "rows": 0,
+      "id_dtype": "torch.int64",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": false,
+      "two_stream_isolation": false
+    },
+    {
+      "rows": 1,
+      "id_dtype": "torch.int32",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 1,
+      "id_dtype": "torch.int64",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 3,
+      "id_dtype": "torch.int32",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 3,
+      "id_dtype": "torch.int64",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 32,
+      "id_dtype": "torch.int32",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 32,
+      "id_dtype": "torch.int64",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 128,
+      "id_dtype": "torch.int32",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    },
+    {
+      "rows": 128,
+      "id_dtype": "torch.int64",
+      "payload_scale_bit_exact": true,
+      "route_bits_preserved": true,
+      "alignment_gaps_zero": true,
+      "graph_changed_inputs": true,
+      "two_stream_isolation": true
+    }
+  ],
+  "consumer_MoE_GPU_qualified": false,
+  "fullmodel_qualified": false
+}

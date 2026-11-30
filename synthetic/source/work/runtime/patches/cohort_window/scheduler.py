@@ -1,0 +1,6 @@
+from balanced_k4_20261115.scheduler import BalancedK4Scheduler
+from balanced_k4_20261115 import base_scheduler
+from .coordinator import ExtendedCohortCoordinator
+base_scheduler.SharedCoordinator=ExtendedCohortCoordinator
+class ExtendedCohortScheduler(BalancedK4Scheduler):
+    pass

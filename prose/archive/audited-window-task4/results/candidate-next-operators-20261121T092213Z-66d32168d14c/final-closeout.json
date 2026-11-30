@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "run": "candidate-next-operators-20261121T092213Z-66d32168d14c",
+  "closed_utc": "2026-11-21T13:08:25.101304+00:00",
+  "measurement_finished": true,
+  "strict_acceptance_passed": false,
+  "returned_points": 15,
+  "accepted_points": 14,
+  "measurement_complete": true,
+  "config_sha256": "45a278d11017e620c6a24582282d28714b400e15ea4a85773900bce0c7e3dc2d",
+  "suite_audit": "/home/zoujiarui/aiinfra/task4/results/candidate-next-operators-20261121T092213Z-66d32168d14c/full-suite-audit.json",
+  "suite_audit_sha256": "c156fd2a03430eab7276848d47a3c19034a80567cc2a3599134fe4672ffc88d1",
+  "report": "/home/zoujiarui/aiinfra/task4/docs/reports/candidate-next-operators-20261121T092213Z-66d32168d14c/report.html",
+  "report_version": "versions/20261121T132017Z",
+  "report_sha256": "4b674792f95594978d453f561003ac8db0c2d2e6ca22794b365470fc50b11085",
+  "profiles": {
+    "Synthetic": {
+      "label": "synthetic-all-levels",
+      "job_id": "1ec2b01218be4271bb0dd31237eef8d8",
+      "terminal": "completed",
+      "strict_acceptance_passed": true,
+      "point_passed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "window_output_tps": [
+        140.61666666666667,
+        403.23333333333335,
+        580.3166666666667,
+        1201.7166666666667,
+        1673.5666666666666
+      ],
+      "drain_output_tps": [
+        141.97156122377598,
+        404.4926508887291,
+        592.0522878965439,
+        1290.702320224786,
+        1814.128030571743
+      ],
+      "cache_hit": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "formal_requests": 532,
+      "formal_errors": 0,
+      "nonmeasured_requests": 192,
+      "nonmeasured_errors": 0,
+      "audit_sha256": "b0ae448475f081e627d9ae0d4b92ca10d07b7eed19f3cb4dceb3b3a2d43480ec",
+      "result_sha256": "4c9554862b23ac02e033f47f677f1d2ddc52d23a2117417fa8eb582f382ebb58"
+    },
+    "Prose": {
+      "label": "prose-all-levels",
+      "job_id": "e3ccda106c6d4df68b82bec2a768f997",
+      "terminal": "completed",
+      "strict_acceptance_passed": true,
+      "point_passed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "window_output_tps": [
+        77.98333333333333,
+        183.55833333333334,
+        264.725,
+        415.0833333333333,
+        542.7916666666666
+      ],
+      "drain_output_tps": [
+        80.60216386620961,
+        186.85429952178515,
+        266.3077981506185,
+        443.70554372114583,
+        584.2068662296388
+      ],
+      "cache_hit": [
+        0.7022714431009154,
+        0.7110723360633391,
+        0.725244731251246,
+        0.6704876920621513,
+        0.7126376334018911
+      ],
+      "formal_requests": 688,
+      "formal_errors": 0,
+      "nonmeasured_requests": 210,
+      "nonmeasured_errors": 0,
+      "audit_sha256": "fbb49aa0058870709836587692ad2dc6fb6c3aa40ba7b52341e90ccd7fb122d7",
+      "result_sha256": "394e7457282b70c5c3400f4140c53e5565ed6c164b1d7b6491277c0c58f4a6aa"
+    },
+    "AgentX replay": {
+      "label": "agentx-all-levels",
+      "job_id": "70f2e067657248beb321817224eeffda",
+      "terminal": "completed",
+      "strict_acceptance_passed": false,
+      "point_passed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "window_output_tps": [
+        38.81916666666667,
+        89.03333333333333,
+        140.61333333333334,
+        765.63,
+        475.10083333333336
+      ],
+      "drain_output_tps": [
+        40.39585165281851,
+        91.50746693483173,
+        140.7421671069938,
+        777.8580426050514,
+        474.80552493701424
+      ],
+      "cache_hit": [
+        0.9483649436133578,
+        0.957440975298252,
+        0.9450822548477791,
+        0.9214314307887452,
+        0.9137683970312531
+      ],
+      "formal_requests": 6039,
+      "formal_errors": 3488,
+      "nonmeasured_requests": 1229,
+      "nonmeasured_errors": 0,
+      "audit_sha256": "40a5baf8086a0f4464226b67ab61c9fd6940ea667dd1ea7b17865d0d895e6b2f",
+      "result_sha256": "47bca6f1f9456c7d371b5d3f5f8f8c54ab414ba973ed4e5af56d0a3a5ecd157e"
+    }
+  },
+  "service": {
+    "decision": "Model service exited after OOM; no stop or restart performed",
+    "identity_verified": false,
+    "scheduler_idle": false,
+    "health_200": false,
+    "failure_diagnosis": "/home/zoujiarui/aiinfra/task4/results/candidate-next-operators-20261121T092213Z-66d32168d14c/failure-diagnosis.json",
+    "recorded_observation": {
+      "processes": {
+        "2293775": {
+          "exists": false
+        },
+        "2295304": {
+          "exists": false
+        }
+      },
+      "health": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    "verification_error": "FileNotFoundError: [Errno 2] No such file or directory: '/proc/2293775/stat'"
+  },
+  "next_candidate_launched": false,
+  "scope": "Current round closed; no new optimization started.",
+  "visual_qa_path": "/home/zoujiarui/aiinfra/task4/docs/reports/candidate-next-operators-20261121T092213Z-66d32168d14c/visual-qa.json",
+  "visual_qa_sha256": "ecdc00ed66a4f613fb665cfb203b9119f875539c65131d233618a05a5897fefe",
+  "handoff": "/home/zoujiarui/aiinfra/task4/HANDOFF.md",
+  "handoff_sha256": "d3f2f25b5a9fec59f588b748fe8001356507f64f322f2b1bd1e3cbddae5d5eec",
+  "local_delivery": "/Users/ai4s/Downloads/2026-11-21-task4三类Bench完整测量与收口报告.html"
+}

@@ -1,0 +1,50 @@
+{
+  "run": "results/20261115T050754Z-b465f815",
+  "summary": {
+    "aggregate_output_tokens_per_second": 2742.3790165939336,
+    "cache_evidence": {
+      "all_equal_expected_prefix": true,
+      "records_with_evidence": 256,
+      "source": "response_usage.prompt_tokens_details.cached_tokens"
+    },
+    "decode_tokens_per_second": {
+      "formula": "(completion_tokens - 1) / (finished - first_completion_event)",
+      "p5": 19.189688130683276,
+      "p50": 26.547054923202207,
+      "p95": 44.66158645245584
+    },
+    "e2e_seconds": {
+      "p50": 45.80342531600036,
+      "p95": 66.31696616800036
+    },
+    "formal_wall_seconds": 95.58999628198217,
+    "planned_requests": 256,
+    "purpose": "score",
+    "recorded_requests": 256,
+    "successful_completion_tokens": 262144,
+    "successful_requests": 256,
+    "ttft_seconds": {
+      "p50": 4.037487387977308,
+      "p95": 20.734237753989873
+    },
+    "valid_primary_result": true
+  },
+  "audit_passed": true,
+  "previous": {
+    "run": "results/20261115T043119Z-e4c7af31",
+    "output_tps": 2669.0907014503814,
+    "wall_seconds": 98.21472153702052,
+    "previous_best_output_tps": 2640.818605214636,
+    "original_baseline_output_tps": 2329.619601094581,
+    "fixed_contract_audit_passed": true,
+    "requests": 256,
+    "successful": 256,
+    "recover_launch": "bash runtime/patches/whole_prefill_20261115/launch.sh --execute",
+    "captured_utc": "2026-11-15T05:03:56.048129+00:00",
+    "improvement_pct_vs_previous": 1.0705807729435968,
+    "audited_result": "results/20261115T043119Z-e4c7af31/fixed-contract-audit.json",
+    "repeatability": "single valid measurement; small gain not confirmed across clean repetitions"
+  },
+  "same_weights_and_operator_math": true,
+  "quality_note": "token accounting is not a quality evaluation; only scheduler admission changed"
+}

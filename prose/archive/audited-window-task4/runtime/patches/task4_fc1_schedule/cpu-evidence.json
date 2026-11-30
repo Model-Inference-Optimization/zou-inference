@@ -1,0 +1,295 @@
+{
+  "status": "CPU_passed_GPU_not_run",
+  "address_bytes_tested": 5120,
+  "fragment_bytes_tested": 5120,
+  "resources": [
+    {
+      "compute_M": 16,
+      "reference_stage_bytes": 11328,
+      "compact_stage_bytes": 10304,
+      "reference_shared_bytes": 22656,
+      "compact_shared_bytes": 20608,
+      "saved_bytes": 2048,
+      "target_cta3_total": 61824
+    },
+    {
+      "compute_M": 64,
+      "reference_stage_bytes": 17664,
+      "compact_stage_bytes": 13568,
+      "reference_shared_bytes": 35328,
+      "compact_shared_bytes": 27136,
+      "saved_bytes": 8192,
+      "target_cta3_total": 81408
+    }
+  ],
+  "bank_analysis": [
+    {
+      "kb": 0,
+      "reference": {
+        "max_words_per_bank": 2,
+        "histogram": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "compact": {
+        "max_words_per_bank": 2,
+        "histogram": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "kb": 1,
+      "reference": {
+        "max_words_per_bank": 2,
+        "histogram": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "compact": {
+        "max_words_per_bank": 2,
+        "histogram": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "reference_source_pin",
+      "passed": true
+    },
+    {
+      "name": "register_quant_helper_pin",
+      "passed": true
+    },
+    {
+      "name": "source_pin_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin_paired_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin_paired_compact_a_cta3.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin_gate_gpu.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin_gate_launch.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin_run_screen.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin___init__.py",
+      "passed": true
+    },
+    {
+      "name": "source_pin_verify_cpu.py",
+      "passed": true
+    },
+    {
+      "name": "compact_dense_no_holes_M16",
+      "passed": true
+    },
+    {
+      "name": "fragment_exact_M16",
+      "passed": true
+    },
+    {
+      "name": "compact_dense_no_holes_M64",
+      "passed": true
+    },
+    {
+      "name": "fragment_exact_M64",
+      "passed": true
+    },
+    {
+      "name": "bank_distribution_k0",
+      "passed": true
+    },
+    {
+      "name": "bank_distribution_k1",
+      "passed": true
+    },
+    {
+      "name": "mixed_Bscale_gate_exists",
+      "passed": true
+    },
+    {
+      "name": "model_clamp_preserved",
+      "passed": true
+    },
+    {
+      "name": "compact_layout_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "target_branch_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "register_quant_import_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "compact_layout_paired_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "target_branch_paired_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "register_quant_import_paired_compact_a.py",
+      "passed": true
+    },
+    {
+      "name": "compact_layout_paired_compact_a_cta3.py",
+      "passed": true
+    },
+    {
+      "name": "target_branch_paired_compact_a_cta3.py",
+      "passed": true
+    },
+    {
+      "name": "register_quant_import_paired_compact_a_cta3.py",
+      "passed": true
+    }
+  ],
+  "active": false,
+  "GPU_launched": false,
+  "performance_claim": null,
+  "limitation": "Bank histogram is CPU address arithmetic, not measured hardware bank conflicts or occupancy."
+}

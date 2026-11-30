@@ -1,0 +1,5 @@
+# Main controller only: select an idle allowed GPU. This example uses GPU 5.
+cd /home/zoujiarui/aiinfra/task4
+CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 runtime/venvs/vllm-nightly-be47189f3/bin/python runtime/patches/materialized_fc1_regquant_20261115/verify_cpu.py
+CUDA_VISIBLE_DEVICES=5 PYTHONDONTWRITEBYTECODE=1 runtime/venvs/vllm-nightly-be47189f3/bin/python runtime/patches/materialized_fc1_regquant_20261115/gpu_gate.py --run-gpu --gpu 5 --experts 8 --results results/controllers/materialized-fc1-regquant-smoke-20261115
+CUDA_VISIBLE_DEVICES=5 PYTHONDONTWRITEBYTECODE=1 runtime/venvs/vllm-nightly-be47189f3/bin/python runtime/patches/materialized_fc1_regquant_20261115/gpu_gate.py --run-gpu --gpu 5 --experts 64 --results results/controllers/materialized-fc1-regquant-full-20261115

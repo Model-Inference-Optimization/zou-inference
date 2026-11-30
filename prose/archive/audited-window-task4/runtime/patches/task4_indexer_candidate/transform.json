@@ -1,0 +1,6 @@
+{
+  "old_insert": "                #pragma unroll\n                for (uint32_t qi = 0; qi < BLOCK_Q; ++ qi) {",
+  "new_insert": "                // Task4: A is the same KV tile for every qi/head tile.\n                // Keep every MMA/scale/head-reduction operation in its original\n                // order; only reuse its four K-step A fragments in registers.\n                uint32_t task4_a_frag[kKSteps][4];\n                #pragma unroll\n                for (uint32_t task4_k = 0; task4_k < kKSteps; ++ task4_k) {\n                    sm120::load_a_fragment<kSwizzleMode>(\n                        task4_a_frag[task4_k],\n                        reinterpret_cast<char*>(smem_kv[kv_stage_idx]),\n                        a_ctx, lane_idx, task4_k, MMA_K);\n                }\n\n                #pragma unroll\n                for (uint32_t qi = 0; qi < BLOCK_Q; ++ qi) {",
+  "old_load": "                            uint32_t a_frag[4];\n                            sm120::load_a_fragment<kSwizzleMode>(\n                                a_frag, reinterpret_cast<char*>(smem_kv[kv_stage_idx]),\n                                a_ctx, lane_idx, k, MMA_K);",
+  "new_load": "                            const auto& a_frag = task4_a_frag[k];"
+}

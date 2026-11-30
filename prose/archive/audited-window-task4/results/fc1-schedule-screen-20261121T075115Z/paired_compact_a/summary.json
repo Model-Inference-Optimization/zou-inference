@@ -1,0 +1,428 @@
+{
+  "status": "phase1_GPU_byte_exact_gate_passed",
+  "variant": "paired_compact_a",
+  "gpu": 4,
+  "model": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "swiglu_limit": 10.0,
+  "clamp_active_projections_min": 21.0,
+  "cases": [
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_bscale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "expert_tail",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "clamp_active",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_bscale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "expert_tail",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "clamp_active",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_bscale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "expert_tail",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "clamp_active",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    }
+  ],
+  "timings": [
+    {
+      "source_m": 16,
+      "experts": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "tokens": 1664,
+      "samples": [
+        {
+          "reference_ms": 0.3466240167617798,
+          "candidate_ms": 0.3473066488901774
+        },
+        {
+          "candidate_ms": 0.34756000836690265,
+          "reference_ms": 0.3461120128631592
+        },
+        {
+          "reference_ms": 0.3466240167617798,
+          "candidate_ms": 0.3476479848225911
+        },
+        {
+          "candidate_ms": 0.3479893207550049,
+          "reference_ms": 0.3463679949442546
+        },
+        {
+          "reference_ms": 0.3463679949442546,
+          "candidate_ms": 0.34756267070770264
+        },
+        {
+          "candidate_ms": 0.34782131512959796,
+          "reference_ms": 0.3466240167617798
+        },
+        {
+          "reference_ms": 0.34645334879557294,
+          "candidate_ms": 0.3476479848225911
+        },
+        {
+          "candidate_ms": 0.34730398654937744,
+          "reference_ms": 0.3463679949442546
+        },
+        {
+          "reference_ms": 0.34645334879557294,
+          "candidate_ms": 0.3476479848225911
+        }
+      ],
+      "reference_median_ms": 0.34645334879557294,
+      "candidate_median_ms": 0.3476479848225911,
+      "speedup": 0.996563661867254,
+      "reference_cv": 0.00048400965806238137,
+      "candidate_cv": 0.0006296749642821341
+    },
+    {
+      "source_m": 64,
+      "experts": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "tokens": 6656,
+      "samples": [
+        {
+          "reference_ms": 0.41275731722513836,
+          "candidate_ms": 0.4055039882659912
+        },
+        {
+          "candidate_ms": 0.4049893220265706,
+          "reference_ms": 0.41250133514404297
+        },
+        {
+          "reference_ms": 0.4129279851913452,
+          "candidate_ms": 0.4055039882659912
+        },
+        {
+          "candidate_ms": 0.40328534444173175,
+          "reference_ms": 0.40294134616851807
+        },
+        {
+          "reference_ms": 0.4025199810663859,
+          "candidate_ms": 0.39816534519195557
+        },
+        {
+          "candidate_ms": 0.3988453149795532,
+          "reference_ms": 0.4026026725769043
+        },
+        {
+          "reference_ms": 0.40251731872558594,
+          "candidate_ms": 0.3978240092595418
+        },
+        {
+          "candidate_ms": 0.398848017056783,
+          "reference_ms": 0.40354132652282715
+        },
+        {
+          "reference_ms": 0.4047360022862752,
+          "candidate_ms": 0.4005546569824219
+        }
+      ],
+      "reference_median_ms": 0.40354132652282715,
+      "candidate_median_ms": 0.4005546569824219,
+      "speedup": 1.0074563345809167,
+      "reference_cv": 0.011919833258954238,
+      "candidate_cv": 0.008215050947899384
+    },
+    {
+      "source_m": 128,
+      "experts": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "tokens": 13312,
+      "samples": [
+        {
+          "reference_ms": 0.7720959981282552,
+          "candidate_ms": 0.7470080057779948
+        },
+        {
+          "candidate_ms": 0.7374506791432699,
+          "reference_ms": 0.7284053166707357
+        },
+        {
+          "reference_ms": 0.7292586962381998,
+          "candidate_ms": 0.7019493579864502
+        },
+        {
+          "candidate_ms": 0.7031466960906982,
+          "reference_ms": 0.7343786557515463
+        },
+        {
+          "reference_ms": 0.7304533322652181,
+          "candidate_ms": 0.7289173603057861
+        },
+        {
+          "candidate_ms": 0.7304533322652181,
+          "reference_ms": 0.7649280230204264
+        },
+        {
+          "reference_ms": 0.7685120105743408,
+          "candidate_ms": 0.7482026418050131
+        },
+        {
+          "candidate_ms": 0.7507627010345459,
+          "reference_ms": 0.7743146419525146
+        },
+        {
+          "reference_ms": 0.7748266855875651,
+          "candidate_ms": 0.7512746651967367
+        }
+      ],
+      "reference_median_ms": 0.7649280230204264,
+      "candidate_median_ms": 0.7374506791432699,
+      "speedup": 1.0372599072104431,
+      "reference_cv": 0.028566881634644693,
+      "candidate_cv": 0.026298112700254762
+    }
+  ],
+  "source": {
+    "created_utc": "2026-11-21T07:44:07.586402+00:00",
+    "source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+    "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+    "derived_paired_source": "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_fc1_mainloop/paired_k128.py",
+    "derived_paired_sha256": "c8ace9389d6b5b77c114e18cb4d3adb0b741f3883ae84f6a3eeec1e7e535fe52",
+    "variants": {
+      "compact_a.py": "9d0854c15a9d4f7a538973cfd7a4b386bf59d38552b6855852a9139016b004a9",
+      "paired_compact_a.py": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+      "paired_compact_a_cta3.py": "72952cd542195770c317cb7b68af3955ea9e133c67f8c05a7f73e077cd27fbeb"
+    },
+    "GPU_tested": false,
+    "active": false,
+    "intent": "Remove half-empty A shared rows with bijective 4-vector XOR; preserve MMA operand bits and accumulation order; combine paired loop and higher occupancy",
+    "helper_source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/register_quant.py",
+    "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+    "gate_sources": {
+      "gate_gpu.py": "427abcdc7fd908796fc0e5478716d02839eaa0de7c0d51c471f533970ec6ada7",
+      "gate_launch.py": "25562fe1150c8272fcc28bdb4e3773e76a4e8881a07681aa89964b35a2d381be",
+      "run_screen.py": "515057a7fb162c7dea51ef97d0b0b09e672057715de111246461bcc77a654381",
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verify_cpu.py": "f3d51e79bf7434cfb9275437f9ca5312c22b9f294cf910b305737b5363638fcb"
+    }
+  },
+  "model_or_collective_test": false,
+  "formal_throughput_claim": null
+}

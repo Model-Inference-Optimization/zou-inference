@@ -1,0 +1,109 @@
+[api]
+base_url = "https://kate-fewer-farm-fine.trycloudflare.com/v1"
+api_key = ""
+model = "deepseek-v4-flash"
+sub_model = ""
+endpoint = "chat"
+timeout_s = 3600.0
+continuous_usage = true
+resolve_addrs = [
+    "104.16.230.132",
+    "104.16.231.132",
+    "2606:4700::6810:e684",
+    "2606:4700::6810:e784",
+]
+
+[api.extra_body]
+temperature = 0.0
+
+[api.extra_body.chat_template_kwargs]
+thinking = false
+
+[api.headers]
+
+[load]
+mode = "concurrency"
+concurrency = [
+    1,
+    4,
+    8,
+    32,
+    64,
+]
+rate = [
+    0.5,
+    1.0,
+    2.0,
+]
+arrival = "poisson"
+max_inflight = 128
+warmup_s = 0.0
+warmup_requests_per_lane = 10
+warmup_timeout_s = 1800.0
+duration_s = 1200.0
+max_requests = 0
+drain_s = 300.0
+cooldown_s = 30.0
+seed = 42
+
+[workload]
+kind = "agentx"
+path = "/home/gyr/inferoptim-bench/agentx/data/traces_256k.jsonl"
+scenarios = []
+think_scale = 1.0
+think_cap_s = 300.0
+cache_bust = true
+cache_namespace = ""
+history = "recorded"
+max_isl = 0
+min_main_requests = 2
+max_traces = 0
+subagents = true
+start_ratio_min = 0.25
+start_ratio_max = 0.75
+primer = true
+block_tokens = 64
+shared_prefix = 0.0
+
+[workload.scenario_weights]
+
+[workload.isl]
+dist = "fixed"
+value = 1024.0
+min = 0.0
+max = 0.0
+p50 = 0.0
+p90 = 0.0
+
+[workload.osl]
+dist = "fixed"
+value = 256.0
+min = 0.0
+max = 0.0
+p50 = 0.0
+p90 = 0.0
+
+[output]
+osl_mode = "exact"
+max_osl = 0
+natural_cap = 0
+send_min_tokens = true
+
+[sla]
+checks = []
+goodput = []
+
+[report]
+json_out = "/home/gyr/inferoptim-bench/var/jobs/7744daffb8d3408a863baecc0a6a68de/runner.json"
+requests_out = "/home/gyr/inferoptim-bench/var/jobs/7744daffb8d3408a863baecc0a6a68de/requests.jsonl"
+interval_s = 1.0
+gpus = 4.0
+percentiles = [
+    50.0,
+    75.0,
+    90.0,
+    95.0,
+    99.0,
+]
+label = "7744daffb8d3408a863baecc0a6a68de"
+

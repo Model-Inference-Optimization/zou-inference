@@ -1,0 +1,18 @@
+{
+  "derived_from": "runtime/patches/mixed_prefill_fulltile_research/worker.py",
+  "base_sha256": "ee584c850557e68551592600a4dfc1f9373fcfe938fcdf4e12dffb6ca4e38ec5",
+  "changes": [
+    "isolate runner-owned scratch by layer/device/CUDA-stream",
+    "retain host contract and padding-safe indices",
+    "compose existing packet worker, no active-worker mutation"
+  ],
+  "files": {
+    "worker.py": "02cc83bf100d93768ebdac0568f8300ff929b6d3ecefc2e3e8cceb38525042bc",
+    "extension.py": "345c0d594815c719e710655da89584021b381e36b2d9676dc2ead7d102214b35",
+    "gpu_concurrency_gate.py": "abe44cfa4d75e3961e41a8fa705c41d0c0267a69f5095c21e4766313f751ab12",
+    "runner_pool.py": "8e0ce2fe44f34d8df11bb2f9a90f7c7a0d44f0b5dce0e2caf8773a7a9e927305",
+    "verify_cpu.py": "b7f053626ef534667bb9d56b77d0ae85853a2566b06a336ba9b19c8172e0e452",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qualification": "CPU scratch ownership/thread-context checks and pinned-nightly DBO installer passed; GPU pending"
+}

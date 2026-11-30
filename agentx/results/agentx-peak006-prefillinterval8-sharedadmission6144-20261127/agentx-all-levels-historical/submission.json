@@ -1,0 +1,102 @@
+{
+  "submitted_at_utc": "2026-11-27T20:07:03.351484+00:00",
+  "job_id": "ce776c766c004b8e9d6c50615295ecd5",
+  "service_run": "agentx-peak006-prefillinterval8-sharedadmission6144-20261127",
+  "request": {
+    "profile": "agentx-256k-v1",
+    "url": "https://series-prev-ireland-nails.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "gpus": 4,
+    "concurrency": [
+      1,
+      4,
+      8,
+      32,
+      64
+    ],
+    "continuous_usage": true
+  },
+  "profile": {
+    "id": "agentx-256k-v1",
+    "description": "AgentX 256K traces through xbench, retaining primers, subagents and trace think time.",
+    "parameters": {
+      "suite": "agentx",
+      "agentx_dataset": "256k",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1,
+        2
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800,
+      "duration_s": 1200,
+      "drain_s": 300,
+      "cooldown_s": 30,
+      "think_scale": 1,
+      "output_mode": "exact",
+      "thinking": false,
+      "temperature": 0,
+      "seed": 42
+    },
+    "sha256": "ffaee4ffce903607faa750dd8d0ab93657395e6f12d8d8fe6e04fe517828d004"
+  },
+  "response": {
+    "id": "ce776c766c004b8e9d6c50615295ecd5",
+    "status": "queued",
+    "created": 1795810023.1898534,
+    "updated": 1795810023.1898534,
+    "spec": {
+      "url": "https://series-prev-ireland-nails.trycloudflare.com/v1",
+      "model": "deepseek-v4-flash",
+      "profile": "agentx-256k-v1",
+      "suite": "agentx",
+      "agentx_dataset": "256k",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800.0,
+      "duration_s": 1200.0,
+      "drain_s": 300.0,
+      "cooldown_s": 30.0,
+      "think_scale": 1.0,
+      "output_mode": "exact",
+      "continuous_usage": true,
+      "gpus": 4,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42,
+      "has_api_key": true
+    },
+    "progress": {},
+    "error": null,
+    "links": {
+      "self": "/v1/jobs/ce776c766c004b8e9d6c50615295ecd5",
+      "result": "/v1/jobs/ce776c766c004b8e9d6c50615295ecd5/result",
+      "cancel": "/v1/jobs/ce776c766c004b8e9d6c50615295ecd5/cancel"
+    },
+    "artifacts": {}
+  }
+}

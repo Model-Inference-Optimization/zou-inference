@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-21T07:22:01.217565+00:00",
+  "source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+  "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+  "variants": {
+    "paired_k128.py": "c8ace9389d6b5b77c114e18cb4d3adb0b741f3883ae84f6a3eeec1e7e535fe52",
+    "m64_stage3.py": "b54b37a3fb93af0d4b663f12360a280497f6e2d4424f2500719f10beb1255117",
+    "m128_cta1.py": "0c3a672c4e233209de45a6a52650ee9e9476be22440e48646fee7c6da7631e07"
+  },
+  "GPU_tested": false,
+  "active": false,
+  "intent": "Preserve/reinforce FC1 weight reuse while changing K-loop scheduling, asynchronous staging, or source-tile compute scope."
+}

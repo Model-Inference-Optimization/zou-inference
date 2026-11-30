@@ -1,0 +1,103 @@
+{
+  "job_id": "7744daffb8d3408a863baecc0a6a68de",
+  "submitted_at_utc": "2026-11-23T02:58:43.044170+00:00",
+  "request": {
+    "profile": "agentx-256k-v1",
+    "url": "https://kate-fewer-farm-fine.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "gpus": 4,
+    "concurrency": [
+      1,
+      4,
+      8,
+      32,
+      64
+    ],
+    "continuous_usage": true,
+    "api_key": "[REDACTED]"
+  },
+  "profile": {
+    "id": "agentx-256k-v1",
+    "description": "AgentX 256K traces through xbench, retaining primers, subagents and trace think time.",
+    "parameters": {
+      "suite": "agentx",
+      "agentx_dataset": "256k",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1,
+        2
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800,
+      "duration_s": 1200,
+      "drain_s": 300,
+      "cooldown_s": 30,
+      "think_scale": 1,
+      "output_mode": "exact",
+      "thinking": false,
+      "temperature": 0,
+      "seed": 42
+    },
+    "sha256": "ffaee4ffce903607faa750dd8d0ab93657395e6f12d8d8fe6e04fe517828d004"
+  },
+  "service_run": "candidate-cap128-reserve2g-20261123T014437Z-b9b6681e0665",
+  "response": {
+    "id": "7744daffb8d3408a863baecc0a6a68de",
+    "status": "queued",
+    "created": 1795402722.8880792,
+    "updated": 1795402722.8880792,
+    "spec": {
+      "url": "https://kate-fewer-farm-fine.trycloudflare.com/v1",
+      "model": "deepseek-v4-flash",
+      "profile": "agentx-256k-v1",
+      "suite": "agentx",
+      "agentx_dataset": "256k",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800.0,
+      "duration_s": 1200.0,
+      "drain_s": 300.0,
+      "cooldown_s": 30.0,
+      "think_scale": 1.0,
+      "output_mode": "exact",
+      "continuous_usage": true,
+      "gpus": 4,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42,
+      "has_api_key": true
+    },
+    "progress": {},
+    "error": null,
+    "links": {
+      "self": "/v1/jobs/7744daffb8d3408a863baecc0a6a68de",
+      "result": "/v1/jobs/7744daffb8d3408a863baecc0a6a68de/result",
+      "cancel": "/v1/jobs/7744daffb8d3408a863baecc0a6a68de/cancel"
+    },
+    "artifacts": {}
+  }
+}

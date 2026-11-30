@@ -1,0 +1,45 @@
+{
+  "status": "CPU_fake_composition_passed",
+  "GPU_used": false,
+  "CUDA_imported": false,
+  "synthetic_gate_fixtures": "in-memory ONLY; not files and not actual GPU evidence",
+  "checks": [
+    "actual_FC1_installer_bound_regquant",
+    "actual_FC2_installer_bound_all_factories",
+    "actual_final_compiler_identity",
+    "supported_factory_candidate",
+    "trellis_factory_parent",
+    "direct_factory_parent",
+    "N64_factory_parent",
+    "combined_compile_executed",
+    "combined_cache_key_FC1_and_FC2",
+    "FC1_stats_increment_under_FC2",
+    "unsupported_shape_declines_parent",
+    "unsupported_dtype_declines_parent",
+    "missing_explicit_key_rejected",
+    "gate_rejects_incomplete",
+    "gate_rejects_not_completed",
+    "gate_rejects_wrong_experts",
+    "gate_rejects_bad_guards",
+    "gate_rejects_stale_source",
+    "reject_loaded_worker",
+    "reject_loaded_worker",
+    "extension_parent_then_FC2",
+    "extension_preserves_parent_status"
+  ],
+  "FC1_stats": {
+    "compile_calls": 3,
+    "compute_shapes": {
+      "(64, 64, 2)": 3
+    }
+  },
+  "FC2_stats": {
+    "factory_candidate_calls": 5,
+    "factory_fallback_calls": 3,
+    "compile_shape_fallback_calls": 2,
+    "compile_calls": 1,
+    "compute_shapes": {
+      "(64, 64, 2, True)": 1
+    }
+  }
+}

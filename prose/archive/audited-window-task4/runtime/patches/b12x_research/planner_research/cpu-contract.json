@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "kind": "CPU source/config contract only; GPU not tested",
+  "cuda_initialized": false,
+  "decisions": [
+    {
+      "strategy": "ownership",
+      "tokens": 128,
+      "topk": 6,
+      "global_experts": 256,
+      "local_experts": 64,
+      "full_route_capacity": 768,
+      "expected_local_routes": 192,
+      "native_backend": "dynamic",
+      "native_tile_m": 16,
+      "selected_backend": "dynamic",
+      "selected_tile_m": 16,
+      "selected_route_mode": "grouped"
+    },
+    {
+      "strategy": "ownership",
+      "tokens": 384,
+      "topk": 6,
+      "global_experts": 256,
+      "local_experts": 64,
+      "full_route_capacity": 2304,
+      "expected_local_routes": 576,
+      "native_backend": "dynamic",
+      "native_tile_m": 64,
+      "selected_backend": "dynamic",
+      "selected_tile_m": 16,
+      "selected_route_mode": "grouped"
+    },
+    {
+      "strategy": "ownership",
+      "tokens": 512,
+      "topk": 6,
+      "global_experts": 256,
+      "local_experts": 64,
+      "full_route_capacity": 3072,
+      "expected_local_routes": 768,
+      "native_backend": "dynamic",
+      "native_tile_m": 64,
+      "selected_backend": "dynamic",
+      "selected_tile_m": 16,
+      "selected_route_mode": "grouped"
+    },
+    {
+      "strategy": "ownership",
+      "tokens": 1024,
+      "topk": 6,
+      "global_experts": 256,
+      "local_experts": 64,
+      "full_route_capacity": 6144,
+      "expected_local_routes": 1536,
+      "native_backend": "dynamic",
+      "native_tile_m": 64,
+      "selected_backend": "dynamic",
+      "selected_tile_m": 32,
+      "selected_route_mode": "grouped"
+    },
+    {
+      "strategy": "ownership",
+      "tokens": 2048,
+      "topk": 6,
+      "global_experts": 256,
+      "local_experts": 64,
+      "full_route_capacity": 12288,
+      "expected_local_routes": 3072,
+      "native_backend": "dynamic",
+      "native_tile_m": 64,
+      "selected_backend": "dynamic",
+      "selected_tile_m": 64,
+      "selected_route_mode": "grouped"
+    },
+    {
+      "strategy": "ownership",
+      "tokens": 8192,
+      "topk": 6,
+      "global_experts": 256,
+      "local_experts": 64,
+      "full_route_capacity": 49152,
+      "expected_local_routes": 12288,
+      "native_backend": "dynamic",
+      "native_tile_m": 64,
+      "selected_backend": "dynamic",
+      "selected_tile_m": 64,
+      "selected_route_mode": "grouped"
+    }
+  ],
+  "source_sha256": {
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/b12x_research/planner_research/verify_ownership_planner_cpu.py": "f616ffa52aa63949b9c577db8fadb5420c4fe64b95916461d599491c4b094878",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/b12x_research/planner_research/ownership_planner.py": "9f38419e0ab137ee39da154492a36d881c274b657f9b0082cdbb0007118e5576"
+  }
+}

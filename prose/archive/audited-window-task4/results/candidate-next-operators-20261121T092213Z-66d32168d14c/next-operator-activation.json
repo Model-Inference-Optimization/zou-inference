@@ -1,0 +1,1261 @@
+{
+  "run": "candidate-next-operators-20261121T092213Z-66d32168d14c",
+  "generation": "66d32168d14c493f90b09417748fc322",
+  "workers": [
+    {
+      "attention": {
+        "active": true,
+        "candidate_sha256": {
+          "csrc/prefill_dispatch.cu": "a66f83b07761c8d4b8d6b612a8503b8e55de1fd6342416b4eda3baecd67c1e25",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/barrier.cuh": "015f9507382fd2a6ad244078574c0f56f692c827619c879b44cfcb1833787615",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/common.cuh": "73b6af81827f4c96105d315a2683044f89fe5bbea7cc575281da18c12ccc7836",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/cp_async.cuh": "3f758121ff701fa33eaeeef7c3b0ae79c6508c305b89c9e8796e1c364a4560d4",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/matrix_memory.cuh": "aa0e5f9adac20b8eb29e225f75b2eff4962d1e13792deb53105ebbc795f41252",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120.cuh": "ab0e9962c610845f39b5bc97eba2e2264ad041b63d2971e55fcc9d20055bb486",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120_nvfp4.cuh": "8e469edd1bcd75ecbdc468762287f3bd22af7457d67e4acc89e79c1538e9570a",
+          "include/flashinfer/attention/sparse_mla_sm120/common/d2_load_b.cuh": "bcb8dec92916bc802853268a431f5ec53f8ea771fa6dab6b0f647912993a2d20",
+          "include/flashinfer/attention/sparse_mla_sm120/common/kv_cache_io.cuh": "75f97c83426fe781264c7426aef6ba20bab49e74758ac4991cbe5c48d3689186",
+          "include/flashinfer/attention/sparse_mla_sm120/common/lse.cuh": "6d290586bba677bf0c93e30c8b32a581d8b086a0402a2edc35384849a77e6d32",
+          "include/flashinfer/attention/sparse_mla_sm120/common/zero_row.cuh": "4e5e7b2ec81006477f9910d9dafc1084c5eaebf1c16559e88c324cce785ad4e5",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_quantization.cuh": "034df4c539b92bcb7752c9bd8cf994b470984a43e0a5da2b45b3ba57f2c6be8a",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt.cuh": "2f61facf93d3ce4d1455d3865ca6740fe8467e14580fff5485cfd165bda7db0b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt_layout.cuh": "a2a9c057b0cbfe5ee8c51725edf0f290540009f5a40fdd7770819e1c05c2d39b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/online_softmax.cuh": "4b7110122e9576d72f4f40ab9b999e4f95f33738d69cf21f8f8a5448c382c459",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/packed_to_bf16.cuh": "317b3c1e517268503cd9f217b4d12807b60bbc35c82da202dcc6b4efe05315ca",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_rope.cuh": "d0a4175f85be2e2a2434120fba9e9d53db4bee98b01ed6db59e049d3e7e9c787",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_stage.cuh": "0f2a08547897ed3c132251d8d7dd407562e77276fa7892fb2309ecfebb71f18d",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/scale_mma.cuh": "3a0bdb43d15f4205496ece85f3d7b46b1b22d44512a4768d6cc409b0db5badbc",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/tile_traits.cuh": "ee3b27cf19ea91761a69c9fd7566bf130687b8258e7d8dabaead94c6470b5daf",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/warp_tiles.cuh": "ab4e4a0b7824b687b31486b5dce2ef22134cac9cd25dd43066dbd8968ff65720",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_params.cuh": "a75435f949382965641287854e0dd43e9165f1ed4a5703908bab01cd58bd6dd2",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_plan.h": "c203689ed6a7027174fea24d1890c1a96e168b2bcf59656e35c8e589a8b0afb3",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/decode_launch.cuh": "f4c85ed793213715910b3cab0517384657f0e6446b24180c21bfc58e9d354927",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/dsv4_nvfp4_launch.cuh": "df48a040a4f9aef59539ab43631ae89eb7d8542f53f096a0e4645201b0b9a18a",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/launch_validation.cuh": "76b9dfdcd95ff48f77f8d6074dd2bcdd4d8ce0c3d2d9cc0079e4f5dba8ad2482",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/merge.cuh": "6ce18adedd26206520f9cbb1ad20abc88397497bd038bbfd306c3b2cdfdcf573",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh": "e5b72744d62f4841e0c0a16f8f0526cd5cd3761c60e978fdae1da6d82f1c625f",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_result.h": "66c6f3995c52e4642fece7508f8f7610d85bd1b7a2f922f2914650b0309da0d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/decode.cuh": "15d4a869ce1a2da17f5a49b8426746c1d0e5e6b5cc9ebde7820627780436acfd",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/resources.cuh": "bf8e294262c8d536e48d54db694632da1bf7cd648d96ef6d81a9caefa8237edf",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/decode.cuh": "74ac89abb907798e5b5daa8e71172781dfa1c89a02e37c9ca272ee70a34fae2a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/prefill.cuh": "81d9273d80d2c9f96bdba9b8f23b8a9a344a53ce074c7178b1d4179bea82672e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/resources.cuh": "d64fc41739f7d5952ccb6027daec79203b7dbc803667bda5d28f32bec5032567",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/convert.cuh": "20fac579d54256010ffda52743cd855a553d23e0256f65ff9f900d226727263d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/decode_schedule.cuh": "ff020cfef16cf074673b042de25b406688c870fc011bffe82697f62fd47aad59",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_gather.cuh": "abb36af56cca9f4d6f3478c48db4272b1fa683991fde627913043de12b6ada5e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_schedule.cuh": "2265633a418a0e644aca651147782b6fa44f03e12076af3c551b0153924b881c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/resources.cuh": "6fafe87fb1484456effc0df44a520a7c47238e352b6ecf42c104a91b79c12f09",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/decode.cuh": "5b8bae644aaee08c5d8e6ea229d41887847057f1517cce9fb2c55f7cd670d31d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/gather.cuh": "be40909985fafaf1a3a0a539a31e68d37acc2d66223b47fb0bab7d9622b02f92",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/grouped_attention.cuh": "8c9aa59601f4b2cebba43e3c6cf26c5fcea9b6fb92dc19f3f2416c9e1301402c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/q_stage.cuh": "2633bf93305642884c51025d873e515872f9919341d0541b86afa96a93f0ee74",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/resources.cuh": "7ac10d01ef82647ab391072c10c803b183143ee8ff280d8e26b80b6e4bd7d37a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/decode.cuh": "cf7fa22351333e855ed4f499d89a9fba3e612ce5000f46e3e03b3e5e6c0e2552",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/resources.cuh": "b9d0421b02d147e5262ca03c3d126c6a1af3a70c8e791cc8faf1ac976245c009",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_common.cuh": "a057e84ddfa3c1cda8f2ca0439eac5fd192767d8bd186d34b2a3e8dda9112fae",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_mg.cuh": "d6fcba66af07aaff640ae5a1bab19af416d1b41cd17071960bf9e80a9532a912",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_sg.cuh": "cd3dcc173a6dbd4a876557fac071ca5a02c9dd1327ae97b5d9a620ea81ad28d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_swapab.cuh": "e99fddd39a2bee1056b3fb8c768d5c39856200b5dc164cf9bd10d2c116b15eeb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/resources.cuh": "93c5f4eb2eda378edcdc0e2a1c2ff93fa210ced467f7e4ef801f8f5bccbfef0e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/smem_layout.cuh": "149405520938a9ccdc8da8c76ad194434e2cb2166a072d43a0e06817a0c2ea29",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/tile_config.cuh": "55886c9d6736025cddd63c6b5a4489b0dd4714900754a6ed324bab3bc65269eb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/xv_rope_mma.cuh": "557ca13ad1c149414e8c6357ea0f9b3702c4375fac143ff21e02d4b10c077255",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv41_layout.cuh": "ce998eac819be4599c3945c628bfd7ff94118a98ac1822ee1033de10bc64b05b",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_geometry.cuh": "2e5132382b4f77ec936b06373b845c353d1376b5dc1854b31df3868cacebac87",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_nvfp4_layout.cuh": "f9d500e818534be07def938d20ec34415f5659dd6978cac6a90d5a34a73c5a1f",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_cache_traits.cuh": "5aadffcbb31b017cd7136bb53570b92632500389d8466323497125a8029f60fb",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_storage.cuh": "417f0bc55289e70832177955dd73c5865b2f21ac927f25d7d74943af9a254124",
+          "include/flashinfer/attention/sparse_mla_sm120/model/model_type.h": "1d015ccc8e9c03d1d939d5a37078ee7e1042aa34863a6df61b2c4c4bdbf3d424",
+          "include/flashinfer/attention/sparse_mla_sm120/model/scale_convert.cuh": "6289618364e2397b1ee4ca7f01d600b76056846884bba11719442ba3359e5d6c",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/stage_contracts.cuh": "e4efdded49a8a0defde97b2fe0146bbc7472b7b3e5d5a425730cc72057f7c7c1",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/staged_pipeline.cuh": "152cd982b35ffe4c0e9478c0f7f332e3359aeacf8b97a1bbc228289603e15cb2"
+        },
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "flashinfer.jit.mla",
+          "flashinfer.mla._sparse_mla_sm120._execution"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/attention-native-load-screen-20261121T080326Z/gate.json",
+        "gate_sha256": "655809cb7c975629c1e9a65423a4be8807f10dfbbaac69f56b38838719d9c677",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "module_name": "task4_sparse_mla_sm120_native_PV_B_13d14c710354cb79",
+        "stats": {
+          "factory_calls": 0
+        }
+      },
+      "data_parallel_rank": 0,
+      "fc1": {
+        "active": true,
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "extension_sha256": "2c0f6c0ba2760bb6249c0195171e945d54ee28488fe442599f18cfd4babfb639",
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase1",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "materialized_fc1_regquant_20261115.phase1_register"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/fc1-schedule-screen-20261121T075115Z/paired_compact_a/summary.json",
+        "gate_sha256": "d65b9dba5d511b730f75f3e3c5b0c6339570632906c0c4a16c16182603576784",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+        "integration_sha256": "24098aac8559ab731c51e3d860e8b06468f7835d9c28a1863a988cd37bb5f8df",
+        "model_correctness": "pending",
+        "parent_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+        "source_sha256": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+        "stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "variant": "paired_compact_a"
+      },
+      "fc2": {
+        "active": true,
+        "candidate_manifest_sha256": "89211ffd6f45ad81c3853e2a8dbd41d43ffa0eb033fbf6797c39c68c359e03ef",
+        "captured_graph_hot_switch": false,
+        "compile_closure_digest": "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile",
+          "moe_fp8_packet_regquant_20261114.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase2",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "moe_fp8_packet_regquant_20261114.packet_dynamic"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/fc2-e64/summary.json",
+        "gate_sha256": "a0659969ef8de40ee7c8f724de2836c3361f4986dc2191318534d7894b972237",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "manifest_sha256": "24b0df11f977226eba5259185c3872e2ef4e89ece6abbbcdf8c04fadebf05a95",
+        "model_correctness": "pending",
+        "parent_fc1_stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "stats": {
+          "compile_calls": 0,
+          "compile_shape_fallback_calls": 0,
+          "compute_shapes": {},
+          "factory_candidate_calls": 0,
+          "factory_fallback_calls": 0
+        }
+      },
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "indexer": {
+        "active": true,
+        "evidence": {
+          "fragpair_sha256": "262e7dec68bafcb504f468291ff2b73851f4767e7e9c2d3ba66b3e57453214df",
+          "integration_sha256": "8e83f7d3bacc9b35e4ee6270c559deb56de2126f79f59e6d315704a7481ab2b4",
+          "launcher_sha256": "6163b0975c838adcd20176fef83172ded2580caab1873477964f12eb7b5745ba",
+          "library_sha256": "eef222ebfaa39f8658465e09e529c8f6edf3634739b1954ee214db4925e061ca",
+          "upstream_sha256": "6f6dbf1158c2e5571bb90835a673f74cfc64f4c28e22a0f3f77ce73c554d702c"
+        },
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "min_rows": 384,
+        "module": "vllm.model_executor.layers.sparse_attn_indexer"
+      },
+      "packet": {
+        "active": true,
+        "captured_graphs_hot_switch_supported": false,
+        "collective_protocol_changed": false,
+        "end_to_end_gain": null,
+        "event_protocol_changed": false,
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/packet/gate.json",
+        "gate_sha256": "e5e37dc9dae3e238a47c7d299b2933ae5ae2830f325c9f06986760a9d61f557a",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "packet_layout_changed": false,
+        "replacement": "module producer functions shared by eager/mixed/graph adapter",
+        "sources": {
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/compiler.py": "58242c8ccc5981b054f84142aac4e4b7dbb630271f95d0f1f16448f33c7f9cd3",
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/agrs_async_nightly/agrs_async_nightly.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py": "46c405217a23cd5d1a44e6a8a101beed23de887f6885156ce571b4c5964dd92d",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/mixed_overlay.py": "37dbdba174502157cde93e7c34c108c2ca205e3feb4eaec2a6f3e44380817ebd",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/integration.py": "0fca225009895259b0720d21a16790f11c6763ed32e5ff3904ec6ef79769bc31",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py": "9012645f578a8ef3e1b87b23868050afe134b4ba2561731177392684172df68a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py": "b8028b1d1a8612d2225fefb43e589ab0b7dcc3b9d2361c7fdaace3eec0e890c2",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/packet_layout.py": "29b8c32a08b2530782f6df82a75f725d1aaac7777a2b1d2a9192e524ccf1ce6a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/source_quant_packet.py": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/worker_bootstrap.py": "5eb69b4d521abcb34006e585298990c86d96bc1fe55e29898e8d6ff38c6d7deb",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packet_graph_overlap_research/integration.py": "d78df1e2968890ed7fec68c03fa43712023d0db3ca88d5c135a9afaf3157df9f",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "chain_gpu.py": "1e703939b9bc69b8dd393ac90309579d0d8602b9daeec1aba96d03b7dc467fd2",
+          "compile_cpu.py": "6e6a6e094a624bea449810194ae0d17ba88e55ca75bd3e01fe0100d317edc2cf",
+          "extension.py": "7f027627a8e7c2972396ccd3ebb32443facfe52048c1cfdb99b71ab63140aa77",
+          "gate_gpu.py": "5e5b2562e28db6d7bc8f8da6758959a77ddc4b3ddadae6579db30ab28d2ca07a",
+          "integration.py": "9c575317fbd6ff7becc166438890b9c88caf2ae34b0418bc336573d1d319f0c9",
+          "producer.py": "edd534a23d1bdd49ae2197493583a4f94da259f72815bbd397c62a3c3f37d7c7",
+          "verify_cpu.py": "ebca9d660d568b66e9b56218cdb838695b3de7d5113c30657671a075e8aba4da"
+        }
+      },
+      "pid": 2295305
+    },
+    {
+      "attention": {
+        "active": true,
+        "candidate_sha256": {
+          "csrc/prefill_dispatch.cu": "a66f83b07761c8d4b8d6b612a8503b8e55de1fd6342416b4eda3baecd67c1e25",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/barrier.cuh": "015f9507382fd2a6ad244078574c0f56f692c827619c879b44cfcb1833787615",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/common.cuh": "73b6af81827f4c96105d315a2683044f89fe5bbea7cc575281da18c12ccc7836",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/cp_async.cuh": "3f758121ff701fa33eaeeef7c3b0ae79c6508c305b89c9e8796e1c364a4560d4",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/matrix_memory.cuh": "aa0e5f9adac20b8eb29e225f75b2eff4962d1e13792deb53105ebbc795f41252",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120.cuh": "ab0e9962c610845f39b5bc97eba2e2264ad041b63d2971e55fcc9d20055bb486",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120_nvfp4.cuh": "8e469edd1bcd75ecbdc468762287f3bd22af7457d67e4acc89e79c1538e9570a",
+          "include/flashinfer/attention/sparse_mla_sm120/common/d2_load_b.cuh": "bcb8dec92916bc802853268a431f5ec53f8ea771fa6dab6b0f647912993a2d20",
+          "include/flashinfer/attention/sparse_mla_sm120/common/kv_cache_io.cuh": "75f97c83426fe781264c7426aef6ba20bab49e74758ac4991cbe5c48d3689186",
+          "include/flashinfer/attention/sparse_mla_sm120/common/lse.cuh": "6d290586bba677bf0c93e30c8b32a581d8b086a0402a2edc35384849a77e6d32",
+          "include/flashinfer/attention/sparse_mla_sm120/common/zero_row.cuh": "4e5e7b2ec81006477f9910d9dafc1084c5eaebf1c16559e88c324cce785ad4e5",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_quantization.cuh": "034df4c539b92bcb7752c9bd8cf994b470984a43e0a5da2b45b3ba57f2c6be8a",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt.cuh": "2f61facf93d3ce4d1455d3865ca6740fe8467e14580fff5485cfd165bda7db0b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt_layout.cuh": "a2a9c057b0cbfe5ee8c51725edf0f290540009f5a40fdd7770819e1c05c2d39b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/online_softmax.cuh": "4b7110122e9576d72f4f40ab9b999e4f95f33738d69cf21f8f8a5448c382c459",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/packed_to_bf16.cuh": "317b3c1e517268503cd9f217b4d12807b60bbc35c82da202dcc6b4efe05315ca",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_rope.cuh": "d0a4175f85be2e2a2434120fba9e9d53db4bee98b01ed6db59e049d3e7e9c787",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_stage.cuh": "0f2a08547897ed3c132251d8d7dd407562e77276fa7892fb2309ecfebb71f18d",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/scale_mma.cuh": "3a0bdb43d15f4205496ece85f3d7b46b1b22d44512a4768d6cc409b0db5badbc",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/tile_traits.cuh": "ee3b27cf19ea91761a69c9fd7566bf130687b8258e7d8dabaead94c6470b5daf",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/warp_tiles.cuh": "ab4e4a0b7824b687b31486b5dce2ef22134cac9cd25dd43066dbd8968ff65720",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_params.cuh": "a75435f949382965641287854e0dd43e9165f1ed4a5703908bab01cd58bd6dd2",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_plan.h": "c203689ed6a7027174fea24d1890c1a96e168b2bcf59656e35c8e589a8b0afb3",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/decode_launch.cuh": "f4c85ed793213715910b3cab0517384657f0e6446b24180c21bfc58e9d354927",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/dsv4_nvfp4_launch.cuh": "df48a040a4f9aef59539ab43631ae89eb7d8542f53f096a0e4645201b0b9a18a",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/launch_validation.cuh": "76b9dfdcd95ff48f77f8d6074dd2bcdd4d8ce0c3d2d9cc0079e4f5dba8ad2482",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/merge.cuh": "6ce18adedd26206520f9cbb1ad20abc88397497bd038bbfd306c3b2cdfdcf573",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh": "e5b72744d62f4841e0c0a16f8f0526cd5cd3761c60e978fdae1da6d82f1c625f",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_result.h": "66c6f3995c52e4642fece7508f8f7610d85bd1b7a2f922f2914650b0309da0d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/decode.cuh": "15d4a869ce1a2da17f5a49b8426746c1d0e5e6b5cc9ebde7820627780436acfd",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/resources.cuh": "bf8e294262c8d536e48d54db694632da1bf7cd648d96ef6d81a9caefa8237edf",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/decode.cuh": "74ac89abb907798e5b5daa8e71172781dfa1c89a02e37c9ca272ee70a34fae2a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/prefill.cuh": "81d9273d80d2c9f96bdba9b8f23b8a9a344a53ce074c7178b1d4179bea82672e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/resources.cuh": "d64fc41739f7d5952ccb6027daec79203b7dbc803667bda5d28f32bec5032567",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/convert.cuh": "20fac579d54256010ffda52743cd855a553d23e0256f65ff9f900d226727263d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/decode_schedule.cuh": "ff020cfef16cf074673b042de25b406688c870fc011bffe82697f62fd47aad59",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_gather.cuh": "abb36af56cca9f4d6f3478c48db4272b1fa683991fde627913043de12b6ada5e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_schedule.cuh": "2265633a418a0e644aca651147782b6fa44f03e12076af3c551b0153924b881c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/resources.cuh": "6fafe87fb1484456effc0df44a520a7c47238e352b6ecf42c104a91b79c12f09",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/decode.cuh": "5b8bae644aaee08c5d8e6ea229d41887847057f1517cce9fb2c55f7cd670d31d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/gather.cuh": "be40909985fafaf1a3a0a539a31e68d37acc2d66223b47fb0bab7d9622b02f92",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/grouped_attention.cuh": "8c9aa59601f4b2cebba43e3c6cf26c5fcea9b6fb92dc19f3f2416c9e1301402c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/q_stage.cuh": "2633bf93305642884c51025d873e515872f9919341d0541b86afa96a93f0ee74",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/resources.cuh": "7ac10d01ef82647ab391072c10c803b183143ee8ff280d8e26b80b6e4bd7d37a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/decode.cuh": "cf7fa22351333e855ed4f499d89a9fba3e612ce5000f46e3e03b3e5e6c0e2552",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/resources.cuh": "b9d0421b02d147e5262ca03c3d126c6a1af3a70c8e791cc8faf1ac976245c009",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_common.cuh": "a057e84ddfa3c1cda8f2ca0439eac5fd192767d8bd186d34b2a3e8dda9112fae",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_mg.cuh": "d6fcba66af07aaff640ae5a1bab19af416d1b41cd17071960bf9e80a9532a912",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_sg.cuh": "cd3dcc173a6dbd4a876557fac071ca5a02c9dd1327ae97b5d9a620ea81ad28d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_swapab.cuh": "e99fddd39a2bee1056b3fb8c768d5c39856200b5dc164cf9bd10d2c116b15eeb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/resources.cuh": "93c5f4eb2eda378edcdc0e2a1c2ff93fa210ced467f7e4ef801f8f5bccbfef0e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/smem_layout.cuh": "149405520938a9ccdc8da8c76ad194434e2cb2166a072d43a0e06817a0c2ea29",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/tile_config.cuh": "55886c9d6736025cddd63c6b5a4489b0dd4714900754a6ed324bab3bc65269eb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/xv_rope_mma.cuh": "557ca13ad1c149414e8c6357ea0f9b3702c4375fac143ff21e02d4b10c077255",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv41_layout.cuh": "ce998eac819be4599c3945c628bfd7ff94118a98ac1822ee1033de10bc64b05b",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_geometry.cuh": "2e5132382b4f77ec936b06373b845c353d1376b5dc1854b31df3868cacebac87",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_nvfp4_layout.cuh": "f9d500e818534be07def938d20ec34415f5659dd6978cac6a90d5a34a73c5a1f",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_cache_traits.cuh": "5aadffcbb31b017cd7136bb53570b92632500389d8466323497125a8029f60fb",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_storage.cuh": "417f0bc55289e70832177955dd73c5865b2f21ac927f25d7d74943af9a254124",
+          "include/flashinfer/attention/sparse_mla_sm120/model/model_type.h": "1d015ccc8e9c03d1d939d5a37078ee7e1042aa34863a6df61b2c4c4bdbf3d424",
+          "include/flashinfer/attention/sparse_mla_sm120/model/scale_convert.cuh": "6289618364e2397b1ee4ca7f01d600b76056846884bba11719442ba3359e5d6c",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/stage_contracts.cuh": "e4efdded49a8a0defde97b2fe0146bbc7472b7b3e5d5a425730cc72057f7c7c1",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/staged_pipeline.cuh": "152cd982b35ffe4c0e9478c0f7f332e3359aeacf8b97a1bbc228289603e15cb2"
+        },
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "flashinfer.jit.mla",
+          "flashinfer.mla._sparse_mla_sm120._execution"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/attention-native-load-screen-20261121T080326Z/gate.json",
+        "gate_sha256": "655809cb7c975629c1e9a65423a4be8807f10dfbbaac69f56b38838719d9c677",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "module_name": "task4_sparse_mla_sm120_native_PV_B_13d14c710354cb79",
+        "stats": {
+          "factory_calls": 0
+        }
+      },
+      "data_parallel_rank": 1,
+      "fc1": {
+        "active": true,
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "extension_sha256": "2c0f6c0ba2760bb6249c0195171e945d54ee28488fe442599f18cfd4babfb639",
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase1",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "materialized_fc1_regquant_20261115.phase1_register"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/fc1-schedule-screen-20261121T075115Z/paired_compact_a/summary.json",
+        "gate_sha256": "d65b9dba5d511b730f75f3e3c5b0c6339570632906c0c4a16c16182603576784",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+        "integration_sha256": "24098aac8559ab731c51e3d860e8b06468f7835d9c28a1863a988cd37bb5f8df",
+        "model_correctness": "pending",
+        "parent_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+        "source_sha256": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+        "stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "variant": "paired_compact_a"
+      },
+      "fc2": {
+        "active": true,
+        "candidate_manifest_sha256": "89211ffd6f45ad81c3853e2a8dbd41d43ffa0eb033fbf6797c39c68c359e03ef",
+        "captured_graph_hot_switch": false,
+        "compile_closure_digest": "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile",
+          "moe_fp8_packet_regquant_20261114.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase2",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "moe_fp8_packet_regquant_20261114.packet_dynamic"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/fc2-e64/summary.json",
+        "gate_sha256": "a0659969ef8de40ee7c8f724de2836c3361f4986dc2191318534d7894b972237",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "manifest_sha256": "24b0df11f977226eba5259185c3872e2ef4e89ece6abbbcdf8c04fadebf05a95",
+        "model_correctness": "pending",
+        "parent_fc1_stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "stats": {
+          "compile_calls": 0,
+          "compile_shape_fallback_calls": 0,
+          "compute_shapes": {},
+          "factory_candidate_calls": 0,
+          "factory_fallback_calls": 0
+        }
+      },
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "indexer": {
+        "active": true,
+        "evidence": {
+          "fragpair_sha256": "262e7dec68bafcb504f468291ff2b73851f4767e7e9c2d3ba66b3e57453214df",
+          "integration_sha256": "8e83f7d3bacc9b35e4ee6270c559deb56de2126f79f59e6d315704a7481ab2b4",
+          "launcher_sha256": "6163b0975c838adcd20176fef83172ded2580caab1873477964f12eb7b5745ba",
+          "library_sha256": "eef222ebfaa39f8658465e09e529c8f6edf3634739b1954ee214db4925e061ca",
+          "upstream_sha256": "6f6dbf1158c2e5571bb90835a673f74cfc64f4c28e22a0f3f77ce73c554d702c"
+        },
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "min_rows": 384,
+        "module": "vllm.model_executor.layers.sparse_attn_indexer"
+      },
+      "packet": {
+        "active": true,
+        "captured_graphs_hot_switch_supported": false,
+        "collective_protocol_changed": false,
+        "end_to_end_gain": null,
+        "event_protocol_changed": false,
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/packet/gate.json",
+        "gate_sha256": "e5e37dc9dae3e238a47c7d299b2933ae5ae2830f325c9f06986760a9d61f557a",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "packet_layout_changed": false,
+        "replacement": "module producer functions shared by eager/mixed/graph adapter",
+        "sources": {
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/compiler.py": "58242c8ccc5981b054f84142aac4e4b7dbb630271f95d0f1f16448f33c7f9cd3",
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/agrs_async_nightly/agrs_async_nightly.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py": "46c405217a23cd5d1a44e6a8a101beed23de887f6885156ce571b4c5964dd92d",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/mixed_overlay.py": "37dbdba174502157cde93e7c34c108c2ca205e3feb4eaec2a6f3e44380817ebd",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/integration.py": "0fca225009895259b0720d21a16790f11c6763ed32e5ff3904ec6ef79769bc31",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py": "9012645f578a8ef3e1b87b23868050afe134b4ba2561731177392684172df68a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py": "b8028b1d1a8612d2225fefb43e589ab0b7dcc3b9d2361c7fdaace3eec0e890c2",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/packet_layout.py": "29b8c32a08b2530782f6df82a75f725d1aaac7777a2b1d2a9192e524ccf1ce6a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/source_quant_packet.py": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/worker_bootstrap.py": "5eb69b4d521abcb34006e585298990c86d96bc1fe55e29898e8d6ff38c6d7deb",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packet_graph_overlap_research/integration.py": "d78df1e2968890ed7fec68c03fa43712023d0db3ca88d5c135a9afaf3157df9f",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "chain_gpu.py": "1e703939b9bc69b8dd393ac90309579d0d8602b9daeec1aba96d03b7dc467fd2",
+          "compile_cpu.py": "6e6a6e094a624bea449810194ae0d17ba88e55ca75bd3e01fe0100d317edc2cf",
+          "extension.py": "7f027627a8e7c2972396ccd3ebb32443facfe52048c1cfdb99b71ab63140aa77",
+          "gate_gpu.py": "5e5b2562e28db6d7bc8f8da6758959a77ddc4b3ddadae6579db30ab28d2ca07a",
+          "integration.py": "9c575317fbd6ff7becc166438890b9c88caf2ae34b0418bc336573d1d319f0c9",
+          "producer.py": "edd534a23d1bdd49ae2197493583a4f94da259f72815bbd397c62a3c3f37d7c7",
+          "verify_cpu.py": "ebca9d660d568b66e9b56218cdb838695b3de7d5113c30657671a075e8aba4da"
+        }
+      },
+      "pid": 2295304
+    },
+    {
+      "attention": {
+        "active": true,
+        "candidate_sha256": {
+          "csrc/prefill_dispatch.cu": "a66f83b07761c8d4b8d6b612a8503b8e55de1fd6342416b4eda3baecd67c1e25",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/barrier.cuh": "015f9507382fd2a6ad244078574c0f56f692c827619c879b44cfcb1833787615",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/common.cuh": "73b6af81827f4c96105d315a2683044f89fe5bbea7cc575281da18c12ccc7836",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/cp_async.cuh": "3f758121ff701fa33eaeeef7c3b0ae79c6508c305b89c9e8796e1c364a4560d4",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/matrix_memory.cuh": "aa0e5f9adac20b8eb29e225f75b2eff4962d1e13792deb53105ebbc795f41252",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120.cuh": "ab0e9962c610845f39b5bc97eba2e2264ad041b63d2971e55fcc9d20055bb486",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120_nvfp4.cuh": "8e469edd1bcd75ecbdc468762287f3bd22af7457d67e4acc89e79c1538e9570a",
+          "include/flashinfer/attention/sparse_mla_sm120/common/d2_load_b.cuh": "bcb8dec92916bc802853268a431f5ec53f8ea771fa6dab6b0f647912993a2d20",
+          "include/flashinfer/attention/sparse_mla_sm120/common/kv_cache_io.cuh": "75f97c83426fe781264c7426aef6ba20bab49e74758ac4991cbe5c48d3689186",
+          "include/flashinfer/attention/sparse_mla_sm120/common/lse.cuh": "6d290586bba677bf0c93e30c8b32a581d8b086a0402a2edc35384849a77e6d32",
+          "include/flashinfer/attention/sparse_mla_sm120/common/zero_row.cuh": "4e5e7b2ec81006477f9910d9dafc1084c5eaebf1c16559e88c324cce785ad4e5",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_quantization.cuh": "034df4c539b92bcb7752c9bd8cf994b470984a43e0a5da2b45b3ba57f2c6be8a",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt.cuh": "2f61facf93d3ce4d1455d3865ca6740fe8467e14580fff5485cfd165bda7db0b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt_layout.cuh": "a2a9c057b0cbfe5ee8c51725edf0f290540009f5a40fdd7770819e1c05c2d39b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/online_softmax.cuh": "4b7110122e9576d72f4f40ab9b999e4f95f33738d69cf21f8f8a5448c382c459",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/packed_to_bf16.cuh": "317b3c1e517268503cd9f217b4d12807b60bbc35c82da202dcc6b4efe05315ca",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_rope.cuh": "d0a4175f85be2e2a2434120fba9e9d53db4bee98b01ed6db59e049d3e7e9c787",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_stage.cuh": "0f2a08547897ed3c132251d8d7dd407562e77276fa7892fb2309ecfebb71f18d",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/scale_mma.cuh": "3a0bdb43d15f4205496ece85f3d7b46b1b22d44512a4768d6cc409b0db5badbc",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/tile_traits.cuh": "ee3b27cf19ea91761a69c9fd7566bf130687b8258e7d8dabaead94c6470b5daf",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/warp_tiles.cuh": "ab4e4a0b7824b687b31486b5dce2ef22134cac9cd25dd43066dbd8968ff65720",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_params.cuh": "a75435f949382965641287854e0dd43e9165f1ed4a5703908bab01cd58bd6dd2",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_plan.h": "c203689ed6a7027174fea24d1890c1a96e168b2bcf59656e35c8e589a8b0afb3",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/decode_launch.cuh": "f4c85ed793213715910b3cab0517384657f0e6446b24180c21bfc58e9d354927",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/dsv4_nvfp4_launch.cuh": "df48a040a4f9aef59539ab43631ae89eb7d8542f53f096a0e4645201b0b9a18a",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/launch_validation.cuh": "76b9dfdcd95ff48f77f8d6074dd2bcdd4d8ce0c3d2d9cc0079e4f5dba8ad2482",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/merge.cuh": "6ce18adedd26206520f9cbb1ad20abc88397497bd038bbfd306c3b2cdfdcf573",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh": "e5b72744d62f4841e0c0a16f8f0526cd5cd3761c60e978fdae1da6d82f1c625f",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_result.h": "66c6f3995c52e4642fece7508f8f7610d85bd1b7a2f922f2914650b0309da0d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/decode.cuh": "15d4a869ce1a2da17f5a49b8426746c1d0e5e6b5cc9ebde7820627780436acfd",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/resources.cuh": "bf8e294262c8d536e48d54db694632da1bf7cd648d96ef6d81a9caefa8237edf",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/decode.cuh": "74ac89abb907798e5b5daa8e71172781dfa1c89a02e37c9ca272ee70a34fae2a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/prefill.cuh": "81d9273d80d2c9f96bdba9b8f23b8a9a344a53ce074c7178b1d4179bea82672e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/resources.cuh": "d64fc41739f7d5952ccb6027daec79203b7dbc803667bda5d28f32bec5032567",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/convert.cuh": "20fac579d54256010ffda52743cd855a553d23e0256f65ff9f900d226727263d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/decode_schedule.cuh": "ff020cfef16cf074673b042de25b406688c870fc011bffe82697f62fd47aad59",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_gather.cuh": "abb36af56cca9f4d6f3478c48db4272b1fa683991fde627913043de12b6ada5e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_schedule.cuh": "2265633a418a0e644aca651147782b6fa44f03e12076af3c551b0153924b881c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/resources.cuh": "6fafe87fb1484456effc0df44a520a7c47238e352b6ecf42c104a91b79c12f09",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/decode.cuh": "5b8bae644aaee08c5d8e6ea229d41887847057f1517cce9fb2c55f7cd670d31d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/gather.cuh": "be40909985fafaf1a3a0a539a31e68d37acc2d66223b47fb0bab7d9622b02f92",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/grouped_attention.cuh": "8c9aa59601f4b2cebba43e3c6cf26c5fcea9b6fb92dc19f3f2416c9e1301402c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/q_stage.cuh": "2633bf93305642884c51025d873e515872f9919341d0541b86afa96a93f0ee74",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/resources.cuh": "7ac10d01ef82647ab391072c10c803b183143ee8ff280d8e26b80b6e4bd7d37a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/decode.cuh": "cf7fa22351333e855ed4f499d89a9fba3e612ce5000f46e3e03b3e5e6c0e2552",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/resources.cuh": "b9d0421b02d147e5262ca03c3d126c6a1af3a70c8e791cc8faf1ac976245c009",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_common.cuh": "a057e84ddfa3c1cda8f2ca0439eac5fd192767d8bd186d34b2a3e8dda9112fae",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_mg.cuh": "d6fcba66af07aaff640ae5a1bab19af416d1b41cd17071960bf9e80a9532a912",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_sg.cuh": "cd3dcc173a6dbd4a876557fac071ca5a02c9dd1327ae97b5d9a620ea81ad28d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_swapab.cuh": "e99fddd39a2bee1056b3fb8c768d5c39856200b5dc164cf9bd10d2c116b15eeb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/resources.cuh": "93c5f4eb2eda378edcdc0e2a1c2ff93fa210ced467f7e4ef801f8f5bccbfef0e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/smem_layout.cuh": "149405520938a9ccdc8da8c76ad194434e2cb2166a072d43a0e06817a0c2ea29",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/tile_config.cuh": "55886c9d6736025cddd63c6b5a4489b0dd4714900754a6ed324bab3bc65269eb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/xv_rope_mma.cuh": "557ca13ad1c149414e8c6357ea0f9b3702c4375fac143ff21e02d4b10c077255",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv41_layout.cuh": "ce998eac819be4599c3945c628bfd7ff94118a98ac1822ee1033de10bc64b05b",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_geometry.cuh": "2e5132382b4f77ec936b06373b845c353d1376b5dc1854b31df3868cacebac87",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_nvfp4_layout.cuh": "f9d500e818534be07def938d20ec34415f5659dd6978cac6a90d5a34a73c5a1f",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_cache_traits.cuh": "5aadffcbb31b017cd7136bb53570b92632500389d8466323497125a8029f60fb",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_storage.cuh": "417f0bc55289e70832177955dd73c5865b2f21ac927f25d7d74943af9a254124",
+          "include/flashinfer/attention/sparse_mla_sm120/model/model_type.h": "1d015ccc8e9c03d1d939d5a37078ee7e1042aa34863a6df61b2c4c4bdbf3d424",
+          "include/flashinfer/attention/sparse_mla_sm120/model/scale_convert.cuh": "6289618364e2397b1ee4ca7f01d600b76056846884bba11719442ba3359e5d6c",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/stage_contracts.cuh": "e4efdded49a8a0defde97b2fe0146bbc7472b7b3e5d5a425730cc72057f7c7c1",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/staged_pipeline.cuh": "152cd982b35ffe4c0e9478c0f7f332e3359aeacf8b97a1bbc228289603e15cb2"
+        },
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "flashinfer.jit.mla",
+          "flashinfer.mla._sparse_mla_sm120._execution"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/attention-native-load-screen-20261121T080326Z/gate.json",
+        "gate_sha256": "655809cb7c975629c1e9a65423a4be8807f10dfbbaac69f56b38838719d9c677",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "module_name": "task4_sparse_mla_sm120_native_PV_B_13d14c710354cb79",
+        "stats": {
+          "factory_calls": 0
+        }
+      },
+      "data_parallel_rank": 3,
+      "fc1": {
+        "active": true,
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "extension_sha256": "2c0f6c0ba2760bb6249c0195171e945d54ee28488fe442599f18cfd4babfb639",
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase1",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "materialized_fc1_regquant_20261115.phase1_register"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/fc1-schedule-screen-20261121T075115Z/paired_compact_a/summary.json",
+        "gate_sha256": "d65b9dba5d511b730f75f3e3c5b0c6339570632906c0c4a16c16182603576784",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+        "integration_sha256": "24098aac8559ab731c51e3d860e8b06468f7835d9c28a1863a988cd37bb5f8df",
+        "model_correctness": "pending",
+        "parent_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+        "source_sha256": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+        "stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "variant": "paired_compact_a"
+      },
+      "fc2": {
+        "active": true,
+        "candidate_manifest_sha256": "89211ffd6f45ad81c3853e2a8dbd41d43ffa0eb033fbf6797c39c68c359e03ef",
+        "captured_graph_hot_switch": false,
+        "compile_closure_digest": "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile",
+          "moe_fp8_packet_regquant_20261114.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase2",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "moe_fp8_packet_regquant_20261114.packet_dynamic"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/fc2-e64/summary.json",
+        "gate_sha256": "a0659969ef8de40ee7c8f724de2836c3361f4986dc2191318534d7894b972237",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "manifest_sha256": "24b0df11f977226eba5259185c3872e2ef4e89ece6abbbcdf8c04fadebf05a95",
+        "model_correctness": "pending",
+        "parent_fc1_stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "stats": {
+          "compile_calls": 0,
+          "compile_shape_fallback_calls": 0,
+          "compute_shapes": {},
+          "factory_candidate_calls": 0,
+          "factory_fallback_calls": 0
+        }
+      },
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "indexer": {
+        "active": true,
+        "evidence": {
+          "fragpair_sha256": "262e7dec68bafcb504f468291ff2b73851f4767e7e9c2d3ba66b3e57453214df",
+          "integration_sha256": "8e83f7d3bacc9b35e4ee6270c559deb56de2126f79f59e6d315704a7481ab2b4",
+          "launcher_sha256": "6163b0975c838adcd20176fef83172ded2580caab1873477964f12eb7b5745ba",
+          "library_sha256": "eef222ebfaa39f8658465e09e529c8f6edf3634739b1954ee214db4925e061ca",
+          "upstream_sha256": "6f6dbf1158c2e5571bb90835a673f74cfc64f4c28e22a0f3f77ce73c554d702c"
+        },
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "min_rows": 384,
+        "module": "vllm.model_executor.layers.sparse_attn_indexer"
+      },
+      "packet": {
+        "active": true,
+        "captured_graphs_hot_switch_supported": false,
+        "collective_protocol_changed": false,
+        "end_to_end_gain": null,
+        "event_protocol_changed": false,
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/packet/gate.json",
+        "gate_sha256": "e5e37dc9dae3e238a47c7d299b2933ae5ae2830f325c9f06986760a9d61f557a",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "packet_layout_changed": false,
+        "replacement": "module producer functions shared by eager/mixed/graph adapter",
+        "sources": {
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/compiler.py": "58242c8ccc5981b054f84142aac4e4b7dbb630271f95d0f1f16448f33c7f9cd3",
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/agrs_async_nightly/agrs_async_nightly.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py": "46c405217a23cd5d1a44e6a8a101beed23de887f6885156ce571b4c5964dd92d",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/mixed_overlay.py": "37dbdba174502157cde93e7c34c108c2ca205e3feb4eaec2a6f3e44380817ebd",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/integration.py": "0fca225009895259b0720d21a16790f11c6763ed32e5ff3904ec6ef79769bc31",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py": "9012645f578a8ef3e1b87b23868050afe134b4ba2561731177392684172df68a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py": "b8028b1d1a8612d2225fefb43e589ab0b7dcc3b9d2361c7fdaace3eec0e890c2",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/packet_layout.py": "29b8c32a08b2530782f6df82a75f725d1aaac7777a2b1d2a9192e524ccf1ce6a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/source_quant_packet.py": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/worker_bootstrap.py": "5eb69b4d521abcb34006e585298990c86d96bc1fe55e29898e8d6ff38c6d7deb",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packet_graph_overlap_research/integration.py": "d78df1e2968890ed7fec68c03fa43712023d0db3ca88d5c135a9afaf3157df9f",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "chain_gpu.py": "1e703939b9bc69b8dd393ac90309579d0d8602b9daeec1aba96d03b7dc467fd2",
+          "compile_cpu.py": "6e6a6e094a624bea449810194ae0d17ba88e55ca75bd3e01fe0100d317edc2cf",
+          "extension.py": "7f027627a8e7c2972396ccd3ebb32443facfe52048c1cfdb99b71ab63140aa77",
+          "gate_gpu.py": "5e5b2562e28db6d7bc8f8da6758959a77ddc4b3ddadae6579db30ab28d2ca07a",
+          "integration.py": "9c575317fbd6ff7becc166438890b9c88caf2ae34b0418bc336573d1d319f0c9",
+          "producer.py": "edd534a23d1bdd49ae2197493583a4f94da259f72815bbd397c62a3c3f37d7c7",
+          "verify_cpu.py": "ebca9d660d568b66e9b56218cdb838695b3de7d5113c30657671a075e8aba4da"
+        }
+      },
+      "pid": 2295303
+    },
+    {
+      "attention": {
+        "active": true,
+        "candidate_sha256": {
+          "csrc/prefill_dispatch.cu": "a66f83b07761c8d4b8d6b612a8503b8e55de1fd6342416b4eda3baecd67c1e25",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/barrier.cuh": "015f9507382fd2a6ad244078574c0f56f692c827619c879b44cfcb1833787615",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/common.cuh": "73b6af81827f4c96105d315a2683044f89fe5bbea7cc575281da18c12ccc7836",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/cp_async.cuh": "3f758121ff701fa33eaeeef7c3b0ae79c6508c305b89c9e8796e1c364a4560d4",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/matrix_memory.cuh": "aa0e5f9adac20b8eb29e225f75b2eff4962d1e13792deb53105ebbc795f41252",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120.cuh": "ab0e9962c610845f39b5bc97eba2e2264ad041b63d2971e55fcc9d20055bb486",
+          "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120_nvfp4.cuh": "8e469edd1bcd75ecbdc468762287f3bd22af7457d67e4acc89e79c1538e9570a",
+          "include/flashinfer/attention/sparse_mla_sm120/common/d2_load_b.cuh": "bcb8dec92916bc802853268a431f5ec53f8ea771fa6dab6b0f647912993a2d20",
+          "include/flashinfer/attention/sparse_mla_sm120/common/kv_cache_io.cuh": "75f97c83426fe781264c7426aef6ba20bab49e74758ac4991cbe5c48d3689186",
+          "include/flashinfer/attention/sparse_mla_sm120/common/lse.cuh": "6d290586bba677bf0c93e30c8b32a581d8b086a0402a2edc35384849a77e6d32",
+          "include/flashinfer/attention/sparse_mla_sm120/common/zero_row.cuh": "4e5e7b2ec81006477f9910d9dafc1084c5eaebf1c16559e88c324cce785ad4e5",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_quantization.cuh": "034df4c539b92bcb7752c9bd8cf994b470984a43e0a5da2b45b3ba57f2c6be8a",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt.cuh": "2f61facf93d3ce4d1455d3865ca6740fe8467e14580fff5485cfd165bda7db0b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt_layout.cuh": "a2a9c057b0cbfe5ee8c51725edf0f290540009f5a40fdd7770819e1c05c2d39b",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/online_softmax.cuh": "4b7110122e9576d72f4f40ab9b999e4f95f33738d69cf21f8f8a5448c382c459",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/packed_to_bf16.cuh": "317b3c1e517268503cd9f217b4d12807b60bbc35c82da202dcc6b4efe05315ca",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_rope.cuh": "d0a4175f85be2e2a2434120fba9e9d53db4bee98b01ed6db59e049d3e7e9c787",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/q_stage.cuh": "0f2a08547897ed3c132251d8d7dd407562e77276fa7892fb2309ecfebb71f18d",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/scale_mma.cuh": "3a0bdb43d15f4205496ece85f3d7b46b1b22d44512a4768d6cc409b0db5badbc",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/tile_traits.cuh": "ee3b27cf19ea91761a69c9fd7566bf130687b8258e7d8dabaead94c6470b5daf",
+          "include/flashinfer/attention/sparse_mla_sm120/compute/warp_tiles.cuh": "ab4e4a0b7824b687b31486b5dce2ef22134cac9cd25dd43066dbd8968ff65720",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_params.cuh": "a75435f949382965641287854e0dd43e9165f1ed4a5703908bab01cd58bd6dd2",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/attention_plan.h": "c203689ed6a7027174fea24d1890c1a96e168b2bcf59656e35c8e589a8b0afb3",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/decode_launch.cuh": "f4c85ed793213715910b3cab0517384657f0e6446b24180c21bfc58e9d354927",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/dsv4_nvfp4_launch.cuh": "df48a040a4f9aef59539ab43631ae89eb7d8542f53f096a0e4645201b0b9a18a",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/launch_validation.cuh": "76b9dfdcd95ff48f77f8d6074dd2bcdd4d8ce0c3d2d9cc0079e4f5dba8ad2482",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/merge.cuh": "6ce18adedd26206520f9cbb1ad20abc88397497bd038bbfd306c3b2cdfdcf573",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh": "e5b72744d62f4841e0c0a16f8f0526cd5cd3761c60e978fdae1da6d82f1c625f",
+          "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_result.h": "66c6f3995c52e4642fece7508f8f7610d85bd1b7a2f922f2914650b0309da0d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/decode.cuh": "15d4a869ce1a2da17f5a49b8426746c1d0e5e6b5cc9ebde7820627780436acfd",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/resources.cuh": "bf8e294262c8d536e48d54db694632da1bf7cd648d96ef6d81a9caefa8237edf",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/decode.cuh": "74ac89abb907798e5b5daa8e71172781dfa1c89a02e37c9ca272ee70a34fae2a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/prefill.cuh": "81d9273d80d2c9f96bdba9b8f23b8a9a344a53ce074c7178b1d4179bea82672e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/resources.cuh": "d64fc41739f7d5952ccb6027daec79203b7dbc803667bda5d28f32bec5032567",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/convert.cuh": "20fac579d54256010ffda52743cd855a553d23e0256f65ff9f900d226727263d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/decode_schedule.cuh": "ff020cfef16cf074673b042de25b406688c870fc011bffe82697f62fd47aad59",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_gather.cuh": "abb36af56cca9f4d6f3478c48db4272b1fa683991fde627913043de12b6ada5e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_schedule.cuh": "2265633a418a0e644aca651147782b6fa44f03e12076af3c551b0153924b881c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/resources.cuh": "6fafe87fb1484456effc0df44a520a7c47238e352b6ecf42c104a91b79c12f09",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/decode.cuh": "5b8bae644aaee08c5d8e6ea229d41887847057f1517cce9fb2c55f7cd670d31d",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/gather.cuh": "be40909985fafaf1a3a0a539a31e68d37acc2d66223b47fb0bab7d9622b02f92",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/grouped_attention.cuh": "8c9aa59601f4b2cebba43e3c6cf26c5fcea9b6fb92dc19f3f2416c9e1301402c",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/q_stage.cuh": "2633bf93305642884c51025d873e515872f9919341d0541b86afa96a93f0ee74",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/resources.cuh": "7ac10d01ef82647ab391072c10c803b183143ee8ff280d8e26b80b6e4bd7d37a",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/decode.cuh": "cf7fa22351333e855ed4f499d89a9fba3e612ce5000f46e3e03b3e5e6c0e2552",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/resources.cuh": "b9d0421b02d147e5262ca03c3d126c6a1af3a70c8e791cc8faf1ac976245c009",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_common.cuh": "a057e84ddfa3c1cda8f2ca0439eac5fd192767d8bd186d34b2a3e8dda9112fae",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_mg.cuh": "d6fcba66af07aaff640ae5a1bab19af416d1b41cd17071960bf9e80a9532a912",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_sg.cuh": "cd3dcc173a6dbd4a876557fac071ca5a02c9dd1327ae97b5d9a620ea81ad28d7",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_swapab.cuh": "e99fddd39a2bee1056b3fb8c768d5c39856200b5dc164cf9bd10d2c116b15eeb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/resources.cuh": "93c5f4eb2eda378edcdc0e2a1c2ff93fa210ced467f7e4ef801f8f5bccbfef0e",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/smem_layout.cuh": "149405520938a9ccdc8da8c76ad194434e2cb2166a072d43a0e06817a0c2ea29",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/tile_config.cuh": "55886c9d6736025cddd63c6b5a4489b0dd4714900754a6ed324bab3bc65269eb",
+          "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/xv_rope_mma.cuh": "557ca13ad1c149414e8c6357ea0f9b3702c4375fac143ff21e02d4b10c077255",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv41_layout.cuh": "ce998eac819be4599c3945c628bfd7ff94118a98ac1822ee1033de10bc64b05b",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_geometry.cuh": "2e5132382b4f77ec936b06373b845c353d1376b5dc1854b31df3868cacebac87",
+          "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_nvfp4_layout.cuh": "f9d500e818534be07def938d20ec34415f5659dd6978cac6a90d5a34a73c5a1f",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_cache_traits.cuh": "5aadffcbb31b017cd7136bb53570b92632500389d8466323497125a8029f60fb",
+          "include/flashinfer/attention/sparse_mla_sm120/model/kv_storage.cuh": "417f0bc55289e70832177955dd73c5865b2f21ac927f25d7d74943af9a254124",
+          "include/flashinfer/attention/sparse_mla_sm120/model/model_type.h": "1d015ccc8e9c03d1d939d5a37078ee7e1042aa34863a6df61b2c4c4bdbf3d424",
+          "include/flashinfer/attention/sparse_mla_sm120/model/scale_convert.cuh": "6289618364e2397b1ee4ca7f01d600b76056846884bba11719442ba3359e5d6c",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/stage_contracts.cuh": "e4efdded49a8a0defde97b2fe0146bbc7472b7b3e5d5a425730cc72057f7c7c1",
+          "include/flashinfer/attention/sparse_mla_sm120/pipeline/staged_pipeline.cuh": "152cd982b35ffe4c0e9478c0f7f332e3359aeacf8b97a1bbc228289603e15cb2"
+        },
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "flashinfer.jit.mla",
+          "flashinfer.mla._sparse_mla_sm120._execution"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/attention-native-load-screen-20261121T080326Z/gate.json",
+        "gate_sha256": "655809cb7c975629c1e9a65423a4be8807f10dfbbaac69f56b38838719d9c677",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "module_name": "task4_sparse_mla_sm120_native_PV_B_13d14c710354cb79",
+        "stats": {
+          "factory_calls": 0
+        }
+      },
+      "data_parallel_rank": 2,
+      "fc1": {
+        "active": true,
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "extension_sha256": "2c0f6c0ba2760bb6249c0195171e945d54ee28488fe442599f18cfd4babfb639",
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase1",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "materialized_fc1_regquant_20261115.phase1_register"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/fc1-schedule-screen-20261121T075115Z/paired_compact_a/summary.json",
+        "gate_sha256": "d65b9dba5d511b730f75f3e3c5b0c6339570632906c0c4a16c16182603576784",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+        "integration_sha256": "24098aac8559ab731c51e3d860e8b06468f7835d9c28a1863a988cd37bb5f8df",
+        "model_correctness": "pending",
+        "parent_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+        "source_sha256": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+        "stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "variant": "paired_compact_a"
+      },
+      "fc2": {
+        "active": true,
+        "candidate_manifest_sha256": "89211ffd6f45ad81c3853e2a8dbd41d43ffa0eb033fbf6797c39c68c359e03ef",
+        "captured_graph_hot_switch": false,
+        "compile_closure_digest": "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile",
+          "moe_fp8_packet_regquant_20261114.packet_impl.b12x_compile"
+        ],
+        "end_to_end_gain": null,
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase2",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic",
+          "moe_fp8_packet_regquant_20261114.packet_dynamic"
+        ],
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/fc2-e64/summary.json",
+        "gate_sha256": "a0659969ef8de40ee7c8f724de2836c3361f4986dc2191318534d7894b972237",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "manifest_sha256": "24b0df11f977226eba5259185c3872e2ef4e89ece6abbbcdf8c04fadebf05a95",
+        "model_correctness": "pending",
+        "parent_fc1_stats": {
+          "compile_calls": 0,
+          "compute_shapes": {}
+        },
+        "stats": {
+          "compile_calls": 0,
+          "compile_shape_fallback_calls": 0,
+          "compute_shapes": {},
+          "factory_candidate_calls": 0,
+          "factory_fallback_calls": 0
+        }
+      },
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "indexer": {
+        "active": true,
+        "evidence": {
+          "fragpair_sha256": "262e7dec68bafcb504f468291ff2b73851f4767e7e9c2d3ba66b3e57453214df",
+          "integration_sha256": "8e83f7d3bacc9b35e4ee6270c559deb56de2126f79f59e6d315704a7481ab2b4",
+          "launcher_sha256": "6163b0975c838adcd20176fef83172ded2580caab1873477964f12eb7b5745ba",
+          "library_sha256": "eef222ebfaa39f8658465e09e529c8f6edf3634739b1954ee214db4925e061ca",
+          "upstream_sha256": "6f6dbf1158c2e5571bb90835a673f74cfc64f4c28e22a0f3f77ce73c554d702c"
+        },
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "min_rows": 384,
+        "module": "vllm.model_executor.layers.sparse_attn_indexer"
+      },
+      "packet": {
+        "active": true,
+        "captured_graphs_hot_switch_supported": false,
+        "collective_protocol_changed": false,
+        "end_to_end_gain": null,
+        "event_protocol_changed": false,
+        "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/packet/gate.json",
+        "gate_sha256": "e5e37dc9dae3e238a47c7d299b2933ae5ae2830f325c9f06986760a9d61f557a",
+        "generation": "66d32168d14c493f90b09417748fc322",
+        "model_correctness": "pending",
+        "packet_layout_changed": false,
+        "replacement": "module producer functions shared by eager/mixed/graph adapter",
+        "sources": {
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/compiler.py": "58242c8ccc5981b054f84142aac4e4b7dbb630271f95d0f1f16448f33c7f9cd3",
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/agrs_async_nightly/agrs_async_nightly.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py": "46c405217a23cd5d1a44e6a8a101beed23de887f6885156ce571b4c5964dd92d",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/mixed_overlay.py": "37dbdba174502157cde93e7c34c108c2ca205e3feb4eaec2a6f3e44380817ebd",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/integration.py": "0fca225009895259b0720d21a16790f11c6763ed32e5ff3904ec6ef79769bc31",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py": "9012645f578a8ef3e1b87b23868050afe134b4ba2561731177392684172df68a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py": "b8028b1d1a8612d2225fefb43e589ab0b7dcc3b9d2361c7fdaace3eec0e890c2",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/packet_layout.py": "29b8c32a08b2530782f6df82a75f725d1aaac7777a2b1d2a9192e524ccf1ce6a",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/source_quant_packet.py": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/worker_bootstrap.py": "5eb69b4d521abcb34006e585298990c86d96bc1fe55e29898e8d6ff38c6d7deb",
+          "/home/zoujiarui/aiinfra/task4/runtime/patches/packet_graph_overlap_research/integration.py": "d78df1e2968890ed7fec68c03fa43712023d0db3ca88d5c135a9afaf3157df9f",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "chain_gpu.py": "1e703939b9bc69b8dd393ac90309579d0d8602b9daeec1aba96d03b7dc467fd2",
+          "compile_cpu.py": "6e6a6e094a624bea449810194ae0d17ba88e55ca75bd3e01fe0100d317edc2cf",
+          "extension.py": "7f027627a8e7c2972396ccd3ebb32443facfe52048c1cfdb99b71ab63140aa77",
+          "gate_gpu.py": "5e5b2562e28db6d7bc8f8da6758959a77ddc4b3ddadae6579db30ab28d2ca07a",
+          "integration.py": "9c575317fbd6ff7becc166438890b9c88caf2ae34b0418bc336573d1d319f0c9",
+          "producer.py": "edd534a23d1bdd49ae2197493583a4f94da259f72815bbd397c62a3c3f37d7c7",
+          "verify_cpu.py": "ebca9d660d568b66e9b56218cdb838695b3de7d5113c30657671a075e8aba4da"
+        }
+      },
+      "pid": 2295302
+    }
+  ],
+  "cap_workers": [
+    {
+      "active": true,
+      "data_parallel_index": 0,
+      "data_parallel_rank": 0,
+      "existing_parent_hook_completed": true,
+      "installer": {
+        "active": true,
+        "cap_bytes": 268435456,
+        "contract": {
+          "cap_bytes": 268435456,
+          "dcp_world_size": 1,
+          "logits_dtype": "float32",
+          "model_type": "deepseek_v4",
+          "pcp_world_size": 1
+        },
+        "patched_modules": [
+          "vllm.v1.attention.backends.mla.indexer",
+          "vllm.model_executor.layers.sparse_attn_indexer"
+        ],
+        "reason": "installed"
+      },
+      "launch_generation": "66d32168d14c493f90b09417748fc322",
+      "local_rank": 0,
+      "pid": 2295305,
+      "profiling_logits_mb": 512,
+      "rank": 0,
+      "source_pins": {
+        "vllm.model_executor.layers.sparse_attn_indexer": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "vllm.v1.attention.backends.mla.indexer": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe"
+      }
+    },
+    {
+      "active": true,
+      "data_parallel_index": 1,
+      "data_parallel_rank": 1,
+      "existing_parent_hook_completed": true,
+      "installer": {
+        "active": true,
+        "cap_bytes": 268435456,
+        "contract": {
+          "cap_bytes": 268435456,
+          "dcp_world_size": 1,
+          "logits_dtype": "float32",
+          "model_type": "deepseek_v4",
+          "pcp_world_size": 1
+        },
+        "patched_modules": [
+          "vllm.v1.attention.backends.mla.indexer",
+          "vllm.model_executor.layers.sparse_attn_indexer"
+        ],
+        "reason": "installed"
+      },
+      "launch_generation": "66d32168d14c493f90b09417748fc322",
+      "local_rank": 1,
+      "pid": 2295304,
+      "profiling_logits_mb": 512,
+      "rank": 0,
+      "source_pins": {
+        "vllm.model_executor.layers.sparse_attn_indexer": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "vllm.v1.attention.backends.mla.indexer": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe"
+      }
+    },
+    {
+      "active": true,
+      "data_parallel_index": 3,
+      "data_parallel_rank": 3,
+      "existing_parent_hook_completed": true,
+      "installer": {
+        "active": true,
+        "cap_bytes": 268435456,
+        "contract": {
+          "cap_bytes": 268435456,
+          "dcp_world_size": 1,
+          "logits_dtype": "float32",
+          "model_type": "deepseek_v4",
+          "pcp_world_size": 1
+        },
+        "patched_modules": [
+          "vllm.v1.attention.backends.mla.indexer",
+          "vllm.model_executor.layers.sparse_attn_indexer"
+        ],
+        "reason": "installed"
+      },
+      "launch_generation": "66d32168d14c493f90b09417748fc322",
+      "local_rank": 3,
+      "pid": 2295303,
+      "profiling_logits_mb": 512,
+      "rank": 0,
+      "source_pins": {
+        "vllm.model_executor.layers.sparse_attn_indexer": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "vllm.v1.attention.backends.mla.indexer": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe"
+      }
+    },
+    {
+      "active": true,
+      "data_parallel_index": 2,
+      "data_parallel_rank": 2,
+      "existing_parent_hook_completed": true,
+      "installer": {
+        "active": true,
+        "cap_bytes": 268435456,
+        "contract": {
+          "cap_bytes": 268435456,
+          "dcp_world_size": 1,
+          "logits_dtype": "float32",
+          "model_type": "deepseek_v4",
+          "pcp_world_size": 1
+        },
+        "patched_modules": [
+          "vllm.v1.attention.backends.mla.indexer",
+          "vllm.model_executor.layers.sparse_attn_indexer"
+        ],
+        "reason": "installed"
+      },
+      "launch_generation": "66d32168d14c493f90b09417748fc322",
+      "local_rank": 2,
+      "pid": 2295302,
+      "profiling_logits_mb": 512,
+      "rank": 0,
+      "source_pins": {
+        "vllm.model_executor.layers.sparse_attn_indexer": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+        "vllm.v1.attention.backends.mla.indexer": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe"
+      }
+    }
+  ],
+  "dp0_rpc": {
+    "cap": {
+      "active": true,
+      "pid": 2295305,
+      "rank": 0,
+      "local_rank": 0,
+      "data_parallel_rank": 0,
+      "data_parallel_index": 0,
+      "launch_generation": "66d32168d14c493f90b09417748fc322",
+      "profiling_logits_mb": 512,
+      "source_pins": {
+        "vllm.v1.attention.backends.mla.indexer": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+        "vllm.model_executor.layers.sparse_attn_indexer": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340"
+      },
+      "installer": {
+        "active": true,
+        "reason": "installed",
+        "cap_bytes": 268435456,
+        "patched_modules": [
+          "vllm.v1.attention.backends.mla.indexer",
+          "vllm.model_executor.layers.sparse_attn_indexer"
+        ],
+        "contract": {
+          "model_type": "deepseek_v4",
+          "dcp_world_size": 1,
+          "pcp_world_size": 1,
+          "logits_dtype": "float32",
+          "cap_bytes": 268435456
+        }
+      },
+      "existing_parent_hook_completed": true
+    },
+    "attention": {
+      "active": true,
+      "module_name": "task4_sparse_mla_sm120_native_PV_B_13d14c710354cb79",
+      "factory_modules": [
+        "flashinfer.jit.mla",
+        "flashinfer.mla._sparse_mla_sm120._execution"
+      ],
+      "candidate_sha256": {
+        "include/flashinfer/attention/sparse_mla_sm120/arch/barrier.cuh": "015f9507382fd2a6ad244078574c0f56f692c827619c879b44cfcb1833787615",
+        "include/flashinfer/attention/sparse_mla_sm120/arch/common.cuh": "73b6af81827f4c96105d315a2683044f89fe5bbea7cc575281da18c12ccc7836",
+        "include/flashinfer/attention/sparse_mla_sm120/arch/cp_async.cuh": "3f758121ff701fa33eaeeef7c3b0ae79c6508c305b89c9e8796e1c364a4560d4",
+        "include/flashinfer/attention/sparse_mla_sm120/arch/matrix_memory.cuh": "aa0e5f9adac20b8eb29e225f75b2eff4962d1e13792deb53105ebbc795f41252",
+        "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120.cuh": "ab0e9962c610845f39b5bc97eba2e2264ad041b63d2971e55fcc9d20055bb486",
+        "include/flashinfer/attention/sparse_mla_sm120/arch/mma_sm120_nvfp4.cuh": "8e469edd1bcd75ecbdc468762287f3bd22af7457d67e4acc89e79c1538e9570a",
+        "include/flashinfer/attention/sparse_mla_sm120/common/d2_load_b.cuh": "bcb8dec92916bc802853268a431f5ec53f8ea771fa6dab6b0f647912993a2d20",
+        "include/flashinfer/attention/sparse_mla_sm120/common/kv_cache_io.cuh": "75f97c83426fe781264c7426aef6ba20bab49e74758ac4991cbe5c48d3689186",
+        "include/flashinfer/attention/sparse_mla_sm120/common/lse.cuh": "6d290586bba677bf0c93e30c8b32a581d8b086a0402a2edc35384849a77e6d32",
+        "include/flashinfer/attention/sparse_mla_sm120/common/zero_row.cuh": "4e5e7b2ec81006477f9910d9dafc1084c5eaebf1c16559e88c324cce785ad4e5",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_quantization.cuh": "034df4c539b92bcb7752c9bd8cf994b470984a43e0a5da2b45b3ba57f2c6be8a",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt.cuh": "2f61facf93d3ce4d1455d3865ca6740fe8467e14580fff5485cfd165bda7db0b",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/nvfp4_vt_layout.cuh": "a2a9c057b0cbfe5ee8c51725edf0f290540009f5a40fdd7770819e1c05c2d39b",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/online_softmax.cuh": "4b7110122e9576d72f4f40ab9b999e4f95f33738d69cf21f8f8a5448c382c459",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/packed_to_bf16.cuh": "317b3c1e517268503cd9f217b4d12807b60bbc35c82da202dcc6b4efe05315ca",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/q_rope.cuh": "d0a4175f85be2e2a2434120fba9e9d53db4bee98b01ed6db59e049d3e7e9c787",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/q_stage.cuh": "0f2a08547897ed3c132251d8d7dd407562e77276fa7892fb2309ecfebb71f18d",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/scale_mma.cuh": "3a0bdb43d15f4205496ece85f3d7b46b1b22d44512a4768d6cc409b0db5badbc",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/tile_traits.cuh": "ee3b27cf19ea91761a69c9fd7566bf130687b8258e7d8dabaead94c6470b5daf",
+        "include/flashinfer/attention/sparse_mla_sm120/compute/warp_tiles.cuh": "ab4e4a0b7824b687b31486b5dce2ef22134cac9cd25dd43066dbd8968ff65720",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/attention_params.cuh": "a75435f949382965641287854e0dd43e9165f1ed4a5703908bab01cd58bd6dd2",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/attention_plan.h": "c203689ed6a7027174fea24d1890c1a96e168b2bcf59656e35c8e589a8b0afb3",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/decode_launch.cuh": "f4c85ed793213715910b3cab0517384657f0e6446b24180c21bfc58e9d354927",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/dsv4_nvfp4_launch.cuh": "df48a040a4f9aef59539ab43631ae89eb7d8542f53f096a0e4645201b0b9a18a",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/launch_validation.cuh": "76b9dfdcd95ff48f77f8d6074dd2bcdd4d8ce0c3d2d9cc0079e4f5dba8ad2482",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/merge.cuh": "6ce18adedd26206520f9cbb1ad20abc88397497bd038bbfd306c3b2cdfdcf573",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh": "e5b72744d62f4841e0c0a16f8f0526cd5cd3761c60e978fdae1da6d82f1c625f",
+        "include/flashinfer/attention/sparse_mla_sm120/execution/prefill_result.h": "66c6f3995c52e4642fece7508f8f7610d85bd1b7a2f922f2914650b0309da0d7",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/decode.cuh": "15d4a869ce1a2da17f5a49b8426746c1d0e5e6b5cc9ebde7820627780436acfd",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv32_fp8/resources.cuh": "bf8e294262c8d536e48d54db694632da1bf7cd648d96ef6d81a9caefa8237edf",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/decode.cuh": "74ac89abb907798e5b5daa8e71172781dfa1c89a02e37c9ca272ee70a34fae2a",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/prefill.cuh": "81d9273d80d2c9f96bdba9b8f23b8a9a344a53ce074c7178b1d4179bea82672e",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_bf16/resources.cuh": "d64fc41739f7d5952ccb6027daec79203b7dbc803667bda5d28f32bec5032567",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/convert.cuh": "20fac579d54256010ffda52743cd855a553d23e0256f65ff9f900d226727263d",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/decode_schedule.cuh": "ff020cfef16cf074673b042de25b406688c870fc011bffe82697f62fd47aad59",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_gather.cuh": "abb36af56cca9f4d6f3478c48db4272b1fa683991fde627913043de12b6ada5e",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/prefill_schedule.cuh": "2265633a418a0e644aca651147782b6fa44f03e12076af3c551b0153924b881c",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv41_fp8/resources.cuh": "6fafe87fb1484456effc0df44a520a7c47238e352b6ecf42c104a91b79c12f09",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/decode.cuh": "5b8bae644aaee08c5d8e6ea229d41887847057f1517cce9fb2c55f7cd670d31d",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/gather.cuh": "be40909985fafaf1a3a0a539a31e68d37acc2d66223b47fb0bab7d9622b02f92",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/grouped_attention.cuh": "8c9aa59601f4b2cebba43e3c6cf26c5fcea9b6fb92dc19f3f2416c9e1301402c",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/q_stage.cuh": "2633bf93305642884c51025d873e515872f9919341d0541b86afa96a93f0ee74",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/dsv4_nvfp4/resources.cuh": "7ac10d01ef82647ab391072c10c803b183143ee8ff280d8e26b80b6e4bd7d37a",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/decode.cuh": "cf7fa22351333e855ed4f499d89a9fba3e612ce5000f46e3e03b3e5e6c0e2552",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_decode/resources.cuh": "b9d0421b02d147e5262ca03c3d126c6a1af3a70c8e791cc8faf1ac976245c009",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_common.cuh": "a057e84ddfa3c1cda8f2ca0439eac5fd192767d8bd186d34b2a3e8dda9112fae",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_mg.cuh": "d6fcba66af07aaff640ae5a1bab19af416d1b41cd17071960bf9e80a9532a912",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_sg.cuh": "cd3dcc173a6dbd4a876557fac071ca5a02c9dd1327ae97b5d9a620ea81ad28d7",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_swapab.cuh": "e99fddd39a2bee1056b3fb8c768d5c39856200b5dc164cf9bd10d2c116b15eeb",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/resources.cuh": "93c5f4eb2eda378edcdc0e2a1c2ff93fa210ced467f7e4ef801f8f5bccbfef0e",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/smem_layout.cuh": "149405520938a9ccdc8da8c76ad194434e2cb2166a072d43a0e06817a0c2ea29",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/tile_config.cuh": "55886c9d6736025cddd63c6b5a4489b0dd4714900754a6ed324bab3bc65269eb",
+        "include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/xv_rope_mma.cuh": "557ca13ad1c149414e8c6357ea0f9b3702c4375fac143ff21e02d4b10c077255",
+        "include/flashinfer/attention/sparse_mla_sm120/model/dsv41_layout.cuh": "ce998eac819be4599c3945c628bfd7ff94118a98ac1822ee1033de10bc64b05b",
+        "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_geometry.cuh": "2e5132382b4f77ec936b06373b845c353d1376b5dc1854b31df3868cacebac87",
+        "include/flashinfer/attention/sparse_mla_sm120/model/dsv4_nvfp4_layout.cuh": "f9d500e818534be07def938d20ec34415f5659dd6978cac6a90d5a34a73c5a1f",
+        "include/flashinfer/attention/sparse_mla_sm120/model/kv_cache_traits.cuh": "5aadffcbb31b017cd7136bb53570b92632500389d8466323497125a8029f60fb",
+        "include/flashinfer/attention/sparse_mla_sm120/model/kv_storage.cuh": "417f0bc55289e70832177955dd73c5865b2f21ac927f25d7d74943af9a254124",
+        "include/flashinfer/attention/sparse_mla_sm120/model/model_type.h": "1d015ccc8e9c03d1d939d5a37078ee7e1042aa34863a6df61b2c4c4bdbf3d424",
+        "include/flashinfer/attention/sparse_mla_sm120/model/scale_convert.cuh": "6289618364e2397b1ee4ca7f01d600b76056846884bba11719442ba3359e5d6c",
+        "include/flashinfer/attention/sparse_mla_sm120/pipeline/stage_contracts.cuh": "e4efdded49a8a0defde97b2fe0146bbc7472b7b3e5d5a425730cc72057f7c7c1",
+        "include/flashinfer/attention/sparse_mla_sm120/pipeline/staged_pipeline.cuh": "152cd982b35ffe4c0e9478c0f7f332e3359aeacf8b97a1bbc228289603e15cb2",
+        "csrc/prefill_dispatch.cu": "a66f83b07761c8d4b8d6b612a8503b8e55de1fd6342416b4eda3baecd67c1e25"
+      },
+      "gate": "/home/zoujiarui/aiinfra/task4/results/attention-native-load-screen-20261121T080326Z/gate.json",
+      "gate_sha256": "655809cb7c975629c1e9a65423a4be8807f10dfbbaac69f56b38838719d9c677",
+      "stats": {
+        "factory_calls": 1
+      },
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "model_correctness": "pending",
+      "end_to_end_gain": null,
+      "module_loaded": true,
+      "pid": 2295305,
+      "data_parallel_rank": 0
+    },
+    "fc1": {
+      "active": true,
+      "variant": "paired_compact_a",
+      "source_sha256": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+      "parent_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+      "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+      "integration_sha256": "24098aac8559ab731c51e3d860e8b06468f7835d9c28a1863a988cd37bb5f8df",
+      "extension_sha256": "2c0f6c0ba2760bb6249c0195171e945d54ee28488fe442599f18cfd4babfb639",
+      "gate": "/home/zoujiarui/aiinfra/task4/results/fc1-schedule-screen-20261121T075115Z/paired_compact_a/summary.json",
+      "gate_sha256": "d65b9dba5d511b730f75f3e3c5b0c6339570632906c0c4a16c16182603576784",
+      "factory_modules": [
+        "b12x.moe._shared.kernels.w4a8_phase1",
+        "b12x.moe._shared.kernels.dynamic",
+        "task3_dynamic_mapped",
+        "packed_fp8_transport_research.fused.packet_dynamic",
+        "materialized_fc1_regquant_20261115.phase1_register"
+      ],
+      "compiler_modules": [
+        "b12x._lib.compile",
+        "b12x._lib.compiler.compile",
+        "b12x._lib.dense_gemm.b12x_compile",
+        "b12x.moe.fused_moe._impl.b12x_compile",
+        "task3_fusion_impl.b12x_compile",
+        "source_quant.b12x_compile",
+        "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+        "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+        "packed_fp8_transport_research.fused.packet_impl.b12x_compile"
+      ],
+      "stats": {
+        "compile_calls": 22,
+        "compute_shapes": {
+          "(64, 64, 2)": 6,
+          "(128, 64, 2)": 16
+        }
+      },
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "model_correctness": "pending",
+      "end_to_end_gain": null,
+      "pid": 2295305,
+      "data_parallel_rank": 0
+    },
+    "fc2": {
+      "active": true,
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/fc2-e64/summary.json",
+      "gate_sha256": "a0659969ef8de40ee7c8f724de2836c3361f4986dc2191318534d7894b972237",
+      "manifest_sha256": "24b0df11f977226eba5259185c3872e2ef4e89ece6abbbcdf8c04fadebf05a95",
+      "candidate_manifest_sha256": "89211ffd6f45ad81c3853e2a8dbd41d43ffa0eb033fbf6797c39c68c359e03ef",
+      "compile_closure_digest": "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+      "factory_modules": [
+        "b12x.moe._shared.kernels.w4a8_phase2",
+        "b12x.moe._shared.kernels.dynamic",
+        "task3_dynamic_mapped",
+        "packed_fp8_transport_research.fused.packet_dynamic",
+        "moe_fp8_packet_regquant_20261114.packet_dynamic"
+      ],
+      "compiler_modules": [
+        "b12x._lib.compile",
+        "b12x._lib.compiler.compile",
+        "b12x._lib.dense_gemm.b12x_compile",
+        "b12x.moe.fused_moe._impl.b12x_compile",
+        "task3_fusion_impl.b12x_compile",
+        "source_quant.b12x_compile",
+        "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+        "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+        "packed_fp8_transport_research.fused.packet_impl.b12x_compile",
+        "moe_fp8_packet_regquant_20261114.packet_impl.b12x_compile"
+      ],
+      "stats": {
+        "factory_candidate_calls": 22,
+        "factory_fallback_calls": 0,
+        "compile_shape_fallback_calls": 20,
+        "compile_calls": 2,
+        "compute_shapes": {
+          "(64, 64, 2, False)": 2
+        }
+      },
+      "parent_fc1_stats": {
+        "compile_calls": 22,
+        "compute_shapes": {
+          "(64, 64, 2)": 6,
+          "(128, 64, 2)": 16
+        }
+      },
+      "model_correctness": "pending",
+      "end_to_end_gain": null,
+      "captured_graph_hot_switch": false,
+      "pid": 2295305,
+      "data_parallel_rank": 0
+    },
+    "packet": {
+      "active": true,
+      "generation": "66d32168d14c493f90b09417748fc322",
+      "sources": {
+        "compile_cpu.py": "6e6a6e094a624bea449810194ae0d17ba88e55ca75bd3e01fe0100d317edc2cf",
+        "gate_gpu.py": "5e5b2562e28db6d7bc8f8da6758959a77ddc4b3ddadae6579db30ab28d2ca07a",
+        "producer.py": "edd534a23d1bdd49ae2197493583a4f94da259f72815bbd397c62a3c3f37d7c7",
+        "integration.py": "9c575317fbd6ff7becc166438890b9c88caf2ae34b0418bc336573d1d319f0c9",
+        "extension.py": "7f027627a8e7c2972396ccd3ebb32443facfe52048c1cfdb99b71ab63140aa77",
+        "verify_cpu.py": "ebca9d660d568b66e9b56218cdb838695b3de7d5113c30657671a075e8aba4da",
+        "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/source_quant_packet.py": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/packet_layout.py": "29b8c32a08b2530782f6df82a75f725d1aaac7777a2b1d2a9192e524ccf1ce6a",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/worker_bootstrap.py": "5eb69b4d521abcb34006e585298990c86d96bc1fe55e29898e8d6ff38c6d7deb",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/packet_graph_overlap_research/integration.py": "d78df1e2968890ed7fec68c03fa43712023d0db3ca88d5c135a9afaf3157df9f",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/mixed_overlay.py": "37dbdba174502157cde93e7c34c108c2ca205e3feb4eaec2a6f3e44380817ebd",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/agrs_async_nightly/agrs_async_nightly.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70",
+        "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+        "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/compiler.py": "58242c8ccc5981b054f84142aac4e4b7dbb630271f95d0f1f16448f33c7f9cd3",
+        "chain_gpu.py": "1e703939b9bc69b8dd393ac90309579d0d8602b9daeec1aba96d03b7dc467fd2",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py": "46c405217a23cd5d1a44e6a8a101beed23de887f6885156ce571b4c5964dd92d",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py": "b8028b1d1a8612d2225fefb43e589ab0b7dcc3b9d2361c7fdaace3eec0e890c2",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py": "9012645f578a8ef3e1b87b23868050afe134b4ba2561731177392684172df68a",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/integration.py": "0fca225009895259b0720d21a16790f11c6763ed32e5ff3904ec6ef79769bc31"
+      },
+      "gate": "/home/zoujiarui/aiinfra/task4/results/operator-next-screen-20261121T090749Z/packet/gate.json",
+      "gate_sha256": "e5e37dc9dae3e238a47c7d299b2933ae5ae2830f325c9f06986760a9d61f557a",
+      "replacement": "module producer functions shared by eager/mixed/graph adapter",
+      "packet_layout_changed": false,
+      "collective_protocol_changed": false,
+      "event_protocol_changed": false,
+      "captured_graphs_hot_switch_supported": false,
+      "model_correctness": "pending",
+      "end_to_end_gain": null,
+      "pid": 2295305
+    },
+    "indexer": {
+      "active": true,
+      "stats": [
+        {
+          "calls": 63,
+          "fast_calls": 42,
+          "fallback": {
+            "small_rows": 21
+          },
+          "shapes": [
+            [
+              4287,
+              1071,
+              1071,
+              1280,
+              1
+            ],
+            [
+              4288,
+              2143,
+              2143,
+              2304,
+              1
+            ]
+          ],
+          "variant": 2,
+          "min_rows": 384,
+          "n_mod4": {
+            "3": 42
+          }
+        }
+      ],
+      "pid": 2295305
+    }
+  },
+  "scheduler_clear": true,
+  "default_rpc_worker_count": 1,
+  "source_hashes_verified": true,
+  "performance_claim": null
+}

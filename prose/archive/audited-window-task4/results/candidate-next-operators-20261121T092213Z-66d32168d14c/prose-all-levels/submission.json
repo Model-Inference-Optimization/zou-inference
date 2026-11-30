@@ -1,0 +1,99 @@
+{
+  "job_id": "e3ccda106c6d4df68b82bec2a768f997",
+  "submitted_at_utc": "2026-11-21T09:45:43.062464+00:00",
+  "request": {
+    "profile": "prose-v1",
+    "url": "https://series-prev-ireland-nails.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "gpus": 4,
+    "concurrency": [
+      1,
+      4,
+      8,
+      32,
+      64
+    ],
+    "continuous_usage": true,
+    "api_key": "[REDACTED]"
+  },
+  "profile": {
+    "id": "prose-v1",
+    "description": "Bundled prose suite: recorded multi-turn history and per-turn output targets.",
+    "parameters": {
+      "suite": "prose",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1,
+        2
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 30,
+      "duration_s": 120,
+      "drain_s": 120,
+      "cooldown_s": 10,
+      "think_scale": 0,
+      "output_mode": "exact",
+      "thinking": false,
+      "temperature": 0,
+      "seed": 42
+    },
+    "sha256": "6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0"
+  },
+  "service_run": "candidate-next-operators-20261121T092213Z-66d32168d14c",
+  "response": {
+    "id": "e3ccda106c6d4df68b82bec2a768f997",
+    "status": "queued",
+    "created": 1795254343.1082563,
+    "updated": 1795254343.1082563,
+    "spec": {
+      "url": "https://series-prev-ireland-nails.trycloudflare.com/v1",
+      "model": "deepseek-v4-flash",
+      "profile": "prose-v1",
+      "suite": "prose",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 30.0,
+      "duration_s": 120.0,
+      "drain_s": 120.0,
+      "cooldown_s": 10.0,
+      "think_scale": 0.0,
+      "output_mode": "exact",
+      "continuous_usage": true,
+      "gpus": 4,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42,
+      "has_api_key": true
+    },
+    "progress": {},
+    "error": null,
+    "links": {
+      "self": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997",
+      "result": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/result",
+      "cancel": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/cancel"
+    },
+    "artifacts": {}
+  }
+}

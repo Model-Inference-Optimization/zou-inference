@@ -1,0 +1,70 @@
+{
+  "id": "e3ccda106c6d4df68b82bec2a768f997",
+  "status": "completed",
+  "created": 1795254343.1082563,
+  "updated": 1795255160.755161,
+  "spec": {
+    "url": "https://series-prev-ireland-nails.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "prose-v1",
+    "suite": "prose",
+    "mode": "concurrency",
+    "concurrency": [
+      1,
+      4,
+      8,
+      32,
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_s": 30.0,
+    "duration_s": 120.0,
+    "drain_s": 120.0,
+    "cooldown_s": 10.0,
+    "think_scale": 0.0,
+    "output_mode": "exact",
+    "continuous_usage": true,
+    "gpus": 4,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "progress": {
+    "phase": "complete",
+    "model": "deepseek-v4-flash",
+    "backend": "xbench",
+    "points_total": 5,
+    "points_completed": 5,
+    "load": "concurrency=64",
+    "point_index": 4,
+    "dropped_arrivals": 0,
+    "elapsed_s": 159.173857269,
+    "inflight": 0,
+    "requests_finished": 346,
+    "requests_ok": 261,
+    "artifacts_ready": true
+  },
+  "error": null,
+  "links": {
+    "self": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997",
+    "result": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/result",
+    "cancel": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/cancel"
+  },
+  "artifacts": {
+    "result.json": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/result.json",
+    "runner.json": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/runner.json",
+    "requests.jsonl": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/requests.jsonl",
+    "runner.log": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/runner.log",
+    "chart.png": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/chart.png",
+    "report.html": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/report.html",
+    "config.toml": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/config.toml",
+    "benchmark.json": "/v1/jobs/e3ccda106c6d4df68b82bec2a768f997/artifacts/benchmark.json"
+  }
+}

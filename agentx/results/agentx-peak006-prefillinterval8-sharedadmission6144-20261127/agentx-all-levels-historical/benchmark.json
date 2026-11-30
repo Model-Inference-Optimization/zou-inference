@@ -1,0 +1,44 @@
+{
+  "profile": "agentx-256k-v1",
+  "profile_sha256": "ffaee4ffce903607faa750dd8d0ab93657395e6f12d8d8fe6e04fe517828d004",
+  "profile_overrides": {
+    "continuous_usage": true
+  },
+  "parameters": {
+    "suite": "agentx",
+    "agentx_dataset": "256k",
+    "mode": "concurrency",
+    "concurrency": [
+      1,
+      4,
+      8,
+      32,
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_requests_per_lane": 10,
+    "warmup_timeout_s": 1800.0,
+    "duration_s": 1200.0,
+    "drain_s": 300.0,
+    "cooldown_s": 30.0,
+    "think_scale": 1.0,
+    "output_mode": "exact",
+    "continuous_usage": true,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "parameters_sha256": "38b4480c10f8f6aa85557d68d59b37eb73e0008190ec7531ae61624cda660ae8",
+  "assets_sha256": {
+    "agentx/data/traces_256k.jsonl": "e39cd2ff3eba21d4a3664be51da743ac3d2149a1933898cafc7bfeac8147eeef",
+    "agentx/agentx.toml": "dbbafe3600433470fd15c3133c940ce66237d6dfc20be209c13624a830e89a7c"
+  },
+  "runner_sha256": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392",
+  "fingerprint": "c822e70be5e3844fc4b1f5dc2673cc476c81a1315475e6eb30e3e0b98fa192c1"
+}

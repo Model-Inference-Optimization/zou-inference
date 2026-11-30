@@ -1,0 +1,26 @@
+{
+  "controller_session": 50023,
+  "host": "local-memory-only-credentials",
+  "service_run": "candidate-next-operators-20261121T092213Z-66d32168d14c",
+  "order": [
+    "synthetic-v1",
+    "prose-v1",
+    "agentx-256k-v1"
+  ],
+  "concurrency": [
+    1,
+    4,
+    8,
+    32,
+    64
+  ],
+  "one_configuration": true,
+  "labels": [
+    "synthetic-all-levels",
+    "prose-all-levels",
+    "agentx-all-levels"
+  ],
+  "resume_rule": "Inspect submission and official existing job handle; never resubmit active or already terminal collected job. Controller wait budget supports 720 iterations per profile. collect all8 artifact audit.",
+  "source_freeze": "Full suite locked; isolated next development allowed; no pinned source mutation.",
+  "updated_utc": "2026-11-21T09:35:56.382486+00:00"
+}

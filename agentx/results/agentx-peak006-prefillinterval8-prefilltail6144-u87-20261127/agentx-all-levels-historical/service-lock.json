@@ -1,0 +1,96 @@
+{
+  "captured_utc": "2026-11-27T22:53:07.829920+00:00",
+  "snapshot": {
+    "run": "agentx-peak006-prefillinterval8-prefilltail6144-u87-20261127",
+    "model": "deepseek-v4-flash",
+    "gpus": 4,
+    "config_sha256": "4641d74562f3a3df4014c46926ab4bde6da93fe19633033f41120a69c7f66d91",
+    "pid": 3834422,
+    "start_ticks": 127746352,
+    "cgroup": "/user.slice/user-1002.slice/user@1002.service/task4.slice/task4-codex.slice/task4-model-agentx-peak006-prefillinterval8-prefilltail6144-u87-20261127.service",
+    "workers": [
+      {
+        "pid": 3835969,
+        "start_ticks": 127749091,
+        "rank": 0
+      },
+      {
+        "pid": 3835970,
+        "start_ticks": 127749091,
+        "rank": 1
+      },
+      {
+        "pid": 3835967,
+        "start_ticks": 127749091,
+        "rank": 2
+      },
+      {
+        "pid": 3835968,
+        "start_ticks": 127749091,
+        "rank": 3
+      }
+    ],
+    "sources": {
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_call_cap/indexer_call_cap.py": "fbf094fbff92ff42d7c4da62414f6da9fd63fa30ded32ff1e75c707bf6e13e62",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_cap_worker/extension.py": "44a3c8025791f24cd6ec6c6bb7d86c4d507186b21cbadef3ac13a189e42cc6da",
+      "/home/zoujiarui/aiinfra/task4/runtime/candidates/workload_router/task4_workload_entry.py": "1442043d22c1ec492bde8964e3168e7fe53192a44e1a27b7b361dcd2dac845f4",
+      "/home/zoujiarui/aiinfra/task4/runtime/candidates/workload_router/sitecustomize.py": "1d7bff27ebb5f09b7fc227bf29867fd4403644d49b8232921146664d342ca773",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_workload_router/routing.py": "6a3a8b32ad5387db25919e7e12ae4386d460ac335c196fef0a0820ec110e46d2",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_workload_router/request_events.py": "077be308340e68c9353f8ccda94e4e58e3c7e0d2daf1365ef29ebe0f27cdf185",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_workload_router/scheduler.py": "78e5f35b5384c275caf9cbea7bf6501e269d9b009e0e8c89c9edd9ca4a146e75",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_workload_router/telemetry.py": "ae3bb8d25a06f7df9703164210a8534666d2729ea33191a253b7274a06a9a720",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_workload_router/__init__.py": "775fce54c13a3a7e2d3fce91f671c3695b57ff790042e4f447d866211f49b774",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_workload_router/scheduler_logic.py": "c7fac8c16d0cedc5fd4ecf4ab13c25fa20fb311bbc3c37e63670cc6dcd72325f",
+      "/home/zoujiarui/aiinfra/task4/runtime/reference_bootstrap.py": "1b01c132f9f8f27d9adf88d7fbaface9ee9ed2f6c14c26f0287111c3302aa462",
+      "/home/zoujiarui/aiinfra/task4/work/peak006-nccl-ab/run_official_all_levels.py": "ceddc605c899842b4ba4b3da9a14666a6151081698f0a52fb92289daa53653c0",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_agentx_prefill_tail.py": "502b3a14ca3932bcf1b76d07cd5b87f2b6c559e4ed14117e34155819a6c27fb3"
+    }
+  },
+  "contract": {
+    "profile": "agentx-256k-v1",
+    "profile_sha256": "ffaee4ffce903607faa750dd8d0ab93657395e6f12d8d8fe6e04fe517828d004",
+    "profile_overrides": {
+      "continuous_usage": true
+    },
+    "parameters": {
+      "suite": "agentx",
+      "agentx_dataset": "256k",
+      "mode": "concurrency",
+      "concurrency": [
+        1,
+        4,
+        8,
+        32,
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800.0,
+      "duration_s": 1200.0,
+      "drain_s": 300.0,
+      "cooldown_s": 30.0,
+      "think_scale": 1.0,
+      "output_mode": "exact",
+      "continuous_usage": true,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42
+    },
+    "parameters_sha256": "38b4480c10f8f6aa85557d68d59b37eb73e0008190ec7531ae61624cda660ae8",
+    "assets_sha256": {
+      "agentx/data/traces_256k.jsonl": "e39cd2ff3eba21d4a3664be51da743ac3d2149a1933898cafc7bfeac8147eeef",
+      "agentx/agentx.toml": "dbbafe3600433470fd15c3133c940ce66237d6dfc20be209c13624a830e89a7c"
+    },
+    "runner_sha256": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392",
+    "fingerprint": "c822e70be5e3844fc4b1f5dc2673cc476c81a1315475e6eb30e3e0b98fa192c1"
+  },
+  "url": "https://series-prev-ireland-nails.trycloudflare.com/v1"
+}
