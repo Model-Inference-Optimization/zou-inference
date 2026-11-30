@@ -7,9 +7,9 @@
 | TP4 + B12X + DSpark K2 + batch-sharded sampling | **762.34 tok/s** | 未知 | 323 / 0 | cache usage 未返回，不能称零缓存 |
 | DP4 / EP4 算子组合的可审核窗口记录 | 584.21 tok/s | **542.79 tok/s** | 261 / 0 | token 加权命中率 71.26% |
 
-762.34 来自 `95,238 output tokens / 124.928093277s`，分母包含首个正式请求发出至最后一个正式请求结束的 TTFT、排队、decode 和排空。不能把它当作 `output_tps_window`。原 runner 明确将缺少 cutoff usage 的窗口指标保留为 `null`。它使用 C64 请求上限，实际时间平均并发为 52.52。
+762.34 来自 `95,238 output tokens / 124.928093277s`，分母包含首个正式请求发出至最后一个正式请求结束的 TTFT、排队、decode 和排空。固定窗口指标对应 `output_tps_window`，该轮为 null。原 runner 明确将缺少 cutoff usage 的窗口指标保留为 `null`。它使用 C64 请求上限，实际时间平均并发为 52.52。
 
-最佳完整请求记录的 64 条非正式请求也全部成功。另一次同配置独立测量得到 **760.43 tok/s，322/322 正式请求成功**。这些属于历史观测，不能据此承诺其他主机获得同样速度。窗口对照的 Prose 五档通过；该服务的后续 AgentX C64 曾 OOM，相关失败诊断随原件保留，不能将它称为三负载全套通过。
+最佳完整请求记录的 64 条非正式请求也全部成功。另一次同配置独立测量得到 **760.43 tok/s，322/322 正式请求成功**。这些属于历史观测，不同主机的结果需要按同一配置复测。窗口对照的 Prose 五档通过；该服务的后续 AgentX C64 曾 OOM，相关失败诊断随原件保留，该记录的范围是 Prose 五档。
 
 ## 内容
 
@@ -85,7 +85,7 @@ bash tools/serve.sh --execute
 
 - Profile：`prose-v1`，SHA256 `6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0`
 - Runner SHA256：`6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392`
-- `4-Prose文本推理/suite.jsonl` SHA256：`51a9a7fbc18ce21a79ac0bf197ca5a268ef7811f354fbb3979355ade28b33f6c`
+- 组织 bench 的 `prose/suite.jsonl` SHA256：`51a9a7fbc18ce21a79ac0bf197ca5a268ef7811f354fbb3979355ade28b33f6c`
 - C64、seed42、warmup30s、measure120s、drain120s、cooldown10s、temperature0、thinking=false、exact output。
 
 测评由已有组织 benchmark 服务执行。发布的 `tools/bench_remote.py` 是可检查的提交/结果采集客户端，**不包含远端 runner 和语料实现**；没有该服务或精确 runner/assets，就不能声称本地等价重现。Profile/settings JSON 不能代替压测源码和素材。
@@ -116,7 +116,7 @@ python3 tools/audit_result.py \
   archive/task7/results/dspark-k2-b12x-batch-sharded/c64-seed42/prose-v1
 ```
 
-工具核对固定 profile、runner、assets 与请求合同，从逐请求数据重新算成功数、目标输出、完整请求墙钟、吞吐，并分别判断 cache/cutoff 是否已知。HTTP 200 还必须无 `err/error/error_kind`、`finish=length`、输入/输出 usage 已知、无 overflow 且实际输出等于目标；非正式请求单独检查。无效结果或账本不一致会非零退出，同时输出具体失败字段。历史 runner 未保存独立 SSE `[DONE]` 字段，工具不会捏造该证据。旧轮 323 条正式请求中 cache usage 全部未知，59 条 cutoff token count 未知，所以窗口吞吐与零缓存均不成立。未知值不能视为 0。
+工具核对固定 profile、runner、assets 与请求合同，从逐请求数据重新算成功数、目标输出、完整请求墙钟、吞吐，并分别判断 cache/cutoff 是否已知。HTTP 200 还必须无 `err/error/error_kind`、`finish=length`、输入/输出 usage 已知、无 overflow 且实际输出等于目标；非正式请求单独检查。无效结果或账本不一致会非零退出，同时输出具体失败字段。历史 runner 未保存独立 SSE `[DONE]` 字段，对应检查以 runner 已记录的字段为准。旧轮 323 条正式请求中 cache usage 全部未知，59 条 cutoff token count 未知，所以窗口吞吐与零缓存均不成立。未知值不能视为 0。
 
 窗口对照原件位于 `archive/audited-window-task4/results/candidate-next-operators-20261121T092213Z-66d32168d14c/prose-all-levels/`，其中 `full-point-accounting.json` 对五个档位逐项核对。C64 的 `65,135 cutoff output / 120s = 542.7916667 tok/s`，缓存 token 为 `2,281,984 / 3,202,166 = 71.2638%`。
 
