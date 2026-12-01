@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the published five-project checkout and saved results, CPU only."""
+"""Verify the published checkout and saved results, CPU only."""
 import ast
 import hashlib
 import json
@@ -113,6 +113,13 @@ def main():
                 f'CPU check failed: {args}\n{result.stdout[-8000:]}\n{result.stderr[-8000:]}')
         completed.append(args[0])
         print(f'PASS {args[0]}', file=sys.stderr, flush=True)
+    project6 = ROOT / '6-DeepInfer八卡推理优化'
+    best = json.loads((project6 / 'results/c64-nccl8192-quiet-20261202/synthetic-v1/result.json').read_text())
+    baseline = json.loads((project6 / 'results/c64-best-repeat-20261201/synthetic-v1/result.json').read_text())
+    require(best['valid'] and baseline['valid'], 'Project 6 C64 results invalid')
+    require(best['points'][0]['agg']['output_tps'] > baseline['points'][0]['agg']['output_tps'],
+            'Project 6 C64 best no longer exceeds its baseline')
+    require(best['points'][0]['agg']['error_rate'] == 0, 'Project 6 C64 errors present')
     print(json.dumps({'passed': True, 'published_files_verified': len(files),
                       'git_coverage': git_coverage, 'project_manifests': manifests,
                       'python_syntax_files': python_files, 'shell_syntax_files': shell_files,

@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "backend": "xbench",
+  "valid": false,
+  "request": {
+    "url": "https://example.invalid/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "synthetic-v1",
+    "suite": "synthetic",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_s": 30.0,
+    "duration_s": 120.0,
+    "drain_s": 120.0,
+    "cooldown_s": 10.0,
+    "think_scale": 0.0,
+    "output_mode": "exact",
+    "input_tokens": 4096,
+    "output_tokens": 1024,
+    "shared_prefix": 0.0,
+    "gpus": 8,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "benchmark": {
+    "profile": "synthetic-v1",
+    "profile_sha256": "827e3f91f5f3279efe253243364a38c836112fe48f501eb1f48aa045024cbaaf",
+    "profile_overrides": {
+      "concurrency": [
+        64
+      ]
+    },
+    "parameters": {
+      "suite": "synthetic",
+      "mode": "concurrency",
+      "concurrency": [
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 30.0,
+      "duration_s": 120.0,
+      "drain_s": 120.0,
+      "cooldown_s": 10.0,
+      "think_scale": 0.0,
+      "output_mode": "exact",
+      "input_tokens": 4096,
+      "output_tokens": 1024,
+      "shared_prefix": 0.0,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42
+    },
+    "parameters_sha256": "2c4872ccc51ba8234ca8b3443e3b8fca0da6334c813f01753a2bf5b3c4cee3ef",
+    "assets_sha256": {},
+    "runner_sha256": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392",
+    "fingerprint": "6ff987ace3d56c42d9a2f83610b9fe4cfbee3264cbf27d45c8c705f6cf1d6f84"
+  },
+  "summary": {
+    "peak_output_tps": null,
+    "peak_output_tps_window": null,
+    "sla_reference": null,
+    "sla_applicable": false,
+    "sla_points_passed": null,
+    "sla_points_total": null,
+    "best_sla_pass_output_tps": null,
+    "best_sla_pass_output_tps_window": null,
+    "points": [
+      {
+        "load": "concurrency=64",
+        "output_tps": null,
+        "output_tps_window": null,
+        "cache_hit": null,
+        "ttft_p90_s": null,
+        "decode_tps_p90": null,
+        "sla": null
+      }
+    ]
+  },
+  "warnings": [
+    "concurrency=64: no successful measured requests; no performance conclusion",
+    "concurrency=64: 81 failed requests (http_error=36, request_timeout=45), included in cohort duration; latency and decode-speed percentiles use successful requests only"
+  ],
+  "metric_notes": {
+    "throughput": "Successful request tokens / (last measured request end - first measured request dispatch); includes failed tails and drain time",
+    "output_tps_window": "Output tokens received before the cutoff from successful measured requests / configured measurement seconds. Unknown if the cutoff count cannot be determined.",
+    "ttft": "Dispatch to first nonempty content/reasoning chunk, seconds",
+    "tpot": "(Last content chunk time - first content chunk time) / (server completion_tokens - 1), seconds/token",
+    "decode_tps": "1 / TPOT; requests with at least 8 output tokens; p90/p95 is the speed floor met by 90%/95% of requests (ordinary P10/P5)",
+    "sla_reference": "For AgentX, InferenceX reference gates (decode_tps.p90>=30 tok/s, ttft.p90<=20 s, error_rate<=1%, overflow_rate<=1%) and goodput (ttft<=20 s and tpot<=50 ms) are evaluated for dual-track reporting without failing or aborting the job.",
+    "unknown_usage": "null aggregates mean unknown, not zero; raw request *_usage_known flags identify missing counts",
+    "itl": "Chunk-based estimate, not exact per-token latency when a chunk contains multiple tokens"
+  },
+  "cache_isolation": {
+    "enabled": true,
+    "namespace": "0d2c9d2c6c95152e92d9959cba6834b3",
+    "points": [
+      {
+        "load": "concurrency=64",
+        "point_index": 0,
+        "scope": "667cd00143c8e791"
+      }
+    ]
+  },
+  "config": {
+    "api": {
+      "api_key": "REDACTED",
+      "base_url": "https://example.invalid/v1",
+      "continuous_usage": false,
+      "endpoint": "chat",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "thinking": false
+        },
+        "temperature": 0.0
+      },
+      "headers": {},
+      "model": "deepseek-v4-flash",
+      "resolve_addrs": [],
+      "sub_model": "",
+      "timeout_s": 1800.0
+    },
+    "load": {
+      "arrival": "poisson",
+      "concurrency": [
+        64
+      ],
+      "cooldown_s": 10.0,
+      "drain_s": 120.0,
+      "duration_s": 120.0,
+      "max_inflight": 128,
+      "max_requests": 0,
+      "mode": "concurrency",
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "seed": 42,
+      "warmup_requests_per_lane": null,
+      "warmup_s": 30.0,
+      "warmup_timeout_s": 1800.0
+    },
+    "output": {
+      "max_osl": 0,
+      "natural_cap": 0,
+      "osl_mode": "exact",
+      "send_min_tokens": true
+    },
+    "report": {
+      "gpus": 8.0,
+      "interval_s": 1.0,
+      "json_out": "/home/gyr/inferoptim-bench/var/jobs/089cdcf27b6c4671b06f6fcfade2e952/runner.json",
+      "label": "089cdcf27b6c4671b06f6fcfade2e952",
+      "percentiles": [
+        50.0,
+        90.0,
+        95.0,
+        99.0
+      ],
+      "requests_out": "/home/gyr/inferoptim-bench/var/jobs/089cdcf27b6c4671b06f6fcfade2e952/requests.jsonl"
+    },
+    "sla": {
+      "checks": [],
+      "goodput": []
+    },
+    "workload": {
+      "block_tokens": 64,
+      "cache_bust": true,
+      "cache_namespace": "0d2c9d2c6c95152e92d9959cba6834b3",
+      "history": "recorded",
+      "isl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 4096.0
+      },
+      "kind": "synthetic",
+      "max_isl": 0,
+      "max_traces": 0,
+      "min_main_requests": 2,
+      "osl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 1024.0
+      },
+      "path": "",
+      "primer": true,
+      "scenario_weights": {},
+      "scenarios": [],
+      "shared_prefix": 0.0,
+      "start_ratio_max": 1.0,
+      "start_ratio_min": 0.0,
+      "subagents": true,
+      "think_cap_s": 300.0,
+      "think_scale": 0.0
+    }
+  },
+  "generated_unix": 1796114711,
+  "points": [
+    {
+      "agg": {
+        "avg_concurrency": 32.93208698754714,
+        "cache_hit": null,
+        "cache_usage_requests": 0.0,
+        "drain_elapsed_s": 114.98985652700003,
+        "dropped_arrivals": 0.0,
+        "error_rate": 1.0,
+        "finish_length_frac": 0.0,
+        "input_tps": null,
+        "input_usage_requests": 0.0,
+        "measurement_duration_s": 120.0,
+        "output_tps": null,
+        "output_tps_per_gpu": null,
+        "output_tps_window": null,
+        "output_usage_requests": 0.0,
+        "overflow_rate": 0.0,
+        "req_rate": 0.0,
+        "total_tps": null,
+        "total_tps_per_gpu": null,
+        "uncached_input_tps": null
+      },
+      "by_tag": {},
+      "context_overflow": 0,
+      "dist": {
+        "decode_tps": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "e2e": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "eff_tps": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "isl": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "itl": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "itl_max": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "osl": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "tpot": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "ttft": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        }
+      },
+      "error_rate": 1.0,
+      "errors_by_kind": {
+        "http_error": 36,
+        "request_timeout": 45
+      },
+      "errors_top": [
+        [
+          "send: error sending request; caused by: client error (SendRequest); caused by: connection error; caused by: Connection t",
+          45
+        ],
+        [
+          "http 524: error code: 524\n",
+          36
+        ]
+      ],
+      "label": "089cdcf27b6c4671b06f6fcfade2e952",
+      "load": "concurrency=64",
+      "requests_err": 81,
+      "requests_ok": 0,
+      "requests_sent": 81,
+      "sla": [],
+      "sla_pass": false,
+      "window_s": 233.74425232600004
+    }
+  ]
+}

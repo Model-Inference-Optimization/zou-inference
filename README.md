@@ -2,7 +2,7 @@
 
 面向 **DeepSeek-V4-Flash-0731** 的推理系统优化，运行于 **4 × NVIDIA RTX PRO 6000 Blackwell Server Edition 96GB**。围绕单请求延迟、长历史高并发、无缓存吞吐和多轮会话，分别实现计算内核、专家并行通信、投机解码、请求调度与分层 KV 缓存优化。
 
-仓库按五种工作负载组织。每个项目包含运行源码、依赖版本、启动入口、测量配置、原始请求记录及结果复算工具。
+仓库前五个项目围绕 DeepSeek-V4-Flash-0731 四卡工作负载组织；第六个项目独立使用 DeepSeek-V4.1-Flash-1017 与 DeepInfer 八卡。各项目证据与复现范围以自身 README 为准。
 
 ## 性能结果
 
@@ -13,6 +13,7 @@
 | 3 | [Synthetic 吞吐优化](3-Synthetic吞吐优化/README.md) | **2,361.225 tok/s** | C64；实际 4,100 输入 / 1,024 输出；缓存命中 0 | 两轮 120 秒窗口均值 |
 | 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **846.27 tok/s** | C64；六类多轮文本，实际缓存命中率76.10% | 120秒正式窗口；390/390正式成功 |
 | 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,632.767 tok/s** | C64；长历史、多轮与子任务；实际缓存命中率 94.46% | 1,200 秒窗口 |
+| 6 | [DeepInfer 八卡推理优化](6-DeepInfer八卡推理优化/README.md) | **1,146.30 tok/s** | V4.1-Flash-1017；8 卡；synthetic-v1 C64；4096 输入 / 1024 输出 | 单轮完整请求吞吐；128/128 成功，仍需重复与质量验证 |
 
 单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 含排空的完整请求吞吐为 **862.63 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
 
@@ -46,6 +47,10 @@
 
 在 TP1 / DP4 / EP4 上组合重算成本感知请求分发、remaining/ReadyKV prefill 调度、GPU→CPU→共享 tmpfs KV 分层缓存与 sparse MLA native PV 实现。当前配置使用 DSpark K5、192 行验证图、每 rank 96GiB CPU KV 和独立的 384GiB 共享 tmpfs；正式 2,329 条请求全部成功。实现见 [AgentX 项目](5-AgentX长上下文推理/README.md)。
 
+### DeepInfer 八卡：V4.1-Flash 在线 C64
+
+在 8 × RTX PRO 6000 Blackwell 上自建最小 OpenAI 流式网关，比较 NCCL MoE、nextn、YoCo compact 与 prefill batch。当前单轮最佳 1,146.30 输出 tok/s，比重复基线 1,140.41 高约 0.52%；尚不能宣称稳定优化或 SOTA。源码、配置、结果与讲义见 [项目六](6-DeepInfer八卡推理优化/README.md)。
+
 ## 软件环境
 
 | 项目 | vLLM | PyTorch / CUDA | FlashInfer / B12X | 部署入口 |
@@ -55,6 +60,7 @@
 | Synthetic | 同高并发 | 同高并发 | 同高并发 | 高并发基础镜像 + Synthetic 镜像 |
 | Prose | 0.34.0 | 2.14.0+cu130 / 13.0 | 0.7.3 / FlashInfer 内嵌 B12X | 独立 venv、运行时准备工具 |
 | AgentX | 同高并发 | 同高并发 | 同高并发 | 高并发基础镜像 + AgentX 镜像 |
+| DeepInfer 八卡 | 不使用 vLLM | Python 3.12 / CUDA 13.0 | DeepInfer 78f57c13 / DeepGEMM-sm120 b64107f2 | 独立 venv、自建在线网关 |
 
 nightly runtime 固定到 vLLM commit `be47189f37f6162991366ff6b91539f6e9d1f432`。项目内保留 requirements lock、wheel 元数据和所需依赖源码快照，构建及启动时核对文件 SHA256。
 
@@ -82,7 +88,7 @@ docker build -f 5-AgentX长上下文推理/container/Dockerfile \
   -t zou-agentx:be47189f3 5-AgentX长上下文推理
 ```
 
-按所选项目 README 设置四张 GPU、模型目录和端口，启动对应服务，再执行该负载的客户端。模型使用官方 `deepseek-ai/DeepSeek-V4-Flash-0731` 权重，容器通过只读目录挂载。单流和 Prose 的独立环境安装命令位于各自项目中。
+前五项按所选项目 README 设置四张 GPU、模型目录和端口，使用 DeepSeek-V4-Flash-0731 权重。第六项需要八卡与 V4.1-Flash-1017 权重，独立构建和服务入口见 [项目六](6-DeepInfer八卡推理优化/README.md)。
 
 ## 评测工具
 
@@ -93,6 +99,7 @@ Synthetic、Prose 与 AgentX 使用组织的 **[inferoptim-bench](https://github
 | Synthetic | `synthetic-v1` | `3-Synthetic吞吐优化/container/bench_remote.py` | `BENCH_API_TOKEN` |
 | Prose | `prose-v1` | `4-Prose文本推理/tools/bench_remote.py` | `BENCH_API_TOKEN` |
 | AgentX | `agentx-256k-v1` | `5-AgentX长上下文推理/container/bench_remote.py` | `BENCH_TOKEN` |
+| DeepInfer 八卡 | `synthetic-v1` C64 | `6-DeepInfer八卡推理优化/bench/bench_remote.py` | `BENCH_API_TOKEN` |
 
 客户端使用 `BENCH_URL` 连接评测服务，模型地址需从评测机可达；模型启用认证时提供 `MODEL_API_KEY`。每个项目记录对应的 profile、runner 和语料 SHA256，便于固定测试版本。
 
@@ -106,10 +113,11 @@ Synthetic、Prose 与 AgentX 使用组织的 **[inferoptim-bench](https://github
 3-Synthetic吞吐优化/      cohort 调度、零缓存 C64、固定窗口评测
 4-Prose文本推理/          TP4/EP4、K2、解码优先调度、多轮文本
 5-AgentX长上下文推理/     工作量分发、ReadyKV、分层 KV、native PV
+6-DeepInfer八卡推理优化/  V4.1-Flash、DeepInfer、NCCL MoE、YoCo、C64 在线基线
 licenses/                 上游许可
 tools/                   全仓库检查工具
 ```
 
-各项目 `SOURCE-MANIFEST.json` 记录运行源码，`tools-manifest.json` 记录部署和测量工具；根目录 `RELEASE-MANIFEST.json` 覆盖全部发布文件。实验结果包含逐请求计时与 usage、服务配置、日志及结果报告。
+前五个项目的 `SOURCE-MANIFEST.json` 记录运行源码，`tools-manifest.json` 记录部署和测量工具；第六项保存自写源码、启动脚本和脱敏聚合测量文件，以固定上游提交恢复 DeepInfer。根目录 `RELEASE-MANIFEST.json` 覆盖全部发布文件。
 
 原仓库：[ai4sci-z/zou-inference](https://github.com/ai4sci-z/zou-inference) · 组织 Fork：[Model-Inference-Optimization/zou-inference](https://github.com/Model-Inference-Optimization/zou-inference)。上游项目与许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。

@@ -1,0 +1,39 @@
+{
+  "profile": "synthetic-v1",
+  "profile_sha256": "827e3f91f5f3279efe253243364a38c836112fe48f501eb1f48aa045024cbaaf",
+  "profile_overrides": {
+    "concurrency": [
+      64
+    ]
+  },
+  "parameters": {
+    "suite": "synthetic",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_s": 30.0,
+    "duration_s": 120.0,
+    "drain_s": 120.0,
+    "cooldown_s": 10.0,
+    "think_scale": 0.0,
+    "output_mode": "exact",
+    "input_tokens": 4096,
+    "output_tokens": 1024,
+    "shared_prefix": 0.0,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "parameters_sha256": "2c4872ccc51ba8234ca8b3443e3b8fca0da6334c813f01753a2bf5b3c4cee3ef",
+  "assets_sha256": {},
+  "runner_sha256": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392",
+  "fingerprint": "6ff987ace3d56c42d9a2f83610b9fe4cfbee3264cbf27d45c8c705f6cf1d6f84"
+}
