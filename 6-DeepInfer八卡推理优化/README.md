@@ -26,6 +26,7 @@
 - bench/matched_offline.py：实际完成 token 的离线诊断脚本，尚未产出可宣称的官方复现分数。
 - docs/技术面试讲义.md 和同名 PDF：架构、术语、结果口径与面试追问。
 - docs/拟用简历原文.md：按本项目实证工作量设计的三条拟用简历描述，不是已投递简历原文；docs/技术面试讲义.md 按三条原文逐句讲解，附 DeepInfer 与 NVIDIA 官方原图及证据边界。
+- docs/chapters/模型-DeepSeek-V4.1-Flash.md 与 docs/chapters/框架-DeepInfer.md：两个可单独编辑的专题章节，分别基于 DeepSeek 官方技术报告和固定提交的 DeepInfer 源码/文档；对应图件在 docs/images/，整册为 docs/技术面试讲义.pdf。
 
 上游 DeepInfer 源码保持原样，不将 481 MB 构建树复制入库。恢复时检出上游提交 78f57c13f6425ab99d86fa1d9240c90bc69418dd 并初始化子模块；服务器使用的 DeepGEMM-sm120 子模块为 b64107f2b9599ca76445b7f62eedf66bae1d095b。依赖与许可证见根目录 THIRD_PARTY.md。
 
