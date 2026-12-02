@@ -45,7 +45,9 @@
 
 ### AgentX：减少历史重算与 KV 等待
 
-在 TP1 / DP4 / EP4 上组合重算成本感知请求分发、remaining/ReadyKV prefill 调度、GPU→CPU→共享 tmpfs KV 分层缓存与 sparse MLA native PV 实现。当前配置使用 DSpark K5、192 行验证图、每 rank 96GiB CPU KV 和独立的 384GiB 共享 tmpfs；正式 2,329 条请求全部成功。实现见 [AgentX 项目](5-AgentX长上下文推理/README.md)。
+在 TP1 / DP4 / EP4 上组合重算成本感知请求分发、remaining/ReadyKV prefill 调度、GPU→CPU→共享 tmpfs KV 分层缓存与 sparse MLA native PV 实现。1,632.77 tok/s 配置使用 DSpark K5、192 行验证图、每 rank 96GiB CPU KV 和独立的 384GiB 共享 tmpfs；该轮正式 2,329 条请求全部成功。实现见 [AgentX 项目](5-AgentX长上下文推理/README.md)。
+
+12 月 2 日补齐同 rank 数值与完整长输出对照、FP8 通信算子检查和未运行候选。两次新压测止于预热，没有新增正式成绩；切批次数值差异与传输错误待查。见 [最新实验记录](5-AgentX长上下文推理/docs/20261202/README.md)。
 
 ### DeepInfer 八卡：V4.1-Flash 在线 C64
 

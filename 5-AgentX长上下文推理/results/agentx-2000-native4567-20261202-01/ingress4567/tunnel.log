@@ -1,0 +1,246 @@
+2026-12-01T21:56:34Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-12-01T21:56:34Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-12-01T21:56:39Z INF +--------------------------------------------------------------------------------------------+
+2026-12-01T21:56:39Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-12-01T21:56:39Z INF |  https://payment-sarah-terrorist-lips.trycloudflare.com                                    |
+2026-12-01T21:56:39Z INF +--------------------------------------------------------------------------------------------+
+2026-12-01T21:56:39Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp /etc/cloudflared /usr/local/etc/cloudflared]
+2026-12-01T21:56:39Z INF Version 2026.11.0 (Checksum 51f7c68b57ed7269164075d7e789efce5b59355982f06392deeb037d982a51fd)
+2026-12-01T21:56:39Z INF GOOS: linux, GOVersion: go1.27.4, GoArch: amd64
+2026-12-01T21:56:39Z INF Settings: map[ha-connections:1 metrics:127.0.0.1:20248 no-autoupdate:true p:http2 protocol:http2 url:http://127.0.0.1:18132]
+2026-12-01T21:56:39Z INF Generated Connector ID: b9c62783-23a6-4625-ae71-d525e6dd0e20
+2026-12-01T21:56:39Z INF Initial protocol http2
+2026-12-01T21:56:39Z INF ICMP proxy will use 10.80.0.52 as source for IPv4
+2026-12-01T21:56:39Z INF ICMP proxy will use fe80::ec75:21ff:fe4c:56ca in zone eth0 as source for IPv6
+2026-12-01T21:56:39Z WRN The user running cloudflared process has a GID (group ID) that is not within ping_group_range. You might need to add that user to a group within that range, or instead update the range to encompass a group the user is already in by modifying /proc/sys/net/ipv4/ping_group_range. Otherwise cloudflared will not be able to ping this network error="Group ID 1002 is not between ping group 1 to 0"
+2026-12-01T21:56:39Z WRN ICMP proxy feature is disabled error="cannot create ICMPv4 proxy: Group ID 1002 is not between ping group 1 to 0 nor ICMPv6 proxy: socket: permission denied"
+2026/12/01 21:56:39 failed to sufficiently increase receive buffer size (was: 208 kiB, wanted: 7168 kiB, got: 416 kiB). See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes for details.
+2026-12-01T21:56:39Z INF ICMP proxy will use 10.80.0.52 as source for IPv4
+2026-12-01T21:56:39Z INF ICMP proxy will use fe80::ec75:21ff:fe4c:56ca in zone eth0 as source for IPv6
+2026-12-01T21:56:39Z INF Starting metrics server on 127.0.0.1:20248/metrics
+2026-12-01T21:56:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T21:56:39Z INF Registered tunnel connection connIndex=0 connection=d3e6528c-e542-4c8e-9e2c-a508e89c22ff event=0 ip=198.41.200.193 location=lhr14 protocol=http2
+2026-12-01T21:56:45Z INF +--------------------------------------------------------------------------------------+
+2026-12-01T21:56:45Z INF |                               CONNECTIVITY PRE-CHECKS                                |
+2026-12-01T21:56:45Z INF +--------------------------------------------------------------------------------------+
+2026-12-01T21:56:45Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                        |
+2026-12-01T21:56:45Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully      |
+2026-12-01T21:56:45Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully      |
+2026-12-01T21:56:45Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful     |
+2026-12-01T21:56:45Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful     |
+2026-12-01T21:56:45Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful   |
+2026-12-01T21:56:45Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful   |
+2026-12-01T21:56:45Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable               |
+2026-12-01T21:56:45Z INF |                                                                                      |
+2026-12-01T21:56:45Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'http2' as primary protocol.  |
+2026-12-01T21:56:45Z INF +--------------------------------------------------------------------------------------+
+2026-12-01T21:56:45Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=region1.v2.argotunnel.com
+2026-12-01T21:56:45Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=region2.v2.argotunnel.com
+2026-12-01T21:56:45Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=region1.v2.argotunnel.com
+2026-12-01T21:56:45Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=region2.v2.argotunnel.com
+2026-12-01T21:56:45Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=region1.v2.argotunnel.com
+2026-12-01T21:56:45Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=region2.v2.argotunnel.com
+2026-12-01T21:56:45Z INF precheck component="Cloudflare API" details="API is reachable" run_id=2efabcc6-315b-4841-b1e2-7822249579f7 status=pass target=api.cloudflare.com:443
+2026-12-01T21:56:45Z INF precheck complete hard_fail=false run_id=2efabcc6-315b-4841-b1e2-7822249579f7 suggested_protocol=http2
+2026-12-01T22:10:48Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:10:48Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:19Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:19Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:20Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:20Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:20Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:20Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:21Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:21Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:21Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:21Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:21Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:21Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:21Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:21Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:22Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:22Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:22Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:22Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:23Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:23Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:23Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:23Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-01T22:13:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-01T22:13:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:24Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:24Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:25Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:25Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:26Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:26Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:27Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:27Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:28Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:28Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:29Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:29Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:30Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:30Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:31Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:31Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:31Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:31Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:31Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:31Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:31Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:31Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:31Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:31Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:32Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:32Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:32Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:32Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:33Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:33Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:33Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:33Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:33Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:33Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:33Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:33Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:33Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:33Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:33Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:33Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:34Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:34Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:34Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:34Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:34Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:34Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:16:36Z ERR  error="context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:18132
+2026-12-02T00:16:36Z ERR failed to serve incoming request error="failed to proxy HTTP: context canceled"
+2026-12-02T00:35:10Z INF Initiating graceful shutdown due to signal terminated ...
+2026-12-02T00:35:11Z INF Unregistered tunnel connection connIndex=0 event=0 ip=198.41.200.193
+2026-12-02T00:35:11Z ERR Connection terminated connIndex=0
+2026-12-02T00:35:11Z ERR no more connections active and exiting
+2026-12-02T00:35:11Z INF Tunnel server stopped
+2026-12-02T00:35:11Z INF Metrics server stopped

@@ -1,0 +1,19 @@
+{
+  "script_sha256": "85e2f02b9cd4af3b146a75148added7da05d66180fb057d7b1882f973b2d0867",
+  "original_source_pins": {
+    "work/peak006-nccl-ab/replay_agentx_shared_fs_offload.py": "309309b445a9ddf79d29065dc3b78a106a7fc4da5560b4d97b6721562eb123a0",
+    "work/peak006-nccl-ab/replay_swa_branch.py": "0476bce12f92b0a9c1aa8ada74ee994dd4ff2fe93a37ff366196484bdcb83f02",
+    "scripts/replay_agentx_peak006_mixed.py": "b414b38338c4fffa2f817ada2f44960bfb1b616d640dbafa0e65c1d1adb5b245",
+    "scripts/screen_qnorm_long_history.py": "4ac27864c0c41b86d4dc2342989a1e91ee5ee20926c9138786f1bf2c41934b8d"
+  },
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "service": "http://127.0.0.1:18121",
+  "record_output_token_ids": true,
+  "body_generation": "unchanged native SharedFSReplay.run",
+  "classification": "local KV correctness replay; not official AgentX performance"
+}

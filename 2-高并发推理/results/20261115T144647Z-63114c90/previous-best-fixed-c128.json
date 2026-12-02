@@ -1,0 +1,25 @@
+{
+  "run": "results/20261115T104651Z-882b0343",
+  "output_tps": 2999.671843425639,
+  "wall_seconds": 87.39089263198548,
+  "previous_best_output_tps": 2836.473645201696,
+  "original_baseline_output_tps": 2329.619601094581,
+  "fixed_contract_audit_passed": true,
+  "requests": 256,
+  "successful": 256,
+  "recover_launch": "bash runtime/patches/balanced_cohort_20261115/launch.sh --execute",
+  "captured_utc": "2026-11-15T11:03:02.635272+00:00",
+  "improvement_pct_vs_previous": 5.75355947692362,
+  "audited_result": "results/20261115T104651Z-882b0343/fixed-contract-audit.json",
+  "repeatability": "Second independent service launch measured; see individual same-configuration runs. Do not treat best-of-two as a guaranteed sustained score.",
+  "model_quality": "FC1 intermediate-byte GPU gates passed; full model quality not established by throughput checks",
+  "same_configuration_repeats": [
+    {
+      "run": "results/20261115T114001Z-c01eca03",
+      "output_tps": 2926.1064148998926,
+      "wall_seconds": 89.58799265301786,
+      "fixed_contract_audit_passed": true,
+      "service_run": "/home/zoujiarui/aiinfra/task3/results/service-runs/20261115T113314Z-tp1-dp4-ep1-b12x-offload96-mbt8448-blk256-logits512m-adapt0"
+    }
+  ]
+}

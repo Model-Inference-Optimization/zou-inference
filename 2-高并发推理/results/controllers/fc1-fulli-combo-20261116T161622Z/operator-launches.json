@@ -1,0 +1,54 @@
+[
+  {
+    "variant": "n128",
+    "gpu": 4,
+    "pid": 1941849,
+    "cmd": [
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+      "-u",
+      "/home/zoujiarui/aiinfra/task3/runtime/patches/fc1_fulli_combo_20261117/gpu_gate.py",
+      "--run-gpu",
+      "--tokens",
+      "320",
+      "640",
+      "--iterations",
+      "10",
+      "--rounds",
+      "5",
+      "--gpu",
+      "4",
+      "--variant",
+      "n128",
+      "--results",
+      "/home/zoujiarui/aiinfra/task3/results/controllers/fc1-fulli-combo-20261116T161622Z/n128-gate"
+    ],
+    "results": "/home/zoujiarui/aiinfra/task3/results/controllers/fc1-fulli-combo-20261116T161622Z/n128-gate",
+    "log": "/home/zoujiarui/aiinfra/task3/results/controllers/fc1-fulli-combo-20261116T161622Z/n128.log"
+  },
+  {
+    "variant": "n256",
+    "gpu": 5,
+    "pid": 1941850,
+    "cmd": [
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+      "-u",
+      "/home/zoujiarui/aiinfra/task3/runtime/patches/fc1_fulli_combo_20261117/gpu_gate.py",
+      "--run-gpu",
+      "--tokens",
+      "320",
+      "640",
+      "--iterations",
+      "10",
+      "--rounds",
+      "5",
+      "--gpu",
+      "5",
+      "--variant",
+      "n256",
+      "--results",
+      "/home/zoujiarui/aiinfra/task3/results/controllers/fc1-fulli-combo-20261116T161622Z/n256-gate"
+    ],
+    "results": "/home/zoujiarui/aiinfra/task3/results/controllers/fc1-fulli-combo-20261116T161622Z/n256-gate",
+    "log": "/home/zoujiarui/aiinfra/task3/results/controllers/fc1-fulli-combo-20261116T161622Z/n256.log"
+  }
+]

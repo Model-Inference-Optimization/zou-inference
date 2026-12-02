@@ -88,6 +88,7 @@ def main():
         ['5-AgentX长上下文推理/container/launch_tmpfs.py', '--root', '5-AgentX长上下文推理'],
         ['5-AgentX长上下文推理/container/verify_peak.py', '--root', '5-AgentX长上下文推理'],
         ['5-AgentX长上下文推理/container/test_peak.py'],
+        ['5-AgentX长上下文推理/tools/check_20261202.py'],
         ['5-AgentX长上下文推理/container/verify_latest_cpu.py'],
         ['5-AgentX长上下文推理/container/verify_cpu.py'],
         ['5-AgentX长上下文推理/container/launch_peak.py', '--root', '5-AgentX长上下文推理'],

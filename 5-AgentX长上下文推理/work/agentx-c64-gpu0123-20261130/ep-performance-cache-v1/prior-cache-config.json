@@ -1,0 +1,46 @@
+{
+  "kv": {
+    "kv_connector": "OffloadingConnector",
+    "kv_role": "kv_both",
+    "kv_connector_extra_config": {
+      "spec_name": "TieringOffloadingSpec",
+      "secondary_tiers": [
+        {
+          "type": "OwnTmpfsNegativeFileSystemTierManager",
+          "module_path": "task4_agentx_own_tmpfs",
+          "root_dir": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+          "n_read_threads": 4,
+          "n_write_threads": 4,
+          "locality": "LOCAL",
+          "backpressure": {
+            "backpressure_cls": "task4_agentx_own_tmpfs.OwnTmpfsCapacityDetector",
+            "root_dir": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/tmpfs/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/shared-kv",
+            "run_id": "agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15",
+            "min_free_bytes": 17179869184,
+            "file_cap_bytes": 390842023936,
+            "block_bytes": 1003520
+          },
+          "negative_probe_max": 64,
+          "negative_probe_budget_ms": 2.0
+        }
+      ]
+    }
+  },
+  "profiler": {
+    "profiler": "torch",
+    "torch_profiler_dir": "/home/zoujiarui/aiinfra/task4/results/agentx-2000-tmpfs384-swa4096-20261130T081314Z-069fdd15/profiles",
+    "ignore_frontend": true,
+    "torch_profiler_activities": [
+      "CPU",
+      "CUDA"
+    ],
+    "torch_profiler_with_stack": false,
+    "torch_profiler_record_shapes": false,
+    "torch_profiler_with_memory": false,
+    "torch_profiler_with_flops": false,
+    "torch_profiler_use_gzip": true,
+    "capture_torch_profiler": false,
+    "delay_iterations": 0,
+    "max_iterations": 8
+  }
+}

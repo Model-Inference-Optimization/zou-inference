@@ -2,6 +2,10 @@
 
 DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的长会话推理优化。采用 TP1 / DP4 / EP4，围绕历史重算、rank 负载不均、KV 加载等待和 sparse MLA prefill 实现请求分发、调度、分层缓存与注意力计算优化。
 
+## 12 月 2 日进展
+
+本轮补齐 native BF16/no-ragged、不切批次和 FP8 通信候选，完成同 rank 目标向量、完整 1,024-token 输出及跨 rank 缓存对照。FP8 算子四卡检查通过，模型级验证待运行。两次 C64 尝试都在预热阶段退出，没有新的正式成绩；实际切批次路径的数值差异仍待定位。源码、原始失败、配置、数值记录和性能轨迹见 [本轮记录](docs/20261202/README.md)。
+
 ## 实验进展
 
 ![配置与吞吐随实验时间的变化](docs/progress.svg)
@@ -48,7 +52,7 @@ DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的长会话�
 | K5、ReadyKV、native PV、384GiB tmpfs KV | **1,632.767 tok/s** | **1,565.262 tok/s** | **2,329 / 2,329** |
 | K5、重算成本分发、ReadyKV、buffered 文件 KV | 1,451.615 tok/s | 1,426.892 tok/s | 2,146 / 2,146 |
 
-当前默认配置对应第一行。评测使用组织 bench 的 `agentx-256k-v1`、C64 和 1,200 秒正式窗口，回放 recorded history、主任务与子任务。
+历史吞吐记录对应第一行。最新实验源码和继续运行入口见上方本轮记录。评测使用组织 bench 的 `agentx-256k-v1`、C64 和 1,200 秒正式窗口，回放 recorded history、主任务与子任务。
 
 | 指标 | 1632 配置 |
 |---|---:|

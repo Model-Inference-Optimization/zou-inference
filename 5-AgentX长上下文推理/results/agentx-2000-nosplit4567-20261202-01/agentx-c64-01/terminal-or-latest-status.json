@@ -1,0 +1,64 @@
+{
+  "id": "77f2aaa74a4441d7ad69fc7f27f757b2",
+  "status": "failed",
+  "created": 1796168953.8469207,
+  "updated": 1796170584.4304166,
+  "spec": {
+    "url": "https://payment-sarah-terrorist-lips.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "agentx-256k-v1",
+    "suite": "agentx",
+    "agentx_dataset": "256k",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_requests_per_lane": 10,
+    "warmup_timeout_s": 1800.0,
+    "duration_s": 1200.0,
+    "drain_s": 300.0,
+    "cooldown_s": 30.0,
+    "think_scale": 1.0,
+    "output_mode": "exact",
+    "continuous_usage": true,
+    "gpus": 4,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "progress": {
+    "phase": "warmup",
+    "model": "deepseek-v4-flash",
+    "backend": "xbench",
+    "points_total": 1,
+    "points_completed": 0,
+    "load": "concurrency=64",
+    "point_index": 0,
+    "dropped_arrivals": 0,
+    "elapsed_s": 1626.787797661,
+    "inflight": 68,
+    "requests_finished": 235,
+    "requests_ok": 0,
+    "artifacts_ready": true
+  },
+  "error": "Runner exited with code 1; see runner.log",
+  "links": {
+    "self": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2",
+    "result": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2/result",
+    "cancel": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2/cancel"
+  },
+  "artifacts": {
+    "requests.jsonl": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2/artifacts/requests.jsonl",
+    "runner.log": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2/artifacts/runner.log",
+    "config.toml": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2/artifacts/config.toml",
+    "benchmark.json": "/v1/jobs/77f2aaa74a4441d7ad69fc7f27f757b2/artifacts/benchmark.json"
+  }
+}

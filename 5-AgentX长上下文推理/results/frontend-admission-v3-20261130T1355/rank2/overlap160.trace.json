@@ -1,0 +1,5367 @@
+ {
+    "schemaVersion": 1,
+    "deviceProperties": [{"id": 0, "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "totalGlobalMem": 101973819392, "computeMajor": 12, "computeMinor": 0, "maxThreadsPerBlock": 1024, "maxThreadsPerMultiprocessor": 1536, "regsPerBlock": 65536, "warpSize": 32, "sharedMemPerBlock": 49152, "numSms": 188, "regsPerMultiprocessor": 65536, "sharedMemPerBlockOptin": 101376, "sharedMemPerMultiprocessor": 102400},{"id": 1, "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "totalGlobalMem": 101973819392, "computeMajor": 12, "computeMinor": 0, "maxThreadsPerBlock": 1024, "maxThreadsPerMultiprocessor": 1536, "regsPerBlock": 65536, "warpSize": 32, "sharedMemPerBlock": 49152, "numSms": 188, "regsPerMultiprocessor": 65536, "sharedMemPerBlockOptin": 101376, "sharedMemPerMultiprocessor": 102400},{"id": 2, "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "totalGlobalMem": 101973819392, "computeMajor": 12, "computeMinor": 0, "maxThreadsPerBlock": 1024, "maxThreadsPerMultiprocessor": 1536, "regsPerBlock": 65536, "warpSize": 32, "sharedMemPerBlock": 49152, "numSms": 188, "regsPerMultiprocessor": 65536, "sharedMemPerBlockOptin": 101376, "sharedMemPerMultiprocessor": 102400},{"id": 3, "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "totalGlobalMem": 101973819392, "computeMajor": 12, "computeMinor": 0, "maxThreadsPerBlock": 1024, "maxThreadsPerMultiprocessor": 1536, "regsPerBlock": 65536, "warpSize": 32, "sharedMemPerBlock": 49152, "numSms": 188, "regsPerMultiprocessor": 65536, "sharedMemPerBlockOptin": 101376, "sharedMemPerMultiprocessor": 102400}],
+    
+      "trace_id": "9A71AF58C81A4F81A8374DF0B14E4958",
+      "distributedInfo": {"backend": "gloo", "rank": 2, "world_size": 4, "pg_count": 1, "pg_config": [{"pg_name": "0", "pg_desc": "default_pg", "backend_config": "cpu:gloo,cuda:gloo", "pg_size": 4, "ranks": [0, 1, 2, 3]}]},
+      "cuda_driver_version": 13000,
+      "cuda_runtime_version": 13000,
+      "cupti_version": 130001,
+      "host_name": "computeinstance-e05jjefvs1rew0z20w",
+    "displayTimeUnit": "ms",
+    "baseTimeNanoseconds": 1790857026000000000,
+    "traceEvents": [
+    
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 0,
+    "args": {
+      "labels": "CPU"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 0,
+    "args": {
+      "sort_index": 2450598
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 0,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 0,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 0"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 0,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000000
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 1,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 1,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 1"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 1,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000001
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 2"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000002
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 3,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 3,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 3"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 3,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000003
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 4,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 4,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 4"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 4,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000004
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 5,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 5,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 5"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 5,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000005
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 6,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 6,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 6"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 6,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000006
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 7,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 7,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 7"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 7,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000007
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 8,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 8,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 8"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 8,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000008
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 9,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 9,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 9"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 9,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000009
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 10,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 10,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 10"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 10,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000010
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 11,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 11,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 11"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 11,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000011
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 12,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 12,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 12"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 12,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000012
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 13,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 13,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 13"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 13,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000013
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 14,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 14,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 14"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 14,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000014
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5189788620209.101,
+    "pid": 15,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5189788620209.101,
+    "pid": 15,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 15"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 15,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000015
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 19,
+    "args": {
+      "name": "stream 19 "
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 19,
+    "args": {
+      "sort_index": 19
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 23,
+    "args": {
+      "name": "stream 23 "
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 23,
+    "args": {
+      "sort_index": 23
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 27,
+    "args": {
+      "name": "stream 27 "
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 27,
+    "args": {
+      "sort_index": 27
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 31,
+    "args": {
+      "name": "stream 31 "
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2,
+    "tid": 31,
+    "args": {
+      "sort_index": 31
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450678,
+    "args": {
+      "name": "thread 2450678 (pt_gloo_runloop)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450678,
+    "args": {
+      "sort_index": 2450678
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450677,
+    "args": {
+      "name": "thread 2450677 (pt_gloo_runloop)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450677,
+    "args": {
+      "sort_index": 2450677
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450598,
+    "args": {
+      "name": "thread 2450598 (python)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450598,
+    "args": {
+      "sort_index": 2450598
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450678,
+    "args": {
+      "name": "thread 2450678 (python)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5189788620209.101,
+    "pid": 2450598,
+    "tid": 2450678,
+    "args": {
+      "sort_index": 2450678
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "gloo:barrier",
+    "pid": 2450598,
+    "tid": 2450678,
+    "ts": 5189788621152.634,
+    "dur": 4042.357
+    ,
+    "args": {
+      "External id": 2561,"Record function id": 0, "Ev Idx": 0
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620292.015,
+    "dur": 459.886
+    ,
+    "args": {
+      "External id": 2049,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620778.709,
+    "dur": 18.462
+    ,
+    "args": {
+      "External id": 2050,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 2
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620802.972,
+    "dur": 6.896
+    ,
+    "args": {
+      "External id": 2051,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 3
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620811.330,
+    "dur": 6.427
+    ,
+    "args": {
+      "External id": 2052,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 4
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620867.570,
+    "dur": 6.293
+    ,
+    "args": {
+      "External id": 2053,"Record function id": 0, "Ev Idx": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "c10d::barrier",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620875.312,
+    "dur": 31.095
+    ,
+    "args": {
+      "External id": 2054,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 6
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "admission-A-experts",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625336.529,
+    "dur": 1710.847
+    ,
+    "args": {
+      "External id": 2055,"Record function id": 0, "Ev Idx": 7
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "tp_moe.flatten_routing_ids",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625457.014,
+    "dur": 35.979
+    ,
+    "args": {
+      "External id": 2056,"Record function id": 0, "Ev Idx": 8
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625467.804,
+    "dur": 10.670
+    ,
+    "args": {
+      "External id": 2057,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 9
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "tp_moe.flatten_routing_weights",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625498.834,
+    "dur": 6.952
+    ,
+    "args": {
+      "External id": 2058,"Record function id": 0, "Ev Idx": 10
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625501.562,
+    "dur": 0.730
+    ,
+    "args": {
+      "External id": 2059,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 11
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::zero_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625532.513,
+    "dur": 38.604
+    ,
+    "args": {
+      "External id": 2060,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 12
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625537.580,
+    "dur": 32.360
+    ,
+    "args": {
+      "External id": 2061,"Record function id": 0, "Ev Idx": 13
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "b12x::tp_moe_dynamic_launch",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625596.916,
+    "dur": 1180.754
+    ,
+    "args": {
+      "External id": 2062,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 14
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::zero_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625779.163,
+    "dur": 42.790
+    ,
+    "args": {
+      "External id": 2063,"Record function id": 0, "Ev Idx": 15
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625782.227,
+    "dur": 37.292
+    ,
+    "args": {
+      "External id": 2064,"Record function id": 0, "Ev Idx": 16
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::zero_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625824.073,
+    "dur": 10.547
+    ,
+    "args": {
+      "External id": 2065,"Record function id": 0, "Ev Idx": 17
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625825.087,
+    "dur": 8.467
+    ,
+    "args": {
+      "External id": 2066,"Record function id": 0, "Ev Idx": 18
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "b12x::w4a16_topk_sum_launch",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626849.350,
+    "dur": 161.098
+    ,
+    "args": {
+      "External id": 2067,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 19
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627188.413,
+    "dur": 20.334
+    ,
+    "args": {
+      "External id": 2068,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 20
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627198.619,
+    "dur": 4.200
+    ,
+    "args": {
+      "External id": 2069,"Record function id": 0, "Ev Idx": 21
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627245.189,
+    "dur": 2.978
+    ,
+    "args": {
+      "External id": 2070,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 22
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627246.435,
+    "dur": 0.769
+    ,
+    "args": {
+      "External id": 2071,"Record function id": 0, "Ev Idx": 23
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627260.030,
+    "dur": 1.791
+    ,
+    "args": {
+      "External id": 2072,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 24
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627260.889,
+    "dur": 0.313
+    ,
+    "args": {
+      "External id": 2073,"Record function id": 0, "Ev Idx": 25
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627270.519,
+    "dur": 2.068
+    ,
+    "args": {
+      "External id": 2074,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 26
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627271.657,
+    "dur": 0.300
+    ,
+    "args": {
+      "External id": 2075,"Record function id": 0, "Ev Idx": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "admission-B-experts",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627408.709,
+    "dur": 1426.971
+    ,
+    "args": {
+      "External id": 2076,"Record function id": 0, "Ev Idx": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "tp_moe.flatten_routing_ids",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627560.693,
+    "dur": 63.992
+    ,
+    "args": {
+      "External id": 2077,"Record function id": 0, "Ev Idx": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627581.133,
+    "dur": 7.961
+    ,
+    "args": {
+      "External id": 2078,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 30
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "tp_moe.flatten_routing_weights",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627635.862,
+    "dur": 14.704
+    ,
+    "args": {
+      "External id": 2079,"Record function id": 0, "Ev Idx": 31
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627641.903,
+    "dur": 2.642
+    ,
+    "args": {
+      "External id": 2080,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 32
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::zero_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627688.277,
+    "dur": 56.056
+    ,
+    "args": {
+      "External id": 2081,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627696.203,
+    "dur": 46.333
+    ,
+    "args": {
+      "External id": 2082,"Record function id": 0, "Ev Idx": 34
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "b12x::tp_moe_dynamic_launch",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627778.905,
+    "dur": 895.298
+    ,
+    "args": {
+      "External id": 2083,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 35
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::zero_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627963.287,
+    "dur": 33.870
+    ,
+    "args": {
+      "External id": 2084,"Record function id": 0, "Ev Idx": 36
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627965.393,
+    "dur": 30.480
+    ,
+    "args": {
+      "External id": 2085,"Record function id": 0, "Ev Idx": 37
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::zero_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627998.568,
+    "dur": 8.523
+    ,
+    "args": {
+      "External id": 2086,"Record function id": 0, "Ev Idx": 38
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::fill_",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627999.127,
+    "dur": 7.403
+    ,
+    "args": {
+      "External id": 2087,"Record function id": 0, "Ev Idx": 39
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "b12x::w4a16_topk_sum_launch",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628722.950,
+    "dur": 91.240
+    ,
+    "args": {
+      "External id": 2088,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 40
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630693.210,
+    "dur": 8.490
+    ,
+    "args": {
+      "External id": 2089,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 41
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630703.510,
+    "dur": 0.760
+    ,
+    "args": {
+      "External id": 2090,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 42
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::equal",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630706.679,
+    "dur": 116.505
+    ,
+    "args": {
+      "External id": 2091,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 43
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630743.990,
+    "dur": 35.267
+    ,
+    "args": {
+      "External id": 2092,"Record function id": 0, "Ev Idx": 44
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630750.231,
+    "dur": 2.280
+    ,
+    "args": {
+      "External id": 2093,"Record function id": 0, "Ev Idx": 45
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630780.536,
+    "dur": 40.975
+    ,
+    "args": {
+      "External id": 2094,"Record function id": 0, "Ev Idx": 46
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630782.347,
+    "dur": 38.852
+    ,
+    "args": {
+      "External id": 2095,"Record function id": 0, "Ev Idx": 47
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630830.525,
+    "dur": 6.563
+    ,
+    "args": {
+      "External id": 2096,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 48
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630834.296,
+    "dur": 0.572
+    ,
+    "args": {
+      "External id": 2097,"Record function id": 0, "Ev Idx": 49
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::eq",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630842.332,
+    "dur": 18.573
+    ,
+    "args": {
+      "External id": 2098,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 50
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630863.515,
+    "dur": 12.291
+    ,
+    "args": {
+      "External id": 2099,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 51
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630866.629,
+    "dur": 0.260
+    ,
+    "args": {
+      "External id": 2100,"Record function id": 0, "Ev Idx": 52
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::is_nonzero",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630878.655,
+    "dur": 13.180
+    ,
+    "args": {
+      "External id": 2101,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 53
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630879.828,
+    "dur": 11.765
+    ,
+    "args": {
+      "External id": 2102,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 54
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630880.570,
+    "dur": 10.762
+    ,
+    "args": {
+      "External id": 2103,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 55
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630894.593,
+    "dur": 1.467
+    ,
+    "args": {
+      "External id": 2104,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630895.310,
+    "dur": 0.234
+    ,
+    "args": {
+      "External id": 2105,"Record function id": 0, "Ev Idx": 57
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::eq",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630897.944,
+    "dur": 8.869
+    ,
+    "args": {
+      "External id": 2106,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 58
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630908.019,
+    "dur": 9.660
+    ,
+    "args": {
+      "External id": 2107,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630909.965,
+    "dur": 0.184
+    ,
+    "args": {
+      "External id": 2108,"Record function id": 0, "Ev Idx": 60
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::is_nonzero",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630918.912,
+    "dur": 10.981
+    ,
+    "args": {
+      "External id": 2109,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 61
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630919.265,
+    "dur": 10.460
+    ,
+    "args": {
+      "External id": 2110,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 62
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630919.727,
+    "dur": 9.715
+    ,
+    "args": {
+      "External id": 2111,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 63
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630932.816,
+    "dur": 0.936
+    ,
+    "args": {
+      "External id": 2112,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630934.617,
+    "dur": 0.601
+    ,
+    "args": {
+      "External id": 2113,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::equal",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630936.330,
+    "dur": 187.878
+    ,
+    "args": {
+      "External id": 2114,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630946.288,
+    "dur": 14.685
+    ,
+    "args": {
+      "External id": 2115,"Record function id": 0, "Ev Idx": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630948.346,
+    "dur": 0.321
+    ,
+    "args": {
+      "External id": 2116,"Record function id": 0, "Ev Idx": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630961.513,
+    "dur": 161.399
+    ,
+    "args": {
+      "External id": 2117,"Record function id": 0, "Ev Idx": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630961.868,
+    "dur": 160.512
+    ,
+    "args": {
+      "External id": 2118,"Record function id": 0, "Ev Idx": 70
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631128.255,
+    "dur": 1.933
+    ,
+    "args": {
+      "External id": 2119,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 71
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631129.153,
+    "dur": 0.341
+    ,
+    "args": {
+      "External id": 2120,"Record function id": 0, "Ev Idx": 72
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::eq",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631132.306,
+    "dur": 11.188
+    ,
+    "args": {
+      "External id": 2121,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 73
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631144.824,
+    "dur": 10.354
+    ,
+    "args": {
+      "External id": 2122,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 74
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631146.884,
+    "dur": 0.202
+    ,
+    "args": {
+      "External id": 2123,"Record function id": 0, "Ev Idx": 75
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::is_nonzero",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631156.602,
+    "dur": 11.825
+    ,
+    "args": {
+      "External id": 2124,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 76
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631157.054,
+    "dur": 11.145
+    ,
+    "args": {
+      "External id": 2125,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 77
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631157.491,
+    "dur": 10.491
+    ,
+    "args": {
+      "External id": 2126,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 78
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::slice",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631170.439,
+    "dur": 1.201
+    ,
+    "args": {
+      "External id": 2127,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 79
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631171.034,
+    "dur": 0.185
+    ,
+    "args": {
+      "External id": 2128,"Record function id": 0, "Ev Idx": 80
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::eq",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631173.305,
+    "dur": 8.477
+    ,
+    "args": {
+      "External id": 2129,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 81
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631182.938,
+    "dur": 9.545
+    ,
+    "args": {
+      "External id": 2130,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 82
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631184.953,
+    "dur": 0.158
+    ,
+    "args": {
+      "External id": 2131,"Record function id": 0, "Ev Idx": 83
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::is_nonzero",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631193.700,
+    "dur": 10.553
+    ,
+    "args": {
+      "External id": 2132,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 84
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631194.035,
+    "dur": 10.061
+    ,
+    "args": {
+      "External id": 2133,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 85
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631194.411,
+    "dur": 9.453
+    ,
+    "args": {
+      "External id": 2134,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 86
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631207.028,
+    "dur": 0.922
+    ,
+    "args": {
+      "External id": 2135,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::view",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631208.708,
+    "dur": 0.443
+    ,
+    "args": {
+      "External id": 2136,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 88
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::equal",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631209.927,
+    "dur": 34.161
+    ,
+    "args": {
+      "External id": 2137,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 89
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::all",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631219.479,
+    "dur": 9.310
+    ,
+    "args": {
+      "External id": 2138,"Record function id": 0, "Ev Idx": 90
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631221.519,
+    "dur": 0.224
+    ,
+    "args": {
+      "External id": 2139,"Record function id": 0, "Ev Idx": 91
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::item",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631229.382,
+    "dur": 13.607
+    ,
+    "args": {
+      "External id": 2140,"Record function id": 0, "Ev Idx": 92
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::_local_scalar_dense",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631229.687,
+    "dur": 13.049
+    ,
+    "args": {
+      "External id": 2141,"Record function id": 0, "Ev Idx": 93
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Activity Buffer Request",
+    "pid": -1,
+    "tid": 0,
+    "ts": 5189788620317.228,
+    "dur": 383.034
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620742.160,
+    "dur": 10.400
+    ,
+    "args": {
+      "External id": 2049,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1281, "registers per thread": 16, "shared memory": 0, "blocks per SM": 90.15425872802734, "warps per SM": 360.6170349121094, "grid": [16949, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1281,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620742.160,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620710.539,
+    "dur": 30.486
+    ,
+    "args": {
+      "External id": 2049,"cbid": 211, "correlation": 1281
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1281,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620710.539,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620799.536,
+    "dur": 10.464
+    ,
+    "args": {
+      "External id": 2050,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1288, "registers per thread": 16, "shared memory": 0, "blocks per SM": 90.14893341064453, "warps per SM": 360.5957336425781, "grid": [16948, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1288,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620799.536,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620791.178,
+    "dur": 5.196
+    ,
+    "args": {
+      "External id": 2050,"cbid": 211, "correlation": 1288
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1288,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620791.178,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620812.208,
+    "dur": 24.256
+    ,
+    "args": {
+      "External id": 2051,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1295, "registers per thread": 16, "shared memory": 0, "blocks per SM": 188.19680786132812, "warps per SM": 752.7872314453125, "grid": [35381, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1295,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620812.208,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620804.527,
+    "dur": 4.577
+    ,
+    "args": {
+      "External id": 2051,"cbid": 211, "correlation": 1295
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1295,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620804.527,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620837.360,
+    "dur": 20.224
+    ,
+    "args": {
+      "External id": 2052,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1302, "registers per thread": 16, "shared memory": 0, "blocks per SM": 188.1914825439453, "warps per SM": 752.7659301757812, "grid": [35380, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1302,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788620837.360,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620812.616,
+    "dur": 4.512
+    ,
+    "args": {
+      "External id": 2052,"cbid": 211, "correlation": 1302
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1302,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788620812.616,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625282.931,
+    "dur": 0.999
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1314
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1314,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625282.931,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625284.631,
+    "dur": 4.826
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1315
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1315,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625284.631,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625292.883,
+    "dur": 0.151
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1320
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1320,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625292.883,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625293.633,
+    "dur": 2.017
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1321
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1321,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625293.633,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625297.195,
+    "dur": 0.158
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1326
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1326,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625297.195,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625297.638,
+    "dur": 0.414
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1327
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1327,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625297.638,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625568.563,
+    "dur": 111.839
+    ,
+    "args": {
+      "External id": 2061,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1340, "registers per thread": 16, "shared memory": 0, "blocks per SM": 540.8936157226562, "warps per SM": 2163.574462890625, "grid": [101688, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1340,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625568.563,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625548.700,
+    "dur": 18.781
+    ,
+    "args": {
+      "External id": 2061,"cbid": 211, "correlation": 1340
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1340,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625548.700,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625816.689,
+    "dur": 0.960
+    ,
+    "args": {
+      "External id": 2064,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1352, "registers per thread": 16, "shared memory": 0, "blocks per SM": 0.13297872245311737, "warps per SM": 0.5319148898124695, "grid": [25, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 1, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1352,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625816.689,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625792.337,
+    "dur": 23.974
+    ,
+    "args": {
+      "External id": 2064,"cbid": 211, "correlation": 1352
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1352,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625792.337,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625835.569,
+    "dur": 0.896
+    ,
+    "args": {
+      "External id": 2066,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1362, "registers per thread": 16, "shared memory": 0, "blocks per SM": 0.13297872245311737, "warps per SM": 0.5319148898124695, "grid": [25, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 1, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1362,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625835.569,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625826.968,
+    "dur": 5.580
+    ,
+    "args": {
+      "External id": 2066,"cbid": 211, "correlation": 1362
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1362,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788625826.968,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_candidateFrontendCap160Silu_object_at__tensorptrbf16gmemalign16o409640961_tensorptri32gmemo1_tensorptrf32gmemo1_tensorptri8gmemalign16o1_tensorptri8gmemalign16o1_ten_0",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788626696.236,
+    "dur": 58.015
+    ,
+    "args": {
+      "External id": 2062,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1387, "registers per thread": 45, "shared memory": 88064, "blocks per SM": 0.8510638475418091, "warps per SM": 8.510638236999512, "grid": [1, 1, 160], "block": [320, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 0, "limitingFactors": "SMEM", "blockLimitRegs": 4, "blockLimitSharedMem": 0, "blockLimitWarps": 4, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 15360, "allocatedSharedMemPerBlock": 89088}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1387,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788626696.236,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626664.203,
+    "dur": 32.961
+    ,
+    "args": {
+      "External id": 2062,"cbid": 430, "correlation": 1387
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1387,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626664.203,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase1W4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tensorp_1",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788626757.260,
+    "dur": 568.348
+    ,
+    "args": {
+      "External id": 2062,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1389, "registers per thread": 236, "shared memory": 35840, "blocks per SM": 2, "warps per SM": 8, "grid": [1, 1, 376], "block": [128, 1, 1], "est. achieved occupancy %": 17, "occupancy": {"activeBlocksPerMultiprocessor": 2, "limitingFactors": "REGS|SMEM", "blockLimitRegs": 2, "blockLimitSharedMem": 2, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 30720, "allocatedSharedMemPerBlock": 36864}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1389,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788626757.260,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626698.212,
+    "dur": 8.045
+    ,
+    "args": {
+      "External id": 2062,"cbid": 430, "correlation": 1389
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1389,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626698.212,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788627328.648,
+    "dur": 305.502
+    ,
+    "args": {
+      "External id": 2062,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1391, "registers per thread": 166, "shared memory": 34816, "blocks per SM": 2, "warps per SM": 8, "grid": [1, 1, 376], "block": [128, 1, 1], "est. achieved occupancy %": 17, "occupancy": {"activeBlocksPerMultiprocessor": 2, "limitingFactors": "SMEM", "blockLimitRegs": 3, "blockLimitSharedMem": 2, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 21504, "allocatedSharedMemPerBlock": 35840}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1391,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788627328.648,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626707.250,
+    "dur": 6.646
+    ,
+    "args": {
+      "External id": 2062,"cbid": 430, "correlation": 1391
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1391,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626707.250,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a16kernelW4A16TopKSumKernel_object_at__tensorptrbf16gmemalign16o1_tensorptrbf16gmemalign16o1_tensorptrf32gmemo1_tensorptri32gmemo1_tensorptri3_0",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788627636.774,
+    "dur": 160.991
+    ,
+    "args": {
+      "External id": 2067,"queued": 0, "device": 2, "context": 1, "stream": 23, "correlation": 1393, "registers per thread": 16, "shared memory": 0, "blocks per SM": 360.5957336425781, "warps per SM": 2884.765869140625, "grid": [67792, 1, 1], "block": [256, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 6, "limitingFactors": "WARPS", "blockLimitRegs": 16, "blockLimitSharedMem": 100, "blockLimitWarps": 6, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 4096, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 4, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1393,
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788627636.774,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626976.746,
+    "dur": 16.744
+    ,
+    "args": {
+      "External id": 2067,"cbid": 430, "correlation": 1393
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1393,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788626976.746,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627109.666,
+    "dur": 1.326
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1402
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1402,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627109.666,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627111.752,
+    "dur": 6.043
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1403
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1403,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627111.752,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627129.546,
+    "dur": 0.275
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1409
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1409,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627129.546,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627130.308,
+    "dur": 2.722
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1410
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1410,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627130.308,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627158.670,
+    "dur": 0.324
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1425
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1425,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627158.670,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627159.288,
+    "dur": 3.030
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1426
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1426,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627159.288,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamGetCaptureInfo",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627235.954,
+    "dur": 1.395
+    ,
+    "args": {
+      "cbid": 461, "correlation": 1432
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1432,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627235.954,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamGetCaptureInfo",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627238.651,
+    "dur": 0.222
+    ,
+    "args": {
+      "cbid": 461, "correlation": 1433
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1433,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627238.651,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamGetCaptureInfo",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627256.175,
+    "dur": 0.313
+    ,
+    "args": {
+      "cbid": 461, "correlation": 1437
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1437,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627256.175,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamGetCaptureInfo",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627267.193,
+    "dur": 0.342
+    ,
+    "args": {
+      "cbid": 461, "correlation": 1441
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1441,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627267.193,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamGetCaptureInfo",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627277.098,
+    "dur": 0.261
+    ,
+    "args": {
+      "cbid": 461, "correlation": 1445
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1445,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627277.098,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecord",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627296.093,
+    "dur": 1.523
+    ,
+    "args": {
+      "cbid": 135, "correlation": 1450
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1450,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627296.093,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627297.954,
+    "dur": 1.151
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1451
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1451,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627297.954,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaGetFuncBySymbol",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627300.892,
+    "dur": 3.562
+    ,
+    "args": {
+      "cbid": 336, "correlation": 1453
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1453,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627300.892,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+    "pid": 2,
+    "tid": 31,
+    "ts": 5189788627803.781,
+    "dur": 954.682
+    ,
+    "args": {
+      "queued": 0, "device": 2, "context": 1, "stream": 31, "correlation": 1454, "registers per thread": 96, "shared memory": 98560, "blocks per SM": 0.08510638028383255, "warps per SM": 1.4468084573745728, "grid": [16, 1, 1], "block": [544, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 0, "limitingFactors": "SMEM", "blockLimitRegs": 1, "blockLimitSharedMem": 0, "blockLimitWarps": 2, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 52224, "allocatedSharedMemPerBlock": 99584}, "graph id": 0, "graph node id": 0, "channel": 5, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1454,
+    "pid": 2,
+    "tid": 31,
+    "ts": 5189788627803.781,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_driver",
+    "name": "cuLaunchKernelEx",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627305.306,
+    "dur": 20.849
+    ,
+    "args": {
+      "cbid": 652, "correlation": 1454
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1454,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627305.306,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecord",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627327.570,
+    "dur": 0.475
+    ,
+    "args": {
+      "cbid": 135, "correlation": 1456
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1456,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627327.570,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627328.364,
+    "dur": 0.456
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1457
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1457,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627328.364,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627348.579,
+    "dur": 0.361
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1467
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1467,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627348.579,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627349.310,
+    "dur": 2.035
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1468
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1468,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627349.310,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627358.306,
+    "dur": 0.232
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1474
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1474,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627358.306,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627359.025,
+    "dur": 0.681
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1475
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1475,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627359.025,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627381.706,
+    "dur": 0.190
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1490
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1490,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627381.706,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627382.045,
+    "dur": 3.694
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1491
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1491,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627382.045,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788627804.645,
+    "dur": 291.199
+    ,
+    "args": {
+      "External id": 2082,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1500, "registers per thread": 16, "shared memory": 0, "blocks per SM": 1129.14892578125, "warps per SM": 4516.595703125, "grid": [212280, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1500,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788627804.645,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627713.364,
+    "dur": 25.492
+    ,
+    "args": {
+      "External id": 2082,"cbid": 211, "correlation": 1500
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1500,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627713.364,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628098.627,
+    "dur": 6.080
+    ,
+    "args": {
+      "External id": 2085,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1512, "registers per thread": 16, "shared memory": 0, "blocks per SM": 0.27659574151039124, "warps per SM": 1.106382966041565, "grid": [52, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 2, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1512,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628098.627,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627976.107,
+    "dur": 17.433
+    ,
+    "args": {
+      "External id": 2085,"cbid": 211, "correlation": 1512
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1512,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788627976.107,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628106.851,
+    "dur": 4.064
+    ,
+    "args": {
+      "External id": 2087,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1522, "registers per thread": 16, "shared memory": 0, "blocks per SM": 0.27659574151039124, "warps per SM": 1.106382966041565, "grid": [52, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 2, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS", "blockLimitRegs": 32, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1522,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628106.851,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628000.530,
+    "dur": 5.329
+    ,
+    "args": {
+      "External id": 2087,"cbid": 211, "correlation": 1522
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1522,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628000.530,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_candidateFrontendCap160Silu_object_at__tensorptrbf16gmemalign16o409640961_tensorptri32gmemo1_tensorptrf32gmemo1_tensorptri8gmemalign16o1_tensorptri8gmemalign16o1_ten_0",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628629.120,
+    "dur": 85.728
+    ,
+    "args": {
+      "External id": 2083,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1547, "registers per thread": 45, "shared memory": 88064, "blocks per SM": 0.8510638475418091, "warps per SM": 8.510638236999512, "grid": [1, 1, 160], "block": [320, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 0, "limitingFactors": "SMEM", "blockLimitRegs": 4, "blockLimitSharedMem": 0, "blockLimitWarps": 4, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 15360, "allocatedSharedMemPerBlock": 89088}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1547,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628629.120,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628598.075,
+    "dur": 26.906
+    ,
+    "args": {
+      "External id": 2083,"cbid": 430, "correlation": 1547
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1547,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628598.075,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase1W4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tensorp_1",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628717.152,
+    "dur": 1006.649
+    ,
+    "args": {
+      "External id": 2083,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1549, "registers per thread": 236, "shared memory": 35840, "blocks per SM": 2, "warps per SM": 8, "grid": [1, 1, 376], "block": [128, 1, 1], "est. achieved occupancy %": 17, "occupancy": {"activeBlocksPerMultiprocessor": 2, "limitingFactors": "REGS|SMEM", "blockLimitRegs": 2, "blockLimitSharedMem": 2, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 30720, "allocatedSharedMemPerBlock": 36864}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1549,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788628717.152,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628625.936,
+    "dur": 5.203
+    ,
+    "args": {
+      "External id": 2083,"cbid": 430, "correlation": 1549
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1549,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628625.936,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788629726.585,
+    "dur": 601.821
+    ,
+    "args": {
+      "External id": 2083,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1551, "registers per thread": 166, "shared memory": 34816, "blocks per SM": 2, "warps per SM": 8, "grid": [1, 1, 376], "block": [128, 1, 1], "est. achieved occupancy %": 17, "occupancy": {"activeBlocksPerMultiprocessor": 2, "limitingFactors": "SMEM", "blockLimitRegs": 3, "blockLimitSharedMem": 2, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 21504, "allocatedSharedMemPerBlock": 35840}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1551,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788629726.585,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628631.768,
+    "dur": 5.700
+    ,
+    "args": {
+      "External id": 2083,"cbid": 430, "correlation": 1551
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1551,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628631.768,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a16kernelW4A16TopKSumKernel_object_at__tensorptrbf16gmemalign16o1_tensorptrbf16gmemalign16o1_tensorptrf32gmemo1_tensorptri32gmemo1_tensorptri3_0",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788630329.974,
+    "dur": 345.566
+    ,
+    "args": {
+      "External id": 2088,"queued": 0, "device": 2, "context": 1, "stream": 27, "correlation": 1553, "registers per thread": 16, "shared memory": 0, "blocks per SM": 752.7659301757812, "warps per SM": 6022.12744140625, "grid": [141520, 1, 1], "block": [256, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 6, "limitingFactors": "WARPS", "blockLimitRegs": 16, "blockLimitSharedMem": 100, "blockLimitWarps": 6, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 4096, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 6, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1553,
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788630329.974,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernelExC",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628797.208,
+    "dur": 7.449
+    ,
+    "args": {
+      "External id": 2088,"cbid": 430, "correlation": 1553
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1553,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628797.208,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628864.206,
+    "dur": 0.910
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1562
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1562,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628864.206,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628865.650,
+    "dur": 3.582
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1563
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1563,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628865.650,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628881.776,
+    "dur": 0.166
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1571
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1571,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628881.776,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628882.551,
+    "dur": 1.723
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1572
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1572,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628882.551,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628889.148,
+    "dur": 0.166
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1579
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1579,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628889.148,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamWaitEvent",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628889.428,
+    "dur": 0.317
+    ,
+    "args": {
+      "cbid": 147, "correlation": 1580
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1580,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628889.428,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamIsCapturing",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628895.733,
+    "dur": 0.156
+    ,
+    "args": {
+      "cbid": 317, "correlation": 1591
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1591,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628895.733,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventRecordWithFlags",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628896.139,
+    "dur": 2.395
+    ,
+    "args": {
+      "cbid": 370, "correlation": 1592
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1592,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628896.139,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628900.159,
+    "dur": 1784.611
+    ,
+    "args": {
+      "cbid": 137, "correlation": 1595
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1595,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788628900.159,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<unsigned char, unsigned char, bool, at::native::(anonymous namespace)::CompareEqFunctor<unsigned char> >, std::array<char*, 3ul>, false>(int, at::native::BinaryFunctor<unsigned char, unsigned char, bool, at::native::(anonymous namespace)::CompareEqFunctor<unsigned char> >, std::array<char*, 3ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630742.963,
+    "dur": 55.360
+    ,
+    "args": {
+      "External id": 2091,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1604, "registers per thread": 40, "shared memory": 0, "blocks per SM": 180.29786682128906, "warps per SM": 721.1914672851562, "grid": [33896, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1604,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630742.963,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630731.099,
+    "dur": 8.999
+    ,
+    "args": {
+      "External id": 2091,"cbid": 211, "correlation": 1604
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1604,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630731.099,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memset",
+    "name": "Memset (Device)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630800.307,
+    "dur": 0.992
+    ,
+    "args": {
+      "External id": 2092,"device": 2, "context": 1, "stream": 19, "correlation": 1619, "bytes": 4, "memory bandwidth (GB/s)": 0.004032258064516129, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1619,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630800.307,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemsetAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630760.474,
+    "dur": 8.380
+    ,
+    "args": {
+      "External id": 2092,"cbid": 51, "correlation": 1619
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1619,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630760.474,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630802.579,
+    "dur": 10.784
+    ,
+    "args": {
+      "External id": 2092,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1622, "registers per thread": 32, "shared memory": 528, "blocks per SM": 3, "warps per SM": 48, "grid": [1, 564, 1], "block": [512, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 3, "limitingFactors": "WARPS", "blockLimitRegs": 4, "blockLimitSharedMem": 61, "blockLimitWarps": 3, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 16384, "allocatedSharedMemPerBlock": 1664}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1622,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630802.579,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630770.550,
+    "dur": 6.038
+    ,
+    "args": {
+      "External id": 2092,"cbid": 211, "correlation": 1622
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1622,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630770.550,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630815.507,
+    "dur": 0.608
+    ,
+    "args": {
+      "External id": 2095,"device": 2, "context": 1, "stream": 19, "correlation": 1628, "bytes": 1, "memory bandwidth (GB/s)": 0.001644736842105263, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1628,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630815.507,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630788.981,
+    "dur": 11.935
+    ,
+    "args": {
+      "External id": 2095,"cbid": 41, "correlation": 1628
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1628,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630788.981,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630801.475,
+    "dur": 17.948
+    ,
+    "args": {
+      "External id": 2095,"cbid": 131, "correlation": 1629
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1629,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630801.475,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>, false>(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630862.802,
+    "dur": 1.344
+    ,
+    "args": {
+      "External id": 2098,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1644, "registers per thread": 38, "shared memory": 0, "blocks per SM": 0.005319148767739534, "warps per SM": 0.021276595070958138, "grid": [1, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1644,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630862.802,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630854.019,
+    "dur": 5.893
+    ,
+    "args": {
+      "External id": 2098,"cbid": 211, "correlation": 1644
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1644,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630854.019,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630877.843,
+    "dur": 1.567
+    ,
+    "args": {
+      "External id": 2099,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1659, "registers per thread": 32, "shared memory": 80, "blocks per SM": 0.005319148767739534, "warps per SM": 0.010638297535479069, "grid": [1, 1, 1], "block": [64, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 24, "limitingFactors": "WARPS|BLOCKS", "blockLimitRegs": 32, "blockLimitSharedMem": 88, "blockLimitWarps": 24, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1152}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1659,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630877.843,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630870.187,
+    "dur": 4.575
+    ,
+    "args": {
+      "External id": 2099,"cbid": 211, "correlation": 1659
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1659,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630870.187,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630887.603,
+    "dur": 0.415
+    ,
+    "args": {
+      "External id": 2103,"device": 2, "context": 1, "stream": 19, "correlation": 1665, "bytes": 1, "memory bandwidth (GB/s)": 0.0024096385542168677, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1665,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630887.603,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630882.084,
+    "dur": 3.519
+    ,
+    "args": {
+      "External id": 2103,"cbid": 41, "correlation": 1665
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1665,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630882.084,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630885.790,
+    "dur": 4.836
+    ,
+    "args": {
+      "External id": 2103,"cbid": 131, "correlation": 1666
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1666,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630885.790,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>, false>(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630909.746,
+    "dur": 1.312
+    ,
+    "args": {
+      "External id": 2106,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1679, "registers per thread": 38, "shared memory": 0, "blocks per SM": 0.005319148767739534, "warps per SM": 0.021276595070958138, "grid": [1, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1679,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630909.746,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630901.635,
+    "dur": 4.429
+    ,
+    "args": {
+      "External id": 2106,"cbid": 211, "correlation": 1679
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1679,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630901.635,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630920.082,
+    "dur": 1.536
+    ,
+    "args": {
+      "External id": 2107,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1694, "registers per thread": 32, "shared memory": 80, "blocks per SM": 0.005319148767739534, "warps per SM": 0.010638297535479069, "grid": [1, 1, 1], "block": [64, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 24, "limitingFactors": "WARPS|BLOCKS", "blockLimitRegs": 32, "blockLimitSharedMem": 88, "blockLimitWarps": 24, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1152}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1694,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630920.082,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630912.302,
+    "dur": 4.535
+    ,
+    "args": {
+      "External id": 2107,"cbid": 211, "correlation": 1694
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1694,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630912.302,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630925.810,
+    "dur": 0.416
+    ,
+    "args": {
+      "External id": 2111,"device": 2, "context": 1, "stream": 19, "correlation": 1700, "bytes": 1, "memory bandwidth (GB/s)": 0.002403846153846154, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1700,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630925.810,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630920.858,
+    "dur": 2.598
+    ,
+    "args": {
+      "External id": 2111,"cbid": 41, "correlation": 1700
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1700,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630920.858,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630923.610,
+    "dur": 5.224
+    ,
+    "args": {
+      "External id": 2111,"cbid": 131, "correlation": 1701
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1701,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630923.610,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<unsigned char, unsigned char, bool, at::native::(anonymous namespace)::CompareEqFunctor<unsigned char> >, std::array<char*, 3ul>, false>(int, at::native::BinaryFunctor<unsigned char, unsigned char, bool, at::native::(anonymous namespace)::CompareEqFunctor<unsigned char> >, std::array<char*, 3ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630948.242,
+    "dur": 115.807
+    ,
+    "args": {
+      "External id": 2114,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1712, "registers per thread": 40, "shared memory": 0, "blocks per SM": 376.3829650878906, "warps per SM": 1505.5318603515625, "grid": [70760, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1712,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788630948.242,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630940.471,
+    "dur": 4.613
+    ,
+    "args": {
+      "External id": 2114,"cbid": 211, "correlation": 1712
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1712,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630940.471,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memset",
+    "name": "Memset (Device)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631064.497,
+    "dur": 0.320
+    ,
+    "args": {
+      "External id": 2115,"device": 2, "context": 1, "stream": 19, "correlation": 1727, "bytes": 4, "memory bandwidth (GB/s)": 0.0125, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1727,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631064.497,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemsetAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630951.686,
+    "dur": 2.838
+    ,
+    "args": {
+      "External id": 2115,"cbid": 51, "correlation": 1727
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1727,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630951.686,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631066.833,
+    "dur": 43.872
+    ,
+    "args": {
+      "External id": 2115,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1730, "registers per thread": 32, "shared memory": 528, "blocks per SM": 3, "warps per SM": 48, "grid": [1, 564, 1], "block": [512, 1, 1], "est. achieved occupancy %": 100, "occupancy": {"activeBlocksPerMultiprocessor": 3, "limitingFactors": "WARPS", "blockLimitRegs": 4, "blockLimitSharedMem": 61, "blockLimitWarps": 3, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 16384, "allocatedSharedMemPerBlock": 1664}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1730,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631066.833,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630955.293,
+    "dur": 4.486
+    ,
+    "args": {
+      "External id": 2115,"cbid": 211, "correlation": 1730
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1730,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630955.293,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631117.041,
+    "dur": 0.608
+    ,
+    "args": {
+      "External id": 2118,"device": 2, "context": 1, "stream": 19, "correlation": 1736, "bytes": 1, "memory bandwidth (GB/s)": 0.001644736842105263, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1736,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631117.041,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630962.885,
+    "dur": 2.761
+    ,
+    "args": {
+      "External id": 2118,"cbid": 41, "correlation": 1736
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1736,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630962.885,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630965.767,
+    "dur": 155.056
+    ,
+    "args": {
+      "External id": 2118,"cbid": 131, "correlation": 1737
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1737,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788630965.767,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>, false>(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631146.033,
+    "dur": 1.312
+    ,
+    "args": {
+      "External id": 2121,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1752, "registers per thread": 38, "shared memory": 0, "blocks per SM": 0.005319148767739534, "warps per SM": 0.021276595070958138, "grid": [1, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1752,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631146.033,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631137.337,
+    "dur": 5.292
+    ,
+    "args": {
+      "External id": 2121,"cbid": 211, "correlation": 1752
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1752,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631137.337,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631157.457,
+    "dur": 1.536
+    ,
+    "args": {
+      "External id": 2122,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1767, "registers per thread": 32, "shared memory": 80, "blocks per SM": 0.005319148767739534, "warps per SM": 0.010638297535479069, "grid": [1, 1, 1], "block": [64, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 24, "limitingFactors": "WARPS|BLOCKS", "blockLimitRegs": 32, "blockLimitSharedMem": 88, "blockLimitWarps": 24, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1152}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1767,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631157.457,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631149.737,
+    "dur": 4.504
+    ,
+    "args": {
+      "External id": 2122,"cbid": 211, "correlation": 1767
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1767,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631149.737,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631164.113,
+    "dur": 0.384
+    ,
+    "args": {
+      "External id": 2126,"device": 2, "context": 1, "stream": 19, "correlation": 1773, "bytes": 1, "memory bandwidth (GB/s)": 0.0026041666666666665, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1773,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631164.113,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631158.759,
+    "dur": 2.665
+    ,
+    "args": {
+      "External id": 2126,"cbid": 41, "correlation": 1773
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1773,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631158.759,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631161.616,
+    "dur": 5.712
+    ,
+    "args": {
+      "External id": 2126,"cbid": 131, "correlation": 1774
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1774,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631161.616,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>, false>(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631184.368,
+    "dur": 1.280
+    ,
+    "args": {
+      "External id": 2129,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1787, "registers per thread": 38, "shared memory": 0, "blocks per SM": 0.005319148767739534, "warps per SM": 0.021276595070958138, "grid": [1, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1787,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631184.368,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631176.455,
+    "dur": 4.595
+    ,
+    "args": {
+      "External id": 2129,"cbid": 211, "correlation": 1787
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1787,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631176.455,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631195.056,
+    "dur": 1.505
+    ,
+    "args": {
+      "External id": 2130,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1802, "registers per thread": 32, "shared memory": 80, "blocks per SM": 0.005319148767739534, "warps per SM": 0.010638297535479069, "grid": [1, 1, 1], "block": [64, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 24, "limitingFactors": "WARPS|BLOCKS", "blockLimitRegs": 32, "blockLimitSharedMem": 88, "blockLimitWarps": 24, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 2048, "allocatedSharedMemPerBlock": 1152}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1802,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631195.056,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631187.581,
+    "dur": 4.106
+    ,
+    "args": {
+      "External id": 2130,"cbid": 211, "correlation": 1802
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1802,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631187.581,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631200.240,
+    "dur": 0.385
+    ,
+    "args": {
+      "External id": 2134,"device": 2, "context": 1, "stream": 19, "correlation": 1808, "bytes": 1, "memory bandwidth (GB/s)": 0.0025974025974025974, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1808,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631200.240,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631195.369,
+    "dur": 2.397
+    ,
+    "args": {
+      "External id": 2134,"cbid": 41, "correlation": 1808
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1808,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631195.369,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631197.897,
+    "dur": 5.314
+    ,
+    "args": {
+      "External id": 2134,"cbid": 131, "correlation": 1809
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1809,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631197.897,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<unsigned char, unsigned char, bool, at::native::(anonymous namespace)::CompareEqFunctor<unsigned char> >, std::array<char*, 3ul>, false>(int, at::native::BinaryFunctor<unsigned char, unsigned char, bool, at::native::(anonymous namespace)::CompareEqFunctor<unsigned char> >, std::array<char*, 3ul>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631221.648,
+    "dur": 1.344
+    ,
+    "args": {
+      "External id": 2137,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1820, "registers per thread": 40, "shared memory": 0, "blocks per SM": 0.25531914830207825, "warps per SM": 1.021276593208313, "grid": [48, 1, 1], "block": [128, 1, 1], "est. achieved occupancy %": 2, "occupancy": {"activeBlocksPerMultiprocessor": 12, "limitingFactors": "WARPS|REGS", "blockLimitRegs": 12, "blockLimitSharedMem": 100, "blockLimitWarps": 12, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 5120, "allocatedSharedMemPerBlock": 1024}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1820,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631221.648,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631213.712,
+    "dur": 4.572
+    ,
+    "args": {
+      "External id": 2137,"cbid": 211, "correlation": 1820
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1820,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631213.712,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631231.600,
+    "dur": 5.568
+    ,
+    "args": {
+      "External id": 2138,"queued": 0, "device": 2, "context": 1, "stream": 19, "correlation": 1834, "registers per thread": 32, "shared memory": 528, "blocks per SM": 0.005319148767739534, "warps per SM": 0.08510638028383255, "grid": [1, 1, 1], "block": [512, 1, 1], "est. achieved occupancy %": 0, "occupancy": {"activeBlocksPerMultiprocessor": 3, "limitingFactors": "WARPS", "blockLimitRegs": 4, "blockLimitSharedMem": 61, "blockLimitWarps": 3, "blockLimitBlocks": 24, "blockLimitBarriers": 2147483647, "allocatedRegistersPerBlock": 16384, "allocatedSharedMemPerBlock": 1664}, "graph id": 0, "graph node id": 0, "channel": 2, "channel_type": 1
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1834,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631231.600,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaLaunchKernel",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631223.857,
+    "dur": 4.169
+    ,
+    "args": {
+      "External id": 2138,"cbid": 211, "correlation": 1834
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1834,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631223.857,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_memcpy",
+    "name": "Memcpy DtoH (Device -> Pinned)",
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631238.864,
+    "dur": 0.416
+    ,
+    "args": {
+      "External id": 2141,"device": 2, "context": 1, "stream": 19, "correlation": 1840, "bytes": 1, "memory bandwidth (GB/s)": 0.002403846153846154, "graph id": 0, "graph node id": 0, "channel": 12, "channel_type": 2
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1840,
+    "pid": 2,
+    "tid": 19,
+    "ts": 5189788631238.864,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaMemcpyAsync",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631230.687,
+    "dur": 2.430
+    ,
+    "args": {
+      "External id": 2141,"cbid": 41, "correlation": 1840
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1840,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631230.687,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaStreamSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631233.345,
+    "dur": 8.714
+    ,
+    "args": {
+      "External id": 2141,"cbid": 131, "correlation": 1841
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1841,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631233.345,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631246.808,
+    "dur": 3.218
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1846
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1846,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631246.808,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631250.159,
+    "dur": 1.286
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1847
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1847,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631250.159,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventElapsedTime",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631252.417,
+    "dur": 0.901
+    ,
+    "args": {
+      "cbid": 486, "correlation": 1849
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1849,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631252.417,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631254.315,
+    "dur": 1.938
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1852
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1852,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631254.315,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631256.344,
+    "dur": 1.335
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1853
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1853,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631256.344,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventElapsedTime",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631258.067,
+    "dur": 0.187
+    ,
+    "args": {
+      "cbid": 486, "correlation": 1855
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1855,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631258.067,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631258.995,
+    "dur": 2.168
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1858
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1858,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631258.995,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631261.278,
+    "dur": 1.203
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1859
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1859,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631261.278,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventElapsedTime",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631262.862,
+    "dur": 0.172
+    ,
+    "args": {
+      "cbid": 486, "correlation": 1861
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1861,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631262.862,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631263.646,
+    "dur": 1.443
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1864
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1864,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631263.646,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631265.292,
+    "dur": 1.110
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1865
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1865,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631265.292,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventElapsedTime",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631266.772,
+    "dur": 0.154
+    ,
+    "args": {
+      "cbid": 486, "correlation": 1867
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1867,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631266.772,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631267.511,
+    "dur": 1.490
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1870
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1870,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631267.511,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631269.104,
+    "dur": 1.172
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1871
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1871,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631269.104,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventElapsedTime",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631270.655,
+    "dur": 0.243
+    ,
+    "args": {
+      "cbid": 486, "correlation": 1873
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1873,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631270.655,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631271.447,
+    "dur": 1.482
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1876
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1876,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631271.447,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventQuery",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631273.041,
+    "dur": 1.157
+    ,
+    "args": {
+      "cbid": 138, "correlation": 1877
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1877,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631273.041,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaEventElapsedTime",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631274.465,
+    "dur": 0.134
+    ,
+    "args": {
+      "cbid": 486, "correlation": 1879
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1879,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631274.465,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "cuda_runtime",
+    "name": "cudaDeviceSynchronize",
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631303.846,
+    "dur": 18.863
+    ,
+    "args": {
+      "cbid": 165, "correlation": 1912
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1912,
+    "pid": 2450598,
+    "tid": 2450598,
+    "ts": 5189788631303.846,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "admission-A-experts",
+    "pid": 2,
+    "tid": 23,
+    "ts": 5189788625568.562,
+    "dur": 2229.204
+    ,
+    "args": {
+      "External id": 2055
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "admission-B-experts",
+    "pid": 2,
+    "tid": 27,
+    "ts": 5189788627804.644,
+    "dur": 2870.897
+    ,
+    "args": {
+      "External id": 2076
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "Trace",
+    "name": "PyTorch Profiler (0)",
+    "pid": "Spans",
+    "tid": "PyTorch Profiler",
+    "ts": 5189788620145.743,
+    "dur": 11183.749
+    ,
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5189788620145.743,
+    "pid": "Spans",
+    "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Iteration Start: PyTorch Profiler",
+    "pid": "Traces",
+    "tid": "Trace PyTorch Profiler",
+    "ts": 5189788620145.743
+    
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Record Window End",
+    "pid": "",
+    "tid": "",
+    "ts": 5189788631490.200
+    
+  }
+  ],"traceName": "/home/zoujiarui/aiinfra/task4/results/frontend-admission-v3-20261130T1355/rank2/overlap160.trace.json" }

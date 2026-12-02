@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "complete": true,
+  "thresholds_relaxed": false,
+  "prior_failures_retained": true,
+  "requests": {
+    "output": 24,
+    "prefix": 12
+  },
+  "full_model_quality_qualified": false,
+  "crossstable_bitexact": true,
+  "output24_passed": true,
+  "prefix12_passed": true,
+  "all4_tiled_status": true,
+  "actual_callback_growth": [
+    {
+      "mode": "tiled_prefill",
+      "allrank_delta": [
+        2940,
+        1806,
+        588,
+        1764
+      ]
+    },
+    {
+      "mode": "tiled_decode",
+      "allrank_delta": [
+        5859,
+        5838,
+        5838,
+        5817
+      ]
+    }
+  ],
+  "limits": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "native_CPU_restore_qualified": false,
+  "crossrank_cache_qualified": false,
+  "long_output1024_qualified": false
+}

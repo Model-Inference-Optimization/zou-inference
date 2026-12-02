@@ -1,0 +1,22 @@
+2026-11-21 08:03:29,113 - INFO - core.py:635 - flashinfer.jit: Building JIT module sparse_mla_sm120; this can take several minutes on first use.
+2026-11-21 08:04:52,629 - INFO - core.py:635 - flashinfer.jit: Building JIT module task4_sparse_mla_sm120_native_PV_B_13d14c710354cb79; this can take several minutes on first use.
+USDT:2026-11-21 08:06:18 2233188:2233188 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 08:06:18 2233188:2233188 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-21 08:06:18 2233188:2233188 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 08:06:18 2233188:2233188 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{"case": "c4_fulltile-long-r64", "passed": true, "eager": {"reference": 0.06746880114078521, "candidate": 0.06194240152835846}, "graph": {"reference": 0.06720960140228271, "candidate": 0.061631998419761656}}
+{"case": "c4_fulltile-long-r129", "passed": true, "eager": {"reference": 0.13234879970550537, "candidate": 0.12202560305595397}, "graph": {"reference": 0.13077759742736816, "candidate": 0.12049279808998109}}
+{"case": "c4_fulltile-long-r1024", "passed": true, "eager": {"reference": 0.7870208024978638, "candidate": 0.7288064002990723}, "graph": {"reference": 0.785539197921753, "candidate": 0.7272192001342773}}
+{"case": "c4_fulltile-long-r4288", "passed": true, "eager": {"reference": 3.2340030670166016, "candidate": 3.00630407333374}, "graph": {"reference": 3.233244705200195, "candidate": 3.006447982788086}}
+{"case": "c4_fulltile-boundaries", "passed": true, "eager": {"reference": 0.14442880153656007, "candidate": 0.14247040152549745}, "graph": {"reference": 0.14279360175132752, "candidate": 0.140719997882843}}
+{"case": "c4_fulltile-no-sink", "passed": true, "eager": {"reference": 0.15457599759101867, "candidate": 0.15448319911956787}, "graph": {"reference": 0.15295040011405944, "candidate": 0.15294719934463502}}
+USDT:2026-11-21 08:06:20 2233188:2233188 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 08:06:20 2233188:2233188 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-21 08:06:20 2233188:2233188 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 08:06:20 2233188:2233188 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{"case": "c128_masked-long-r64", "passed": true, "eager": {"reference": 0.19790080189704895, "candidate": 0.1796992003917694}, "graph": {"reference": 0.19619200229644776, "candidate": 0.17769280076026917}}
+{"case": "c128_masked-long-r129", "passed": true, "eager": {"reference": 0.3072672009468079, "candidate": 0.280623996257782}, "graph": {"reference": 0.3054336071014404, "candidate": 0.2782879948616028}}
+{"case": "c128_masked-long-r1024", "passed": true, "eager": {"reference": 1.7325183868408203, "candidate": 1.5823359966278074}, "graph": {"reference": 1.729731273651123, "candidate": 1.577907180786133}}
+{"case": "c128_masked-long-r4288", "passed": true, "eager": {"reference": 6.815727996826172, "candidate": 6.217129516601562}, "graph": {"reference": 6.8054145812988285, "candidate": 6.205392074584961}}
+{"case": "c128_masked-boundaries", "passed": true, "eager": {"reference": 0.0394463986158371, "candidate": 0.03740480095148087}, "graph": {"reference": 0.038252799212932585, "candidate": 0.036134400963783266}}
+{"case": "c128_masked-no-sink", "passed": true, "eager": {"reference": 0.03166079968214035, "candidate": 0.030979199707508086}, "graph": {"reference": 0.030022400617599487, "candidate": 0.02962239980697632}}

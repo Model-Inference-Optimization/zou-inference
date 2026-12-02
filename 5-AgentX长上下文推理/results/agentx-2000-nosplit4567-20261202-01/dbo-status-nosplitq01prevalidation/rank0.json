@@ -1,0 +1,163 @@
+{
+  "active": true,
+  "rank": 0,
+  "generation": "agentx-2000-nosplit4567-20261202-01",
+  "selectors": {
+    "active": true,
+    "rank": 0,
+    "generation": "agentx-2000-nosplit4567-20261202-01",
+    "validation_started": false,
+    "failures": [],
+    "formal_eligible": false,
+    "modes": {
+      "prefill": {
+        "error_code": 0,
+        "calls": 21,
+        "rows": 180075,
+        "guards": true,
+        "streams": {
+          "5090123680": 0
+        }
+      },
+      "decode": {
+        "error_code": 0,
+        "calls": 0,
+        "rows": 0,
+        "guards": true,
+        "streams": {
+          "5090123680": 0,
+          "5104913472": 1
+        }
+      }
+    },
+    "qualification_status_ok": false,
+    "startup_status_retained": null
+  },
+  "moe": {
+    "active": true,
+    "receipt": {
+      "path": "/home/zoujiarui/aiinfra/task4/results/frontend-admission-v3-20261130T1355/controller-summary.json",
+      "sha256": "7b0e7f69ffba9b61dc0cb675433bee7ac5dc7bb679a9f533f6adfba2744f132c",
+      "positive_actual_overlap_us": 199.201171875
+    },
+    "last_expert": null,
+    "calls": [
+      0,
+      0
+    ],
+    "expert_calls": [
+      0,
+      0
+    ],
+    "fallback_calls": 3769,
+    "failures": [],
+    "generation": "agentx-2000-nosplit4567-20261202-01",
+    "rank": 0,
+    "parent_contract": {
+      "deterministic_native_ep": true,
+      "receiver_waits_preserved": true,
+      "prepare_async": {
+        "module": "vllm.model_executor.layers.fused_moe.prepare_finalize.naive_dp_ep",
+        "class": "MoEPrepareAndFinalizeNaiveDPEPModular",
+        "function_module": "nativedbo.agrs",
+        "path": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/ep-native-dbo-v5/nativedbo/agrs.py",
+        "sha256": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70"
+      },
+      "finalize_async": {
+        "module": "vllm.model_executor.layers.fused_moe.prepare_finalize.naive_dp_ep",
+        "class": "MoEPrepareAndFinalizeNaiveDPEPModular",
+        "function_module": "nativedbo.agrs",
+        "path": "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/ep-native-dbo-v5/nativedbo/agrs.py",
+        "sha256": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70"
+      }
+    },
+    "formal_eligible": false,
+    "frontend": {
+      "active": true,
+      "capped_calls": 0,
+      "prewarmed_calls": 793,
+      "candidate_sha256": "5354035802b78d8a9f79f88cd6577e3fa55dcd718b68f463d7548a39b0ab5a9d",
+      "cap": 160,
+      "phase_MAC": 188,
+      "graph_original": true
+    }
+  },
+  "fc1": {
+    "gate": "/home/zoujiarui/aiinfra/task4/results/epdet-fc1-extended-20261130T1223/summary.json",
+    "gate_sha256": "9e95652d20440a312a0a380a363ff2b5ab3336109bc7293a877027454c2504bb",
+    "active": true,
+    "generation": "agentx-2000-nosplit4567-20261202-01",
+    "candidate_sha256": "e15802e622bf8f6441c30d74dd140da552f8082acee8022625f7cc68f154184d",
+    "compile_source_digest": "d662b12e0d1c72221ab852f8bcefcd3f9b39bc04324baa03910d142aa62e0963",
+    "math": "sameBF16activationrounding+MXFP8requant;deterministicpairmap",
+    "GPU_qualified": false,
+    "formal_eligible": false
+  },
+  "target_probe": {
+    "rank": 0,
+    "generation": "agentx-2000-nosplit4567-20261202-01",
+    "armed": false,
+    "stage": null,
+    "records": 0,
+    "errors": [],
+    "records_metadata": [],
+    "staged_expected": [],
+    "scope": "target finalteacherforced logitrow only; nodraftlogits; nofullqualityclaim"
+  },
+  "formal_eligible": false,
+  "ragged": {
+    "active": false,
+    "reason": "disabled_by_explicit_ablation"
+  },
+  "tiled_decode": {
+    "active": true,
+    "rank": 0,
+    "generation": "agentx-2000-nosplit4567-20261202-01",
+    "gate": {
+      "path": "/home/zoujiarui/aiinfra/task4/results/stable-selector-tiled-v2-20261130T1440/summary.json",
+      "sha256": "0c0b51a64f949132572b490e8d1e9d7f1b9f611fbd9c6fa6a4beabd2161d30e9",
+      "kernel_sha256": "058f12f4465e30acdfa182f29418e36d2d24df7982f36d96c213cb79e43a0c7c"
+    },
+    "error_code": 0,
+    "calls": 693,
+    "rows": 66549,
+    "ambiguous_rows": 0,
+    "guards": true,
+    "failures": [],
+    "streams": {
+      "5090123680": 0,
+      "5104913472": 1
+    },
+    "fallback_calls": 0,
+    "validation_started": false,
+    "qualification_status_ok": false,
+    "startup_status_retained": null,
+    "fullwidth": 81920,
+    "prefill_parent_unchanged": true,
+    "formal_eligible": false
+  },
+  "tiled_prefill": {
+    "active": true,
+    "rank": 0,
+    "generation": "agentx-2000-nosplit4567-20261202-01",
+    "gate": {
+      "path": "/home/zoujiarui/aiinfra/task4/results/prefill-tiled-composition-20261130T162521Z/summary.json",
+      "sha256": "2d1d35f822c2a00503ce5593f4ae60ba52287c80f371bf6caa1425cdad3b5c1c",
+      "kernel_sha256": "058f12f4465e30acdfa182f29418e36d2d24df7982f36d96c213cb79e43a0c7c"
+    },
+    "error_code": 0,
+    "calls": 21,
+    "rows": 180075,
+    "guards": true,
+    "failures": [],
+    "streams": {
+      "5090123680": 0
+    },
+    "validation_started": false,
+    "qualification_status_ok": false,
+    "startup_status_retained": null,
+    "max_width": 65536,
+    "flat_count_arena": true,
+    "formal_eligible": false
+  }
+}

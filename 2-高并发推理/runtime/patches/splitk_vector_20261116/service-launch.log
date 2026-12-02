@@ -1,0 +1,29 @@
+W1116 15:46:44.583000 1915677 venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1116 15:46:44.583000 1915677 venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1116 15:46:44.583000 1915677 venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=1915677 source=/home/zoujiarui/aiinfra/task3/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+W1116 15:46:53.983000 1915883 venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1116 15:46:53.983000 1915883 venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1116 15:46:53.984000 1915883 venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=1915883 source=/home/zoujiarui/aiinfra/task3/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered
+run_dir=/home/zoujiarui/aiinfra/task3/results/service-runs/20261116T154643Z-tp1-dp4-ep1-b12x-offload96-mbt8576-blk256-logits512m-adapt0
+pid=1916115

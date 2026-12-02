@@ -1,0 +1,254 @@
+{
+  "closed_at_utc": "2026-11-16T16:27:09.618813+00:00",
+  "reason": "User requested closeout; no new experiments.",
+  "accepted_best": {
+    "run": "results/20261115T150822Z-f37ad671",
+    "output_tps": 3044.4959568328422,
+    "wall_seconds": 86.10423653598991,
+    "pointer_sha256": "ec3d7d2ce0498d12fb225a959d869e40962d76a379ee56cc1791449d0cd97ee4",
+    "recover_launch": "bash runtime/patches/balanced_k4_packet_20261115/launch.sh --execute",
+    "pointer_changed": false
+  },
+  "splitk": {
+    "candidate": "splitk_transpose16",
+    "run": "results/20261116T155351Z-8570449c",
+    "output_tps": 2972.560292144515,
+    "sota_tps": 3044.4959568328422,
+    "contract_passed": true,
+    "promote": false,
+    "reason": "No complete-window gain; next candidate derives directly from accepted SOTA, no unmodified baseline rerun.",
+    "remove_from_next_launch": true
+  },
+  "operator_combinations": [
+    {
+      "path": "results/controllers/fc1-fulli-combo-20261116T161622Z/n128-gate/summary.json",
+      "sha256": "c4bd689b1a0056b97d6407f4105981e735abfb72df86d65d44c9bbda0bf5b762",
+      "numeric_checks": 36,
+      "promote": false,
+      "timings": [
+        {
+          "M": 320,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6038527965545655,
+          "candidate_median_ms": 0.6050816059112549,
+          "relative_speedup": 0.9979691840824696
+        },
+        {
+          "M": 320,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6039552211761474,
+          "candidate_median_ms": 0.6057983875274658,
+          "relative_speedup": 0.9969574591328293
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6176767826080323,
+          "candidate_median_ms": 0.6257631778717041,
+          "relative_speedup": 0.987077546986426
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6248447895050049,
+          "candidate_median_ms": 0.6215680122375489,
+          "relative_speedup": 1.0052717919888767
+        }
+      ]
+    },
+    {
+      "path": "results/controllers/fc1-fulli-combo-20261116T161622Z/n256-gate/summary.json",
+      "sha256": "91855046553cf5492bbd60487faf30c033a826a9a1a4cdbc8322cfea9ea3b915",
+      "numeric_checks": 36,
+      "promote": false,
+      "timings": [
+        {
+          "M": 320,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6040575981140137,
+          "candidate_median_ms": 0.604262399673462,
+          "relative_speedup": 0.9996610718132406
+        },
+        {
+          "M": 320,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6038527965545655,
+          "candidate_median_ms": 0.6053887844085694,
+          "relative_speedup": 0.9974628075485336
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6172671794891358,
+          "candidate_median_ms": 0.6178815841674805,
+          "relative_speedup": 0.9990056271394259
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6250495910644531,
+          "candidate_median_ms": 0.6196256160736084,
+          "relative_speedup": 1.0087536325970752
+        }
+      ]
+    },
+    {
+      "path": "results/controllers/fc1-fulli-combo-20261116T161622Z/n128_f1s4-gate/summary.json",
+      "sha256": "02b9de19082aec1619276e7a57a9bbbe2c8ee26749ced98747fe007b6bacc849",
+      "numeric_checks": 36,
+      "promote": false,
+      "timings": [
+        {
+          "M": 320,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6043306589126587,
+          "candidate_median_ms": 0.6050159931182861,
+          "relative_speedup": 0.9988672461332878
+        },
+        {
+          "M": 320,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6047573486963908,
+          "candidate_median_ms": 0.6049280166625977,
+          "relative_speedup": 0.9997178706201302
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6182399988174438,
+          "candidate_median_ms": 0.6452053387959799,
+          "relative_speedup": 0.9582065764848503
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6252373456954956,
+          "candidate_median_ms": 0.6390613317489624,
+          "relative_speedup": 0.978368295237589
+        }
+      ]
+    },
+    {
+      "path": "results/controllers/fc1-fulli-combo-20261116T161622Z/n128_boths4-gate/summary.json",
+      "sha256": "498b5428b6340bf5ae4ec79a1d9272bc05a4901797c84d3dda02c523167ec8f7",
+      "numeric_checks": 36,
+      "promote": false,
+      "timings": [
+        {
+          "M": 320,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6037333408991495,
+          "candidate_median_ms": 0.604586680730184,
+          "relative_speedup": 0.9985885566813947
+        },
+        {
+          "M": 320,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6045013268788656,
+          "candidate_median_ms": 0.6042480071385702,
+          "relative_speedup": 1.000419231403832
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6177279949188232,
+          "candidate_median_ms": 0.6405973434448242,
+          "relative_speedup": 0.9642999635261978
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6248106559117635,
+          "candidate_median_ms": 0.6371813217798868,
+          "relative_speedup": 0.9805853287827594
+        }
+      ]
+    },
+    {
+      "path": "results/controllers/fc1-fulli-combo-20261116T161622Z/n256_f1s4-gate/summary.json",
+      "sha256": "f38f7bb623490a07a90a3ec3ad1e18e7c1925f1502d19792922daad9dc0794ea",
+      "numeric_checks": 36,
+      "promote": false,
+      "timings": [
+        {
+          "M": 320,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6047573486963908,
+          "candidate_median_ms": 0.604586680730184,
+          "relative_speedup": 1.0002822886637208
+        },
+        {
+          "M": 320,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6050986846288046,
+          "candidate_median_ms": 0.6053546667098999,
+          "relative_speedup": 0.9995771370154184
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6185813347498575,
+          "candidate_median_ms": 0.6361600160598755,
+          "relative_speedup": 0.972367516243958
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6254080136617025,
+          "candidate_median_ms": 0.6413653294245402,
+          "relative_speedup": 0.9751197717887944
+        }
+      ]
+    },
+    {
+      "path": "results/controllers/fc1-fulli-combo-20261116T161622Z/n256_boths4-gate/summary.json",
+      "sha256": "eb92f0d04e7218e749d265f451e146dd31fbaa2e892b31cb71d5a0b8cccc692f",
+      "numeric_checks": 36,
+      "promote": false,
+      "timings": [
+        {
+          "M": 320,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6048426628112793,
+          "candidate_median_ms": 0.6056106487909952,
+          "relative_speedup": 0.9987318816449989
+        },
+        {
+          "M": 320,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6050133307774862,
+          "candidate_median_ms": 0.6066346565882365,
+          "relative_speedup": 0.9973273439076681
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int32",
+          "baseline_median_ms": 0.6183253526687622,
+          "candidate_median_ms": 0.6426453193028768,
+          "relative_speedup": 0.9621564712235107
+        },
+        {
+          "M": 640,
+          "id_dtype": "torch.int64",
+          "baseline_median_ms": 0.6248106559117635,
+          "candidate_median_ms": 0.6414506832758585,
+          "relative_speedup": 0.9740587580652107
+        }
+      ]
+    }
+  ],
+  "promote_any_candidate": false,
+  "interpretation": "Operator numerical gates passed within project tolerances. N128/N256 combinations have no consistent useful speedup; four-stage variants are slower at M640. Operator checks are not full-model quality validation.",
+  "last_read_only_state_check": {
+    "gpu4_7_compute_processes": 0,
+    "gpu4_7_used_mib": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "port8001_listening": false,
+    "task3_processes": 0
+  },
+  "continuation": "Resume from accepted SOTA plus a new candidate; do not rerun an unmodified baseline solely after a failed candidate."
+}

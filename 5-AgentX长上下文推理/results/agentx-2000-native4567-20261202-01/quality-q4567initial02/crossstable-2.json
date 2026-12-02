@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "rows": 4,
+  "checks": [
+    {
+      "key": {
+        "label": "code-short",
+        "position": 127,
+        "prefix_sha256": "0ec576bb4c0f2139907a2582c33031ee0885814f2756f827eeb2b37ac7459681",
+        "query_token": 36013,
+        "rank": 0
+      },
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "top1_equal": true,
+      "passed": true
+    },
+    {
+      "key": {
+        "label": "code4097",
+        "position": 4096,
+        "prefix_sha256": "727374588b2bfd903558cde62dd7e23d6aabb756d0dba942458b16bc3efd495b",
+        "query_token": 34985,
+        "rank": 1
+      },
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "top1_equal": true,
+      "passed": true
+    },
+    {
+      "key": {
+        "label": "code65536",
+        "position": 65535,
+        "prefix_sha256": "70efee4b8d5f84524748ad3cc83c54a271af7294690a061179365f7951267b05",
+        "query_token": 1302,
+        "rank": 2
+      },
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "top1_equal": true,
+      "passed": true
+    },
+    {
+      "key": {
+        "label": "prose-short",
+        "position": 256,
+        "prefix_sha256": "67b4fac19794bde9127015cf1e24799812d1ad68cd0e6e7ddeebcee75784d148",
+        "query_token": 114158,
+        "rank": 3
+      },
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "top1_equal": true,
+      "passed": true
+    }
+  ],
+  "reference_K": 5,
+  "candidate_K": 5,
+  "threshold": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "scope": "selected finalteacherforced targetrows only",
+  "draft_logits_qualified": false,
+  "all_verification_rows_qualified": false,
+  "full_model_quality_qualified": false
+}

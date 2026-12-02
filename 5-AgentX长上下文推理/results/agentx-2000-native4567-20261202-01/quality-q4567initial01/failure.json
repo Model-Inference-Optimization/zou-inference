@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "complete": false,
+  "formal_eligible": false,
+  "full_model_quality_qualified": false,
+  "long_output1024_qualified": false,
+  "thresholds_relaxed": false,
+  "raw_retained": true,
+  "error_type": "RuntimeError",
+  "error": "All four current pre-validation ranks",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/quality/run_quality.py\", line 106, in main\n    require(len(pre_rows)==4 and {r['rank']for r in pre_rows}==set(range(4)),'All four current pre-validation ranks')\n  File \"/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/quality/run_quality.py\", line 16, in require\n    if not ok:raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: All four current pre-validation ranks\n"
+}

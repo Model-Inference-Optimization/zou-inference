@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/quality/run_quality.py", line 138, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/quality/run_quality.py", line 106, in main
+    require(len(pre_rows)==4 and {r['rank']for r in pre_rows}==set(range(4)),'All four current pre-validation ranks')
+  File "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/quality/run_quality.py", line 16, in require
+    if not ok:raise RuntimeError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: All four current pre-validation ranks

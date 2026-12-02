@@ -1,0 +1,185 @@
+{
+  "status": "phase1_GPU_byte_exact_gate_passed",
+  "gpu": 1,
+  "model": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "cases": [
+    {
+      "source_m": 128,
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true,
+      "invalid_rows_poison_retained": true
+    }
+  ],
+  "timings": [
+    {
+      "source_m": 128,
+      "experts": 64,
+      "tokens": 8192,
+      "samples": [
+        {
+          "reference_ms": 0.5233664035797119,
+          "candidate_ms": 0.49346561431884767
+        },
+        {
+          "candidate_ms": 0.49356799125671386,
+          "reference_ms": 0.5231616020202636
+        },
+        {
+          "reference_ms": 0.5240831851959229,
+          "candidate_ms": 0.4930560111999512
+        },
+        {
+          "candidate_ms": 0.4933631896972656,
+          "reference_ms": 0.5234720230102539
+        },
+        {
+          "reference_ms": 0.5238783836364747,
+          "candidate_ms": 0.49397759437561034
+        },
+        {
+          "candidate_ms": 0.4798463821411133,
+          "reference_ms": 0.501145601272583
+        },
+        {
+          "reference_ms": 0.5023744106292725,
+          "candidate_ms": 0.4724736213684082
+        },
+        {
+          "candidate_ms": 0.4731904029846191,
+          "reference_ms": 0.5107711791992188
+        },
+        {
+          "reference_ms": 0.5115871906280518,
+          "candidate_ms": 0.47912960052490233
+        }
+      ],
+      "reference_median_ms": 0.5231616020202636,
+      "candidate_median_ms": 0.4930560111999512,
+      "speedup": 1.0610591700262297,
+      "reference_cv": 0.01866363051955256,
+      "candidate_cv": 0.019424961974777694
+    }
+  ],
+  "source": {
+    "generated_sha256": {
+      "phase1_register.py": "e15802e622bf8f6441c30d74dd140da552f8082acee8022625f7cc68f154184d"
+    }
+  },
+  "model_or_collective_test": false,
+  "formal_throughput_claim": null,
+  "extra_checks": [
+    {
+      "source_m": 128,
+      "case": "exhaustive_tail_0",
+      "validity_min": 0,
+      "validity_max": 63,
+      "passed": true,
+      "invalid_poison": true,
+      "self_repeat_exact": true
+    },
+    {
+      "source_m": 128,
+      "case": "exhaustive_tail_1",
+      "validity_min": 64,
+      "validity_max": 127,
+      "passed": true,
+      "invalid_poison": true,
+      "self_repeat_exact": true
+    },
+    {
+      "source_m": 128,
+      "case": "exhaustive_tail_2",
+      "validity_min": 128,
+      "validity_max": 128,
+      "passed": true,
+      "invalid_poison": true,
+      "self_repeat_exact": true
+    },
+    {
+      "source_m": 128,
+      "case": "graph_fresh_eager_1",
+      "passed": true
+    },
+    {
+      "source_m": 128,
+      "case": "graph_fresh_eager_2",
+      "passed": true
+    },
+    {
+      "source_m": 128,
+      "case": "two_private_streams_eager_0",
+      "passed": true,
+      "mutable_buffers_disjoint": true,
+      "ready_done_events": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "two_private_streams_graph_0",
+      "passed": true,
+      "mutable_buffers_disjoint": true,
+      "ready_done_events": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "two_private_streams_eager_1",
+      "passed": true,
+      "mutable_buffers_disjoint": true,
+      "ready_done_events": true,
+      "invalid_rows_poison_retained": true
+    },
+    {
+      "source_m": 128,
+      "case": "two_private_streams_graph_1",
+      "passed": true,
+      "mutable_buffers_disjoint": true,
+      "ready_done_events": true,
+      "invalid_rows_poison_retained": true
+    }
+  ],
+  "extended_gate": true
+}

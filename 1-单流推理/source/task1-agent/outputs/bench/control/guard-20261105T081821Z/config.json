@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "server": {
+    "url": "http://127.0.0.1:8001",
+    "model": "deepseek-v4-flash",
+    "tokenizer_path": "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+    "max_model_len": 163840,
+    "cache_salt_supported": true,
+    "fingerprint": {
+      "model_revision": "1e0570591583c8e4f85a83d1c94ffcbe19e63aa80e47f18d2035024864568e9a",
+      "framework_revision": "36c2fb8aa45fc7675f321f5e21ac4c2db6e8242cc21cb910eca467c4fe99b406",
+      "launch_config": "05bc80f09123c585cc08ba7048824e067d0ca7961bf7dfefeecf50b401f5d586",
+      "config_fingerprint": "b44f299385c644337493a6ed1f49ecb45e0ecec786bd6e30be3b69d541cc6330"
+    },
+    "tokenizer_kind": "deepseek_v4",
+    "cache_alignment_tokens": 256,
+    "verified_manifest": "/home/zoujiarui/aiinfra/task1-agent/outputs/reports/032-matrix-baseline-preflight/manifest.json"
+  },
+  "axes": {
+    "isl_tokens": [
+      169
+    ],
+    "osl_tokens": [
+      512
+    ],
+    "content": [
+      "code"
+    ],
+    "concurrency": [
+      1
+    ],
+    "cache_state": [
+      "cold"
+    ],
+    "arrival": [
+      {
+        "mode": "closed-loop",
+        "rate": null
+      }
+    ]
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "generation_axes": {},
+  "corpora": {
+    "code": {
+      "path": "/home/zoujiarui/aiinfra/task1-agent/outputs/bench/workloads/sota-matrix-v1/anchor.jsonl"
+    }
+  },
+  "measurement": {
+    "duration_s": 300,
+    "warmup_duration_s": 4,
+    "warmup_rounds": 1,
+    "repeats": 3,
+    "max_requests": 10000,
+    "timeout_s": 180,
+    "window_s": 10,
+    "min_requests": 20,
+    "continuous_usage": false,
+    "isl_tolerance_tokens": 0,
+    "seed": 20261103,
+    "compress_artifacts": true,
+    "target_requests": 20,
+    "legacy_anchor_payload": true
+  },
+  "isolation": {
+    "quiet_s": 3,
+    "idle_timeout_s": 300,
+    "poll_s": 1,
+    "cooldown_s": 0,
+    "max_start_temp_c": null,
+    "gpu_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "gpu_interval_s": 1,
+    "metrics_interval_s": 1,
+    "min_warm_hit_ratio": 0.5
+  },
+  "execution": {
+    "order": "lexical",
+    "seed": 20261103
+  }
+}

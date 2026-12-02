@@ -1,0 +1,10 @@
+{"stage": "nativedbomixed1", "cohort": "mixed", "targetrows": 4, "directory": "/home/zoujiarui/aiinfra/task4/results/agentx-2000-epdet-no-ragged-cache-20261130T1715/target-probe-nativedbomixed1", "numerical_comparison_pending": true, "full_model_quality_qualified": false}
+{"stage": "nativedbomixed2", "cohort": "mixed", "targetrows": 4, "directory": "/home/zoujiarui/aiinfra/task4/results/agentx-2000-epdet-no-ragged-cache-20261130T1715/target-probe-nativedbomixed2", "numerical_comparison_pending": true, "full_model_quality_qualified": false}
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/scripts/no-ragged-cache-gate-root-20261130T1719.py", line 53, in <module>
+    m.run(D,W/'configs/k6-quality-prompts-20261130T1014.json')
+  File "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/ep-native-dbo-v5/run_gate.py::actual_native_cache_identity", line 93, in run
+  File "/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu0123-20261130/ep-native-dbo-v5/nativedbo/contracts.py", line 12, in require
+    if not ok:raise RuntimeError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ActualeagerDBO expert calls must advance

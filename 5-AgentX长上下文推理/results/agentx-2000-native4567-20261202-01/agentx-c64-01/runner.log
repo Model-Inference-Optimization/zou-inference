@@ -1,0 +1,1754 @@
+[api]
+base_url = "https://payment-sarah-terrorist-lips.trycloudflare.com/v1"
+api_key = ""
+model = "deepseek-v4-flash"
+sub_model = ""
+endpoint = "chat"
+timeout_s = 3600.0
+continuous_usage = true
+resolve_addrs = [
+    "104.16.230.132",
+    "104.16.231.132",
+    "2606:4700::6810:e684",
+    "2606:4700::6810:e784",
+]
+
+[api.extra_body]
+temperature = 0.0
+
+[api.extra_body.chat_template_kwargs]
+thinking = false
+
+[api.headers]
+
+[load]
+mode = "concurrency"
+concurrency = [64]
+rate = [
+    0.5,
+    1.0,
+    2.0,
+]
+arrival = "poisson"
+max_inflight = 128
+warmup_s = 0.0
+warmup_requests_per_lane = 10
+warmup_timeout_s = 1800.0
+duration_s = 1200.0
+max_requests = 0
+drain_s = 300.0
+cooldown_s = 30.0
+seed = 42
+
+[workload]
+kind = "agentx"
+path = "/home/gyr/inferoptim-bench/agentx/data/traces_256k.jsonl"
+scenarios = []
+think_scale = 1.0
+think_cap_s = 300.0
+cache_bust = true
+cache_namespace = ""
+history = "recorded"
+max_isl = 0
+min_main_requests = 2
+max_traces = 0
+subagents = true
+start_ratio_min = 0.25
+start_ratio_max = 0.75
+primer = true
+block_tokens = 64
+shared_prefix = 0.0
+
+[workload.scenario_weights]
+
+[workload.isl]
+dist = "fixed"
+value = 1024.0
+min = 0.0
+max = 0.0
+p50 = 0.0
+p90 = 0.0
+
+[workload.osl]
+dist = "fixed"
+value = 256.0
+min = 0.0
+max = 0.0
+p50 = 0.0
+p90 = 0.0
+
+[output]
+osl_mode = "exact"
+max_osl = 0
+natural_cap = 0
+send_min_tokens = true
+
+[sla]
+checks = []
+goodput = []
+
+[report]
+json_out = "/home/gyr/inferoptim-bench/var/jobs/f6fc6c19b0f945ad8d189a9dfdf23f2d/runner.json"
+requests_out = "/home/gyr/inferoptim-bench/var/jobs/f6fc6c19b0f945ad8d189a9dfdf23f2d/requests.jsonl"
+interval_s = 1.0
+gpus = 4.0
+percentiles = [
+    50.0,
+    75.0,
+    90.0,
+    95.0,
+    99.0,
+]
+label = "f6fc6c19b0f945ad8d189a9dfdf23f2d"
+
+agentx: 393 traces, 28444 main reqs, 1697 subagents (39822 inner reqs), 0 reqs dropped by max_isl=0
+@progress {"load":"concurrency=64","phase":"preparing","point_index":0,"points_total":1}
+
+>>> point concurrency=64: warmup snapshot primers + 10 requests per lane + measure 1200s
+[     1s warmup ] inflight   67 | done      0 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":1.000632556,"inflight":67,"phase":"warmup","requests_finished":0,"requests_ok":0}
+[     2s warmup ] inflight   69 | done      0 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":2.001890433,"inflight":69,"phase":"warmup","requests_finished":0,"requests_ok":0}
+[     3s warmup ] inflight   72 | done      0 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":3.00320767,"inflight":72,"phase":"warmup","requests_finished":0,"requests_ok":0}
+[     4s warmup ] inflight   71 | done      1 (+1   ) |      1.0 out tok/s | ttft p50 3.13s p95 3.13s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":4.004270053,"inflight":71,"phase":"warmup","requests_finished":1,"requests_ok":0}
+[     5s warmup ] inflight   73 | done      1 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":5.005327683,"inflight":73,"phase":"warmup","requests_finished":1,"requests_ok":0}
+[     6s warmup ] inflight   73 | done      1 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":6.006463774,"inflight":73,"phase":"warmup","requests_finished":1,"requests_ok":0}
+[     7s warmup ] inflight   73 | done      2 (+1   ) |      1.0 out tok/s | ttft p50 6.55s p95 6.55s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":7.008258656,"inflight":73,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[     8s warmup ] inflight   76 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":8.009069988,"inflight":76,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[     9s warmup ] inflight   76 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":9.00995342,"inflight":76,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    10s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":10.011270309,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    11s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":11.012333953,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    12s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":12.013460135,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    13s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":13.014704794,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    14s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":14.015656646,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    15s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":15.01718913,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    16s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":16.018221236,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    17s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":17.01890424,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    18s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":18.020018263,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    19s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":19.020549253,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    20s warmup ] inflight   77 | done      2 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":20.02208327,"inflight":77,"phase":"warmup","requests_finished":2,"requests_ok":0}
+[    21s warmup ] inflight   76 | done      3 (+1   ) |      1.0 out tok/s | ttft p50 20.17s p95 20.17s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":21.023457194,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    22s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":22.025143815,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    23s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":23.025819777,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    24s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":24.027438861,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    25s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":25.02900752,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    26s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":26.029687097,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    27s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":27.031423337,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    28s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":28.032787849,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    29s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":29.033573399,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    30s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":30.035009684,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    31s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":31.036350676,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    32s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":32.036888826,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    33s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":33.03846454,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    34s warmup ] inflight   76 | done      3 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":34.040134412,"inflight":76,"phase":"warmup","requests_finished":3,"requests_ok":0}
+[    35s warmup ] inflight   75 | done      4 (+1   ) |      1.0 out tok/s | ttft p50 34.64s p95 34.64s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":35.041200201,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    36s warmup ] inflight   75 | done      4 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":36.042023478,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    37s warmup ] inflight   75 | done      4 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":37.043122708,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    38s warmup ] inflight   75 | done      4 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":38.043671016,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    39s warmup ] inflight   75 | done      4 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":39.044621375,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    40s warmup ] inflight   75 | done      4 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":40.046014622,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    41s warmup ] inflight   75 | done      4 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":41.04740391,"inflight":75,"phase":"warmup","requests_finished":4,"requests_ok":0}
+[    42s warmup ] inflight   74 | done      5 (+1   ) |      1.0 out tok/s | ttft p50 41.88s p95 41.88s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":42.048142599,"inflight":74,"phase":"warmup","requests_finished":5,"requests_ok":0}
+[    43s warmup ] inflight   74 | done      5 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":43.049038863,"inflight":74,"phase":"warmup","requests_finished":5,"requests_ok":0}
+[    44s warmup ] inflight   74 | done      5 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":44.049851353,"inflight":74,"phase":"warmup","requests_finished":5,"requests_ok":0}
+[    45s warmup ] inflight   74 | done      5 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":45.05090364,"inflight":74,"phase":"warmup","requests_finished":5,"requests_ok":0}
+[    46s warmup ] inflight   73 | done      6 (+1   ) |      1.0 out tok/s | ttft p50 45.30s p95 45.30s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":46.051534752,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    47s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":47.053347593,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    48s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":48.054206747,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    49s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":49.054917257,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    50s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":50.05617109,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    51s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":51.056910928,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    52s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":52.05796281,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    53s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":53.058881573,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    54s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":54.060487171,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    55s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":55.061982143,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    56s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":56.063154118,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    57s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":57.064111731,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    58s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":58.064607732,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    59s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":59.066476892,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    60s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":60.067652336,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    61s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":61.069434856,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    62s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":62.071101397,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    63s warmup ] inflight   73 | done      6 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":63.071693644,"inflight":73,"phase":"warmup","requests_finished":6,"requests_ok":0}
+[    64s warmup ] inflight   72 | done      7 (+1   ) |      1.0 out tok/s | ttft p50 63.24s p95 63.24s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":64.073437518,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    65s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":65.074833933,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    66s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":66.075805578,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    67s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":67.077510242,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    68s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":68.079118514,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    69s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":69.079753798,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    70s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":70.080776756,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    71s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":71.082396188,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    72s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":72.083164167,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    73s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":73.083797811,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    74s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":74.08490642,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    75s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":75.086187549,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    76s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":76.087232847,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    77s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":77.087657926,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    78s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":78.088599512,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    79s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":79.08966668,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    80s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":80.091432902,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    81s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":81.093427872,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    82s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":82.094019138,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    83s warmup ] inflight   72 | done      7 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":83.094533655,"inflight":72,"phase":"warmup","requests_finished":7,"requests_ok":0}
+[    84s warmup ] inflight   71 | done      8 (+1   ) |      1.0 out tok/s | ttft p50 83.79s p95 83.79s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":84.096463966,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    85s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":85.09761445,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    86s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":86.098583867,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    87s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":87.099521425,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    88s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":88.101274552,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    89s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":89.101974837,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    90s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":90.103391607,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    91s warmup ] inflight   71 | done      8 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":91.104219898,"inflight":71,"phase":"warmup","requests_finished":8,"requests_ok":0}
+[    92s warmup ] inflight   70 | done      9 (+1   ) |      1.0 out tok/s | ttft p50 91.51s p95 91.51s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":92.104968226,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    93s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":93.106450531,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    94s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":94.108447008,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    95s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":95.11016947,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    96s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":96.111281155,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    97s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":97.111516665,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    98s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":98.113178116,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[    99s warmup ] inflight   70 | done      9 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":99.11396059,"inflight":70,"phase":"warmup","requests_finished":9,"requests_ok":0}
+[   100s warmup ] inflight   69 | done     10 (+1   ) |      1.0 out tok/s | ttft p50 99.74s p95 99.74s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":100.114798867,"inflight":69,"phase":"warmup","requests_finished":10,"requests_ok":0}
+[   101s warmup ] inflight   69 | done     10 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":101.116491347,"inflight":69,"phase":"warmup","requests_finished":10,"requests_ok":0}
+[   102s warmup ] inflight   69 | done     10 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":102.118343071,"inflight":69,"phase":"warmup","requests_finished":10,"requests_ok":0}
+[   103s warmup ] inflight   69 | done     10 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":103.118661837,"inflight":69,"phase":"warmup","requests_finished":10,"requests_ok":0}
+[   104s warmup ] inflight   68 | done     11 (+1   ) |      1.0 out tok/s | ttft p50 103.81s p95 103.81s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":104.120466283,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   105s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":105.121804026,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   106s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":106.122946291,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   107s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":107.123718084,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   108s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":108.125464715,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   109s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":109.127461683,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   110s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":110.129217623,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   111s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":111.13015949,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   112s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":112.130847182,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   113s warmup ] inflight   68 | done     11 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":113.131952672,"inflight":68,"phase":"warmup","requests_finished":11,"requests_ok":0}
+[   114s warmup ] inflight   67 | done     12 (+1   ) |      1.0 out tok/s | ttft p50 113.26s p95 113.26s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":114.13305469,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   115s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":115.133588887,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   116s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":116.134624253,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   117s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":117.136351361,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   118s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":118.13708996,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   119s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":119.138174492,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   120s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":120.139040996,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   121s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":121.13964543,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   122s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":122.141340166,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   123s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":123.141551413,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   124s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":124.142586742,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   125s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":125.144495786,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   126s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":126.145570628,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   127s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":127.146578708,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   128s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":128.147550847,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   129s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":129.148535335,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   130s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":130.150194243,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   131s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":131.1507315,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   132s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":132.151983321,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   133s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":133.153497497,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   134s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":134.154651429,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   135s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":135.155995333,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   136s warmup ] inflight   67 | done     12 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":136.156790444,"inflight":67,"phase":"warmup","requests_finished":12,"requests_ok":0}
+[   137s warmup ] inflight   66 | done     13 (+1   ) |      1.0 out tok/s | ttft p50 136.81s p95 136.81s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":137.158262511,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   138s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":138.158915291,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   139s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":139.159727331,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   140s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":140.160857497,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   141s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":141.162326118,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   142s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":142.162524658,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   143s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":143.163905573,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   144s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":144.16534178,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   145s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":145.165915419,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   146s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":146.166909031,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   147s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":147.167782243,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   148s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":148.168963743,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   149s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":149.170361317,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   150s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":150.17077673,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   151s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":151.171606481,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   152s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":152.173358092,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   153s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":153.174184781,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   154s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":154.174911903,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   155s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":155.175840835,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   156s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":156.176584848,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   157s warmup ] inflight   66 | done     13 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":157.178345684,"inflight":66,"phase":"warmup","requests_finished":13,"requests_ok":0}
+[   158s warmup ] inflight   65 | done     14 (+1   ) |      1.0 out tok/s | ttft p50 157.38s p95 157.38s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":158.178647205,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   159s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":159.180491257,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   160s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":160.182333613,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   161s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":161.183321181,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   162s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":162.184492159,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   163s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":163.185919753,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   164s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":164.186651038,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   165s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":165.187783502,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   166s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":166.189250107,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   167s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":167.189888198,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   168s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":168.190678965,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   169s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":169.192084953,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   170s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":170.19274127,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   171s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":171.193666323,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   172s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":172.194699191,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   173s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":173.195925302,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   174s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":174.197433073,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   175s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":175.198715003,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   176s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":176.200093863,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   177s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":177.201506079,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   178s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":178.202556091,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   179s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":179.203639431,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   180s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":180.205183627,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   181s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":181.205969494,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   182s warmup ] inflight   65 | done     14 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":182.206795925,"inflight":65,"phase":"warmup","requests_finished":14,"requests_ok":0}
+[   183s warmup ] inflight   64 | done     15 (+1   ) |      1.0 out tok/s | ttft p50 182.69s p95 182.69s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":183.208184877,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   184s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":184.208576588,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   185s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":185.210141538,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   186s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":186.210656015,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   187s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":187.211955959,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   188s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":188.212865609,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   189s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":189.213808768,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   190s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":190.215295758,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   191s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":191.216303745,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   192s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":192.217409801,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   193s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":193.21758413,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   194s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":194.218566938,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   195s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":195.220378888,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   196s warmup ] inflight   64 | done     15 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":196.221241069,"inflight":64,"phase":"warmup","requests_finished":15,"requests_ok":0}
+[   197s warmup ] inflight   62 | done     17 (+2   ) |      2.0 out tok/s | ttft p50 196.67s p95 196.67s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":197.222050594,"inflight":62,"phase":"warmup","requests_finished":17,"requests_ok":0}
+[   198s warmup ] inflight   62 | done     17 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":198.222659739,"inflight":62,"phase":"warmup","requests_finished":17,"requests_ok":0}
+[   199s warmup ] inflight   62 | done     17 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":199.224124805,"inflight":62,"phase":"warmup","requests_finished":17,"requests_ok":0}
+[   200s warmup ] inflight   62 | done     17 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":200.225426902,"inflight":62,"phase":"warmup","requests_finished":17,"requests_ok":0}
+[   201s warmup ] inflight   61 | done     18 (+1   ) |      1.0 out tok/s | ttft p50 200.29s p95 200.29s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":201.226981184,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   202s warmup ] inflight   61 | done     18 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":202.228027125,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   203s warmup ] inflight   61 | done     18 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":203.228700057,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   204s warmup ] inflight   61 | done     18 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":204.230194258,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   205s warmup ] inflight   61 | done     18 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":205.231446041,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   206s warmup ] inflight   61 | done     18 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":206.233281214,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   207s warmup ] inflight   61 | done     18 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":207.234185753,"inflight":61,"phase":"warmup","requests_finished":18,"requests_ok":0}
+[   208s warmup ] inflight   60 | done     19 (+1   ) |      1.0 out tok/s | ttft p50 207.61s p95 207.61s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":208.235495607,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   209s warmup ] inflight   60 | done     19 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":209.236675489,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   210s warmup ] inflight   60 | done     19 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":210.237888773,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   211s warmup ] inflight   60 | done     19 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":211.239306289,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   212s warmup ] inflight   60 | done     19 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":212.239995579,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   213s warmup ] inflight   60 | done     19 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":213.240902415,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   214s warmup ] inflight   60 | done     19 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":214.241645233,"inflight":60,"phase":"warmup","requests_finished":19,"requests_ok":0}
+[   215s warmup ] inflight   59 | done     20 (+1   ) |      1.0 out tok/s | ttft p50 214.68s p95 214.68s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":215.242554492,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   216s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":216.2435691,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   217s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":217.245478444,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   218s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":218.246671795,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   219s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":219.247607375,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   220s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":220.248828928,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   221s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":221.250176509,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   222s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":222.251304093,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   223s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":223.251829012,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   224s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":224.252633519,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   225s warmup ] inflight   59 | done     20 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":225.25378916,"inflight":59,"phase":"warmup","requests_finished":20,"requests_ok":0}
+[   226s warmup ] inflight   58 | done     21 (+1   ) |      1.0 out tok/s | ttft p50 225.26s p95 225.26s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":226.25456062,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   227s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":227.256267964,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   228s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":228.257246667,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   229s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":229.257593682,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   230s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":230.259098858,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   231s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":231.259522774,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   232s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":232.26108642,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   233s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":233.261770002,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   234s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":234.263139454,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   235s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":235.264289961,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   236s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":236.265267938,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   237s warmup ] inflight   58 | done     21 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":237.265744058,"inflight":58,"phase":"warmup","requests_finished":21,"requests_ok":0}
+[   238s warmup ] inflight   57 | done     22 (+1   ) |      1.0 out tok/s | ttft p50 237.73s p95 237.73s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":238.267442042,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   239s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":239.269008213,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   240s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":240.27037625,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   241s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":241.271090051,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   242s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":242.272002747,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   243s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":243.273484412,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   244s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":244.274797707,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   245s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":245.276312243,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   246s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":246.277443723,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   247s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":247.278521023,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   248s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":248.279739036,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   249s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":249.280740197,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   250s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":250.2822429,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   251s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":251.28300328,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   252s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":252.28429605,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   253s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":253.285062646,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   254s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":254.2862547,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   255s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":255.286602934,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   256s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":256.287587897,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   257s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":257.289133768,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   258s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":258.289591163,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   259s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":259.290518161,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   260s warmup ] inflight   57 | done     22 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":260.291914247,"inflight":57,"phase":"warmup","requests_finished":22,"requests_ok":0}
+[   261s warmup ] inflight   56 | done     23 (+1   ) |      1.0 out tok/s | ttft p50 260.21s p95 260.21s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":261.292860944,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   262s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":262.294465677,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   263s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":263.295826266,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   264s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":264.296720542,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   265s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":265.29797264,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   266s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":266.299315752,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   267s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":267.299568273,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   268s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":268.300776446,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   269s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":269.302509905,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   270s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":270.30416189,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   271s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":271.305072217,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   272s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":272.305590207,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   273s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":273.306686166,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   274s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":274.308121484,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   275s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":275.308716787,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   276s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":276.309517977,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   277s warmup ] inflight   56 | done     23 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":277.310469625,"inflight":56,"phase":"warmup","requests_finished":23,"requests_ok":0}
+[   278s warmup ] inflight   55 | done     24 (+1   ) |      1.0 out tok/s | ttft p50 278.03s p95 278.03s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":278.312125482,"inflight":55,"phase":"warmup","requests_finished":24,"requests_ok":0}
+[   279s warmup ] inflight   55 | done     24 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":279.313240939,"inflight":55,"phase":"warmup","requests_finished":24,"requests_ok":0}
+[   280s warmup ] inflight   55 | done     24 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":280.314425395,"inflight":55,"phase":"warmup","requests_finished":24,"requests_ok":0}
+[   281s warmup ] inflight   55 | done     24 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":281.315962549,"inflight":55,"phase":"warmup","requests_finished":24,"requests_ok":0}
+[   282s warmup ] inflight   54 | done     25 (+1   ) |      1.0 out tok/s | ttft p50 282.16s p95 282.16s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":282.316540804,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   283s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":283.317787813,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   284s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":284.319248787,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   285s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":285.320005476,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   286s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":286.320579693,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   287s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":287.321654768,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   288s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":288.322756778,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   289s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":289.32383726,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   290s warmup ] inflight   54 | done     25 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":290.325331676,"inflight":54,"phase":"warmup","requests_finished":25,"requests_ok":0}
+[   291s warmup ] inflight   53 | done     26 (+1   ) |      1.0 out tok/s | ttft p50 290.96s p95 290.96s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":291.325905776,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   292s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":292.326769637,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   293s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":293.327881614,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   294s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":294.32893853,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   295s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":295.330300776,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   296s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":296.331471916,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   297s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":297.332747272,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   298s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":298.333902918,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   299s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":299.334782432,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   300s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":300.335869946,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   301s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":301.337351485,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   302s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":302.338112361,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   303s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":303.339374307,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   304s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":304.339554022,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   305s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":305.340631891,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   306s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":306.342195813,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   307s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":307.343233235,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   308s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":308.344262243,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   309s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":309.344875888,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   310s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":310.346141208,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   311s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":311.347033008,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   312s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":312.348274081,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   313s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":313.34909373,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   314s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":314.350085651,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   315s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":315.350744782,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   316s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":316.351557935,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   317s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":317.352665423,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   318s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":318.353930665,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   319s warmup ] inflight   53 | done     26 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":319.35517961,"inflight":53,"phase":"warmup","requests_finished":26,"requests_ok":0}
+[   320s warmup ] inflight   52 | done     27 (+1   ) |      1.0 out tok/s | ttft p50 318.88s p95 318.88s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":320.356045952,"inflight":52,"phase":"warmup","requests_finished":27,"requests_ok":0}
+[   321s warmup ] inflight   52 | done     27 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":321.357437538,"inflight":52,"phase":"warmup","requests_finished":27,"requests_ok":0}
+[   322s warmup ] inflight   52 | done     27 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":322.359348877,"inflight":52,"phase":"warmup","requests_finished":27,"requests_ok":0}
+[   323s warmup ] inflight   52 | done     27 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":323.359910658,"inflight":52,"phase":"warmup","requests_finished":27,"requests_ok":0}
+[   324s warmup ] inflight   52 | done     27 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":324.361471724,"inflight":52,"phase":"warmup","requests_finished":27,"requests_ok":0}
+[   325s warmup ] inflight   52 | done     27 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":325.363080548,"inflight":52,"phase":"warmup","requests_finished":27,"requests_ok":0}
+[   326s warmup ] inflight   51 | done     28 (+1   ) |      1.0 out tok/s | ttft p50 325.51s p95 325.51s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":326.363540029,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   327s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":327.364717952,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   328s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":328.366269386,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   329s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":329.367015896,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   330s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":330.36757274,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   331s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":331.369353801,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   332s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":332.370337518,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   333s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":333.370866037,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   334s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":334.371548928,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   335s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":335.373503261,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   336s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":336.375294142,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   337s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":337.375608373,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   338s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":338.377007507,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   339s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":339.378053134,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   340s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":340.378753119,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   341s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":341.38023829,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   342s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":342.381136522,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   343s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":343.382184437,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   344s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":344.383148731,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   345s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":345.383651145,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   346s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":346.384541641,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   347s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":347.38593516,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   348s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":348.38751124,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   349s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":349.389351831,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   350s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":350.389899305,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   351s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":351.390740892,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   352s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":352.392282063,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   353s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":353.392848958,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   354s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":354.394492294,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   355s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":355.395621867,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   356s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":356.397324353,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   357s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":357.397859693,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   358s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":358.399340001,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   359s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":359.399861877,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   360s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":360.401270585,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   361s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":361.40158978,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   362s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":362.402847268,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   363s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":363.403819409,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   364s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":364.405333432,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   365s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":365.405806235,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   366s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":366.40719234,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   367s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":367.408384687,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   368s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":368.409081069,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   369s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":369.409631975,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   370s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":370.411439306,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   371s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":371.413098339,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   372s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":372.413660974,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   373s warmup ] inflight   51 | done     28 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":373.414848844,"inflight":51,"phase":"warmup","requests_finished":28,"requests_ok":0}
+[   374s warmup ] inflight   50 | done     29 (+1   ) |      1.0 out tok/s | ttft p50 374.18s p95 374.18s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":374.415603585,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   375s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":375.416700359,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   376s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":376.418128444,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   377s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":377.419111707,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   378s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":378.420369643,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   379s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":379.420784711,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   380s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":380.422411426,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   381s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":381.422583794,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   382s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":382.423654039,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   383s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":383.425400111,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   384s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":384.426419773,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   385s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":385.426669753,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   386s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":386.428424796,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   387s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":387.42924472,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   388s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":388.429537069,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   389s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":389.430888251,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   390s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":390.431818034,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   391s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":391.433467926,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   392s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":392.435451209,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   393s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":393.437039571,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   394s warmup ] inflight   50 | done     29 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":394.438262741,"inflight":50,"phase":"warmup","requests_finished":29,"requests_ok":0}
+[   395s warmup ] inflight   49 | done     30 (+1   ) |      1.0 out tok/s | ttft p50 394.86s p95 394.86s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":395.43875766,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   396s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":396.439775022,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   397s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":397.441123055,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   398s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":398.441511408,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   399s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":399.442884434,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   400s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":400.444417758,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   401s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":401.445015015,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   402s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":402.44563428,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   403s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":403.447097862,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   404s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":404.448389191,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   405s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":405.449005939,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   406s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":406.450198507,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   407s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":407.451359408,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   408s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":408.452316573,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   409s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":409.452597136,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   410s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":410.453772992,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   411s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":411.455202031,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   412s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":412.45586872,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   413s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":413.456870612,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   414s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":414.457869115,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   415s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":415.458690449,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   416s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":416.460476417,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   417s warmup ] inflight   49 | done     30 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":417.461727566,"inflight":49,"phase":"warmup","requests_finished":30,"requests_ok":0}
+[   418s warmup ] inflight   48 | done     31 (+1   ) |      1.0 out tok/s | ttft p50 417.97s p95 417.97s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":418.462879472,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   419s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":419.464497011,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   420s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":420.466124255,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   421s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":421.466900679,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   422s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":422.468480514,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   423s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":423.470097021,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   424s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":424.471250978,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   425s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":425.472085127,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   426s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":426.47326528,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   427s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":427.473895737,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   428s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":428.474910294,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   429s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":429.475513383,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   430s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":430.476547344,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   431s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":431.477926269,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   432s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":432.478884795,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   433s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":433.480344107,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   434s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":434.481437965,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   435s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":435.482944055,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   436s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":436.484341534,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   437s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":437.485227422,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   438s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":438.486179737,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   439s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":439.486626738,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   440s warmup ] inflight   48 | done     31 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":440.488221702,"inflight":48,"phase":"warmup","requests_finished":31,"requests_ok":0}
+[   441s warmup ] inflight   47 | done     32 (+1   ) |      1.0 out tok/s | ttft p50 441.15s p95 441.15s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":441.489083171,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   442s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":442.490332698,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   443s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":443.49079863,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   444s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":444.492076931,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   445s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":445.493001003,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   446s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":446.493666391,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   447s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":447.495048663,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   448s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":448.495625387,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   449s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":449.49678064,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   450s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":450.498005699,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   451s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":451.499434025,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   453s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":452.500928093,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   454s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":453.50181706,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   455s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":454.503355642,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   456s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":455.504070765,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   457s warmup ] inflight   47 | done     32 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":456.504529403,"inflight":47,"phase":"warmup","requests_finished":32,"requests_ok":0}
+[   458s warmup ] inflight   46 | done     33 (+1   ) |      1.0 out tok/s | ttft p50 456.79s p95 456.79s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":457.506194295,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   459s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":458.506875418,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   460s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":459.507614078,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   461s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":460.50912624,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   462s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":461.510176297,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   463s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":462.510774196,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   464s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":463.512061901,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   465s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":464.513124113,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   466s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":465.514113057,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   467s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":466.514584608,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   468s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":467.515647876,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   469s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":468.51668446,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   470s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":469.518116049,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   471s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":470.518872584,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   472s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":471.520146281,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   473s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":472.520757834,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   474s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":473.521819325,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   475s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":474.523086976,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   476s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":475.524052837,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   477s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":476.525308259,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   478s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":477.526025877,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   479s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":478.52675945,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   480s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":479.528190955,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   481s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":480.528549867,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   482s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":481.529914695,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   483s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":482.531077771,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   484s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":483.532059135,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   485s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":484.532923951,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   486s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":485.533863618,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   487s warmup ] inflight   46 | done     33 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":486.535214615,"inflight":46,"phase":"warmup","requests_finished":33,"requests_ok":0}
+[   488s warmup ] inflight   45 | done     34 (+1   ) |      1.0 out tok/s | ttft p50 486.82s p95 486.82s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":487.535555451,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   489s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":488.536646229,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   490s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":489.537663545,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   491s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":490.539131697,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   492s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":491.539649811,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   493s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":492.541486143,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   494s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":493.542798858,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   495s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":494.543726544,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   496s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":495.545192515,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   497s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":496.546011969,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   498s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":497.54699682,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   499s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":498.547878615,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   500s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":499.548750263,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   501s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":500.549558518,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   502s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":501.550950596,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   503s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":502.551726717,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   504s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":503.552957474,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   505s warmup ] inflight   45 | done     34 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":504.553847403,"inflight":45,"phase":"warmup","requests_finished":34,"requests_ok":0}
+[   506s warmup ] inflight   44 | done     35 (+1   ) |      1.0 out tok/s | ttft p50 504.40s p95 504.40s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":505.55452698,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   507s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":506.55640416,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   508s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":507.557005398,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   509s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":508.558136076,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   510s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":509.558797762,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   511s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":510.560449084,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   512s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":511.561821422,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   513s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":512.562996099,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   514s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":513.564358338,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   515s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":514.564562052,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   516s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":515.566320766,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   517s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":516.566947517,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   518s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":517.568225819,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   519s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":518.569152254,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   520s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":519.570089334,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   521s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":520.571080385,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   522s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":521.571961197,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   523s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":522.572773949,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   524s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":523.57408554,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   525s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":524.575005414,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   526s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":525.57600184,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   527s warmup ] inflight   44 | done     35 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":526.577353727,"inflight":44,"phase":"warmup","requests_finished":35,"requests_ok":0}
+[   528s warmup ] inflight   43 | done     36 (+1   ) |      1.0 out tok/s | ttft p50 526.99s p95 526.99s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":527.577971396,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   529s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":528.579145899,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   530s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":529.579932419,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   531s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":530.580979983,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   532s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":531.582159986,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   533s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":532.582650412,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   534s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":533.583872745,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   535s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":534.584519378,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   536s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":535.586443622,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   537s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":536.588366913,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   538s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":537.589380648,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   539s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":538.589579276,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   540s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":539.591446761,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   541s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":540.593377631,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   542s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":541.593704866,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   543s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":542.594732047,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   544s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":543.596152764,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   545s warmup ] inflight   43 | done     36 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":544.597229153,"inflight":43,"phase":"warmup","requests_finished":36,"requests_ok":0}
+[   546s warmup ] inflight   42 | done     37 (+1   ) |      1.0 out tok/s | ttft p50 545.04s p95 545.04s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":545.597704915,"inflight":42,"phase":"warmup","requests_finished":37,"requests_ok":0}
+[   547s warmup ] inflight   42 | done     37 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":546.599336313,"inflight":42,"phase":"warmup","requests_finished":37,"requests_ok":0}
+[   548s warmup ] inflight   42 | done     37 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":547.59994496,"inflight":42,"phase":"warmup","requests_finished":37,"requests_ok":0}
+[   549s warmup ] inflight   42 | done     37 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":548.600592753,"inflight":42,"phase":"warmup","requests_finished":37,"requests_ok":0}
+[   550s warmup ] inflight   41 | done     38 (+1   ) |      1.0 out tok/s | ttft p50 546.96s p95 546.96s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":549.602496847,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   551s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":550.604450876,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   552s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":551.606352549,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   553s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":552.607501057,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   554s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":553.609423957,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   555s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":554.61150651,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   556s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":555.612956879,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   557s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":556.614251462,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   558s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":557.615383971,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   559s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":558.615576317,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   560s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":559.616728359,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   561s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":560.617804122,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   562s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":561.618995183,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   563s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":562.620109139,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   564s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":563.621226696,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   565s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":564.622205444,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   566s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":565.622925641,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   567s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":566.62446707,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   568s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":567.626244189,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   569s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":568.627128528,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   570s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":569.628046366,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   571s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":570.629004958,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   572s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":571.629870565,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   573s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":572.631142641,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   574s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":573.631826427,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   575s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":574.633398955,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   576s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":575.633513128,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   577s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":576.635502598,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   578s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":577.63667299,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   579s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":578.637726814,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   580s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":579.63932002,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   581s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":580.639810963,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   582s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":581.641114071,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   583s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":582.641546321,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   584s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":583.642859497,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   585s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":584.643561861,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   586s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":585.644519223,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   587s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":586.646433475,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   588s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":587.647581474,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   589s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":588.648521072,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   590s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":589.649914565,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   591s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":590.651383269,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   592s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":591.651773277,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   593s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":592.653441766,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   594s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":593.654967341,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   595s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":594.655831589,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   596s warmup ] inflight   41 | done     38 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":595.657080272,"inflight":41,"phase":"warmup","requests_finished":38,"requests_ok":0}
+[   597s warmup ] inflight   39 | done     40 (+2   ) |      2.0 out tok/s | ttft p50 596.36s p95 596.36s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":596.658048472,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   598s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":597.65938021,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   599s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":598.660124544,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   600s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":599.661219126,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   601s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":600.662225829,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   602s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":601.662652431,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   603s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":602.663706879,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   604s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":603.664706928,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   605s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":604.665691559,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   606s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":605.667086181,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   607s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":606.66780791,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   608s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":607.669335828,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   609s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":608.669843359,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   610s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":609.671441679,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   611s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":610.673493068,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   612s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":611.675417621,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   613s warmup ] inflight   39 | done     40 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":612.676135854,"inflight":39,"phase":"warmup","requests_finished":40,"requests_ok":0}
+[   614s warmup ] inflight   38 | done     41 (+1   ) |      1.0 out tok/s | ttft p50 613.40s p95 613.40s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":613.676763249,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   615s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":614.678501316,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   616s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":615.680303833,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   617s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":616.680525712,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   618s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":617.682419967,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   619s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":618.682949424,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   620s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":619.684457812,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   621s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":620.686227495,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   622s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":621.687087608,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   623s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":622.688103776,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   624s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":623.688872038,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   625s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":624.689647183,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   626s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":625.691459509,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   627s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":626.693326874,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   628s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":627.694108962,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   629s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":628.695169479,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   630s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":629.696499548,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   631s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":630.697546721,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   632s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":631.698792052,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   633s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":632.699639672,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   634s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":633.701216776,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   635s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":634.701772256,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   636s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":635.702683126,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   637s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":636.70405696,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   638s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":637.705033472,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   639s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":638.706489626,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   640s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":639.708272242,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   641s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":640.709004544,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   642s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":641.710083947,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   643s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":642.71139029,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   644s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":643.712313247,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   645s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":644.712858762,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   646s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":645.713678527,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   647s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":646.714578766,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   648s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":647.716079826,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   649s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":648.71709518,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   650s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":649.71819699,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   651s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":650.719328539,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   652s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":651.719530563,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   653s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":652.721300181,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   654s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":653.722120328,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   655s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":654.723419746,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   656s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":655.724585844,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   657s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":656.725770054,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   658s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":657.727207254,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   659s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":658.727631042,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   660s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":659.728512979,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   661s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":660.729674521,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   662s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":661.731244379,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   663s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":662.732286867,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   664s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":663.732788303,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   665s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":664.734133825,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   666s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":665.734798296,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   667s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":666.735559895,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   668s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":667.736929054,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   669s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":668.737539864,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   670s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":669.739331032,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   671s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":670.739889664,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   672s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":671.741483904,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   673s warmup ] inflight   38 | done     41 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":672.742839407,"inflight":38,"phase":"warmup","requests_finished":41,"requests_ok":0}
+[   674s warmup ] inflight   37 | done     42 (+1   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +1
+@progress {"dropped_arrivals":0,"elapsed_s":673.74433754,"inflight":37,"phase":"warmup","requests_finished":42,"requests_ok":0}
+[   675s warmup ] inflight   37 | done     42 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":674.744789647,"inflight":37,"phase":"warmup","requests_finished":42,"requests_ok":0}
+[   676s warmup ] inflight   37 | done     42 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":675.74601419,"inflight":37,"phase":"warmup","requests_finished":42,"requests_ok":0}
+[   677s warmup ] inflight   37 | done     42 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":676.746856225,"inflight":37,"phase":"warmup","requests_finished":42,"requests_ok":0}
+[   678s warmup ] inflight   37 | done     42 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":677.747906227,"inflight":37,"phase":"warmup","requests_finished":42,"requests_ok":0}
+[   679s warmup ] inflight   37 | done     42 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":678.748637803,"inflight":37,"phase":"warmup","requests_finished":42,"requests_ok":0}
+[   680s warmup ] inflight   36 | done     43 (+1   ) |      1.0 out tok/s | ttft p50 679.29s p95 679.29s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":679.750201987,"inflight":36,"phase":"warmup","requests_finished":43,"requests_ok":0}
+[   681s warmup ] inflight   36 | done     43 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":680.751297806,"inflight":36,"phase":"warmup","requests_finished":43,"requests_ok":0}
+[   682s warmup ] inflight   36 | done     43 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":681.752349949,"inflight":36,"phase":"warmup","requests_finished":43,"requests_ok":0}
+[   683s warmup ] inflight   36 | done     43 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":682.752653857,"inflight":36,"phase":"warmup","requests_finished":43,"requests_ok":0}
+[   684s warmup ] inflight   36 | done     43 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":683.753898924,"inflight":36,"phase":"warmup","requests_finished":43,"requests_ok":0}
+[   685s warmup ] inflight   35 | done     44 (+1   ) |      1.0 out tok/s | ttft p50 681.71s p95 681.71s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":684.755122684,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   686s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":685.756153083,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   687s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":686.757388381,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   688s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":687.757590693,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   689s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":688.758965739,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   690s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":689.760127225,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   691s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":690.761395711,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   692s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":691.762006776,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   693s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":692.762897489,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   694s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":693.763718972,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   695s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":694.76525668,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   696s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":695.765572355,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   697s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":696.76716853,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   698s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":697.767840437,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   699s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":698.769287415,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   700s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":699.770259934,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   701s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":700.770947489,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   702s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":701.771881455,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   703s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":702.77294061,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   704s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":703.773753828,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   705s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":704.774656361,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   706s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":705.775942116,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   707s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":706.777104088,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   708s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":707.777712747,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   709s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":708.77894871,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   710s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":709.780381268,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   711s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":710.781364466,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   712s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":711.782223485,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   713s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":712.783419277,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   714s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":713.785002105,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   715s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":714.786431186,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   716s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":715.788473636,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   717s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":716.789980615,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   718s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":717.791490907,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   719s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":718.792802467,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   720s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":719.793990069,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   721s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":720.79518124,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   722s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":721.796301197,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   723s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":722.796517423,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   724s warmup ] inflight   35 | done     44 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":723.797936265,"inflight":35,"phase":"warmup","requests_finished":44,"requests_ok":0}
+[   725s warmup ] inflight   34 | done     45 (+1   ) |      1.0 out tok/s | ttft p50 724.44s p95 724.44s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":724.799325711,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   726s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":725.800208616,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   727s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":726.801072495,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   728s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":727.802282952,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   729s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":728.80306013,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   730s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":729.803978168,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   731s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":730.804759144,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   732s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":731.805964516,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   733s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":732.807146193,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   734s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":733.80752824,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   735s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":734.809440707,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   736s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":735.810681126,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   737s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":736.812491161,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   738s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":737.813947447,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   739s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":738.815491968,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   740s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":739.816764048,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   741s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":740.81836704,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   742s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":741.818843239,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   743s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":742.819625534,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   744s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":743.821436489,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   745s warmup ] inflight   34 | done     45 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":744.823492487,"inflight":34,"phase":"warmup","requests_finished":45,"requests_ok":0}
+[   746s warmup ] inflight   33 | done     46 (+1   ) |      1.0 out tok/s | ttft p50 744.66s p95 744.66s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":745.824581299,"inflight":33,"phase":"warmup","requests_finished":46,"requests_ok":0}
+[   747s warmup ] inflight   33 | done     46 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":746.826464301,"inflight":33,"phase":"warmup","requests_finished":46,"requests_ok":0}
+[   748s warmup ] inflight   33 | done     46 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":747.827617308,"inflight":33,"phase":"warmup","requests_finished":46,"requests_ok":0}
+[   749s warmup ] inflight   33 | done     46 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":748.829251184,"inflight":33,"phase":"warmup","requests_finished":46,"requests_ok":0}
+[   750s warmup ] inflight   33 | done     46 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":749.830248214,"inflight":33,"phase":"warmup","requests_finished":46,"requests_ok":0}
+[   751s warmup ] inflight   32 | done     47 (+1   ) |      1.0 out tok/s | ttft p50 749.99s p95 749.99s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":750.831010613,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   752s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":751.831709081,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   753s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":752.83296689,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   754s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":753.833671061,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   755s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":754.835275602,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   756s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":755.836114175,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   757s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":756.83660834,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   758s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":757.837665158,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   759s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":758.838759855,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   760s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":759.84020203,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   761s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":760.840708486,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   762s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":761.842158628,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   763s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":762.843488047,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   764s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":763.845150253,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   765s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":764.845808565,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   766s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":765.847377361,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   767s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":766.847602192,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   768s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":767.848865911,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   769s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":768.849770088,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   770s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":769.850608422,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   771s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":770.851901614,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   772s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":771.853277604,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   773s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":772.853647151,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   774s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":773.855321907,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   775s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":774.856098938,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   776s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":775.857344168,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   777s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":776.857558866,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   778s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":777.859395279,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   779s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":778.860326281,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   780s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":779.861265958,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   781s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":780.861828334,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   782s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":781.863400653,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   783s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":782.864326944,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   784s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":783.865151779,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   785s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":784.86611317,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   786s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":785.866887432,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   787s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":786.867664561,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   788s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":787.868887998,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   789s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":788.86982906,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   790s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":789.870967513,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   791s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":790.872217802,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   792s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":791.872561379,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   793s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":792.873896216,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   794s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":793.874901991,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   795s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":794.875895722,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   796s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":795.877505421,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   797s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":796.879246607,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   798s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":797.879860445,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   799s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":798.881426645,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   800s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":799.883351557,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   801s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":800.883945762,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   802s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":801.884803797,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   803s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":802.886467513,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   804s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":803.887969144,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   805s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":804.88853019,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   806s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":805.890025207,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   807s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":806.891355311,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   808s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":807.891881831,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   809s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":808.893471246,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   810s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":809.894870085,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   811s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":810.89557576,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   812s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":811.896687904,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   813s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":812.898466498,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   814s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":813.89953458,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   815s warmup ] inflight   32 | done     47 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":814.900813358,"inflight":32,"phase":"warmup","requests_finished":47,"requests_ok":0}
+[   816s warmup ] inflight   31 | done     48 (+1   ) |      1.0 out tok/s | ttft p50 815.59s p95 815.59s | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":815.901842106,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   817s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":816.902635178,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   818s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":817.904096797,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   819s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":818.904588679,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   820s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":819.906374173,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   821s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":820.906671917,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   822s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":821.907640649,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   823s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":822.908922661,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+[   824s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0
+@progress {"dropped_arrivals":0,"elapsed_s":823.910502875,"inflight":31,"phase":"warmup","requests_finished":48,"requests_ok":0}
+Error: AgentX root primer failed for 557810b129b9cb3e7402235470567c4e4dc0#1.0: Some("stream_error")

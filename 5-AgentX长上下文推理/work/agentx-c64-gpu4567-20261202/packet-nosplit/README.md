@@ -1,0 +1,27 @@
+# packet-nosplit — source-only wide source-FP8 candidate
+
+Explicit no-split parent: `/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/nosplit/configs/agentx-2000-nosplit4567-20261202-01.json`. Keeps honest TASK4_NO_SPLIT=1 and imports exact absolute `/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/nosplit/no_split.py`, source-locked, before CLI. Worker checks actual parent hook state. Same native deterministic fullroute/FC1/fixedsum, K5/8576/32/327680, bytepacket/sourceFP8, original cache/router/scheduler/tiled semantics. Ragged and PV OFF. `packet-wide/` and `packet/` are immutable previous preparations.
+
+History-independent sourceFP8 rows1..34304, bytepacket only128/192/256/384/512, loaded owner/provider/code/geometry/quant ownership invariant. Every returned cold/cached plan rechecks fullroute/dynamic/determinism. No plan construction in prepare. Exact original before-capture builder/warmup preserved. No claimed numerical or performance qualification.
+
+Numeric references now match logical rank, prompt, prefix, position, query, fixture and execution mode against current no-split `R`. Both mixed and balanced use unchanged target_compare.compare exact keys and original L2<=.03/cos>=.999. The invalid allranks-to-historical-rank2 comparison is removed from this new candidate only; original failure evidence remains. Same-rank no-split serial/balanced vectors are byte exact all4. Split rank2 failure remains valid. No fictitious DBO activation: every status must show native MoE calls/expert_calls=[0,0], capped_calls=0, hookactive and all_ranks_vote_allow_ubatching=False. Actual sync packet/sourceFP8 prepare+expert deltas must grow on each rank, with explicit publicAPI packet4x128 and largeprefill cohorts.
+
+Root-only actions, after exact service drain/switch and GPUs4567 free:
+
+1. `python3 -B /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit/run_operator.py --run --output /home/zoujiarui/aiinfra/task4/results/packetnosplit4567-operator-UNIQUE`
+
+Expanded13-set synthetic four-rank gate, global128/166/192/256/384/512/2048/4288/8576/17152/34304 plus hetero/zero local cases. Both IDs int32/int64, two independent lanes, A/B/A eager/live operator graphs, actual separate source quantizer parity/AG, fullroute/partial/BF16RS, unchanged .03/.999 and raw failures. Private two-lane storage is operator stress only, not a claim that no-split model executes DBO. Physical mask4,5,6,7, fresh receipts only. Sequential allocations; no model checkpoint.
+
+2. `python3 -B /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit/build.py --parent /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/nosplit/configs/agentx-2000-nosplit4567-20261202-01.json --run-id agentx-2000-packetnosplit4567-UNIQUE --operator-gate /home/zoujiarui/aiinfra/task4/results/packetnosplit4567-operator-UNIQUE/summary.json --output /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit/configs/agentx-2000-packetnosplit4567-UNIQUE.json`
+
+Root creates original guarded own384GiB tmpfs for new config/run, then `python3 -B /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit/launch.py --run --config /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit/configs/agentx-2000-packetnosplit4567-UNIQUE.json`. Checks source/receipt/exact rebuild/fresh run/owner/config/mount, free18131 and only4567 empty; never stops a process itself.
+
+3. READY then `python3 -B /home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit/quality/run_quality.py --run --service-dir /home/zoujiarui/aiinfra/task4/results/agentx-2000-packetnosplit4567-UNIQUE --long-reference /home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/long-output1024/requests.jsonl --long-reference-receipt /home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/long-output1024/summary.json`
+
+Prevalidation exports/readsfour rankfiles (firstengine RPC output is not allrank proof). Original full128 mixed/balanced+crossrankSharedFS16 full32 remain, now against matching currentnosplit references. Long1024 matches exact root long_reference.py cohort/ranks:0code4097,1prose4100,2code65536,3prose131072, seed42/temp0/cache0/full1024/finishlength. Requires passed root independent serial-vsparallel summary, bothrawJSONLs, all4fullidentities, samebaselineconfig/sourceidentity, exactprompt hashes; root controller source is pinned. Missing/failed reference is an explicit qualification blocker, never self-repeat or token-count substitute. Candidate full1024 arrays must equal both reference serial and parallel arrays. Root longreference now records passed independent serial/parallel full1024 identity for all4; it does not claim complete model quality. Candidate still requires its own equality gate.
+
+ROOT=/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202/packet-nosplit
+N=/home/zoujiarui/aiinfra/task4/work/agentx-c64-gpu4567-20261202
+R=/home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01
+
+Use full paths by textual substitution. Preparation performed CPU/source work only, no GPU/HTTP/service/bench/mount/signal. Source manifests record original/executed device/worker/operator transformations. Original0123 records remain provenance, never relabeled fresh4567 qualification. Formal workload/client/duration/seed/output accounting unchanged; no formal runner enabled here.

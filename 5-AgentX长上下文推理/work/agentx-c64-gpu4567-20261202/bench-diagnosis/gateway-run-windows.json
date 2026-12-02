@@ -1,0 +1,174 @@
+[
+  {
+    "run": "agentx-2000-native4567-20261202-01",
+    "events": {
+      "start": 80,
+      "complete": 48,
+      "client_cancelled": 32
+    },
+    "paths": {
+      "/v1/models": 1,
+      "/v1/chat/completions": 79
+    },
+    "upstream_status": {
+      "200": 80
+    },
+    "max_request_bytes": 1801334,
+    "max_upstream_headers_s": 15.235748104052618,
+    "max_upstream_gap_s": 10.444881051080301,
+    "max_write_await_s": 0.0002693289425224066,
+    "max_elapsed_s": 828.8170025791042,
+    "cancellations": [
+      {
+        "utc": "2026-12-01T22:10:48.564548+00:00",
+        "request_id": "c0004235882942d59f22902dd2be113a",
+        "elapsed_s": 664.6838348200545,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 195259,
+        "response_bytes": 910,
+        "upstream_chunks": 65,
+        "last_upstream_chunk_elapsed_s": 664.4989258169662,
+        "last_successful_write_elapsed_s": 664.4990051370114,
+        "max_upstream_gap_s": 10.00119539606385,
+        "max_write_await_s": 0.00012741493992507458,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      },
+      {
+        "utc": "2026-12-01T22:13:19.898313+00:00",
+        "request_id": "23042a18b28a4f2189b23115fbb0dd5b",
+        "elapsed_s": 819.2566531440243,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 806041,
+        "response_bytes": 1120,
+        "upstream_chunks": 80,
+        "last_upstream_chunk_elapsed_s": 809.2703993951436,
+        "last_successful_write_elapsed_s": 809.2704791331198,
+        "max_upstream_gap_s": 10.00111699802801,
+        "max_write_await_s": 0.00014566699974238873,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      },
+      {
+        "utc": "2026-12-01T22:13:20.213216+00:00",
+        "request_id": "cd7cca418099464d8c01ff8391ec1304",
+        "elapsed_s": 813.5849658979569,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 1351381,
+        "response_bytes": 1120,
+        "upstream_chunks": 80,
+        "last_upstream_chunk_elapsed_s": 813.1469809690025,
+        "last_successful_write_elapsed_s": 813.1471041420009,
+        "max_upstream_gap_s": 10.001301656011492,
+        "max_write_await_s": 0.00013692490756511688,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      },
+      {
+        "utc": "2026-12-01T22:13:20.472533+00:00",
+        "request_id": "fc6fd6b64a4f4e46b584f232509fd45a",
+        "elapsed_s": 819.5801519311499,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 283225,
+        "response_bytes": 1134,
+        "upstream_chunks": 81,
+        "last_upstream_chunk_elapsed_s": 819.2904921490699,
+        "last_successful_write_elapsed_s": 819.2905987971462,
+        "max_upstream_gap_s": 10.187153348932043,
+        "max_write_await_s": 0.00015581888146698475,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      }
+    ]
+  },
+  {
+    "run": "agentx-2000-nosplit4567-20261202-01",
+    "events": {
+      "start": 304,
+      "complete": 238,
+      "client_cancelled": 66
+    },
+    "paths": {
+      "/v1/models": 2,
+      "/v1/chat/completions": 302
+    },
+    "upstream_status": {
+      "200": 304
+    },
+    "max_request_bytes": 1801334,
+    "max_upstream_headers_s": 23.346209140960127,
+    "max_upstream_gap_s": 10.445744139142334,
+    "max_write_await_s": 0.000698902877047658,
+    "max_elapsed_s": 1342.1656741180923,
+    "cancellations": [
+      {
+        "utc": "2026-12-02T00:16:24.476660+00:00",
+        "request_id": "610a4e3f491c4c2481cd645c84858b5e",
+        "elapsed_s": 71.1687766239047,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 644669,
+        "response_bytes": 98,
+        "upstream_chunks": 7,
+        "last_upstream_chunk_elapsed_s": 70.79042718792334,
+        "last_successful_write_elapsed_s": 70.79050693684258,
+        "max_upstream_gap_s": 10.009336079005152,
+        "max_write_await_s": 0.00011689099483191967,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      },
+      {
+        "utc": "2026-12-02T00:16:24.567025+00:00",
+        "request_id": "9baede4765684ac6adf058e742bdbef9",
+        "elapsed_s": 31.20880614593625,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 449325,
+        "response_bytes": 42,
+        "upstream_chunks": 3,
+        "last_upstream_chunk_elapsed_s": 30.711504564154893,
+        "last_successful_write_elapsed_s": 30.711584807140753,
+        "max_upstream_gap_s": 10.000636010197923,
+        "max_write_await_s": 7.571699097752571e-05,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      },
+      {
+        "utc": "2026-12-02T00:16:24.593189+00:00",
+        "request_id": "c8842cd07ce649808c98f9b3b290b58b",
+        "elapsed_s": 161.3413428508211,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 889779,
+        "response_bytes": 224,
+        "upstream_chunks": 16,
+        "last_upstream_chunk_elapsed_s": 160.95727839297615,
+        "last_successful_write_elapsed_s": 160.95736025599763,
+        "max_upstream_gap_s": 10.001767568988726,
+        "max_write_await_s": 0.00010778498835861683,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      },
+      {
+        "utc": "2026-12-02T00:16:24.619145+00:00",
+        "request_id": "1babd9c390604e099f402f7534b4979e",
+        "elapsed_s": 121.51126861502416,
+        "phase": "upstream_read",
+        "upstream_status": 200,
+        "request_bytes": 1302179,
+        "response_bytes": 168,
+        "upstream_chunks": 12,
+        "last_upstream_chunk_elapsed_s": 121.12663685902953,
+        "last_successful_write_elapsed_s": 121.12676691892557,
+        "max_upstream_gap_s": 10.000438852934167,
+        "max_write_await_s": 0.00024794391356408596,
+        "upstream_request_id": null,
+        "incoming_request_id": null
+      }
+    ]
+  }
+]

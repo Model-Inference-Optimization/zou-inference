@@ -1,0 +1,75 @@
+Preparing request bodies in /home/zoujiarui/aiinfra/task3/results/20261116T003651Z-e9e32a98
+{"phase": "warmup", "completed": 16, "planned": 128, "elapsed_s": 73.49025808498845}
+{"phase": "warmup", "completed": 32, "planned": 128, "elapsed_s": 146.75280234400998}
+{"phase": "warmup", "completed": 48, "planned": 128, "elapsed_s": 219.9507841769955}
+{"phase": "warmup", "completed": 64, "planned": 128, "elapsed_s": 293.20828380598687}
+{"phase": "warmup", "completed": 80, "planned": 128, "elapsed_s": 366.48310290501104}
+{"phase": "warmup", "completed": 96, "planned": 128, "elapsed_s": 439.74508168100147}
+{"phase": "warmup", "completed": 112, "planned": 128, "elapsed_s": 512.8795186129864}
+{"phase": "warmup", "completed": 128, "planned": 128, "elapsed_s": 586.0177889690094}
+{"phase": "decode_warmup", "completed": 128, "elapsed_s": 22.491249284998048}
+{"phase": "reload_gate", "cached_prefix_valid": true, "host_to_device_bytes": 0.0, "host_reload_proven": false, "passed": true}
+{"phase": "formal", "completed": 8, "planned": 256, "elapsed_s": 39.39742435500375, "cache_misses": 0}
+{"phase": "formal", "completed": 16, "planned": 256, "elapsed_s": 39.97548025398282, "cache_misses": 0}
+{"phase": "formal", "completed": 24, "planned": 256, "elapsed_s": 41.543818607984576, "cache_misses": 0}
+{"phase": "formal", "completed": 32, "planned": 256, "elapsed_s": 41.737554549996275, "cache_misses": 0}
+{"phase": "formal", "completed": 40, "planned": 256, "elapsed_s": 43.500084447005065, "cache_misses": 0}
+{"phase": "formal", "completed": 48, "planned": 256, "elapsed_s": 43.73448067600839, "cache_misses": 0}
+{"phase": "formal", "completed": 56, "planned": 256, "elapsed_s": 48.705205454985844, "cache_misses": 0}
+{"phase": "formal", "completed": 64, "planned": 256, "elapsed_s": 48.75214042398147, "cache_misses": 0}
+{"phase": "formal", "completed": 72, "planned": 256, "elapsed_s": 49.054185486980714, "cache_misses": 0}
+{"phase": "formal", "completed": 80, "planned": 256, "elapsed_s": 52.855733781994786, "cache_misses": 0}
+{"phase": "formal", "completed": 88, "planned": 256, "elapsed_s": 52.895978084008675, "cache_misses": 0}
+{"phase": "formal", "completed": 96, "planned": 256, "elapsed_s": 53.18125930899987, "cache_misses": 0}
+{"phase": "formal", "completed": 104, "planned": 256, "elapsed_s": 58.20097393900505, "cache_misses": 0}
+{"phase": "formal", "completed": 112, "planned": 256, "elapsed_s": 58.34307246998651, "cache_misses": 0}
+{"phase": "formal", "completed": 120, "planned": 256, "elapsed_s": 62.32829722898896, "cache_misses": 0}
+{"phase": "formal", "completed": 128, "planned": 256, "elapsed_s": 67.2414235920005, "cache_misses": 0}
+{"phase": "formal", "completed": 136, "planned": 256, "elapsed_s": 78.05447363198618, "cache_misses": 0}
+{"phase": "formal", "completed": 144, "planned": 256, "elapsed_s": 79.41787104000105, "cache_misses": 0}
+{"phase": "formal", "completed": 152, "planned": 256, "elapsed_s": 80.11225097900024, "cache_misses": 0}
+{"phase": "formal", "completed": 160, "planned": 256, "elapsed_s": 80.98894463898614, "cache_misses": 0}
+{"phase": "formal", "completed": 168, "planned": 256, "elapsed_s": 81.2343534049869, "cache_misses": 0}
+{"phase": "formal", "completed": 176, "planned": 256, "elapsed_s": 81.83237129898043, "cache_misses": 0}
+{"phase": "formal", "completed": 184, "planned": 256, "elapsed_s": 82.34256683199783, "cache_misses": 0}
+{"phase": "formal", "completed": 192, "planned": 256, "elapsed_s": 82.97558275598567, "cache_misses": 0}
+{"phase": "formal", "completed": 200, "planned": 256, "elapsed_s": 83.16918724399875, "cache_misses": 0}
+{"phase": "formal", "completed": 208, "planned": 256, "elapsed_s": 83.75044900798821, "cache_misses": 0}
+{"phase": "formal", "completed": 216, "planned": 256, "elapsed_s": 84.12919777500792, "cache_misses": 0}
+{"phase": "formal", "completed": 224, "planned": 256, "elapsed_s": 84.73221012798604, "cache_misses": 0}
+{"phase": "formal", "completed": 232, "planned": 256, "elapsed_s": 85.10484036500566, "cache_misses": 0}
+{"phase": "formal", "completed": 240, "planned": 256, "elapsed_s": 85.36475624798913, "cache_misses": 0}
+{"phase": "formal", "completed": 248, "planned": 256, "elapsed_s": 85.98288627999136, "cache_misses": 0}
+{"phase": "formal", "completed": 256, "planned": 256, "elapsed_s": 87.32520061999094, "cache_misses": 0}
+{
+  "run_dir": "/home/zoujiarui/aiinfra/task3/results/20261116T003651Z-e9e32a98",
+  "summary": {
+    "planned_requests": 256,
+    "recorded_requests": 256,
+    "successful_requests": 256,
+    "formal_wall_seconds": 87.34438840000075,
+    "successful_completion_tokens": 262144,
+    "aggregate_output_tokens_per_second": 3001.268940134885,
+    "ttft_seconds": {
+      "p50": 5.385670843999833,
+      "p95": 20.676995525020175
+    },
+    "e2e_seconds": {
+      "p50": 39.737903741013724,
+      "p95": 58.381994072988164
+    },
+    "decode_tokens_per_second": {
+      "formula": "(completion_tokens - 1) / (finished - first_completion_event)",
+      "p5": 21.500324242686066,
+      "p50": 30.825327679143196,
+      "p95": 48.00222926744947
+    },
+    "cache_evidence": {
+      "source": "response_usage.prompt_tokens_details.cached_tokens",
+      "records_with_evidence": 256,
+      "all_equal_expected_prefix": true
+    },
+    "valid_primary_result": true,
+    "purpose": "score"
+  }
+}

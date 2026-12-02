@@ -1,0 +1,23 @@
+{
+  "status": "source_generated_not_gpu_compiled",
+  "route_reads_fused": [
+    "m1_route_idx",
+    "flat_tid",
+    "hist_idx",
+    "pair_idx",
+    "pair_idx",
+    "pair_flush",
+    "route_idx",
+    "phase2_m_tile"
+  ],
+  "upstream_sha256": {
+    "moe/_shared/kernels/dynamic.py": "335bce6271c66989a08ea3a00b023e5a07a6746a459e4bd715c4a068f5ac638a",
+    "moe/_shared/kernels/silu.py": "6fb88796c013a44fb660ea5cb41a4e086e7ca6a3dabaecfd804afeb698a5fe86",
+    "moe/fused_moe/_impl.py": "fdd204b790df0e237f52f1c2a754cc4e0433b701a7aacc20d8a0896c34a7b49e"
+  },
+  "output_sha256": {
+    "task3_dynamic_mapped.py": "35eab4b397ec9884d0cdb44490ea58225f015998eafdc480b1d1531662844a46",
+    "task3_silu_mapped.py": "b76e59a92dd9a9a322ddb67f4ece468a68d2c080e7fc8fb049ed3c73268b857e",
+    "task3_fusion_impl.py": "58d668fbb0f9d674fc674a4dd3a8c05eb9f4487567b06c033a43985fa285eff8"
+  }
+}

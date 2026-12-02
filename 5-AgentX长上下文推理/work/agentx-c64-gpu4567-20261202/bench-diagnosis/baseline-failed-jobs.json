@@ -1,0 +1,138 @@
+[
+  {
+    "run": "agentx-2000-native4567-20261202-01",
+    "job": "f6fc6c19b0f945ad8d189a9dfdf23f2d",
+    "status": "failed",
+    "created": 1796162372.8015683,
+    "updated": 1796163200.0714276,
+    "created_utc": "2026-12-01T21:59:32.801568+00:00",
+    "updated_utc": "2026-12-01T22:13:20.071428+00:00",
+    "progress": {
+      "phase": "warmup",
+      "model": "deepseek-v4-flash",
+      "backend": "xbench",
+      "points_total": 1,
+      "points_completed": 0,
+      "load": "concurrency=64",
+      "point_index": 0,
+      "dropped_arrivals": 0,
+      "elapsed_s": 823.910502875,
+      "inflight": 31,
+      "requests_finished": 48,
+      "requests_ok": 0,
+      "artifacts_ready": true
+    },
+    "error": "Runner exited with code 1; see runner.log",
+    "tail": [
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":820.906671917,\"inflight\":31,\"phase\":\"warmup\",\"requests_finished\":48,\"requests_ok\":0}",
+      "[   822s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0",
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":821.907640649,\"inflight\":31,\"phase\":\"warmup\",\"requests_finished\":48,\"requests_ok\":0}",
+      "[   823s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0",
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":822.908922661,\"inflight\":31,\"phase\":\"warmup\",\"requests_finished\":48,\"requests_ok\":0}",
+      "[   824s warmup ] inflight   31 | done     48 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0",
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":823.910502875,\"inflight\":31,\"phase\":\"warmup\",\"requests_finished\":48,\"requests_ok\":0}",
+      "Error: AgentX root primer failed for 557810b129b9cb3e7402235470567c4e4dc0#1.0: Some(\"stream_error\")"
+    ],
+    "timeouts": {
+      "api": 3600.0,
+      "warmup": 1800.0
+    },
+    "load": {
+      "mode": "concurrency",
+      "concurrency": [
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 0.0,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800.0,
+      "duration_s": 1200.0,
+      "max_requests": 0,
+      "drain_s": 300.0,
+      "cooldown_s": 30.0,
+      "seed": 42
+    },
+    "ledger_bytes": 0,
+    "sources": {
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-native4567-20261202-01/agentx-c64-01/config.toml": "15080045dd1d99fac23e818dac958aaf5ca42cbdb1c2b846d448872dfd230d82",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-native4567-20261202-01/agentx-c64-01/runner.log": "1579c79292349bf4d59918beeb4339dc6c30a8348ce8756938af4166e1f9419b",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-native4567-20261202-01/agentx-c64-01/benchmark.json": "989ae72ad87ace74ab0930dea03d40b40602ac33ef650a7cf16e67b160fed647",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-native4567-20261202-01/agentx-c64-01/terminal-or-latest-status.json": "a1c3d084a52e912683d318143b90334fe6827063a028d7f8a8edae7f887414f3",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-native4567-20261202-01/agentx-c64-01/requests.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "run": "agentx-2000-nosplit4567-20261202-01",
+    "job": "77f2aaa74a4441d7ad69fc7f27f757b2",
+    "status": "failed",
+    "created": 1796168953.8469207,
+    "updated": 1796170584.4304166,
+    "created_utc": "2026-12-01T23:49:13.846921+00:00",
+    "updated_utc": "2026-12-02T00:16:24.430417+00:00",
+    "progress": {
+      "phase": "warmup",
+      "model": "deepseek-v4-flash",
+      "backend": "xbench",
+      "points_total": 1,
+      "points_completed": 0,
+      "load": "concurrency=64",
+      "point_index": 0,
+      "dropped_arrivals": 0,
+      "elapsed_s": 1626.787797661,
+      "inflight": 68,
+      "requests_finished": 235,
+      "requests_ok": 0,
+      "artifacts_ready": true
+    },
+    "error": "Runner exited with code 1; see runner.log",
+    "tail": [
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":1623.785151042,\"inflight\":68,\"phase\":\"warmup\",\"requests_finished\":233,\"requests_ok\":0}",
+      "[  1625s warmup ] inflight   68 | done    233 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0",
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":1624.785966414,\"inflight\":68,\"phase\":\"warmup\",\"requests_finished\":233,\"requests_ok\":0}",
+      "[  1626s warmup ] inflight   68 | done    235 (+2   ) |      2.0 out tok/s | ttft p50 177.97s p95 177.97s | err +0",
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":1625.787475449,\"inflight\":68,\"phase\":\"warmup\",\"requests_finished\":235,\"requests_ok\":0}",
+      "[  1627s warmup ] inflight   68 | done    235 (+0   ) |      0.0 out tok/s | ttft p50 NaNs p95 NaNs | err +0",
+      "@progress {\"dropped_arrivals\":0,\"elapsed_s\":1626.787797661,\"inflight\":68,\"phase\":\"warmup\",\"requests_finished\":235,\"requests_ok\":0}",
+      "Error: AgentX root warmup failed on lane 0: Some(\"request_error\")"
+    ],
+    "timeouts": {
+      "api": 3600.0,
+      "warmup": 1800.0
+    },
+    "load": {
+      "mode": "concurrency",
+      "concurrency": [
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 0.0,
+      "warmup_requests_per_lane": 10,
+      "warmup_timeout_s": 1800.0,
+      "duration_s": 1200.0,
+      "max_requests": 0,
+      "drain_s": 300.0,
+      "cooldown_s": 30.0,
+      "seed": 42
+    },
+    "ledger_bytes": 0,
+    "sources": {
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/agentx-c64-01/config.toml": "20f79b48d2b35ecfd77202d7857bad7475a06ef42d6c0afa481e4629464c1efd",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/agentx-c64-01/runner.log": "01eccc33e5c3a61182cf58d3869e4c3887e9e3b2b9c30dfc9ef31e686d8ebe92",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/agentx-c64-01/benchmark.json": "989ae72ad87ace74ab0930dea03d40b40602ac33ef650a7cf16e67b160fed647",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/agentx-c64-01/terminal-or-latest-status.json": "154d6443a2121f4905843184e65eff18eca0a7feeab32aba729250e47f6f7c29",
+      "/home/zoujiarui/aiinfra/task4/results/agentx-2000-nosplit4567-20261202-01/agentx-c64-01/requests.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "control_dir": "/home/zoujiarui/aiinfra/task3/results/20261116T003649Z-remeasure-3808-control",
+  "benchmark_pid": 1625049,
+  "service_run": "/home/zoujiarui/aiinfra/task3/results/service-runs/20261115T220448Z-tp1-dp4-ep1-b12x-offload96-mbt8576-blk256-logits512m-adapt0",
+  "service_pid": 1571316,
+  "argv": [
+    "python3",
+    "-u",
+    "scripts/benchmark_c128.py",
+    "--dp-size",
+    "4",
+    "--warmup-workers",
+    "4",
+    "--branch-offset",
+    "1200",
+    "--decode-warmup-tokens",
+    "32",
+    "--reload-gate",
+    "--reference-manifest",
+    "results/20261115T231334Z-6f0771a0/workload-manifest.json"
+  ],
+  "reset": {
+    "http_status": 200,
+    "result": {
+      "success": true
+    },
+    "utc": "2026-11-16T00:36:49.360395+00:00"
+  },
+  "source_sha256": {
+    "benchmark_c128.py": "5f7f224d55fc2fef8cfc5a99cb879abbb0b3eceb715519a4c9dbc03388e6b105",
+    "workload.py": "7fd4f35c51ab6fb1ffd79936ec956102e6ded1cd026b1f8c32376d81e486d896",
+    "workload-contract.json": "6f5e86a93219b0491805d71eabf0e8e86fa04a2dc1c7f5bd2e2904b073c8f476"
+  },
+  "started_utc": "2026-11-16T00:36:49.361460+00:00"
+}

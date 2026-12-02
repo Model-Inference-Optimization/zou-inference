@@ -1,5 +1,7 @@
 # 单流推理：TP4、DSpark K5 与小批验证优化
 
+12 月 2 日补齐服务器资产与原始运行记录，见 [资产整理](docs/closeout-20261202.md)。
+
 DeepSeek-V4-Flash-0731 在 **4 × RTX PRO 6000 Blackwell 96GB** 上的单流推理实现。采用 TP4、DSpark K5，通过 B12X tiny-decode 路由扩展、mHC PDL 和 indexer padding 优化短代码请求的执行路径。
 
 C1、实际输入 **169 tokens**、输出 **512 tokens**、前缀缓存命中增量为 0。六轮完整请求吞吐中位数 **294.50 tok/s**，均值 **293.81 tok/s**，样本变异系数 **0.84%**；传统 TPOT 倒数约 **302.06 tok/s**。
@@ -232,3 +234,5 @@ tools/verify_archive.py         源码与六轮结果检查
 ```
 
 18 项依赖源码 pin、原 matrix 核心文件及模型配置指纹由校验工具核对。完整模型质量与 GPU 数值测试随具体变更单独执行。
+
+归档增补与有效口径见 [2026-12-02 原始证据补充](docs/closeout-20261202.md)，逐文件来源见 [增补清单](docs/closeout-20261202-manifest.json)。

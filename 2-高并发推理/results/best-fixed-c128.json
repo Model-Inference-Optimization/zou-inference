@@ -1,0 +1,31 @@
+{
+  "run": "results/20261115T150822Z-f37ad671",
+  "output_tps": 3044.4959568328422,
+  "wall_seconds": 86.10423653598991,
+  "previous_best_output_tps": 3024.9220494215874,
+  "original_baseline_output_tps": 2329.619601094581,
+  "fixed_contract_audit_passed": true,
+  "requests": 256,
+  "successful": 256,
+  "recover_launch": "bash runtime/patches/balanced_k4_packet_20261115/launch.sh --execute",
+  "captured_utc": "2026-11-15T16:09:55.246456+00:00",
+  "improvement_pct_vs_previous": 0.6470879940525309,
+  "audited_result": "results/20261115T150822Z-f37ad671/fixed-contract-audit.json",
+  "repeatability": "Three independent service launches of identical K4 packet640 configuration measured; individual scores retained.",
+  "model_quality": "FC1 byte gate and four-rank extended packet project-numerical gate passed; full model quality remains unestablished",
+  "same_configuration_repeats": [
+    {
+      "run": "results/20261115T144647Z-63114c90",
+      "output_tps": 3024.9220494215874,
+      "wall_seconds": 86.6614067129849,
+      "fixed_contract_audit_passed": true
+    },
+    {
+      "run": "results/20261115T155803Z-43f4a1f5",
+      "output_tps": 2896.6754315952,
+      "wall_seconds": 90.49823019199539,
+      "fixed_contract_audit_passed": true,
+      "service_run": "/home/zoujiarui/aiinfra/task3/results/service-runs/20261115T155043Z-tp1-dp4-ep1-b12x-offload96-mbt8576-blk256-logits512m-adapt0"
+    }
+  ]
+}
