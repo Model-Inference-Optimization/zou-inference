@@ -1,0 +1,35 @@
+{
+  "status": "single_gpu_operator_gate_passed",
+  "gpu": 5,
+  "all_attempts_passed_first_try": true,
+  "header_scope": "task3/runtime/python-dev/root/usr/include/python3.12",
+  "rows": [
+    {
+      "tokens": 128,
+      "max_relative_l2": 0.013117617927491665,
+      "min_cosine": 0.9999139308929443,
+      "reference_ms": 0.564185619354248,
+      "quant_plus_byte_ms": 0.5681791782379151,
+      "relative_latency_change": 0.0070784485578310186
+    },
+    {
+      "tokens": 512,
+      "max_relative_l2": 0.012548329308629036,
+      "min_cosine": 0.9999213218688965,
+      "reference_ms": 0.6485055923461914,
+      "quant_plus_byte_ms": 0.6710400104522705,
+      "relative_latency_change": 0.034748224798730076
+    },
+    {
+      "tokens": 4096,
+      "max_relative_l2": 0.00033944103051908314,
+      "min_cosine": 0.9999999403953552,
+      "reference_ms": 0.9050432205200195,
+      "quant_plus_byte_ms": 1.0932479858398438,
+      "relative_latency_change": 0.2079511354294059
+    }
+  ],
+  "collective_test": "not_executed",
+  "full_model_test": "not_executed",
+  "performance_claim": null
+}

@@ -1,0 +1,225 @@
+{
+  "passed": true,
+  "screen_only": true,
+  "full_model_qualified": false,
+  "production_DBO_qualified": false,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "source_pins": {
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/distributed/device_communicators/pynccl.py": "2e63b5e2f08e52d495323ee96b624cce0f94362c175bf3cb0f33efde01b65991",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/distributed/device_communicators/pynccl_wrapper.py": "3caa616958b89744620b2309212e4f2c270ada68cb29ab1f148cfce89e294e22",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/policy.py": "969d5cf14a211b43ad63f07ad57c475f94bd3a6af9dab1c338e3ad6ad94648dd",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py": "f54f6b4746cf46304d2bcc964f3d613314dc59df384e8ed19f1062f8b8ad8b60",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/verify_cpu.py": "d085d2a2f50dc2e2c4a4dcf89abcb8a448215e04312c445b1ce3a5d1afb950ff",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py": "e18bc5f024d7b5b76baad7d93b3cf13761774d7fc0ffb13c21773d4643e13bc3",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/triton_kernel.py": "534524fa01b389a2edbb19526864306764892eecb4dd882d9cd7d25078697fde",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/source_contract.py": "287557629a7df7db89249b906207cf31cd8d4fab30b9b06831b30283d2323c04"
+  },
+  "results": [
+    {
+      "counts": [
+        80,
+        75,
+        70,
+        75
+      ],
+      "timings": {
+        "eager": {
+          "baseline_us": [
+            105.03040552139282,
+            104.68319654464722,
+            104.39679622650146,
+            104.49279546737671
+          ],
+          "candidate_us": [
+            84.01920199394226,
+            83.25440287590027,
+            83.09119939804077,
+            82.7567994594574
+          ],
+          "speedup": 1.2574783411920263
+        },
+        "graph": {
+          "baseline_us": [
+            103.7824034690857,
+            104.49919700622559,
+            105.01120090484619,
+            104.08960580825806
+          ],
+          "candidate_us": [
+            83.06400179862976,
+            82.44640231132507,
+            82.12479948997498,
+            81.5775990486145
+          ],
+          "speedup": 1.2674684302684351
+        }
+      }
+    },
+    {
+      "counts": [
+        160,
+        155,
+        150,
+        145
+      ],
+      "timings": {
+        "eager": {
+          "baseline_us": [
+            179.62720394134521,
+            180.1360011100769,
+            179.11360263824463,
+            179.41440343856812
+          ],
+          "candidate_us": [
+            144.30400133132935,
+            145.0495958328247,
+            145.83359956741333,
+            145.35679817199707
+          ],
+          "speedup": 1.2363419497366575
+        },
+        "graph": {
+          "baseline_us": [
+            179.2512059211731,
+            179.86559867858887,
+            179.2512059211731,
+            179.60959672927856
+          ],
+          "candidate_us": [
+            142.64320135116577,
+            142.6975965499878,
+            142.2335982322693,
+            142.59999990463257
+          ],
+          "speedup": 1.258087137819755
+        }
+      }
+    },
+    {
+      "counts": [
+        2120,
+        2080,
+        2090,
+        2040
+      ],
+      "timings": {
+        "eager": {
+          "baseline_us": [
+            1518.8048362731934,
+            1520.2272415161133,
+            1516.859245300293,
+            1523.0048179626465
+          ],
+          "candidate_us": [
+            1917.7984237670898,
+            1921.0912704467773,
+            1913.6512756347656,
+            1918.4303283691406
+          ],
+          "speedup": 0.7921926126269192
+        },
+        "graph": {
+          "baseline_us": [
+            1518.5407638549805,
+            1520.3840255737305,
+            1519.974422454834,
+            1527.347183227539
+          ],
+          "candidate_us": [
+            1920.102310180664,
+            1910.4768753051758,
+            1918.0543899536133,
+            1927.6287078857422
+          ],
+          "speedup": 0.7921402604333997
+        }
+      }
+    },
+    {
+      "counts": [
+        4175,
+        4175,
+        4175,
+        4170
+      ],
+      "timings": {
+        "eager": {
+          "baseline_us": [
+            2985.430335998535,
+            2986.140823364258,
+            2981.5183639526367,
+            2986.6512298583984
+          ],
+          "candidate_us": [
+            3788.1839752197266,
+            3789.535903930664,
+            3788.0001068115234,
+            3789.7216796875
+          ],
+          "speedup": 0.7880432708779836
+        },
+        "graph": {
+          "baseline_us": [
+            2981.171226501465,
+            2976.563262939453,
+            2978.7120819091797,
+            2974.515151977539
+          ],
+          "candidate_us": [
+            3785.897445678711,
+            3785.3294372558594,
+            3776.830291748047,
+            3776.268768310547
+          ],
+          "speedup": 0.7875098593868324
+        }
+      }
+    },
+    {
+      "counts": [
+        8270,
+        8270,
+        8270,
+        8260
+      ],
+      "timings": {
+        "eager": {
+          "baseline_us": [
+            5876.800155639648,
+            5889.795303344727,
+            5887.036895751953,
+            5885.90087890625
+          ],
+          "candidate_us": [
+            7493.540954589844,
+            7492.887878417969,
+            7497.676849365234,
+            7492.249298095703
+          ],
+          "speedup": 0.785573261371525
+        },
+        "graph": {
+          "baseline_us": [
+            5877.452850341797,
+            5881.343841552734,
+            5886.259078979492,
+            5894.86083984375
+          ],
+          "candidate_us": [
+            7497.8302001953125,
+            7491.022491455078,
+            7505.356597900391,
+            7501.414489746094
+          ],
+          "speedup": 0.7845463664196144
+        }
+      }
+    }
+  ]
+}

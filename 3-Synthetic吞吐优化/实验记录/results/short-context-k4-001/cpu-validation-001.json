@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "actual_native_CLI_roundtrip": true,
+  "CUDA_initialized": false,
+  "CUDA_lazy_init_forbidden": true,
+  "engine_created": false,
+  "model_loaded": false,
+  "config_sha256": "b599293ace7cbfed0aba6e8901bdad0267e88674df63e53289481f89e2ccaf65",
+  "profile": {
+    "profile": "syn-c64-k4-service-context8192-v1",
+    "max_model_len": 8192,
+    "previous_service_limit": 327680,
+    "actual_workload_input_tokens": 4100,
+    "actual_workload_output_tokens": 1024,
+    "maximum_actual_plus_speculative": 5128,
+    "explicit_opt_in": "SYN_SHORT_CONTEXT=8192",
+    "compiled_eligible_sha256": "f05400d5f6c9fb1c838af288ead17dc445c93b49d104ed2d8c7f2473ac57de0b",
+    "manifest_sha256": "ba82074ea236cb41cc510b0bba36da0c64f8d4a220889553d7badc9bb8d90f06",
+    "alias_modules": [
+      "balanced_k4_20261115.overlay"
+    ],
+    "service_allocation_only": true,
+    "hf_config_modified": false,
+    "rope_modified": false,
+    "scheduler_math_modified": false,
+    "attention_math_modified": false,
+    "packet_paths_modified": false,
+    "CUDA_initialized_by_adapter": false,
+    "GPU_qualified": false,
+    "performance_validated": false
+  },
+  "native_sources": {
+    "models/deepseek_v4/sparse_mla.py": "63e7c8b75f59fd20607f36c61e4947d0369c1c2107ee1f30fbbc8e7b879df168",
+    "models/deepseek_v4/common/ops/cache_utils.py": "7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6",
+    "models/deepseek_v4/attention.py": "f39d64f821baf90832dd6a7dccff6027f44eb3fd2b2ee781faf3e60c8aba0487",
+    "models/deepseek_v4/compressor.py": "1987bfb8ce81c36b43a21f2cecf49c371f07dd95b5d36eb20d783089179c06f1",
+    "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+    "v1/core/kv_cache_utils.py": "406d2204780434ee63a22211f3341a01dd75aa7b775be88f0451c08912ccc47d",
+    "v1/kv_cache_interface.py": "c6de87fb66961f59dc6a4ca5e24d4652eea6b1628044803e9c7647a5099a6c6a"
+  },
+  "exact_scope_rejections": [
+    [
+      "model_config",
+      "max_model_len",
+      8191
+    ],
+    [
+      "model_config",
+      "max_model_len",
+      5120
+    ],
+    [
+      "model_config",
+      "max_model_len",
+      132099
+    ],
+    [
+      "model_config",
+      "max_model_len",
+      327680
+    ],
+    [
+      "parallel_config",
+      "tensor_parallel_size",
+      2
+    ],
+    [
+      "parallel_config",
+      "data_parallel_size",
+      2
+    ],
+    [
+      "parallel_config",
+      "enable_expert_parallel",
+      false
+    ],
+    [
+      "parallel_config",
+      "enable_dbo",
+      false
+    ],
+    [
+      "speculative_config",
+      "num_speculative_tokens",
+      5
+    ],
+    [
+      "speculative_config",
+      "enable_adaptive_verification",
+      true
+    ],
+    [
+      "scheduler_config",
+      "max_num_seqs",
+      64
+    ],
+    [
+      "scheduler_config",
+      "max_num_batched_tokens",
+      8192
+    ],
+    [
+      "kernel_config",
+      "moe_backend",
+      "cutlass"
+    ]
+  ],
+  "HF_config_unchanged": true,
+  "context": 8192,
+  "max_actual_plus_drafts": 5128,
+  "topology": {
+    "tp": 1,
+    "dp": 4,
+    "EP": true,
+    "DBO": true
+  },
+  "K": 4,
+  "seq_per_DP": 32,
+  "budget": 8576,
+  "scheduler_class_identity_preserved": true,
+  "scheduler_eligible_alias_verified": true,
+  "capacities": {
+    "C128A_columns": 128,
+    "previous_C128A_columns": 2560,
+    "block_table_columns": 32,
+    "previous_block_table_columns": 1280,
+    "FlashInfer_workspace_bytes": 134217728
+  },
+  "no_model_math_changes": true,
+  "GPU_qualified": false
+}

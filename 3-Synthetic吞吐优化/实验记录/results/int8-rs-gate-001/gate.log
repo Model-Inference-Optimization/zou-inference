@@ -1,0 +1,24 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+[rank1]:W1129 19:51:38.433000 1567790 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1129 19:51:38.434000 1567790 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1129 19:51:38.434000 1567790 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1129 19:51:38.472000 1567791 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1129 19:51:38.473000 1567791 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1129 19:51:38.473000 1567791 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1129 19:51:38.475000 1567792 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1129 19:51:38.475000 1567792 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1129 19:51:38.476000 1567792 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1129 19:51:38.481000 1567789 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1129 19:51:38.482000 1567789 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1129 19:51:38.482000 1567789 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+{"rank": 0, "counts": [40, 40, 40, 40], "kind": "RS", "timings": {"eager": {"native_us": [56.591999530792236, 55.41920065879822], "candidate_us": [67.89119839668274, 63.74239921569824], "speedup": 0.8509316938934371}, "graph": {"native_us": [55.193597078323364, 54.579198360443115], "candidate_us": [44.03199851512909, 38.944000005722046], "speedup": 1.322946362750688}}}
+{"rank": 0, "counts": [80, 80, 80, 80], "kind": "RS", "timings": {"eager": {"native_us": [78.20000052452087, 77.2816002368927], "candidate_us": [65.53599834442139, 63.921600580215454], "speedup": 1.2010233624982223}, "graph": {"native_us": [77.92800068855286, 77.51680016517639], "candidate_us": [60.82559823989868, 60.569602251052856], "speedup": 1.2804855564723556}}}
+{"rank": 0, "counts": [160, 160, 160, 160], "kind": "RS", "timings": {"eager": {"native_us": [137.27840185165405, 136.87039613723755], "candidate_us": [101.42719745635986, 101.21760368347168], "speedup": 1.3528538430143093}, "graph": {"native_us": [135.8847975730896, 137.98400163650513], "candidate_us": [98.7119972705841, 98.4287977218628], "speedup": 1.3892040925374554}}}
+{"rank": 0, "counts": [80, 75, 70, 75], "kind": "RS", "timings": {"eager": {"native_us": [107.0639967918396, 106.83519840240479], "candidate_us": [70.01439929008484, 64.45760130882263], "speedup": 1.5906597227793622}, "graph": {"native_us": [106.44479990005493, 106.23999834060669], "candidate_us": [57.87680149078369, 160.83840131759644], "speedup": 0.9724280503125252}}}
+{"rank": 0, "counts": [2090, 40, 40, 40], "kind": "RS", "timings": {"eager": {"native_us": [502.7872085571289, 503.65757942199707], "candidate_us": [643.2767868041992, 643.5455799102783], "speedup": 0.7821163309033762}, "graph": {"native_us": [502.4767875671387, 502.6815891265869], "candidate_us": [631.8751811981201, 634.5632076263428], "speedup": 0.7936891250009696}}}
+{"rank": 0, "counts": [4175, 75, 75, 75], "kind": "RS", "timings": {"eager": {"native_us": [960.5199813842773, 957.2287559509277], "candidate_us": [1254.5023918151855, 1261.6432189941406], "speedup": 0.7621771685615425}, "graph": {"native_us": [957.3887825012207, 960.5648040771484], "candidate_us": [1257.1647644042969, 1252.3296356201172], "speedup": 0.7642788868386038}}}
+{"rank": 0, "counts": [4175, 4175, 75, 75], "kind": "RS", "timings": {"eager": {"native_us": [1790.4720306396484, 1789.3423080444336], "candidate_us": [1350.8784294128418, 1350.2639770507812], "speedup": 1.3252964116656218}, "graph": {"native_us": [1789.798355102539, 1788.5696411132812], "candidate_us": [1345.7039833068848, 1338.21439743042], "speedup": 1.3332625991528102}}}
+{"rank": 0, "counts": [8270, 75, 75, 75], "kind": "RS", "timings": {"eager": {"native_us": [1782.588768005371, 1781.8479537963867], "candidate_us": [2535.691261291504, 2514.7119522094727], "speedup": 0.7057727019246972}, "graph": {"native_us": [1781.7087173461914, 1778.5343170166016], "candidate_us": [2533.8544845581055, 2532.304000854492], "speedup": 0.7027500313332262}}}

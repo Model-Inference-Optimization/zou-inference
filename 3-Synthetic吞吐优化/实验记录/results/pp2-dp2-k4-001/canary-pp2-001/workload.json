@@ -1,0 +1,54 @@
+{
+  "saved_plan": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/records/mixed-correctness-inputs-20261129.json",
+  "input_sha256": "f4a82ddaf449971643dcc59bec17cb08c4adc8f2778dc4c4e0967951059effe4",
+  "cases": [
+    {
+      "case": "short",
+      "requests": 1,
+      "input_lengths": [
+        127
+      ],
+      "output_lengths": [
+        64
+      ]
+    },
+    {
+      "case": "heterogeneous",
+      "requests": 8,
+      "input_lengths": [
+        127,
+        1024,
+        4100,
+        8192
+      ],
+      "output_lengths": [
+        128
+      ]
+    },
+    {
+      "case": "c64",
+      "requests": 64,
+      "input_lengths": [
+        4100
+      ],
+      "output_lengths": [
+        128
+      ]
+    },
+    {
+      "case": "short-after",
+      "requests": 1,
+      "input_lengths": [
+        127
+      ],
+      "output_lengths": [
+        64
+      ]
+    }
+  ],
+  "rank_mapping": "saved rank modulo2",
+  "temperature": 0,
+  "seed": 42,
+  "cache0_required": true,
+  "note": "Workload exercises mixed/full-eligible transitions; actual dispatch uninstrumented. This is smoke, not formalbenchmark or accuracyproof."
+}

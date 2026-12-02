@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-29T04:57:19.736138+00:00",
+  "CPU_prepared": true,
+  "GPU_qualified": false,
+  "model_quality_established": false,
+  "checks": 113,
+  "worker_extension": "c64_m16_split.extension.M16SplitWorkerExtension",
+  "extra_environment": {
+    "SYN_C64_M16_SPLIT": "1"
+  },
+  "selected_rows": [
+    256,
+    320
+  ],
+  "geometry": {
+    "experts": 64,
+    "hidden": 4096,
+    "intermediate": 2048,
+    "topk": 6,
+    "tile_M": 16
+  },
+  "kernel_source_key": "dab6b2d9f4ef450750ac0150c27a4bd26dcf5532972ff2f1de13beea8ce3cca0",
+  "files": {
+    "packet_dynamic.py": "052a7fecd7c4de6225aa775272e846ca2965727c205530370d852254dc86fa24",
+    "source-pins.json": "2fdb78e101d025df54f791cb909aec3586d777f32749844869b855110a6f6d27",
+    "packet_silu.py": "efa1c74f13947e6e01f8e06f30b80288276233b12137d79485f58aa3ddc365d7",
+    "policy.py": "5a0622e7289a2d1b5cec7f370eab5d9bf1721be4c6dd86e012d7cacce76eebd2",
+    "README.md": "2acb01ea284520d9c399fcdef1cf281a8123eae63e4ed030bba030fc884b6b96",
+    "cpu-evidence.json": "1b52034a5e6a4978900fde4dfff359edf7c80e3dea16baf17df8b89da0b9103e",
+    "kernel-source-key.json": "ff9c68396111772fda84eaaace1292f12c24c72f87bcacc06cd10663aa01fe31",
+    "integration.py": "807feb4622d8643b5fe85637102bcc1fc3eae8ad4e1412064a1a8f4329a57b32",
+    "extension.py": "f33740eb9f59c50d36613482720ea5e2c6fb5b422803efb65e09107d7e038126",
+    "GATE.md": "244a3485de63a2d5b88aa6ec0261ac4e52dd90b7ab86dae61833de5d0f512d83",
+    "generated-manifest.json": "3e0a9ff331f8fb61d71ba5ac050707d2e56054528080787bdde77cb6a7304cb6",
+    "verify_cpu.py": "612c06e9bb1373a4a69a2cfa9a06c5db7e93b6a9a5ceeaab3a2ee34048ab7682",
+    "__init__.py": "041641f3896148d4f8b7d04dff7f3bf7d4e590d22534652c42093c76c66c0236",
+    "packet_impl.py": "61a1ebcf4c1ae08e47053e67d35e3c6e80225ef33e6d59f15495573886a73d09"
+  },
+  "GPU_gate_instructions": "GATE.md",
+  "GPU_gate_not_executed": true,
+  "standalone_gpu_gate_script_supplied": false,
+  "full_model_activation_permitted": false,
+  "note": "CPU-prepared prototype for root-owned numerical gate, not production qualification; full-K changes accumulation rounding"
+}

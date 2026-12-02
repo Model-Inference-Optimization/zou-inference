@@ -1,0 +1,281 @@
+[rank3]:W1129 06:35:59.452000 951371 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1129 06:35:59.453000 951371 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1129 06:35:59.453000 951371 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1129 06:35:59.505000 951370 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1129 06:35:59.506000 951370 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1129 06:35:59.506000 951370 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1129 06:35:59.518000 951369 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1129 06:35:59.518000 951369 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1129 06:35:59.519000 951369 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1129 06:35:59.531000 951368 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1129 06:35:59.532000 951368 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1129 06:35:59.532000 951368 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 117, in <module>
+[rank3]:     if __name__=='__main__':main()
+[rank3]:                             ^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 60, in main
+[rank3]:     with torch.cuda.stream(streams[lane]):candidate(lane);original(lane)
+[rank3]:                                           ^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 56, in candidate
+[rank3]:     def candidate(lane):execute(comms[lane],inp,owned[lane],padded[lane],received[lane],counts)
+[rank3]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 9, in execute
+[rank3]:     pack_into(inp,padded,counts)
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 6, in pack_into
+[rank3]:     pack_kernel[(triton.cdiv(4*w*h,1024),)](inp,padded,h,w,*counts,BLOCK=1024)
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank3]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank3]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 731, in run
+[rank3]:     device = driver.active.get_current_device()
+[rank3]:              ^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank3]:     self._active = self.default
+[rank3]:                    ^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank3]:     self._default = _create_driver()
+[rank3]:                     ^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank3]:     return active_drivers[0]()
+[rank3]:            ^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank3]:     self.utils = CudaUtils()  # TODO: make static
+[rank3]:                  ^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank3]:     mod = compile_module_from_file(
+[rank3]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank3]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank3]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank3]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank3]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank3]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank3]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank3]:     raise CalledProcessError(retcode, cmd)
+[rank3]: subprocess.CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/tmp/tmp5v597xm1/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/tmp/tmp5v597xm1', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 117, in <module>
+[rank1]:     if __name__=='__main__':main()
+[rank1]:                             ^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 60, in main
+[rank1]:     with torch.cuda.stream(streams[lane]):candidate(lane);original(lane)
+[rank1]:                                           ^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 56, in candidate
+[rank1]:     def candidate(lane):execute(comms[lane],inp,owned[lane],padded[lane],received[lane],counts)
+[rank1]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 9, in execute
+[rank1]:     pack_into(inp,padded,counts)
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 6, in pack_into
+[rank1]:     pack_kernel[(triton.cdiv(4*w*h,1024),)](inp,padded,h,w,*counts,BLOCK=1024)
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank1]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank1]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 731, in run
+[rank1]:     device = driver.active.get_current_device()
+[rank1]:              ^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank1]:     self._active = self.default
+[rank1]:                    ^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank1]:     self._default = _create_driver()
+[rank1]:                     ^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank1]:     return active_drivers[0]()
+[rank1]:            ^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank1]:     self.utils = CudaUtils()  # TODO: make static
+[rank1]:                  ^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank1]:     mod = compile_module_from_file(
+[rank1]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank1]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank1]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank1]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank1]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank1]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank1]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank1]:     raise CalledProcessError(retcode, cmd)
+[rank1]: subprocess.CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/tmp/tmpz3ttbek6/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/tmp/tmpz3ttbek6', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 117, in <module>
+[rank0]:     if __name__=='__main__':main()
+[rank0]:                             ^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 60, in main
+[rank0]:     with torch.cuda.stream(streams[lane]):candidate(lane);original(lane)
+[rank0]:                                           ^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 56, in candidate
+[rank0]:     def candidate(lane):execute(comms[lane],inp,owned[lane],padded[lane],received[lane],counts)
+[rank0]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 9, in execute
+[rank0]:     pack_into(inp,padded,counts)
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 6, in pack_into
+[rank0]:     pack_kernel[(triton.cdiv(4*w*h,1024),)](inp,padded,h,w,*counts,BLOCK=1024)
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank0]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank0]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 731, in run
+[rank0]:     device = driver.active.get_current_device()
+[rank0]:              ^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank0]:     self._active = self.default
+[rank0]:                    ^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank0]:     self._default = _create_driver()
+[rank0]:                     ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank0]:     return active_drivers[0]()
+[rank0]:            ^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank0]:     self.utils = CudaUtils()  # TODO: make static
+[rank0]:                  ^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank0]:     mod = compile_module_from_file(
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank0]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank0]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank0]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank0]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank0]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank0]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank0]:     raise CalledProcessError(retcode, cmd)
+[rank0]: subprocess.CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/tmp/tmpzqp4yk0f/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/tmp/tmpzqp4yk0f', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 117, in <module>
+[rank2]:     if __name__=='__main__':main()
+[rank2]:                             ^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 60, in main
+[rank2]:     with torch.cuda.stream(streams[lane]):candidate(lane);original(lane)
+[rank2]:                                           ^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py", line 56, in candidate
+[rank2]:     def candidate(lane):execute(comms[lane],inp,owned[lane],padded[lane],received[lane],counts)
+[rank2]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 9, in execute
+[rank2]:     pack_into(inp,padded,counts)
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/kernel.py", line 6, in pack_into
+[rank2]:     pack_kernel[(triton.cdiv(4*w*h,1024),)](inp,padded,h,w,*counts,BLOCK=1024)
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank2]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank2]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 731, in run
+[rank2]:     device = driver.active.get_current_device()
+[rank2]:              ^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank2]:     self._active = self.default
+[rank2]:                    ^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank2]:     self._default = _create_driver()
+[rank2]:                     ^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank2]:     return active_drivers[0]()
+[rank2]:            ^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank2]:     self.utils = CudaUtils()  # TODO: make static
+[rank2]:                  ^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank2]:     mod = compile_module_from_file(
+[rank2]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank2]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank2]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank2]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank2]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank2]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank2]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank2]:     raise CalledProcessError(retcode, cmd)
+[rank2]: subprocess.CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/tmp/tmpu2upl43r/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/tmp/tmpu2upl43r', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+W1129 06:36:01.910000 951265 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 951369 closing signal SIGTERM
+W1129 06:36:01.911000 951265 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 951370 closing signal SIGTERM
+W1129 06:36:01.911000 951265 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 951371 closing signal SIGTERM
+E1129 06:36:02.239000 951265 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 0 (pid: 951368) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-29_06:36:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 951369) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-29_06:36:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 951370) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-29_06:36:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 951371) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-29_06:36:01
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 951368) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

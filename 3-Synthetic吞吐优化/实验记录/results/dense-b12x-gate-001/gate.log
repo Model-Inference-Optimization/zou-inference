@@ -1,0 +1,26 @@
+W1129 18:56:17.706000 1530462 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 18:56:17.707000 1530462 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 18:56:17.707000 1530462 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_probe/gate.py", line 33, in <module>
+    kernel=cls(cfg);kernel.process_weights_after_loading(layer);kernels[name]=kernel;layers[name]=layer
+           ^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/kernels/linear/scaled_mm/deep_gemm.py", line 34, in __init__
+    super().__init__(config)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/kernels/linear/scaled_mm/BlockScaledMMLinearKernel.py", line 68, in __init__
+    self.quant_fp8 = QuantFP8(
+                     ^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/input_quant_fp8.py", line 60, in __init__
+    super().__init__(compile_native=compile_native)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/custom_op.py", line 131, in __init__
+    self._forward_method = self.dispatch_forward(compile_native=compile_native)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/custom_op.py", line 175, in dispatch_forward
+    compilation_config = get_cached_compilation_config()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/config/vllm.py", line 3765, in get_cached_compilation_config
+    return get_current_vllm_config().compilation_config
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/config/vllm.py", line 3770, in get_current_vllm_config
+    raise AssertionError(
+AssertionError: Current vLLM config is not set. This typically means get_current_vllm_config() was called outside of a set_current_vllm_config() context, or a CustomOp was instantiated at module import time or model forward time when config is not set. For tests that directly test custom ops/modules, use the 'default_vllm_config' pytest fixture from tests/conftest.py.

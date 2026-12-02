@@ -1,0 +1,21 @@
+[rank1]:W1129 18:15:13.224000 1502421 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1129 18:15:13.225000 1502421 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1129 18:15:13.225000 1502421 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1129 18:15:13.254000 1502420 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1129 18:15:13.255000 1502420 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1129 18:15:13.255000 1502420 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+{"rows": 1, "dtype": "torch.int32", "passed": true, "max_rel": 0.010861544869840145}
+{"rows": 1, "dtype": "torch.int64", "passed": true, "max_rel": 0.010443889535963535}
+{"rows": 5, "dtype": "torch.int32", "passed": true, "max_rel": 0.015190443024039268}
+{"rows": 5, "dtype": "torch.int64", "passed": true, "max_rel": 0.015182745642960072}
+{"rows": 16, "dtype": "torch.int32", "passed": true, "max_rel": 0.013252174481749535}
+{"rows": 16, "dtype": "torch.int64", "passed": true, "max_rel": 0.013291364535689354}
+{"rows": 40, "dtype": "torch.int32", "passed": true, "max_rel": 0.013186604715883732}
+{"rows": 40, "dtype": "torch.int64", "passed": true, "max_rel": 0.013282434083521366}
+{"rows": 80, "dtype": "torch.int32", "passed": true, "max_rel": 0.012880370952188969}
+{"rows": 80, "dtype": "torch.int64", "passed": true, "max_rel": 0.012849309481680393}
+{"rows": 160, "dtype": "torch.int32", "passed": true, "max_rel": 0.01313095074146986}
+{"rows": 160, "dtype": "torch.int64", "passed": true, "max_rel": 0.01314543653279543}
+{"rows": 320, "dtype": "torch.int32", "passed": true, "max_rel": 0.012943803332746029}
+{"rows": 320, "dtype": "torch.int64", "passed": true, "max_rel": 0.012932703830301762}

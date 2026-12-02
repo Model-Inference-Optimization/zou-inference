@@ -1,0 +1,46 @@
+{
+  "id": "true-replicas-tp2-k4-001",
+  "cwd": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127",
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "replicas": [
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/true-replicas-tp2-k4-001-replica0.json",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/true-replicas-tp2-k4-001-replica1.json"
+  ],
+  "listen": "127.0.0.1:18011",
+  "upstreams": [
+    "http://127.0.0.1:18021",
+    "http://127.0.0.1:18022"
+  ],
+  "benchmark_contract": {
+    "profile": "synthetic-v1",
+    "concurrency": 64,
+    "window_seconds": 120,
+    "input_tokens": 4100,
+    "output_tokens": 1024,
+    "cached_tokens": 0
+  },
+  "changes": [
+    "TwocompletelyindependentnativePP2DP1modelservices;transparentstreamingHTTPloadbalancer",
+    "Originalexternalgateway18012andbench_c64.pyunchanged",
+    "NoTP/DP/EPprocessgroupscrossmodelservices"
+  ],
+  "memory_gate": {
+    "raw_stage_GiB": [
+      77.646,
+      78.758328125
+    ],
+    "predicted_loaded_stage_GiB": [
+      78.4,
+      79.4
+    ],
+    "required_available_KV_GiB_each_stage": 6,
+    "utilization": 0.96,
+    "source": "Originalcheckpointheaders+actualPP4retainedmemory+exactinplaceB12X1.5.1packing;GPUprofilingunqualified"
+  },
+  "created_utc": null
+}

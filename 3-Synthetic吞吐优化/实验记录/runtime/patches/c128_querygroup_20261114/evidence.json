@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "models/deepseek_v4/nvidia/flashinfer_sparse.py": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+    "models/deepseek_v4/sparse_mla.py": "63e7c8b75f59fd20607f36c61e4947d0369c1c2107ee1f30fbbc8e7b879df168",
+    "v1/attention/backends/mla/sparse_swa.py": "bd694cc1b54b9ec30ed8a047093961a6efdda5ee057b6798903e0e31cbbd62db"
+  },
+  "trace": "results/20261113T220939Z-profile-hot-c128-27618cb7",
+  "rank0_kernel_sums_ms": {
+    "c128_masked_dual": 1553.89,
+    "c4_fulltile": 983.74,
+    "indexer_logits": 1077.85
+  },
+  "gpu_executed_by_author": false,
+  "numerical_change": "PV BF16 instead of stock FP8",
+  "source_changes_outside_candidate_directory": false
+}

@@ -1,0 +1,1202 @@
+--- active/packet_dynamic.py
++++ candidate/packet_dynamic.py
+@@ -144,6 +144,8 @@
+     Nvfp4MaterializedPhase2Kernel,
+ )
+ 
++
++from .register_quant import quantize_registers_to_shared
+ 
+ _SF_VEC_SIZE = 16
+ _TASK_SLICE_CHUNK = 1
+@@ -1381,6 +1383,16 @@
+         )
+         self.load_register_requirement = 32
+         self.mma_register_requirement = 232
++        # This source candidate changes only the exact plain fused M16 path.
++        self.task3_register_quant = bool(
++            quant_recipe == "w4a8_mx" and w4a8_repacked
++            and mma_tiler_mn == (16, 128) and activation == "silu"
++            and num_topk == 6 and not materialize_intermediate
++            and not direct_routing and not deterministic_output
++            and not w4a8_n64_repacked and not w4a8_n64_tail
++            and not swap_ab and not separate_w13_halves
++        )
++
+ 
+     def _thrfrg_SFA(self, sfa_tensor, tiled_mma):
+         return self._dense_cls._thrfrg_SFA(self, sfa_tensor, tiled_mma)
+@@ -5825,6 +5837,10 @@
+                                         )
+                                     else:
+                                         n_in = w4a8_n8_thread_base + Int32(_nt * 32)
++                                    if cutlass.const_expr(self.task3_register_quant):
++                                        # FC1 ownership only: one contiguous N32 block
++                                        # per warp enables an exact warp-local K32 max.
++                                        n_in = warp_idx * Int32(32) + Int32(_nt * 8) + lane_g
+                                     n_in_arr[_nt] = n_in
+                                     if cutlass.const_expr(self.w4a8_trellis):
+                                         # Trellis decode emits fully-scaled
+@@ -6218,134 +6234,35 @@
+                         # could clobber a lagging warp's staged A tile in sC.
+                         self.epilog_sync_barrier.arrive_and_wait()
+ 
+-                        # Activation into sC (same math as the nvfp4 path), then
+-                        # w4a8 quantize: E4M3 payload + UE8M0 scales into the
+-                        # repurposed sA/sSFA smem regions at plain layouts.
+-                        for epi_m in cutlass.range_constexpr(epi_rest_m):
+-                            epi_m_valid = valid_rows - Int32(epi_m) * Int32(
+-                                self.epi_tile[0]
+-                            )
+-                            epi_buffer = Int32(epi_m) % cute.size(tRS_sD, mode=[3])
+-                            if epi_m_valid > Int32(0):
+-                                for mma_n_in_epi in cutlass.range_constexpr(
+-                                    MmaNPerEpiN
+-                                ):
+-                                    for mma_m_in_epi in cutlass.range_constexpr(
+-                                        MmaMPerEpiM
+-                                    ):
+-                                        mma_m = epi_m * MmaMPerEpiM + mma_m_in_epi
+-                                        mma_n = mma_n_in_epi
+-                                        tRS_rD_slice = tRS_rD[
+-                                            (None, mma_m_in_epi, mma_n_in_epi)
+-                                        ]
+-                                        gate_slice = tRS_rGate[(None, mma_m, mma_n)]
+-                                        if cutlass.const_expr(self.w4a8_trellis):
+-                                            # Trellis: stage the raw (alpha-
+-                                            # scaled) gate slice; the rotation
+-                                            # passes below apply H128, the
+-                                            # per-expert rotations, and the
+-                                            # activation from sC.
+-                                            for elem_idx in cutlass.range_constexpr(
+-                                                cute.size(tRS_rD_slice)
+-                                            ):
+-                                                tRS_rD_slice[elem_idx] = (
+-                                                    alpha_value
+-                                                    * gate_slice[elem_idx]
+-                                                )
+-                                        elif cutlass.const_expr(self.is_gated):
+-                                            up_slice = tRS_rUp[(None, mma_m, mma_n)]
+-                                            for elem_idx in cutlass.range_constexpr(
+-                                                cute.size(tRS_rD_slice)
+-                                            ):
+-                                                g = alpha_value * gate_slice[elem_idx]
+-                                                u = alpha_value * up_slice[elem_idx]
+-                                                tRS_rD_slice[elem_idx] = (
+-                                                    self._gated_activation_value(g, u)
+-                                                )
+-                                        else:
+-                                            for elem_idx in cutlass.range_constexpr(
+-                                                cute.size(tRS_rD_slice)
+-                                            ):
+-                                                g = alpha_value * gate_slice[elem_idx]
+-                                                relu_g = fmax_f32(
+-                                                    g, cutlass.Float32(0.0)
+-                                                )
+-                                                tRS_rD_slice[elem_idx] = relu_g * relu_g
+-
+-                                acc_vec = tRS_rD.load()
+-                                acc_vec = acc_vec.to(cutlass.BFloat16)
+-                                tRS_rD_out.store(acc_vec)
+-                                cute.copy(
+-                                    tiled_copy_r2s,
+-                                    tRS_rD_out,
+-                                    tRS_sD[(None, None, None, epi_buffer)],
++                        if cutlass.const_expr(self.task3_register_quant):
++                            rq_values = cute.make_rmem_tensor((2, 8), cutlass.Float32)
++                            rq_values.fill(0.0)
++                            for rq_half in cutlass.range_constexpr(2):
++                                rq_row = lane_g + Int32(rq_half * 8)
++                                for rq_nt in cutlass.range_constexpr(4):
++                                    rq_g = gate_acc[(None, 0, rq_nt)]
++                                    rq_u = up_acc[(None, 0, rq_nt)]
++                                    for rq_j in cutlass.range_constexpr(2):
++                                        if rq_row < valid_rows:
++                                            rq_value = self._gated_activation_value(
++                                                alpha_value * rq_g[rq_half * 2 + rq_j],
++                                                alpha_value * rq_u[rq_half * 2 + rq_j],
++                                            )
++                                            # Preserve the exact old BF16 rounding boundary.
++                                            rq_values[rq_half, rq_nt * 2 + rq_j] = (
++                                                rq_value.to(cutlass.BFloat16).to(cutlass.Float32)
++                                            )
++                            quantize_registers_to_shared(rq_values, Int32(tidx),
++                                valid_rows, sa_flat_addr, sfa_base_addr)
++                        else:
++                            # Activation into sC (same math as the nvfp4 path), then
++                            # w4a8 quantize: E4M3 payload + UE8M0 scales into the
++                            # repurposed sA/sSFA smem regions at plain layouts.
++                            for epi_m in cutlass.range_constexpr(epi_rest_m):
++                                epi_m_valid = valid_rows - Int32(epi_m) * Int32(
++                                    self.epi_tile[0]
+                                 )
+-                                cute.arch.fence_proxy("async.shared", space="cta")
+-                            self.epilog_sync_barrier.arrive_and_wait()
+-
+-                            rows_offset = Int32(epi_m) * Int32(self.epi_tile[0])
+-                            epi_rows = epi_m_valid
+-                            if epi_rows > Int32(self.epi_tile[0]):
+-                                epi_rows = Int32(self.epi_tile[0])
+-                            if epi_rows < Int32(0):
+-                                epi_rows = Int32(0)
+-                            if cutlass.const_expr(
+-                                self.w4a8_trellis and not self.trellis_intermediate_hadamard
+-                            ):
+-                                # Trellis activation boundary through sC:
+-                                # ig = rot_g * H128(g); then restage up,
+-                                # iu = rot_u * H128(u); h' = H128(sd *
+-                                # act(ig, iu)) written back for the quant
+-                                # loop. One warp owns one row's 128-block
+-                                # (lane holds columns lane*4..+3).
+-                                tr_row_slots = (
+-                                    self.epi_tile[0] + self.num_mma_warps - 1
+-                                ) // self.num_mma_warps
+-                                tr_lane = Int32(tidx) & Int32(31)
+-                                tr_warp = Int32(tidx) >> Int32(5)
+-                                tr_isz = gate_tile_cnt * Int32(128)
+-                                tr_rot_base = task_expert_idx * (
+-                                    Int32(3) * tr_isz
+-                                ) + (
+-                                    task_slice_begin_idx + slice_idx
+-                                ) * Int32(128) + tr_lane * Int32(4)
+-                                tr_ig = cute.make_rmem_tensor(
+-                                    (tr_row_slots * 4,), cutlass.Float32
+-                                )
+-                                for _sl in cutlass.range_constexpr(tr_row_slots):
+-                                    tr_row = tr_warp + Int32(
+-                                        _sl * self.num_mma_warps
+-                                    )
+-                                    if tr_row < epi_rows:
+-                                        tr_c = tr_lane * Int32(4)
+-                                        g0 = cutlass.Float32(
+-                                            sC[tr_row, tr_c, epi_buffer]
+-                                        )
+-                                        g1 = cutlass.Float32(
+-                                            sC[tr_row, tr_c + Int32(1), epi_buffer]
+-                                        )
+-                                        g2 = cutlass.Float32(
+-                                            sC[tr_row, tr_c + Int32(2), epi_buffer]
+-                                        )
+-                                        g3 = cutlass.Float32(
+-                                            sC[tr_row, tr_c + Int32(3), epi_buffer]
+-                                        )
+-                                        gh0, gh1, gh2, gh3 = _w4a8_had128_quad(
+-                                            g0, g1, g2, g3, tr_lane
+-                                        )
+-                                        tr_ig[_sl * 4] = gh0 * cutlass.Float32(
+-                                            trellis_rotations[tr_rot_base]
+-                                        )
+-                                        tr_ig[_sl * 4 + 1] = gh1 * cutlass.Float32(
+-                                            trellis_rotations[tr_rot_base + Int32(1)]
+-                                        )
+-                                        tr_ig[_sl * 4 + 2] = gh2 * cutlass.Float32(
+-                                            trellis_rotations[tr_rot_base + Int32(2)]
+-                                        )
+-                                        tr_ig[_sl * 4 + 3] = gh3 * cutlass.Float32(
+-                                            trellis_rotations[tr_rot_base + Int32(3)]
+-                                        )
+-                                self.epilog_sync_barrier.arrive_and_wait()
++                                epi_buffer = Int32(epi_m) % cute.size(tRS_sD, mode=[3])
+                                 if epi_m_valid > Int32(0):
+                                     for mma_n_in_epi in cutlass.range_constexpr(
+                                         MmaNPerEpiN
+@@ -6353,21 +6270,45 @@
+                                         for mma_m_in_epi in cutlass.range_constexpr(
+                                             MmaMPerEpiM
+                                         ):
+-                                            mma_m = (
+-                                                epi_m * MmaMPerEpiM + mma_m_in_epi
+-                                            )
++                                            mma_m = epi_m * MmaMPerEpiM + mma_m_in_epi
+                                             mma_n = mma_n_in_epi
+                                             tRS_rD_slice = tRS_rD[
+                                                 (None, mma_m_in_epi, mma_n_in_epi)
+                                             ]
+-                                            up_slice = tRS_rUp[(None, mma_m, mma_n)]
+-                                            for elem_idx in cutlass.range_constexpr(
+-                                                cute.size(tRS_rD_slice)
+-                                            ):
+-                                                tRS_rD_slice[elem_idx] = (
+-                                                    alpha_value
+-                                                    * up_slice[elem_idx]
+-                                                )
++                                            gate_slice = tRS_rGate[(None, mma_m, mma_n)]
++                                            if cutlass.const_expr(self.w4a8_trellis):
++                                                # Trellis: stage the raw (alpha-
++                                                # scaled) gate slice; the rotation
++                                                # passes below apply H128, the
++                                                # per-expert rotations, and the
++                                                # activation from sC.
++                                                for elem_idx in cutlass.range_constexpr(
++                                                    cute.size(tRS_rD_slice)
++                                                ):
++                                                    tRS_rD_slice[elem_idx] = (
++                                                        alpha_value
++                                                        * gate_slice[elem_idx]
++                                                    )
++                                            elif cutlass.const_expr(self.is_gated):
++                                                up_slice = tRS_rUp[(None, mma_m, mma_n)]
++                                                for elem_idx in cutlass.range_constexpr(
++                                                    cute.size(tRS_rD_slice)
++                                                ):
++                                                    g = alpha_value * gate_slice[elem_idx]
++                                                    u = alpha_value * up_slice[elem_idx]
++                                                    tRS_rD_slice[elem_idx] = (
++                                                        self._gated_activation_value(g, u)
++                                                    )
++                                            else:
++                                                for elem_idx in cutlass.range_constexpr(
++                                                    cute.size(tRS_rD_slice)
++                                                ):
++                                                    g = alpha_value * gate_slice[elem_idx]
++                                                    relu_g = fmax_f32(
++                                                        g, cutlass.Float32(0.0)
++                                                    )
++                                                    tRS_rD_slice[elem_idx] = relu_g * relu_g
++
+                                     acc_vec = tRS_rD.load()
+                                     acc_vec = acc_vec.to(cutlass.BFloat16)
+                                     tRS_rD_out.store(acc_vec)
+@@ -6376,410 +6317,506 @@
+                                         tRS_rD_out,
+                                         tRS_sD[(None, None, None, epi_buffer)],
+                                     )
+-                                    cute.arch.fence_proxy(
+-                                        "async.shared", space="cta"
++                                    cute.arch.fence_proxy("async.shared", space="cta")
++                                self.epilog_sync_barrier.arrive_and_wait()
++
++                                rows_offset = Int32(epi_m) * Int32(self.epi_tile[0])
++                                epi_rows = epi_m_valid
++                                if epi_rows > Int32(self.epi_tile[0]):
++                                    epi_rows = Int32(self.epi_tile[0])
++                                if epi_rows < Int32(0):
++                                    epi_rows = Int32(0)
++                                if cutlass.const_expr(
++                                    self.w4a8_trellis and not self.trellis_intermediate_hadamard
++                                ):
++                                    # Trellis activation boundary through sC:
++                                    # ig = rot_g * H128(g); then restage up,
++                                    # iu = rot_u * H128(u); h' = H128(sd *
++                                    # act(ig, iu)) written back for the quant
++                                    # loop. One warp owns one row's 128-block
++                                    # (lane holds columns lane*4..+3).
++                                    tr_row_slots = (
++                                        self.epi_tile[0] + self.num_mma_warps - 1
++                                    ) // self.num_mma_warps
++                                    tr_lane = Int32(tidx) & Int32(31)
++                                    tr_warp = Int32(tidx) >> Int32(5)
++                                    tr_isz = gate_tile_cnt * Int32(128)
++                                    tr_rot_base = task_expert_idx * (
++                                        Int32(3) * tr_isz
++                                    ) + (
++                                        task_slice_begin_idx + slice_idx
++                                    ) * Int32(128) + tr_lane * Int32(4)
++                                    tr_ig = cute.make_rmem_tensor(
++                                        (tr_row_slots * 4,), cutlass.Float32
+                                     )
+-                                self.epilog_sync_barrier.arrive_and_wait()
+-                                for _sl in cutlass.range_constexpr(tr_row_slots):
+-                                    tr_row = tr_warp + Int32(
+-                                        _sl * self.num_mma_warps
++                                    for _sl in cutlass.range_constexpr(tr_row_slots):
++                                        tr_row = tr_warp + Int32(
++                                            _sl * self.num_mma_warps
++                                        )
++                                        if tr_row < epi_rows:
++                                            tr_c = tr_lane * Int32(4)
++                                            g0 = cutlass.Float32(
++                                                sC[tr_row, tr_c, epi_buffer]
++                                            )
++                                            g1 = cutlass.Float32(
++                                                sC[tr_row, tr_c + Int32(1), epi_buffer]
++                                            )
++                                            g2 = cutlass.Float32(
++                                                sC[tr_row, tr_c + Int32(2), epi_buffer]
++                                            )
++                                            g3 = cutlass.Float32(
++                                                sC[tr_row, tr_c + Int32(3), epi_buffer]
++                                            )
++                                            gh0, gh1, gh2, gh3 = _w4a8_had128_quad(
++                                                g0, g1, g2, g3, tr_lane
++                                            )
++                                            tr_ig[_sl * 4] = gh0 * cutlass.Float32(
++                                                trellis_rotations[tr_rot_base]
++                                            )
++                                            tr_ig[_sl * 4 + 1] = gh1 * cutlass.Float32(
++                                                trellis_rotations[tr_rot_base + Int32(1)]
++                                            )
++                                            tr_ig[_sl * 4 + 2] = gh2 * cutlass.Float32(
++                                                trellis_rotations[tr_rot_base + Int32(2)]
++                                            )
++                                            tr_ig[_sl * 4 + 3] = gh3 * cutlass.Float32(
++                                                trellis_rotations[tr_rot_base + Int32(3)]
++                                            )
++                                    self.epilog_sync_barrier.arrive_and_wait()
++                                    if epi_m_valid > Int32(0):
++                                        for mma_n_in_epi in cutlass.range_constexpr(
++                                            MmaNPerEpiN
++                                        ):
++                                            for mma_m_in_epi in cutlass.range_constexpr(
++                                                MmaMPerEpiM
++                                            ):
++                                                mma_m = (
++                                                    epi_m * MmaMPerEpiM + mma_m_in_epi
++                                                )
++                                                mma_n = mma_n_in_epi
++                                                tRS_rD_slice = tRS_rD[
++                                                    (None, mma_m_in_epi, mma_n_in_epi)
++                                                ]
++                                                up_slice = tRS_rUp[(None, mma_m, mma_n)]
++                                                for elem_idx in cutlass.range_constexpr(
++                                                    cute.size(tRS_rD_slice)
++                                                ):
++                                                    tRS_rD_slice[elem_idx] = (
++                                                        alpha_value
++                                                        * up_slice[elem_idx]
++                                                    )
++                                        acc_vec = tRS_rD.load()
++                                        acc_vec = acc_vec.to(cutlass.BFloat16)
++                                        tRS_rD_out.store(acc_vec)
++                                        cute.copy(
++                                            tiled_copy_r2s,
++                                            tRS_rD_out,
++                                            tRS_sD[(None, None, None, epi_buffer)],
++                                        )
++                                        cute.arch.fence_proxy(
++                                            "async.shared", space="cta"
++                                        )
++                                    self.epilog_sync_barrier.arrive_and_wait()
++                                    for _sl in cutlass.range_constexpr(tr_row_slots):
++                                        tr_row = tr_warp + Int32(
++                                            _sl * self.num_mma_warps
++                                        )
++                                        if tr_row < epi_rows:
++                                            tr_c = tr_lane * Int32(4)
++                                            u0 = cutlass.Float32(
++                                                sC[tr_row, tr_c, epi_buffer]
++                                            )
++                                            u1 = cutlass.Float32(
++                                                sC[tr_row, tr_c + Int32(1), epi_buffer]
++                                            )
++                                            u2 = cutlass.Float32(
++                                                sC[tr_row, tr_c + Int32(2), epi_buffer]
++                                            )
++                                            u3 = cutlass.Float32(
++                                                sC[tr_row, tr_c + Int32(3), epi_buffer]
++                                            )
++                                            uh0, uh1, uh2, uh3 = _w4a8_had128_quad(
++                                                u0, u1, u2, u3, tr_lane
++                                            )
++                                            iu0 = uh0 * cutlass.Float32(
++                                                trellis_rotations[tr_rot_base + tr_isz]
++                                            )
++                                            iu1 = uh1 * cutlass.Float32(
++                                                trellis_rotations[
++                                                    tr_rot_base + tr_isz + Int32(1)
++                                                ]
++                                            )
++                                            iu2 = uh2 * cutlass.Float32(
++                                                trellis_rotations[
++                                                    tr_rot_base + tr_isz + Int32(2)
++                                                ]
++                                            )
++                                            iu3 = uh3 * cutlass.Float32(
++                                                trellis_rotations[
++                                                    tr_rot_base + tr_isz + Int32(3)
++                                                ]
++                                            )
++                                            sd_base = tr_rot_base + tr_isz + tr_isz
++                                            a0 = self._gated_activation_value(
++                                                tr_ig[_sl * 4], iu0
++                                            ) * cutlass.Float32(
++                                                trellis_rotations[sd_base]
++                                            )
++                                            a1 = self._gated_activation_value(
++                                                tr_ig[_sl * 4 + 1], iu1
++                                            ) * cutlass.Float32(
++                                                trellis_rotations[sd_base + Int32(1)]
++                                            )
++                                            a2 = self._gated_activation_value(
++                                                tr_ig[_sl * 4 + 2], iu2
++                                            ) * cutlass.Float32(
++                                                trellis_rotations[sd_base + Int32(2)]
++                                            )
++                                            a3 = self._gated_activation_value(
++                                                tr_ig[_sl * 4 + 3], iu3
++                                            ) * cutlass.Float32(
++                                                trellis_rotations[sd_base + Int32(3)]
++                                            )
++                                            o0, o1, o2, o3 = _w4a8_had128_quad(
++                                                a0, a1, a2, a3, tr_lane
++                                            )
++                                            sC[tr_row, tr_c, epi_buffer] = (
++                                                cutlass.BFloat16(o0)
++                                            )
++                                            sC[tr_row, tr_c + Int32(1), epi_buffer] = (
++                                                cutlass.BFloat16(o1)
++                                            )
++                                            sC[tr_row, tr_c + Int32(2), epi_buffer] = (
++                                                cutlass.BFloat16(o2)
++                                            )
++                                            sC[tr_row, tr_c + Int32(3), epi_buffer] = (
++                                                cutlass.BFloat16(o3)
++                                            )
++                                    cute.arch.fence_proxy("async.shared", space="cta")
++                                    self.epilog_sync_barrier.arrive_and_wait()
++                                if cutlass.const_expr(
++                                    self.w4a8_trellis and self.trellis_intermediate_hadamard
++                                ):
++                                    # Intermediate-Hadamard activation boundary: the slice's raw
++                                    # gate sits in sC[epi_buffer]; restage raw up
++                                    # into the next epilogue buffer, then per row
++                                    # run the interleaved signed-Hadamard sandwich,
++                                    # pairwise SiTU, warp re-gather, and the post
++                                    # sandwich, writing h' back over the gate tile.
++                                    tr_row_slots = (
++                                        self.epi_tile[0] + self.num_mma_warps - 1
++                                    ) // self.num_mma_warps
++                                    tr_lane = Int32(tidx) & Int32(31)
++                                    tr_warp = Int32(tidx) >> Int32(5)
++                                    tr_isz = gate_tile_cnt * Int32(128)
++                                    tr_slice_col = (
++                                        task_slice_begin_idx + slice_idx
++                                    ) * Int32(128)
++                                    tr_chunk = tr_lane >> Int32(3)
++                                    tr_chunk_lane = tr_lane & Int32(7)
++                                    tr_slot = tr_chunk & Int32(1)
++                                    tr_pre = cute.make_rmem_tensor(
++                                        (tr_row_slots * 8,), cutlass.Float32
+                                     )
+-                                    if tr_row < epi_rows:
+-                                        tr_c = tr_lane * Int32(4)
+-                                        u0 = cutlass.Float32(
+-                                            sC[tr_row, tr_c, epi_buffer]
+-                                        )
+-                                        u1 = cutlass.Float32(
+-                                            sC[tr_row, tr_c + Int32(1), epi_buffer]
+-                                        )
+-                                        u2 = cutlass.Float32(
+-                                            sC[tr_row, tr_c + Int32(2), epi_buffer]
+-                                        )
+-                                        u3 = cutlass.Float32(
+-                                            sC[tr_row, tr_c + Int32(3), epi_buffer]
+-                                        )
+-                                        uh0, uh1, uh2, uh3 = _w4a8_had128_quad(
+-                                            u0, u1, u2, u3, tr_lane
+-                                        )
+-                                        iu0 = uh0 * cutlass.Float32(
+-                                            trellis_rotations[tr_rot_base + tr_isz]
+-                                        )
+-                                        iu1 = uh1 * cutlass.Float32(
+-                                            trellis_rotations[
+-                                                tr_rot_base + tr_isz + Int32(1)
+-                                            ]
+-                                        )
+-                                        iu2 = uh2 * cutlass.Float32(
+-                                            trellis_rotations[
+-                                                tr_rot_base + tr_isz + Int32(2)
+-                                            ]
+-                                        )
+-                                        iu3 = uh3 * cutlass.Float32(
+-                                            trellis_rotations[
+-                                                tr_rot_base + tr_isz + Int32(3)
+-                                            ]
+-                                        )
+-                                        sd_base = tr_rot_base + tr_isz + tr_isz
+-                                        a0 = self._gated_activation_value(
+-                                            tr_ig[_sl * 4], iu0
+-                                        ) * cutlass.Float32(
+-                                            trellis_rotations[sd_base]
+-                                        )
+-                                        a1 = self._gated_activation_value(
+-                                            tr_ig[_sl * 4 + 1], iu1
+-                                        ) * cutlass.Float32(
+-                                            trellis_rotations[sd_base + Int32(1)]
+-                                        )
+-                                        a2 = self._gated_activation_value(
+-                                            tr_ig[_sl * 4 + 2], iu2
+-                                        ) * cutlass.Float32(
+-                                            trellis_rotations[sd_base + Int32(2)]
+-                                        )
+-                                        a3 = self._gated_activation_value(
+-                                            tr_ig[_sl * 4 + 3], iu3
+-                                        ) * cutlass.Float32(
+-                                            trellis_rotations[sd_base + Int32(3)]
+-                                        )
+-                                        o0, o1, o2, o3 = _w4a8_had128_quad(
+-                                            a0, a1, a2, a3, tr_lane
+-                                        )
+-                                        sC[tr_row, tr_c, epi_buffer] = (
+-                                            cutlass.BFloat16(o0)
+-                                        )
+-                                        sC[tr_row, tr_c + Int32(1), epi_buffer] = (
+-                                            cutlass.BFloat16(o1)
+-                                        )
+-                                        sC[tr_row, tr_c + Int32(2), epi_buffer] = (
+-                                            cutlass.BFloat16(o2)
+-                                        )
+-                                        sC[tr_row, tr_c + Int32(3), epi_buffer] = (
+-                                            cutlass.BFloat16(o3)
+-                                        )
+-                                cute.arch.fence_proxy("async.shared", space="cta")
+-                                self.epilog_sync_barrier.arrive_and_wait()
+-                            if cutlass.const_expr(
+-                                self.w4a8_trellis and self.trellis_intermediate_hadamard
+-                            ):
+-                                # Intermediate-Hadamard activation boundary: the slice's raw
+-                                # gate sits in sC[epi_buffer]; restage raw up
+-                                # into the next epilogue buffer, then per row
+-                                # run the interleaved signed-Hadamard sandwich,
+-                                # pairwise SiTU, warp re-gather, and the post
+-                                # sandwich, writing h' back over the gate tile.
+-                                tr_row_slots = (
+-                                    self.epi_tile[0] + self.num_mma_warps - 1
+-                                ) // self.num_mma_warps
+-                                tr_lane = Int32(tidx) & Int32(31)
+-                                tr_warp = Int32(tidx) >> Int32(5)
+-                                tr_isz = gate_tile_cnt * Int32(128)
+-                                tr_slice_col = (
+-                                    task_slice_begin_idx + slice_idx
+-                                ) * Int32(128)
+-                                tr_chunk = tr_lane >> Int32(3)
+-                                tr_chunk_lane = tr_lane & Int32(7)
+-                                tr_slot = tr_chunk & Int32(1)
+-                                tr_pre = cute.make_rmem_tensor(
+-                                    (tr_row_slots * 8,), cutlass.Float32
+-                                )
+-                                for _sl in cutlass.range_constexpr(tr_row_slots):
+-                                    tr_row = tr_warp + Int32(
+-                                        _sl * self.num_mma_warps
+-                                    )
+-                                    if tr_row < epi_rows:
+-                                        for _pb in cutlass.range_constexpr(2):
+-                                            tr_ci = (
+-                                                Int32(_pb * 64)
+-                                                + (
+-                                                    (tr_chunk >> Int32(1))
+-                                                    << Int32(5)
++                                    for _sl in cutlass.range_constexpr(tr_row_slots):
++                                        tr_row = tr_warp + Int32(
++                                            _sl * self.num_mma_warps
++                                        )
++                                        if tr_row < epi_rows:
++                                            for _pb in cutlass.range_constexpr(2):
++                                                tr_ci = (
++                                                    Int32(_pb * 64)
++                                                    + (
++                                                        (tr_chunk >> Int32(1))
++                                                        << Int32(5)
++                                                    )
++                                                    + tr_chunk_lane * Int32(4)
+                                                 )
+-                                                + tr_chunk_lane * Int32(4)
+-                                            )
+-                                            if tr_slot == Int32(0):
+-                                                for _e in cutlass.range_constexpr(
+-                                                    4
++                                                if tr_slot == Int32(0):
++                                                    for _e in cutlass.range_constexpr(
++                                                        4
++                                                    ):
++                                                        tr_pre[
++                                                            _sl * 8 + _pb * 4 + _e
++                                                        ] = cutlass.Float32(
++                                                            sC[
++                                                                tr_row,
++                                                                tr_ci + Int32(_e),
++                                                                epi_buffer,
++                                                            ]
++                                                        )
++                                    self.epilog_sync_barrier.arrive_and_wait()
++                                    if epi_m_valid > Int32(0):
++                                        for mma_n_in_epi in cutlass.range_constexpr(
++                                            MmaNPerEpiN
++                                        ):
++                                            for mma_m_in_epi in cutlass.range_constexpr(
++                                                MmaMPerEpiM
++                                            ):
++                                                mma_m = (
++                                                    epi_m * MmaMPerEpiM + mma_m_in_epi
++                                                )
++                                                mma_n = mma_n_in_epi
++                                                tRS_rD_slice = tRS_rD[
++                                                    (None, mma_m_in_epi, mma_n_in_epi)
++                                                ]
++                                                up_slice = tRS_rUp[(None, mma_m, mma_n)]
++                                                for elem_idx in cutlass.range_constexpr(
++                                                    cute.size(tRS_rD_slice)
+                                                 ):
+-                                                    tr_pre[
+-                                                        _sl * 8 + _pb * 4 + _e
+-                                                    ] = cutlass.Float32(
++                                                    tRS_rD_slice[elem_idx] = (
++                                                        alpha_value
++                                                        * up_slice[elem_idx]
++                                                    )
++                                        acc_vec = tRS_rD.load()
++                                        acc_vec = acc_vec.to(cutlass.BFloat16)
++                                        tRS_rD_out.store(acc_vec)
++                                        cute.copy(
++                                            tiled_copy_r2s,
++                                            tRS_rD_out,
++                                            tRS_sD[(None, None, None, epi_buffer)],
++                                        )
++                                        cute.arch.fence_proxy(
++                                            "async.shared", space="cta"
++                                        )
++                                    self.epilog_sync_barrier.arrive_and_wait()
++                                    for _sl in cutlass.range_constexpr(tr_row_slots):
++                                        tr_row = tr_warp + Int32(
++                                            _sl * self.num_mma_warps
++                                        )
++                                        if tr_row < epi_rows:
++                                            aa0 = cutlass.Float32(0.0)
++                                            aa1 = cutlass.Float32(0.0)
++                                            bb0 = cutlass.Float32(0.0)
++                                            bb1 = cutlass.Float32(0.0)
++                                            for _pb in cutlass.range_constexpr(2):
++                                                tr_ci = (
++                                                    Int32(_pb * 64)
++                                                    + (
++                                                        (tr_chunk >> Int32(1))
++                                                        << Int32(5)
++                                                    )
++                                                    + tr_chunk_lane * Int32(4)
++                                                )
++                                                p0 = tr_pre[_sl * 8 + _pb * 4]
++                                                p1 = tr_pre[_sl * 8 + _pb * 4 + 1]
++                                                p2 = tr_pre[_sl * 8 + _pb * 4 + 2]
++                                                p3 = tr_pre[_sl * 8 + _pb * 4 + 3]
++                                                if tr_slot != Int32(0):
++                                                    p0 = cutlass.Float32(
++                                                        sC[tr_row, tr_ci, epi_buffer]
++                                                    )
++                                                    p1 = cutlass.Float32(
+                                                         sC[
+                                                             tr_row,
+-                                                            tr_ci + Int32(_e),
++                                                            tr_ci + Int32(1),
+                                                             epi_buffer,
+                                                         ]
+                                                     )
+-                                self.epilog_sync_barrier.arrive_and_wait()
+-                                if epi_m_valid > Int32(0):
+-                                    for mma_n_in_epi in cutlass.range_constexpr(
+-                                        MmaNPerEpiN
+-                                    ):
+-                                        for mma_m_in_epi in cutlass.range_constexpr(
+-                                            MmaMPerEpiM
+-                                        ):
+-                                            mma_m = (
+-                                                epi_m * MmaMPerEpiM + mma_m_in_epi
+-                                            )
+-                                            mma_n = mma_n_in_epi
+-                                            tRS_rD_slice = tRS_rD[
+-                                                (None, mma_m_in_epi, mma_n_in_epi)
+-                                            ]
+-                                            up_slice = tRS_rUp[(None, mma_m, mma_n)]
+-                                            for elem_idx in cutlass.range_constexpr(
+-                                                cute.size(tRS_rD_slice)
+-                                            ):
+-                                                tRS_rD_slice[elem_idx] = (
+-                                                    alpha_value
+-                                                    * up_slice[elem_idx]
++                                                    p2 = cutlass.Float32(
++                                                        sC[
++                                                            tr_row,
++                                                            tr_ci + Int32(2),
++                                                            epi_buffer,
++                                                        ]
++                                                    )
++                                                    p3 = cutlass.Float32(
++                                                        sC[
++                                                            tr_row,
++                                                            tr_ci + Int32(3),
++                                                            epi_buffer,
++                                                        ]
++                                                    )
++                                                h0, h1, h2, h3 = _w4a8_had128_quad(
++                                                    p0, p1, p2, p3, tr_lane
+                                                 )
+-                                    acc_vec = tRS_rD.load()
+-                                    acc_vec = acc_vec.to(cutlass.BFloat16)
+-                                    tRS_rD_out.store(acc_vec)
+-                                    cute.copy(
+-                                        tiled_copy_r2s,
+-                                        tRS_rD_out,
+-                                        tRS_sD[(None, None, None, epi_buffer)],
+-                                    )
+-                                    cute.arch.fence_proxy(
+-                                        "async.shared", space="cta"
+-                                    )
+-                                self.epilog_sync_barrier.arrive_and_wait()
+-                                for _sl in cutlass.range_constexpr(tr_row_slots):
+-                                    tr_row = tr_warp + Int32(
+-                                        _sl * self.num_mma_warps
+-                                    )
+-                                    if tr_row < epi_rows:
+-                                        aa0 = cutlass.Float32(0.0)
+-                                        aa1 = cutlass.Float32(0.0)
+-                                        bb0 = cutlass.Float32(0.0)
+-                                        bb1 = cutlass.Float32(0.0)
+-                                        for _pb in cutlass.range_constexpr(2):
+-                                            tr_ci = (
+-                                                Int32(_pb * 64)
+-                                                + (
+-                                                    (tr_chunk >> Int32(1))
+-                                                    << Int32(5)
++                                                tr_coord = tr_slice_col + tr_ci
++                                                tr_scale = (
++                                                    task_expert_idx
++                                                    * (Int32(6) * tr_isz)
++                                                    + tr_slot * tr_isz
++                                                    + tr_coord
+                                                 )
+-                                                + tr_chunk_lane * Int32(4)
+-                                            )
+-                                            p0 = tr_pre[_sl * 8 + _pb * 4]
+-                                            p1 = tr_pre[_sl * 8 + _pb * 4 + 1]
+-                                            p2 = tr_pre[_sl * 8 + _pb * 4 + 2]
+-                                            p3 = tr_pre[_sl * 8 + _pb * 4 + 3]
+-                                            if tr_slot != Int32(0):
+-                                                p0 = cutlass.Float32(
+-                                                    sC[tr_row, tr_ci, epi_buffer]
++                                                h0 = h0 * cutlass.Float32(
++                                                    trellis_rotations[tr_scale]
+                                                 )
+-                                                p1 = cutlass.Float32(
+-                                                    sC[
+-                                                        tr_row,
+-                                                        tr_ci + Int32(1),
+-                                                        epi_buffer,
++                                                h1 = h1 * cutlass.Float32(
++                                                    trellis_rotations[
++                                                        tr_scale + Int32(1)
+                                                     ]
+                                                 )
+-                                                p2 = cutlass.Float32(
+-                                                    sC[
+-                                                        tr_row,
+-                                                        tr_ci + Int32(2),
+-                                                        epi_buffer,
++                                                h2 = h2 * cutlass.Float32(
++                                                    trellis_rotations[
++                                                        tr_scale + Int32(2)
+                                                     ]
+                                                 )
+-                                                p3 = cutlass.Float32(
+-                                                    sC[
+-                                                        tr_row,
+-                                                        tr_ci + Int32(3),
+-                                                        epi_buffer,
++                                                h3 = h3 * cutlass.Float32(
++                                                    trellis_rotations[
++                                                        tr_scale + Int32(3)
+                                                     ]
+                                                 )
+-                                            h0, h1, h2, h3 = _w4a8_had128_quad(
+-                                                p0, p1, p2, p3, tr_lane
+-                                            )
+-                                            tr_coord = tr_slice_col + tr_ci
+-                                            tr_scale = (
++                                                h0, h1, h2, h3 = _w4a8_had128_quad(
++                                                    h0, h1, h2, h3, tr_lane
++                                                )
++                                                tr_sign = (
++                                                    task_expert_idx
++                                                    * (Int32(6) * tr_isz)
++                                                    + Int32(3) * tr_isz
++                                                    + (
++                                                        tr_slice_col
++                                                        + tr_slice_col
++                                                        + Int32(_pb * 128)
++                                                    )
++                                                    + tr_lane * Int32(4)
++                                                )
++                                                h0 = h0 * cutlass.Float32(
++                                                    trellis_rotations[tr_sign]
++                                                )
++                                                h1 = h1 * cutlass.Float32(
++                                                    trellis_rotations[
++                                                        tr_sign + Int32(1)
++                                                    ]
++                                                )
++                                                h2 = h2 * cutlass.Float32(
++                                                    trellis_rotations[
++                                                        tr_sign + Int32(2)
++                                                    ]
++                                                )
++                                                h3 = h3 * cutlass.Float32(
++                                                    trellis_rotations[
++                                                        tr_sign + Int32(3)
++                                                    ]
++                                                )
++                                                s0 = self._gated_activation_value(
++                                                    h0, h1
++                                                )
++                                                s1 = self._gated_activation_value(
++                                                    h2, h3
++                                                )
++                                                if cutlass.const_expr(_pb == 0):
++                                                    aa0 = s0
++                                                    aa1 = s1
++                                                else:
++                                                    bb0 = s0
++                                                    bb1 = s1
++                                            src0 = (tr_lane & Int32(15)) << Int32(1)
++                                            src1 = src0 + Int32(1)
++                                            av0 = cute.arch.shuffle_sync(aa0, src0)
++                                            av1 = cute.arch.shuffle_sync(aa1, src0)
++                                            av2 = cute.arch.shuffle_sync(aa0, src1)
++                                            av3 = cute.arch.shuffle_sync(aa1, src1)
++                                            bv0 = cute.arch.shuffle_sync(bb0, src0)
++                                            bv1 = cute.arch.shuffle_sync(bb1, src0)
++                                            bv2 = cute.arch.shuffle_sync(bb0, src1)
++                                            bv3 = cute.arch.shuffle_sync(bb1, src1)
++                                            v0 = av0
++                                            v1 = av1
++                                            v2 = av2
++                                            v3 = av3
++                                            if tr_lane >= Int32(16):
++                                                v0 = bv0
++                                                v1 = bv1
++                                                v2 = bv2
++                                                v3 = bv3
++                                            tr_col = tr_slice_col + tr_lane * Int32(4)
++                                            tr_ub = (
+                                                 task_expert_idx
+                                                 * (Int32(6) * tr_isz)
+-                                                + tr_slot * tr_isz
+-                                                + tr_coord
+-                                            )
+-                                            h0 = h0 * cutlass.Float32(
+-                                                trellis_rotations[tr_scale]
+-                                            )
+-                                            h1 = h1 * cutlass.Float32(
+-                                                trellis_rotations[
+-                                                    tr_scale + Int32(1)
+-                                                ]
+-                                            )
+-                                            h2 = h2 * cutlass.Float32(
+-                                                trellis_rotations[
+-                                                    tr_scale + Int32(2)
+-                                                ]
+-                                            )
+-                                            h3 = h3 * cutlass.Float32(
+-                                                trellis_rotations[
+-                                                    tr_scale + Int32(3)
+-                                                ]
+-                                            )
+-                                            h0, h1, h2, h3 = _w4a8_had128_quad(
+-                                                h0, h1, h2, h3, tr_lane
+-                                            )
+-                                            tr_sign = (
++                                                + Int32(5) * tr_isz
++                                                + tr_col
++                                            )
++                                            v0 = v0 * cutlass.Float32(
++                                                trellis_rotations[tr_ub]
++                                            )
++                                            v1 = v1 * cutlass.Float32(
++                                                trellis_rotations[tr_ub + Int32(1)]
++                                            )
++                                            v2 = v2 * cutlass.Float32(
++                                                trellis_rotations[tr_ub + Int32(2)]
++                                            )
++                                            v3 = v3 * cutlass.Float32(
++                                                trellis_rotations[tr_ub + Int32(3)]
++                                            )
++                                            v0, v1, v2, v3 = _w4a8_had128_quad(
++                                                v0, v1, v2, v3, tr_lane
++                                            )
++                                            tr_dn = (
+                                                 task_expert_idx
+                                                 * (Int32(6) * tr_isz)
+-                                                + Int32(3) * tr_isz
+-                                                + (
+-                                                    tr_slice_col
+-                                                    + tr_slice_col
+-                                                    + Int32(_pb * 128)
+-                                                )
+-                                                + tr_lane * Int32(4)
+-                                            )
+-                                            h0 = h0 * cutlass.Float32(
+-                                                trellis_rotations[tr_sign]
+-                                            )
+-                                            h1 = h1 * cutlass.Float32(
+-                                                trellis_rotations[
+-                                                    tr_sign + Int32(1)
+-                                                ]
+-                                            )
+-                                            h2 = h2 * cutlass.Float32(
+-                                                trellis_rotations[
+-                                                    tr_sign + Int32(2)
+-                                                ]
+-                                            )
+-                                            h3 = h3 * cutlass.Float32(
+-                                                trellis_rotations[
+-                                                    tr_sign + Int32(3)
+-                                                ]
+-                                            )
+-                                            s0 = self._gated_activation_value(
+-                                                h0, h1
+-                                            )
+-                                            s1 = self._gated_activation_value(
+-                                                h2, h3
+-                                            )
+-                                            if cutlass.const_expr(_pb == 0):
+-                                                aa0 = s0
+-                                                aa1 = s1
+-                                            else:
+-                                                bb0 = s0
+-                                                bb1 = s1
+-                                        src0 = (tr_lane & Int32(15)) << Int32(1)
+-                                        src1 = src0 + Int32(1)
+-                                        av0 = cute.arch.shuffle_sync(aa0, src0)
+-                                        av1 = cute.arch.shuffle_sync(aa1, src0)
+-                                        av2 = cute.arch.shuffle_sync(aa0, src1)
+-                                        av3 = cute.arch.shuffle_sync(aa1, src1)
+-                                        bv0 = cute.arch.shuffle_sync(bb0, src0)
+-                                        bv1 = cute.arch.shuffle_sync(bb1, src0)
+-                                        bv2 = cute.arch.shuffle_sync(bb0, src1)
+-                                        bv3 = cute.arch.shuffle_sync(bb1, src1)
+-                                        v0 = av0
+-                                        v1 = av1
+-                                        v2 = av2
+-                                        v3 = av3
+-                                        if tr_lane >= Int32(16):
+-                                            v0 = bv0
+-                                            v1 = bv1
+-                                            v2 = bv2
+-                                            v3 = bv3
+-                                        tr_col = tr_slice_col + tr_lane * Int32(4)
+-                                        tr_ub = (
+-                                            task_expert_idx
+-                                            * (Int32(6) * tr_isz)
+-                                            + Int32(5) * tr_isz
+-                                            + tr_col
+-                                        )
+-                                        v0 = v0 * cutlass.Float32(
+-                                            trellis_rotations[tr_ub]
+-                                        )
+-                                        v1 = v1 * cutlass.Float32(
+-                                            trellis_rotations[tr_ub + Int32(1)]
+-                                        )
+-                                        v2 = v2 * cutlass.Float32(
+-                                            trellis_rotations[tr_ub + Int32(2)]
+-                                        )
+-                                        v3 = v3 * cutlass.Float32(
+-                                            trellis_rotations[tr_ub + Int32(3)]
+-                                        )
+-                                        v0, v1, v2, v3 = _w4a8_had128_quad(
+-                                            v0, v1, v2, v3, tr_lane
+-                                        )
+-                                        tr_dn = (
+-                                            task_expert_idx
+-                                            * (Int32(6) * tr_isz)
+-                                            + Int32(2) * tr_isz
+-                                            + tr_col
+-                                        )
+-                                        v0 = v0 * cutlass.Float32(
+-                                            trellis_rotations[tr_dn]
+-                                        )
+-                                        v1 = v1 * cutlass.Float32(
+-                                            trellis_rotations[tr_dn + Int32(1)]
+-                                        )
+-                                        v2 = v2 * cutlass.Float32(
+-                                            trellis_rotations[tr_dn + Int32(2)]
+-                                        )
+-                                        v3 = v3 * cutlass.Float32(
+-                                            trellis_rotations[tr_dn + Int32(3)]
+-                                        )
+-                                        v0, v1, v2, v3 = _w4a8_had128_quad(
+-                                            v0, v1, v2, v3, tr_lane
+-                                        )
+-                                        tr_c4 = tr_lane * Int32(4)
+-                                        sC[tr_row, tr_c4, epi_buffer] = (
+-                                            cutlass.BFloat16(v0)
+-                                        )
+-                                        sC[tr_row, tr_c4 + Int32(1), epi_buffer] = (
+-                                            cutlass.BFloat16(v1)
+-                                        )
+-                                        sC[tr_row, tr_c4 + Int32(2), epi_buffer] = (
+-                                            cutlass.BFloat16(v2)
+-                                        )
+-                                        sC[tr_row, tr_c4 + Int32(3), epi_buffer] = (
+-                                            cutlass.BFloat16(v3)
+-                                        )
+-                                cute.arch.fence_proxy("async.shared", space="cta")
+-                                self.epilog_sync_barrier.arrive_and_wait()
+-                            mx_blocks_tile = Int32(self.tile_shape_mnk[2] // 32)
+-                            quant_idx = Int32(tidx)
+-                            while quant_idx < epi_rows * mx_blocks_tile:
+-                                local_row = quant_idx // mx_blocks_tile
+-                                row = rows_offset + local_row
+-                                mx_block = quant_idx - local_row * mx_blocks_tile
+-                                block_start = mx_block * Int32(32)
+-                                values = cute.make_rmem_tensor((32,), cutlass.Float32)
+-                                block_max = cutlass.Float32(0.0)
+-                                for elem_idx in cutlass.range_constexpr(32):
+-                                    value = cutlass.Float32(
+-                                        sC[
+-                                            local_row,
+-                                            block_start + elem_idx,
+-                                            epi_buffer,
+-                                        ]
++                                                + Int32(2) * tr_isz
++                                                + tr_col
++                                            )
++                                            v0 = v0 * cutlass.Float32(
++                                                trellis_rotations[tr_dn]
++                                            )
++                                            v1 = v1 * cutlass.Float32(
++                                                trellis_rotations[tr_dn + Int32(1)]
++                                            )
++                                            v2 = v2 * cutlass.Float32(
++                                                trellis_rotations[tr_dn + Int32(2)]
++                                            )
++                                            v3 = v3 * cutlass.Float32(
++                                                trellis_rotations[tr_dn + Int32(3)]
++                                            )
++                                            v0, v1, v2, v3 = _w4a8_had128_quad(
++                                                v0, v1, v2, v3, tr_lane
++                                            )
++                                            tr_c4 = tr_lane * Int32(4)
++                                            sC[tr_row, tr_c4, epi_buffer] = (
++                                                cutlass.BFloat16(v0)
++                                            )
++                                            sC[tr_row, tr_c4 + Int32(1), epi_buffer] = (
++                                                cutlass.BFloat16(v1)
++                                            )
++                                            sC[tr_row, tr_c4 + Int32(2), epi_buffer] = (
++                                                cutlass.BFloat16(v2)
++                                            )
++                                            sC[tr_row, tr_c4 + Int32(3), epi_buffer] = (
++                                                cutlass.BFloat16(v3)
++                                            )
++                                    cute.arch.fence_proxy("async.shared", space="cta")
++                                    self.epilog_sync_barrier.arrive_and_wait()
++                                mx_blocks_tile = Int32(self.tile_shape_mnk[2] // 32)
++                                quant_idx = Int32(tidx)
++                                while quant_idx < epi_rows * mx_blocks_tile:
++                                    local_row = quant_idx // mx_blocks_tile
++                                    row = rows_offset + local_row
++                                    mx_block = quant_idx - local_row * mx_blocks_tile
++                                    block_start = mx_block * Int32(32)
++                                    values = cute.make_rmem_tensor((32,), cutlass.Float32)
++                                    block_max = cutlass.Float32(0.0)
++                                    for elem_idx in cutlass.range_constexpr(32):
++                                        value = cutlass.Float32(
++                                            sC[
++                                                local_row,
++                                                block_start + elem_idx,
++                                                epi_buffer,
++                                            ]
++                                        )
++                                        values[elem_idx] = value
++                                        block_max = fmax_f32(block_max, fabs_f32(value))
++                                    if cutlass.const_expr(self.w4a8_trellis):
++                                        payload, mx_scale_byte = self._quantize_mx(_w4a8_trellis_permute_k32(values),
++                                        block_max,)
++                                    else:
++                                        payload, mx_scale_byte = self._quantize_mx(values, block_max)
++                                    pay_addr = (
++                                        sa_flat_addr
++                                        + row * Int32(self.tile_shape_mnk[2])
++                                        + block_start
+                                     )
+-                                    values[elem_idx] = value
+-                                    block_max = fmax_f32(block_max, fabs_f32(value))
+-                                if cutlass.const_expr(self.w4a8_trellis):
+-                                    payload, mx_scale_byte = self._quantize_mx(_w4a8_trellis_permute_k32(values),
+-                                    block_max,)
+-                                else:
+-                                    payload, mx_scale_byte = self._quantize_mx(values, block_max)
+-                                pay_addr = (
+-                                    sa_flat_addr
+-                                    + row * Int32(self.tile_shape_mnk[2])
+-                                    + block_start
+-                                )
+-                                for word_idx in cutlass.range_constexpr(8):
+-                                    st_shared_u32(
+-                                        pay_addr + Int32(word_idx * 4),
+-                                        payload[word_idx],
++                                    for word_idx in cutlass.range_constexpr(8):
++                                        st_shared_u32(
++                                            pay_addr + Int32(word_idx * 4),
++                                            payload[word_idx],
++                                        )
++                                    st_shared_u8(
++                                        sfa_base_addr + row * mx_blocks_tile + mx_block,
++                                        Uint8(mx_scale_byte & Uint32(0xFF)),
+                                     )
+-                                st_shared_u8(
+-                                    sfa_base_addr + row * mx_blocks_tile + mx_block,
+-                                    Uint8(mx_scale_byte & Uint32(0xFF)),
+-                                )
+-                                quant_idx += Int32(
+-                                    self.num_mma_warps * self.num_threads_per_warp
+-                                )
++                                    quant_idx += Int32(
++                                        self.num_mma_warps * self.num_threads_per_warp
++                                    )
+ 
+                         cute.arch.fence_proxy("async.shared", space="cta")
+                         self.epilog_sync_barrier.arrive_and_wait()
+--- active/packet_impl.py
++++ candidate/packet_impl.py
+@@ -5,7 +5,7 @@
+     if not (_key.startswith("__") and _key.endswith("__")):
+         globals()[_key] = _value
+ from .packet_silu import MoEDynamicKernelSilu as Task3MappedSilu
+-from .packet_layout import PacketLayout, validate_views
++from packed_fp8_transport_research.fused.packet_layout import PacketLayout, validate_views
+ _DYNAMIC_KERNEL_CACHE = {}
+ register_program_cache(_DYNAMIC_KERNEL_CACHE)
+ 
+@@ -705,7 +705,7 @@
+     # The key is also the program's compile spec, so every element is spelled
+     # canonically: values that compare equal must serialize identically.
+     cache_key = (
+-        "packet-strided-v1",
++        "packet-regquant-v1",
+         str(quant_mode),
+         "dynamic",
+         int(E),
+@@ -798,6 +798,8 @@
+     if quant_mode != "w4a8_mx" or activation != "silu" or external_route_plan or deterministic_output:
+         raise ValueError("Fused EP map kernel requires atomic MXFP4 SiLU with internal routing")
+     kernel = Task3MappedSilu(**kernel_kwargs)
++    if not kernel.task3_register_quant:
++        raise ValueError("Register-quant gate resolved to an ineligible kernel")
+     if is_w4a8:
+         launch = _DynamicMoEW4A8Launch(
+             kernel,
+@@ -1064,7 +1066,7 @@
+             else ()
+         ),
+         compile_spec=KernelCompileSpec.from_key(
+-            "integration.task3_agrs_packet_strided.dynamic",
++            "integration.task3_regquant_packet_v1.dynamic",
+             1,
+             cache_key,
+         ),
+@@ -1490,7 +1492,7 @@
+ 
+ 
+ @torch.library.custom_op(
+-    "task3_agrs_packet::dynamic_launch",
++    "task3_regquant_packet_v1::dynamic_launch",
+     # Only caller-owned execution buffers are writable. Marking every operand
+     # mutable increments canonical weight/scale versions even though the GPU
+     # only reads them, invalidating preparation-time scale metadata.
+@@ -1819,7 +1821,7 @@
+         if weights.dynamic_down_sf is not None
+         else weights.down_sf
+     )
+-    torch.ops.task3_agrs_packet.dynamic_launch(
++    torch.ops.task3_regquant_packet_v1.dynamic_launch(
+         workspace.packed_a_view,
+         workspace.packed_a_flat,
+         workspace.scale_flat,

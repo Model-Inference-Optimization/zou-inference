@@ -1,0 +1,30 @@
+{
+  "CPU_validated": true,
+  "launched": false,
+  "GPU_qualified": false,
+  "pins": {
+    "configs/pp4-k4-stagger-002.json": "3e9e0c3972a515e88e9b05eb6a5ef3b0b876d9a4c61876a51a041b3016850f85",
+    "scripts/launch_pp4_stagger_002.py": "f13971c262451aec2fb7ad00831872c90b6626fc6d13721d2697f151f9e3719e",
+    "scripts/pp4_stagger_canary_002.py": "2a43f45906f75b07d9e11a8e2e3f775231442941831e9c87fb7cc7bc34d6c248",
+    "runtime/patches/c64_pp_stagger_v2/metadata.py": "f1f32e93bc89372906d975efd4b028d45d5ffefc021f78c3b33f51f735bf59a6",
+    "runtime/patches/c64_pp_stagger_v2/scheduler.py": "3cfb8ec2e908f0492cbd67c3b2f7ce69576afbb5248d24726e733496f033380f",
+    "runtime/patches/c64_pp_stagger_v2/verify_cpu.py": "00431bbd1e8e719532dc46013fb619692cd88db1b999762bda208a00af43c60f",
+    "runtime/patches/c64_pp_stagger_v2/__init__.py": "ebd8ee9fa421d87bdf8be44eee88f3132fed6995f1a3790a9e405c9c526bc02b",
+    "runtime/patches/c64_pp_stagger_v2/source.py": "1ada788fd30d83986acfdd14bbe24174b5d3ee39765f136fba883c8f2ae54e19",
+    "runtime/patches/c64_pp_stagger_v2/validate_config_cpu.py": "a4cc6a84c1538470e0a7c379f426d4f2af9454e3034b7ddcc1d879fbe571b92f",
+    "runtime/patches/c64_pp_stagger_v2/fixture-pin.json": "ba2d75e8834dd33db4c4044233e6f87e84708f37bdff8c2edc33fb622cf3d6a2",
+    "runtime/patches/c64_pp_stagger_v2/cpu-evidence.json": "c913af81441da69db24d0b9f565ae4d5ad54d04f72de22c675a620c20216366e",
+    "runtime/patches/c64_pp_stagger_v2/cpu-config-evidence.json": "932f463236686d0970264404050a33da736e1aace45bc79c7d0586292c7f9ee3",
+    "runtime/patches/c64_pp_workspace/capacity.py": "4e1f3fdf74c90b89f0f85754212db6261ed03815c9cd744ec425a3b352fea820",
+    "runtime/patches/c64_pp_stagger_v2/README.md": "d5ec78e50e85ed05a4f4f04fd85120c0ef08782418dcd015080a0f5962c4f2de"
+  },
+  "scheduler_cap": 16,
+  "native_schedule_unchanged_except_complete_decode_cap": true,
+  "source_pins": {
+    "vllm/v1/core/sched/scheduler.py": "7dada16d9fe3e72a00da95dd4949c3b705d47b58056077fa0defd582ea593a45",
+    "vllm/v1/core/sched/async_scheduler.py": "62b9d1d67e3df8c4c5194ddf237dd5d02a03af8b60c12d4ec5bee5d865212726",
+    "vllm/v1/request.py": "8f98093de8e61138a444ab3dfdb1a1cc77bced2d11363cf144a054fdae89c204"
+  },
+  "no_model_or_GPU_actions": true,
+  "preparation_note": "Same CPUvalidatedcap16source with renamed evidence paths and shortened IPCdir;001failedbeforeGPU"
+}

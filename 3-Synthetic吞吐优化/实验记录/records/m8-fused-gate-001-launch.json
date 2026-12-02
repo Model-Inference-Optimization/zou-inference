@@ -1,0 +1,17 @@
+{
+  "pid": 1017572,
+  "argv": [
+    "taskset",
+    "-c",
+    "0-95",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-u",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--nproc_per_node=4",
+    "--master_port=29615",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py"
+  ],
+  "utc": "2026-11-29T07:50:09.688418+00:00"
+}

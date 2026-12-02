@@ -1,0 +1,29 @@
+{
+  "CPU_validated": true,
+  "launched": false,
+  "GPU_qualified": false,
+  "pins": {
+    "configs/pp4-k4-stagger-001.json": "b3ee3dd2fb6d63c596c121314147f32a8842777ba131f19f7f975538e57b7955",
+    "scripts/launch_pp4_stagger.py": "4ab809e0740e11269105a76fe649fe86dac9dca06c39853b30494144503acea9",
+    "scripts/pp4_stagger_canary.py": "9a84bfa91aab3433492a4c9923b3f31169ceb8673eedb771abb6d0d1deb84560",
+    "runtime/patches/c64_pp_stagger/metadata.py": "8f1a4155d58d4dc863f77b61b6242c0f180e18782a627fde7be7e6abc35fb3d4",
+    "runtime/patches/c64_pp_stagger/scheduler.py": "354f7950053a79e01a79a9127cf6a9535186e166606df2b7eaa4614b89de93d0",
+    "runtime/patches/c64_pp_stagger/verify_cpu.py": "00431bbd1e8e719532dc46013fb619692cd88db1b999762bda208a00af43c60f",
+    "runtime/patches/c64_pp_stagger/__init__.py": "ebd8ee9fa421d87bdf8be44eee88f3132fed6995f1a3790a9e405c9c526bc02b",
+    "runtime/patches/c64_pp_stagger/source.py": "1ada788fd30d83986acfdd14bbe24174b5d3ee39765f136fba883c8f2ae54e19",
+    "runtime/patches/c64_pp_stagger/validate_config_cpu.py": "7a47b3266494aa7a3ee6bcf9ff4721370fb4d8487e4dd42abac9a8ea77e31964",
+    "runtime/patches/c64_pp_stagger/fixture-pin.json": "ba2d75e8834dd33db4c4044233e6f87e84708f37bdff8c2edc33fb622cf3d6a2",
+    "runtime/patches/c64_pp_stagger/cpu-evidence.json": "c913af81441da69db24d0b9f565ae4d5ad54d04f72de22c675a620c20216366e",
+    "runtime/patches/c64_pp_stagger/cpu-config-evidence.json": "6f0d728d2c9ec185f5c6ca158846c0d95c7c5bf84223109e5a0f6f288760879a",
+    "runtime/patches/c64_pp_workspace/capacity.py": "4e1f3fdf74c90b89f0f85754212db6261ed03815c9cd744ec425a3b352fea820",
+    "runtime/patches/c64_pp_stagger/README.md": "d5ec78e50e85ed05a4f4f04fd85120c0ef08782418dcd015080a0f5962c4f2de"
+  },
+  "scheduler_cap": 16,
+  "native_schedule_unchanged_except_complete_decode_cap": true,
+  "source_pins": {
+    "vllm/v1/core/sched/scheduler.py": "7dada16d9fe3e72a00da95dd4949c3b705d47b58056077fa0defd582ea593a45",
+    "vllm/v1/core/sched/async_scheduler.py": "62b9d1d67e3df8c4c5194ddf237dd5d02a03af8b60c12d4ec5bee5d865212726",
+    "vllm/v1/request.py": "8f98093de8e61138a444ab3dfdb1a1cc77bced2d11363cf144a054fdae89c204"
+  },
+  "no_model_or_GPU_actions": true
+}

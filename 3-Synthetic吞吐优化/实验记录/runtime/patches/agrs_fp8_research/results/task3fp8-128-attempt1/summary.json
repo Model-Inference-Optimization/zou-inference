@@ -1,0 +1,109 @@
+{
+  "status": "gpu_operator_canary_passed",
+  "model_score": null,
+  "measurement": "synthetic single GPU; source quant+byte frontend; no collective/no model",
+  "source_quant_normal_oracle": "bitwise payload+scale",
+  "zero_block": "all-zero payload and scale0",
+  "records": [
+    {
+      "tokens": 128,
+      "geometry": {
+        "E": 256,
+        "local_E": 64,
+        "H": 4096,
+        "I": 2048,
+        "topk": 6
+      },
+      "plan": {
+        "strategy": "ownership",
+        "tokens": 128,
+        "topk": 6,
+        "global_experts": 256,
+        "local_experts": 64,
+        "full_route_capacity": 768,
+        "expected_local_routes": 192,
+        "native_backend": "dynamic",
+        "native_tile_m": 16,
+        "selected_backend": "dynamic",
+        "selected_tile_m": 16,
+        "selected_route_mode": "grouped"
+      },
+      "checks": {
+        "random": {
+          "finite": true,
+          "relative_l2": 0.008621332235634327,
+          "cosine": 0.9999628663063049
+        },
+        "zero_blocks": {
+          "finite": true,
+          "relative_l2": 0.00878559798002243,
+          "cosine": 0.9999613761901855
+        },
+        "nonlocal_only": {
+          "finite": true,
+          "relative_l2": 0.0,
+          "cosine": 1.0
+        },
+        "invalid_global": {
+          "finite": true,
+          "relative_l2": 0.0,
+          "cosine": 1.0
+        },
+        "skew_to_one": {
+          "finite": true,
+          "relative_l2": 0.013117617927491665,
+          "cosine": 0.9999139308929443
+        },
+        "graph_mutation_1": {
+          "finite": true,
+          "relative_l2": 0.008758711628615856,
+          "cosine": 0.9999617338180542
+        },
+        "graph_mutation_2": {
+          "finite": true,
+          "relative_l2": 0.008669058792293072,
+          "cosine": 0.9999624490737915
+        }
+      },
+      "reference_graph": {
+        "median_ms": 0.564185619354248,
+        "samples_ms": [
+          0.5692031860351563,
+          0.5637760162353516,
+          0.564185619354248,
+          0.5638720035552979,
+          0.5657983779907226
+        ]
+      },
+      "prequant_including_source_quant_graph": {
+        "median_ms": 0.5681791782379151,
+        "samples_ms": [
+          0.5681791782379151,
+          0.5675136089324951,
+          0.5671807765960694,
+          0.5689536094665527,
+          0.5690944194793701
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "status": "source_generated_not_gpu_compiled",
+    "fc1_quant_regions_replaced": 4,
+    "input_layout": "uint8[M,K] E4M3 + uint8[M,K/32] UE8M0",
+    "fc2": "unchanged native intrinsic",
+    "upstream_sha256": {
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/b12x_research/fusion_research/task3_dynamic_mapped.py": "35eab4b397ec9884d0cdb44490ea58225f015998eafdc480b1d1531662844a46",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/b12x_research/fusion_research/task3_silu_mapped.py": "a94cba85936c5e61dcd0dec4cc366269c9afce01754d226a7e1279a1e8cf70c0",
+      "/home/zoujiarui/aiinfra/task4/runtime/patches/b12x_research/fusion_research/task3_fusion_impl.py": "b645afd126c9b9f88631900b8ee5800209d4522d9255fe5cf5f1ffdf7313e2d9",
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/moe/fused_moe/_impl.py": "fdd204b790df0e237f52f1c2a754cc4e0433b701a7aacc20d8a0896c34a7b49e",
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b"
+    },
+    "output_sha256": {
+      "task3_fp8_dynamic.py": "e4e20b10ca829f86ff39d73fa0b884a32399a1e3031ddf32714540de954a4f82",
+      "task3_fp8_silu.py": "6b80d77a508ff33f1ee64397f7a7f8aeb439ffbd63f696c0574c07610fd4c381",
+      "task3_fp8_impl.py": "fb716ca1bdf366b8e8501344e2b20bea4e8ea424544957240e1a421d98d476b9"
+    }
+  },
+  "harness_sha256": "1bae963d3b631ab9fec852683eaf4b41230996a5612bf61983717839637896af"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "gpu_execution": false,
+  "reference_path": "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py",
+  "reference_sha256": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+  "checked_variants": [
+    "reference6",
+    "mask_before6",
+    "bfi16",
+    "shift64"
+  ],
+  "case_counts": {
+    "bit_basis": 33,
+    "exhaustive_two_bytes": 393216,
+    "all_nibble_pairs": 7168,
+    "nibble_basis": 128,
+    "patterns_and_random": 20010
+  },
+  "total_inputs": 420555,
+  "actual_ptx_bodies_interpreted_for_nibble_pairs_basis_and_random": true,
+  "all_u32_proof": "Each actual PTX body uses only constant bit routing, constant masks, OR and BFI overwrite, with no dynamic bit selectors or carries. Each output bit is therefore an OR of a fixed subset of input bits. Zero and all 32 one-hot inputs match the direct map, proving each subset is the required singleton or empty for every u32. PRMT selectors are <8, so no sign replication occurs.",
+  "elapsed_seconds": 3.1617298100609332
+}

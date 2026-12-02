@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "status": "cpu_correlated_analysis_complete",
+  "phase_declared": "steady_decode",
+  "gpu_work_executed": false,
+  "baseline": [
+    {
+      "cpu_semantic_anchors": {},
+      "join_coverage": {
+        "gpu_with_runtime_correlation": 17632,
+        "gpu_with_cpu_owner": 352,
+        "gpu_external_id": 232,
+        "cuda_correlation_to_cpu_interval_ancestry": 120,
+        "no_cpu_join": 17280
+      },
+      "devices": [
+        {
+          "device": "0",
+          "gpu_events": 17632,
+          "gpu_sum_us": 548758.681,
+          "gpu_union_us": 496400.39208984375,
+          "gpu_envelope_us": 507066.8203125,
+          "strict_attributed_event_fraction": 0.0,
+          "strict_attributed_summed_duration_fraction": 0.0,
+          "stages": {
+            "unattributed": {
+              "count": 432,
+              "sum_us": 8844.561,
+              "median_us": 1.984,
+              "p95_us": 54.272,
+              "max_us": 739.521,
+              "union_us": 8834.13134765625,
+              "evidence": [
+                {
+                  "event_index": 4742,
+                  "device": "0",
+                  "name": "Memcpy HtoD (Pinned -> Device)",
+                  "ts": 3620328688072.958,
+                  "dur": 0.672,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 381449,
+                  "cuda_correlation": 14710409,
+                  "runtime_name": "cudaMemcpyAsync",
+                  "runtime_external_id": 381449,
+                  "cpu_external_id": 381449,
+                  "cpu_anchor": "aten::copy_",
+                  "cpu_ancestry": [
+                    "aten::copy_",
+                    "aten::_to_copy",
+                    "aten::to",
+                    "execute_context_0(0)_generation_32(128)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 4750,
+                  "device": "0",
+                  "name": "_zero_kv_blocks_kernel",
+                  "ts": 3620328688177.47,
+                  "dur": 30.208,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "cuda_correlation_to_cpu_interval_ancestry",
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710424,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": null,
+                  "cpu_external_id": 381441,
+                  "cpu_anchor": "execute_context_0(0)_generation_32(128)",
+                  "cpu_ancestry": [
+                    "execute_context_0(0)_generation_32(128)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 4754,
+                  "device": "0",
+                  "name": "_apply_write_kernel",
+                  "ts": 3620328688315.775,
+                  "dur": 4.704,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "cuda_correlation_to_cpu_interval_ancestry",
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710449,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": null,
+                  "cpu_external_id": 381441,
+                  "cpu_anchor": "execute_context_0(0)_generation_32(128)",
+                  "cpu_ancestry": [
+                    "execute_context_0(0)_generation_32(128)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 4758,
+                  "device": "0",
+                  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)",
+                  "ts": 3620328690570.722,
+                  "dur": 0.864,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 381620,
+                  "cuda_correlation": 14710462,
+                  "runtime_name": "cudaLaunchKernel",
+                  "runtime_external_id": 381620,
+                  "cpu_external_id": 381620,
+                  "cpu_anchor": "aten::fill_",
+                  "cpu_ancestry": [
+                    "aten::fill_",
+                    "execute_context_0(0)_generation_32(128)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 4768,
+                  "device": "0",
+                  "name": "Memcpy HtoD (Pinned -> Device)",
+                  "ts": 3620328690679.394,
+                  "dur": 0.288,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 381631,
+                  "cuda_correlation": 14710492,
+                  "runtime_name": "cudaMemcpyAsync",
+                  "runtime_external_id": 381631,
+                  "cpu_external_id": 381631,
+                  "cpu_anchor": "aten::copy_",
+                  "cpu_ancestry": [
+                    "aten::copy_",
+                    "aten::_to_copy",
+                    "aten::to",
+                    "execute_context_0(0)_generation_32(128)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                }
+              ],
+              "cpu_invocations": 240
+            },
+            "opaque_graph": {
+              "count": 17200,
+              "sum_us": 539914.12,
+              "median_us": 5.088,
+              "p95_us": 134.849,
+              "max_us": 735.264,
+              "union_us": 487566.2607421875,
+              "evidence": [
+                {
+                  "event_index": 4916,
+                  "device": "0",
+                  "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                  "ts": 3620328692735.557,
+                  "dur": 1.248,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710966,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2510,
+                    10780367912960
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 4918,
+                  "device": "0",
+                  "name": "void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)",
+                  "ts": 3620328692739.493,
+                  "dur": 2.688,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710966,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2510,
+                    10780367912961
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 4920,
+                  "device": "0",
+                  "name": "void deep_gemm::sm120_tf32_hc_prenorm_gemm_impl<24u, 4096u, 128u, 32u, 64u, 16u, 4u, 256u, 128u>(unsigned int, CUtensorMap_st, CUtensorMap_st, float*, float*, long, long)",
+                  "ts": 3620328692742.469,
+                  "dur": 5.12,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710966,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2510,
+                    10780367912962
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 4922,
+                  "device": "0",
+                  "name": "mhc_pre_big_fuse_broadcast_with_norm_tilelang_kernel",
+                  "ts": 3620328692747.909,
+                  "dur": 4.64,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710966,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2510,
+                    10780367912963
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 4924,
+                  "device": "0",
+                  "name": "void per_token_group_quant_8bit_packed_register_kernel<c10::BFloat16, c10::Float8_e4m3fn, 128, 16, 1>(c10::BFloat16 const*, void*, unsigned int*, int, int, int, int, int, long, float, float, float)",
+                  "ts": 3620328692752.709,
+                  "dur": 1.728,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 14710966,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2510,
+                    10780367912964
+                  ],
+                  "opaque_graph": true
+                }
+              ],
+              "cpu_invocations": 0
+            }
+          },
+          "name_only_hypotheses_NOT_attribution": {
+            "name_only_ag": {
+              "count": 368,
+              "sum_us": 45508.289,
+              "median_us": 122.672,
+              "p95_us": 134.849,
+              "max_us": 358.529
+            },
+            "name_only_moe": {
+              "count": 368,
+              "sum_us": 216066.373,
+              "median_us": 590.9929999999999,
+              "p95_us": 644.544,
+              "max_us": 668.097
+            },
+            "name_only_rs": {
+              "count": 368,
+              "sum_us": 50070.572,
+              "median_us": 128.368,
+              "p95_us": 177.985,
+              "max_us": 219.968
+            }
+          }
+        }
+      ],
+      "declared_activation_transport": "bf16",
+      "graph_node_conflicts": 0,
+      "source": "/home/zoujiarui/aiinfra/task4/results/profiles/20261112T095519Z-profile-hot-c128-553c50fb_dp0_pp0_tp0_dcp0_ep0_rank0.1794477355307362921.pt.trace.json.gz",
+      "sha256": "53aa667098e55d6dc3871fdd86b5c3ab6e986bebf7d4ec8fafa3b9a37bbb3897",
+      "file_bytes": 1265952
+    }
+  ],
+  "candidate": [],
+  "comparison": [
+    {
+      "set": "baseline",
+      "trace": "/home/zoujiarui/aiinfra/task4/results/profiles/20261112T095519Z-profile-hot-c128-553c50fb_dp0_pp0_tp0_dcp0_ep0_rank0.1794477355307362921.pt.trace.json.gz",
+      "device": "0",
+      "strict_duration_coverage": 0.0,
+      "source_quant_cpu_calls": 0,
+      "stages": {
+        "unattributed": {
+          "count": 432,
+          "sum_us": 8844.561,
+          "median_us": 1.984,
+          "per_cpu_invocation_us": 36.8523375
+        },
+        "opaque_graph": {
+          "count": 17200,
+          "sum_us": 539914.12,
+          "median_us": 5.088,
+          "per_cpu_invocation_us": null
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Ownership requires external-ID/correlation plus CPU ancestry; GPU names only refine collective kind after MoE ownership is proven.",
+    "Opaque graph launches cannot recover missing node CPU attribution. Name-only hypotheses are separate and must not be quoted as strict attribution.",
+    "Graph context/node identity is propagated only within the same trace; cross-process or cross-trace graph ID matching is forbidden.",
+    "AG tensor dtype is inferred only from a source-quant op inside the exact MoE call or explicit declared run contract; raw traces may not contain operand byte counts.",
+    "Summed GPU durations and interval unions are distinct. Neither is a full model critical path or accepted throughput score.",
+    "Compare identical workload/phase/window policy; normalization per CPU invocation does not repair mismatched workloads."
+  ]
+}

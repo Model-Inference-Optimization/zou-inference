@@ -1,0 +1,126 @@
+[
+  {
+    "request": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain the difference between tensor parallelism and expert parallelism in two sentences."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 64,
+      "stream": false,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-b3366474ea8720b2",
+      "object": "chat.completion",
+      "created": 1794994014,
+      "model": "deepseek-v4-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Tensor parallelism splits a single model's weights and computations across multiple devices, requiring frequent all-to-all communication for every layer's activations. Expert parallelism, used in Mixture-of-Experts models, distributes different expert sub-networks across devices, routing only a subset of tokens to each expert, which reduces communication but introduces",
+            "refusal": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null,
+          "weight_versions": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.34.0rc1.dev302+gbe47189f3-dp4-ep-bb50d0a7",
+      "usage": {
+        "prompt_tokens": 17,
+        "total_tokens": 81,
+        "completion_tokens": 64,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "ec_transfer_params": null,
+      "metrics": null
+    },
+    "seconds": 0.8696472644805908
+  },
+  {
+    "request": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write a Python function that computes the sum of the squares of a list."
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 64,
+      "stream": false,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-acbc13b67127cfea",
+      "object": "chat.completion",
+      "created": 1794994015,
+      "model": "deepseek-v4-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Here's a Python function that computes the sum of squares of a list:\n\n```python\ndef sum_of_squares(numbers):\n    \"\"\"\n    Compute the sum of squares of a list of numbers.\n    \n    Args:\n        numbers: A list of numbers (int or float)\n    \n    Returns:\n        The sum of squares",
+            "refusal": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null,
+          "weight_versions": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.34.0rc1.dev302+gbe47189f3-dp4-ep-bb50d0a7",
+      "usage": {
+        "prompt_tokens": 19,
+        "total_tokens": 83,
+        "completion_tokens": 64,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "ec_transfer_params": null,
+      "metrics": null
+    },
+    "seconds": 2.198399066925049
+  }
+]

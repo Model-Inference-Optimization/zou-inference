@@ -1,0 +1,53 @@
+{
+  "comparisons": {
+    "short-repeat": {
+      "exact_equal": false,
+      "equal_prefix_tokens": 8,
+      "compared_tokens": 128,
+      "first_mismatch": {
+        "index": 8,
+        "current": 344,
+        "reference": 769
+      }
+    },
+    "short-after-c64": {
+      "exact_equal": false,
+      "equal_prefix_tokens": 1,
+      "compared_tokens": 128,
+      "first_mismatch": {
+        "index": 1,
+        "current": 1990,
+        "reference": 18222
+      }
+    },
+    "tp4-k5-native-002": {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/tp4-k5-native-002/canary-local-v2-01/short/0.json",
+      "sha256": "c4d0440f9e15d2260635559eca292fcb34fa5e11304963cda82ef808abefa0a5",
+      "comparison": {
+        "exact_equal": false,
+        "equal_prefix_tokens": 1,
+        "compared_tokens": 128,
+        "first_mismatch": {
+          "index": 1,
+          "current": 18222,
+          "reference": 1990
+        }
+      }
+    },
+    "dp2tp2-k4-native-001": {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/dp2tp2-k4-native-001/canary-local-v2-01/short/0.json",
+      "sha256": "4d58e965d25a7595252f85fa0d0a74543da0870811d49e037980733b6ffc0a89",
+      "comparison": {
+        "exact_equal": false,
+        "equal_prefix_tokens": 6,
+        "compared_tokens": 128,
+        "first_mismatch": {
+          "index": 6,
+          "current": 1660,
+          "reference": 270
+        }
+      }
+    }
+  },
+  "interpretation": "Exact-token diagnostics only. Different parallel reduction order, batch shape, and speculative topology may diverge; mismatch requires review and does not alone prove a bug. Success/acceptance rate does not establish numerical or model-quality equivalence."
+}

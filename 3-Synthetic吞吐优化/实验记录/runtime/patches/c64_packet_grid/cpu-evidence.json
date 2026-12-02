@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "scope": "CPU wrapper and real pinned-source ABI only",
+  "cuda_initialized": false,
+  "GPU_numerical_qualified": false,
+  "cases": 294,
+  "allowed_caps": [
+    188,
+    256,
+    320
+  ],
+  "selected_rows": [
+    128,
+    140,
+    160,
+    180,
+    192,
+    200,
+    220,
+    224,
+    240,
+    256,
+    260,
+    280,
+    300,
+    320,
+    340,
+    360,
+    380,
+    384
+  ],
+  "source_pins": {
+    "packet_impl.py": "0e3721cff6ae8ac92614d4c2c9754587642f7cf20de54d1f78ec19587c499693",
+    "packet_dynamic.py": "ead9c44dd912330f91e1c085b62befbfd7fa415d5799b1bbe8cea70224a95e07",
+    "packet_silu.py": "efa1c74f13947e6e01f8e06f30b80288276233b12137d79485f58aa3ddc365d7"
+  },
+  "runtime_abi": {
+    "runtime_return_passed_to_compiled": true,
+    "grid_from_runtime_ctas": true,
+    "barrier_from_actual_gridDim_z": true,
+    "resident_barrier_calls": 6
+  },
+  "extension_parent_before_install": true,
+  "source_hashes": {
+    "runtime.py": "62d211bd682e467c9b7303dae67bd643040390ab3031fb58eacc399b96a1549c",
+    "extension.py": "e8776de1b915290fae9fe24a5a0923947520e20f6d324fbae32a24e256f79608",
+    "verify_cpu.py": "be126dd56d2e740b774fcdec6b55ca886aef0e16c36a3cf771b712c38b71ac20"
+  }
+}

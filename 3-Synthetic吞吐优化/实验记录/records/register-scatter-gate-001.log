@@ -1,0 +1,168 @@
+W1129 07:08:35.380000 977224 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:08:35.381000 977224 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:08:35.381000 977224 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=977224 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+W1129 07:08:53.189000 977560 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:08:53.190000 977560 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:08:53.190000 977560 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 07:08:53.426000 977562 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:08:53.427000 977562 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:08:53.427000 977562 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 07:08:53.444000 977561 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:08:53.444000 977561 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:08:53.445000 977561 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 07:08:53.525000 977559 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:08:53.526000 977559 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:08:53.526000 977559 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=977560 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=977559 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=977561 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=977562 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+W1129 07:09:24.794000 977706 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:09:24.795000 977706 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:09:24.795000 977706 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+{"rank": 0, "event": "failure", "traceback": "Traceback (most recent call last):\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate.py\", line 27, in <module>\n    overlay=helper.load_overlay();overlay.install()\n                                  ^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_async_nightly/agrs_async_nightly.py\", line 253, in install\n    raise RuntimeError(\"Do not stack the old AgRs overlay\")\nRuntimeError: Do not stack the old AgRs overlay\n"}
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate.py", line 27, in <module>
+[rank1]:     overlay=helper.load_overlay();overlay.install()
+[rank1]:                                   ^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_async_nightly/agrs_async_nightly.py", line 253, in install
+[rank1]:     raise RuntimeError("Do not stack the old AgRs overlay")
+[rank1]: RuntimeError: Do not stack the old AgRs overlay
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate.py", line 27, in <module>
+[rank3]:     overlay=helper.load_overlay();overlay.install()
+[rank3]:                                   ^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_async_nightly/agrs_async_nightly.py", line 253, in install
+[rank3]:     raise RuntimeError("Do not stack the old AgRs overlay")
+[rank3]: RuntimeError: Do not stack the old AgRs overlay
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate.py", line 27, in <module>
+[rank0]:     overlay=helper.load_overlay();overlay.install()
+[rank0]:                                   ^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_async_nightly/agrs_async_nightly.py", line 253, in install
+[rank0]:     raise RuntimeError("Do not stack the old AgRs overlay")
+[rank0]: RuntimeError: Do not stack the old AgRs overlay
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate.py", line 27, in <module>
+[rank2]:     overlay=helper.load_overlay();overlay.install()
+[rank2]:                                   ^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_async_nightly/agrs_async_nightly.py", line 253, in install
+[rank2]:     raise RuntimeError("Do not stack the old AgRs overlay")
+[rank2]: RuntimeError: Do not stack the old AgRs overlay
+W1129 07:09:29.791000 977224 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 977559 closing signal SIGTERM
+W1129 07:09:29.792000 977224 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 977560 closing signal SIGTERM
+W1129 07:09:29.792000 977224 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 977561 closing signal SIGTERM
+E1129 07:09:30.221000 977224 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 3 (pid: 977562) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-29_07:09:30
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 977559) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-29_07:09:30
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 977560) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-29_07:09:30
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 977561) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-29_07:09:29
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 977562) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=977706 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}

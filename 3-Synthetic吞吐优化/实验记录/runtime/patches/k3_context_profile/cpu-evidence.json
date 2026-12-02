@@ -1,0 +1,225 @@
+{
+  "passed": true,
+  "CPU_only": true,
+  "GPU_qualified": false,
+  "cuda_initialized": false,
+  "config_negative_cases": 16,
+  "actual_native_dispatch_cases": 1616,
+  "actual_consensus_rank_cases": 76,
+  "actual_native_schedule_cases": 648,
+  "native_draft_sources_unchanged": {
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/worker/gpu/spec_decode/dflash/cudagraph.py": "9a2d104488844b947da66adbce5f562fea1483919d2222ff22cfef5106af1d74"
+  },
+  "final_binding_checked": true,
+  "q4_global_graph_rows": [
+    4,
+    8,
+    16,
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96,
+    112,
+    128,
+    160,
+    192,
+    224,
+    256,
+    320,
+    384,
+    448,
+    512
+  ],
+  "small_bins_fallback": [
+    4,
+    8,
+    16,
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96,
+    112
+  ],
+  "bounded30s_timeout_native_fallback": true,
+  "original_source_files_unchanged": 444,
+  "profile": {
+    "profile": "syn-k3-context320k-budget8576-v1",
+    "speculative_tokens": 3,
+    "target_query_bound": 4,
+    "max_target_decode_rows": 128,
+    "max_model_len": 327680,
+    "scheduler_budget": 8576,
+    "max_num_seqs": 32,
+    "changes": [
+      {
+        "module": "balanced_k4_20261115.overlay",
+        "name": "eligible",
+        "replacements": [
+          {
+            "anchor": "m.max_model_len in (132099, 327680)",
+            "count": 1
+          },
+          {
+            "anchor": "(\"dspark\",4)",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "7612ec2fc53363e08293428590e291d463ec65d413d674175647901d02503351"
+      },
+      {
+        "module": "balanced_k4_20261115.overlay",
+        "name": "make_manager_init",
+        "replacements": [
+          {
+            "anchor": "max(decode_query_lens)!=5",
+            "count": 1
+          },
+          {
+            "anchor": "target K4 graph manager",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "9a86b61bd96ab0892cd1c9f9734af90c2efbbaa3971f99ac6322c3bbb3f45a11"
+      },
+      {
+        "module": "balanced_k4_20261115.overlay",
+        "name": "install",
+        "replacements": [
+          {
+            "anchor": "DBO K4 nonadaptive",
+            "count": 1
+          },
+          {
+            "anchor": "_supports_native_decode(5)",
+            "count": 1
+          },
+          {
+            "anchor": "self.vllm_config,5)",
+            "count": 1
+          },
+          {
+            "anchor": "up to 160, query bound 5",
+            "count": 1
+          },
+          {
+            "anchor": "fixed K4 DFlash",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "480a17b653fd849f1df69ca561b203160b2fdca7780e2cabaf49eefc926e971f"
+      },
+      {
+        "module": "balanced_k4_20261115.mixed_overlay",
+        "name": "install_worker",
+        "replacements": [
+          {
+            "anchor": "spec.num_speculative_tokens != 4",
+            "count": 1
+          },
+          {
+            "anchor": "\"K4 required\"",
+            "count": 1
+          },
+          {
+            "anchor": "\"speculative_tokens\": 4",
+            "count": 1
+          },
+          {
+            "anchor": "\"pure_decode_max_rows\": 160",
+            "count": 1
+          },
+          {
+            "anchor": "\"K4 mixed candidate only reviewed",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "952c158f38adbf782ddfa0b231317bd78524627215bee42beb1dbb6605e1e2c9"
+      },
+      {
+        "module": "balanced_k4_20261115.mixed_policy",
+        "name": "decide",
+        "replacements": [
+          {
+            "anchor": "max(counts) <= 160",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "c207690cc4e6ffc43d6d3c4c137aa4fdfbfb4749e408278e26bb784d279f9270"
+      },
+      {
+        "module": "balanced_k4_20261115.ragged_policy",
+        "name": "plan",
+        "replacements": [
+          {
+            "anchor": "max(counts)<=160",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "daac3d16e5a750499bdd08cca1b1bb0b984e0656f1e90e908729aea960bd8d90"
+      },
+      {
+        "module": "balanced_k4_20261115.binding",
+        "name": "install",
+        "replacements": [
+          {
+            "anchor": "\"speculative_tokens\":4",
+            "count": 1
+          },
+          {
+            "anchor": "\"decode_query_bound\":5",
+            "count": 1
+          },
+          {
+            "anchor": "\"decode_max_rows\":160",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "e548b4651cfd7536446b47412aadf51ae419aca338f6ad5128e1fcfe4b409e6c"
+      }
+    ],
+    "source_manifest_sha256": "85c9f5bfa703393cdd3244beb33d46656336ea89aa198efdd242c6452466980d",
+    "native_source_pins": {
+      "v1/worker/gpu/model_runner.py": "3d5b41570da45f995ab8f748bf5b650e1dc8599f7a453547d5bb8a0c3f26f004",
+      "v1/worker/gpu/cudagraph_utils.py": "ff3e61e2a309cf900bd7b07e736614f64715b5de2608b2b558513e7916b3f548",
+      "v1/worker/gpu/dp_utils.py": "7e4755b4d6ea47c777dfdd4db1446129bc24872db8e06ad6b18b5a0636eed39f",
+      "v1/worker/gpu/attn_utils.py": "6dad71363ac7d0035eb67d7d66dc65bb0a9b9e44fedc845f05e9589d63797215",
+      "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54",
+      "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+      "v1/worker/gpu/spec_decode/dflash/cudagraph.py": "9a2d104488844b947da66adbce5f562fea1483919d2222ff22cfef5106af1d74",
+      "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+      "v1/worker/gpu/spec_decode/speculator.py": "4160aace85d4e3cba260bc4c4747d77470d37bb8d776064b567db9d12d6cb574",
+      "v1/attention/backends/mla/indexer.py": "143db09911bc6761a8eed27a81c8b222b0a6aca348ebd292da15f37e459f93fe",
+      "v1/attention/backends/mla/sparse_swa.py": "bd694cc1b54b9ec30ed8a047093961a6efdda5ee057b6798903e0e31cbbd62db",
+      "v1/attention/backends/utils.py": "d57305419b17f5e64aefe96d8f358fc1ed75f1d725be692ededfdd1c3af8e048",
+      "v1/attention/ops/metadata.py": "84c0d0f0d1a6147720caaa21a5da473656e6346731c94b469123639a165b645f",
+      "models/deepseek_v4/nvidia/flashinfer_sparse.py": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+      "model_executor/layers/sparse_attn_indexer.py": "a94f115e837a16fbaaeb67ea79157a55d49d50b7f54a0ed0048a556ad02af340",
+      "config/compilation.py": "01fc2b87924c0be62a755e0f7e42b411e02e9660b85101a4efede63e2fd53d3c",
+      "config/vllm.py": "cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8",
+      "v1/worker/ubatch_utils.py": "ef5593a6cd2f18e70e47213b0d0b9a0ab084e98d5cfde4c39cc02a493f59851c",
+      "v1/worker/utils.py": "0b25e1706b3eb8b9bb7c6f75431a2478ed0d9f92ac3b1843f7b46280c161165b",
+      "runtime/patches/indexer_research/sm120_varlen_overlay_core.py": "abd4ed0bce2c31322b3f744a27bc95b6c610bcb4cf0aeb37affda5975ac7cedf",
+      "runtime/patches/dbo_varlen_research/zero_query_nightly.py": "eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2",
+      "runtime/patches/moe_fp8_packet_regquant_20261114/integration.py": "f3baa4ef7475fb526f3e897468cb782337608830ca0d2b4af50519172c53066b"
+    },
+    "packet_catalogue": "unchanged selected K4 catalogue; all q4 global rows>=128 covered",
+    "small_decode_packet_policy": "original separate FP8 fallback below128",
+    "draft": "native DSpark and DFlash graph code unchanged",
+    "GPU_qualified": false
+  },
+  "source_hashes": {
+    "scheduler.py": "e85b91c0f64a43dfda9197248383d0d1e0cf8d422ccd4317e967b88d48a9faa9",
+    "extension.py": "361fbb79567f4ac6f0621afea6e3d1261ea14a1f909e3a0f921b26ffcc65ec8f",
+    "verify_cpu.py": "e6e463bf4201f230a2807d5eff143311d007850b225ed0cd16d6cadf9a29abe2",
+    "__init__.py": "29815fc59be39a94482270b456a042eda5388905c1f2309006e63b704ec231aa",
+    "profile.py": "f18b12205a39b7ca7ce00e9a5f690095e2ddc2c9d41951b0309f8ccc4ed07289"
+  }
+}

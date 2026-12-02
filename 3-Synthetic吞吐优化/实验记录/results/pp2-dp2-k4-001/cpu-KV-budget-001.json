@@ -1,0 +1,52 @@
+{
+  "CPU_only": true,
+  "CUDA_initialized": false,
+  "spec_basis": "Native KVCacheSpec constructors from installed attention.py/compressor.py/sparse_swa.py and actual original compress_ratios; runtime fp8_ds_mla observed PP4 metadata",
+  "target_layer_partition": [
+    23,
+    20
+  ],
+  "draft_swa_layers": 3,
+  "results": [
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 4,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 6,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 8,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 10,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 4,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 6,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 8,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 10,
+      "error": "ValueError('KV cache layout has not been resolved yet; it is resolved once by the engine core (resolve_kv_cache_layout) unless explicitly set by the user.')"
+    }
+  ]
+}

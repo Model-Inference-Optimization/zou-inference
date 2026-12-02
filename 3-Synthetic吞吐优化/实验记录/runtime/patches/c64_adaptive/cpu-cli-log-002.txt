@@ -1,0 +1,56 @@
+W1129 10:28:37.516000 1149348 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 10:28:37.517000 1149348 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 10:28:37.517000 1149348 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered
+(MainProcess pid=1149348) WARNING 11-29 10:28:43 [interface.py:1526] VLLM_USE_V2_MODEL_RUNNER=1 is redundant and can be unset: Model Runner V1 has been removed.
+(MainProcess pid=1149348) INFO 11-29 10:28:43 [config.py:1016] Detected quantization_config.scale_fmt=ue8m0; enabling UE8M0 for DeepGEMM.
+(MainProcess pid=1149348) INFO 11-29 10:28:50 [model.py:764] Resolved architecture: DeepseekV4ForCausalLM
+(MainProcess pid=1149348) INFO 11-29 10:28:50 [model.py:792] Defaulting to tokenizer_mode='deepseek_v4' for DeepseekV4ForCausalLM
+(MainProcess pid=1149348) INFO 11-29 10:28:50 [model.py:2203] Using max model len 327680
+(MainProcess pid=1149348) INFO 11-29 10:28:50 [cache.py:516] Using fp8 data type to store kv cache. It reduces the GPU memory footprint and boosts the performance. Meanwhile, it may cause accuracy drop without a proper scaling factor
+(MainProcess pid=1149348) INFO 11-29 10:28:58 [model.py:764] Resolved architecture: DeepSeekV4MTPModel
+(MainProcess pid=1149348) INFO 11-29 10:28:58 [model.py:2203] Using max model len 1048576
+(MainProcess pid=1149348) INFO 11-29 10:29:06 [speculative.py:1599] Overriding draft model max model len from 1048576 to 327680
+(MainProcess pid=1149348) INFO 11-29 10:29:06 [scheduler.py:368] Chunked prefill is enabled with max_num_batched_tokens=8576.
+(MainProcess pid=1149348) INFO 11-29 10:29:06 [vllm.py:1647] Disabling NCCL for DP synchronization when using async scheduling.
+(MainProcess pid=1149348) INFO 11-29 10:29:06 [vllm.py:819] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(MainProcess pid=1149348) INFO 11-29 10:29:06 [kernel.py:530] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=1149348) INFO 11-29 10:29:06 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+{
+  "passed": true,
+  "actual_CLI_roundtrip": true,
+  "CUDA_initialized": false,
+  "CUDA_lazy_init_forbidden": true,
+  "method": "dspark",
+  "K": 4,
+  "adaptive": true,
+  "graph": "FULL_DECODE_ONLY",
+  "graph_max_tokens": 160,
+  "varlen_token_sizes": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    14,
+    16,
+    20,
+    24,
+    28,
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96,
+    112,
+    128,
+    160
+  ],
+  "config_sha256": "357d720685ec0b18efaa136d80fb0c4fe095c53ae82e065490638f679d955340",
+  "model_or_engine_created": false,
+  "scope": "Config-only existing AgRs loader; no runtime patch install"
+}

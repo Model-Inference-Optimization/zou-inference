@@ -1,0 +1,306 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+W1129 07:50:18.501000 1017682 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:50:18.502000 1017682 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:50:18.503000 1017682 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 07:50:18.711000 1017681 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:50:18.712000 1017681 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:50:18.713000 1017681 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 07:50:18.715000 1017683 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:50:18.716000 1017683 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:50:18.717000 1017683 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 07:50:18.720000 1017680 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 07:50:18.721000 1017680 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 07:50:18.722000 1017680 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+{"rank": 0, "event": "failure", "traceback": "Traceback (most recent call last):\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py\", line 59, in <module>\n    with t.cuda.graph(graph,stream=rt.current_stream()):outputs[cap]=chain.run(\"fused\",inputs)\n                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py\", line 59, in run\n    out = super().run(kind, inputs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py\", line 127, in run\n    partials[lane]=self.expert(kind,lane,results[lane])\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py\", line 37, in expert\n    return super().expert(kind, lane, result)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py\", line 113, in expert\n    self.consumer.run_packet(plan=self.plan,scratch=scratch,packet=result,hidden=4096,\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py\", line 27, in run_packet\n    return run_prequant(binding=replace(binding,a=payload),task3_input_scales=scales,task3_expert_map=expert_map)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py\", line 2475, in run_prequant\n    _launch_dynamic(\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py\", line 1822, in _launch_dynamic\n    torch.ops.task3_agrs_packet.dynamic_launch(\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py\", line 1350, in __call__\n    return self._op(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py\", line 829, in adinplaceorview_impl\n    return op.redispatch(keyset & after_ADInplaceOrView_keyset, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py\", line 925, in redispatch\n    return pyobj_dispatcher.redispatch(keyset, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py\", line 442, in backend_impl\n    result = self._backend_fns[device_type](*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_compile.py\", line 54, in inner\n    return disable_fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 1548, in _fn\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py\", line 503, in wrapped_fn\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py\", line 1599, in _tp_moe_dynamic_launch_op\n    _launch_dynamic_flat(\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py\", line 1341, in _launch_dynamic_flat\n    compiled, mac = _get_dynamic_kernel(\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/runtime.py\", line 36, in choose\n    return selected(E,m,k,n,topk,max_rows,**kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/resolver1.py\", line 800, in _get_dynamic_kernel\n    kernel = Task3MappedSilu(**kernel_kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/silu.py\", line 101, in __init__\n    super().__init__(\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/dynamic.py\", line 1388, in __init__\n    and self.tile_shape_mnk == (16, 128, 128) and self.w4a8_fused\n                                                  ^^^^^^^^^^^^^^^\nAttributeError: 'MoEDynamicKernelSilu' object has no attribute 'w4a8_fused'\n"}
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py", line 59, in <module>
+[rank0]:     with t.cuda.graph(graph,stream=rt.current_stream()):outputs[cap]=chain.run("fused",inputs)
+[rank0]:                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 59, in run
+[rank0]:     out = super().run(kind, inputs)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 127, in run
+[rank0]:     partials[lane]=self.expert(kind,lane,results[lane])
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 37, in expert
+[rank0]:     return super().expert(kind, lane, result)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 113, in expert
+[rank0]:     self.consumer.run_packet(plan=self.plan,scratch=scratch,packet=result,hidden=4096,
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py", line 27, in run_packet
+[rank0]:     return run_prequant(binding=replace(binding,a=payload),task3_input_scales=scales,task3_expert_map=expert_map)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 2475, in run_prequant
+[rank0]:     _launch_dynamic(
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1822, in _launch_dynamic
+[rank0]:     torch.ops.task3_agrs_packet.dynamic_launch(
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 1350, in __call__
+[rank0]:     return self._op(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 829, in adinplaceorview_impl
+[rank0]:     return op.redispatch(keyset & after_ADInplaceOrView_keyset, *args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 925, in redispatch
+[rank0]:     return pyobj_dispatcher.redispatch(keyset, *args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 442, in backend_impl
+[rank0]:     result = self._backend_fns[device_type](*args, **kwargs)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_compile.py", line 54, in inner
+[rank0]:     return disable_fn(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+[rank0]:     return fn(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 503, in wrapped_fn
+[rank0]:     return fn(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1599, in _tp_moe_dynamic_launch_op
+[rank0]:     _launch_dynamic_flat(
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1341, in _launch_dynamic_flat
+[rank0]:     compiled, mac = _get_dynamic_kernel(
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/runtime.py", line 36, in choose
+[rank0]:     return selected(E,m,k,n,topk,max_rows,**kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/resolver1.py", line 800, in _get_dynamic_kernel
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/silu.py", line 101, in __init__
+[rank0]:     super().__init__(
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/dynamic.py", line 1388, in __init__
+[rank0]:     and self.tile_shape_mnk == (16, 128, 128) and self.w4a8_fused
+[rank0]:                                                   ^^^^^^^^^^^^^^^
+[rank0]: AttributeError: 'MoEDynamicKernelSilu' object has no attribute 'w4a8_fused'
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py", line 59, in <module>
+[rank1]:     with t.cuda.graph(graph,stream=rt.current_stream()):outputs[cap]=chain.run("fused",inputs)
+[rank1]:                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 59, in run
+[rank1]:     out = super().run(kind, inputs)
+[rank1]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 127, in run
+[rank1]:     partials[lane]=self.expert(kind,lane,results[lane])
+[rank1]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 37, in expert
+[rank1]:     return super().expert(kind, lane, result)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 113, in expert
+[rank1]:     self.consumer.run_packet(plan=self.plan,scratch=scratch,packet=result,hidden=4096,
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py", line 27, in run_packet
+[rank1]:     return run_prequant(binding=replace(binding,a=payload),task3_input_scales=scales,task3_expert_map=expert_map)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 2475, in run_prequant
+[rank1]:     _launch_dynamic(
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1822, in _launch_dynamic
+[rank1]:     torch.ops.task3_agrs_packet.dynamic_launch(
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 1350, in __call__
+[rank1]:     return self._op(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 829, in adinplaceorview_impl
+[rank1]:     return op.redispatch(keyset & after_ADInplaceOrView_keyset, *args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 925, in redispatch
+[rank1]:     return pyobj_dispatcher.redispatch(keyset, *args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 442, in backend_impl
+[rank1]:     result = self._backend_fns[device_type](*args, **kwargs)
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_compile.py", line 54, in inner
+[rank1]:     return disable_fn(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+[rank1]:     return fn(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 503, in wrapped_fn
+[rank1]:     return fn(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1599, in _tp_moe_dynamic_launch_op
+[rank1]:     _launch_dynamic_flat(
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1341, in _launch_dynamic_flat
+[rank1]:     compiled, mac = _get_dynamic_kernel(
+[rank1]:                     ^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/runtime.py", line 36, in choose
+[rank1]:     return selected(E,m,k,n,topk,max_rows,**kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/resolver1.py", line 800, in _get_dynamic_kernel
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/silu.py", line 101, in __init__
+[rank1]:     super().__init__(
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/dynamic.py", line 1388, in __init__
+[rank1]:     and self.tile_shape_mnk == (16, 128, 128) and self.w4a8_fused
+[rank1]:                                                   ^^^^^^^^^^^^^^^
+[rank1]: AttributeError: 'MoEDynamicKernelSilu' object has no attribute 'w4a8_fused'
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py", line 59, in <module>
+[rank3]:     with t.cuda.graph(graph,stream=rt.current_stream()):outputs[cap]=chain.run("fused",inputs)
+[rank3]:                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 59, in run
+[rank3]:     out = super().run(kind, inputs)
+[rank3]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 127, in run
+[rank3]:     partials[lane]=self.expert(kind,lane,results[lane])
+[rank3]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 37, in expert
+[rank3]:     return super().expert(kind, lane, result)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 113, in expert
+[rank3]:     self.consumer.run_packet(plan=self.plan,scratch=scratch,packet=result,hidden=4096,
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py", line 27, in run_packet
+[rank3]:     return run_prequant(binding=replace(binding,a=payload),task3_input_scales=scales,task3_expert_map=expert_map)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 2475, in run_prequant
+[rank3]:     _launch_dynamic(
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1822, in _launch_dynamic
+[rank3]:     torch.ops.task3_agrs_packet.dynamic_launch(
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 1350, in __call__
+[rank3]:     return self._op(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 829, in adinplaceorview_impl
+[rank3]:     return op.redispatch(keyset & after_ADInplaceOrView_keyset, *args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 925, in redispatch
+[rank3]:     return pyobj_dispatcher.redispatch(keyset, *args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 442, in backend_impl
+[rank3]:     result = self._backend_fns[device_type](*args, **kwargs)
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_compile.py", line 54, in inner
+[rank3]:     return disable_fn(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+[rank3]:     return fn(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 503, in wrapped_fn
+[rank3]:     return fn(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1599, in _tp_moe_dynamic_launch_op
+[rank3]:     _launch_dynamic_flat(
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1341, in _launch_dynamic_flat
+[rank3]:     compiled, mac = _get_dynamic_kernel(
+[rank3]:                     ^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/runtime.py", line 36, in choose
+[rank3]:     return selected(E,m,k,n,topk,max_rows,**kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/resolver1.py", line 800, in _get_dynamic_kernel
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/silu.py", line 101, in __init__
+[rank3]:     super().__init__(
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/dynamic.py", line 1388, in __init__
+[rank3]:     and self.tile_shape_mnk == (16, 128, 128) and self.w4a8_fused
+[rank3]:                                                   ^^^^^^^^^^^^^^^
+[rank3]: AttributeError: 'MoEDynamicKernelSilu' object has no attribute 'w4a8_fused'
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py", line 59, in <module>
+[rank2]:     with t.cuda.graph(graph,stream=rt.current_stream()):outputs[cap]=chain.run("fused",inputs)
+[rank2]:                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 59, in run
+[rank2]:     out = super().run(kind, inputs)
+[rank2]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 127, in run
+[rank2]:     partials[lane]=self.expert(kind,lane,results[lane])
+[rank2]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gpu_gate.py", line 37, in expert
+[rank2]:     return super().expert(kind, lane, result)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/gpu_chain_gate.py", line 113, in expert
+[rank2]:     self.consumer.run_packet(plan=self.plan,scratch=scratch,packet=result,hidden=4096,
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/consumer_entry.py", line 27, in run_packet
+[rank2]:     return run_prequant(binding=replace(binding,a=payload),task3_input_scales=scales,task3_expert_map=expert_map)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 2475, in run_prequant
+[rank2]:     _launch_dynamic(
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1822, in _launch_dynamic
+[rank2]:     torch.ops.task3_agrs_packet.dynamic_launch(
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 1350, in __call__
+[rank2]:     return self._op(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 829, in adinplaceorview_impl
+[rank2]:     return op.redispatch(keyset & after_ADInplaceOrView_keyset, *args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_ops.py", line 925, in redispatch
+[rank2]:     return pyobj_dispatcher.redispatch(keyset, *args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 442, in backend_impl
+[rank2]:     result = self._backend_fns[device_type](*args, **kwargs)
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_compile.py", line 54, in inner
+[rank2]:     return disable_fn(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+[rank2]:     return fn(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_library/custom_ops.py", line 503, in wrapped_fn
+[rank2]:     return fn(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1599, in _tp_moe_dynamic_launch_op
+[rank2]:     _launch_dynamic_flat(
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py", line 1341, in _launch_dynamic_flat
+[rank2]:     compiled, mac = _get_dynamic_kernel(
+[rank2]:                     ^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/runtime.py", line 36, in choose
+[rank2]:     return selected(E,m,k,n,topk,max_rows,**kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/resolver1.py", line 800, in _get_dynamic_kernel
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/silu.py", line 101, in __init__
+[rank2]:     super().__init__(
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/dynamic.py", line 1388, in __init__
+[rank2]:     and self.tile_shape_mnk == (16, 128, 128) and self.w4a8_fused
+[rank2]:                                                   ^^^^^^^^^^^^^^^
+[rank2]: AttributeError: 'MoEDynamicKernelSilu' object has no attribute 'w4a8_fused'
+W1129 07:50:53.445000 1017572 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 1017680 closing signal SIGTERM
+W1129 07:50:53.446000 1017572 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 1017682 closing signal SIGTERM
+W1129 07:50:53.446000 1017572 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 1017683 closing signal SIGTERM
+E1129 07:50:53.692000 1017572 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 1 (pid: 1017681) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8_fused/gate_fourrank.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-29_07:50:53
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1017680) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-29_07:50:53
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 1017682) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-29_07:50:53
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1017683) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-29_07:50:53
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1017681) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,84 @@
+{
+  "id": "humming-singlepacket-fourrank-002",
+  "ranks": [
+    {
+      "rank": 0,
+      "passed": true,
+      "numeric_cases": 192
+    },
+    {
+      "rank": 1,
+      "passed": true,
+      "numeric_cases": 192
+    },
+    {
+      "rank": 2,
+      "passed": true,
+      "numeric_cases": 192
+    },
+    {
+      "rank": 3,
+      "passed": true,
+      "numeric_cases": 192
+    }
+  ],
+  "timings": [
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "multi": 1.4618624210357667,
+        "packet": 1.3975760459899904
+      },
+      "packet_speedup": 1.0459984808914196
+    },
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "multi": 1.4767375946044923,
+        "packet": 1.4038015842437743
+      },
+      "packet_speedup": 1.05195606785129
+    },
+    {
+      "counts": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "multi": 1.3405584335327148,
+        "packet": 1.2983808040618898
+      },
+      "packet_speedup": 1.0324847913176745
+    },
+    {
+      "counts": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "multi": 1.3451056003570556,
+        "packet": 1.3050879955291748
+      },
+      "packet_speedup": 1.0306627637101626
+    }
+  ],
+  "formal_score": null
+}

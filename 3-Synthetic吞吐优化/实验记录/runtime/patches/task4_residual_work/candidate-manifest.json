@@ -1,0 +1,31 @@
+{
+  "source_config": "results/candidate-007-uncapped-indexer-agentx-control-20261121T014900Z-cccf4c58b3f7/effective-config.json",
+  "source_sha256": "91e374708b7d04540b1b7c41d9e46af6f6d4c7eda66a1bd149d4c9d8c6bb5c54",
+  "status": "prepared-cpu-tests-passed-not-launched",
+  "gpu_gate": null,
+  "performance_gain": null,
+  "tests": "results/residual-work-cpu/tests.log",
+  "test_summary": "48 CPU policy, actual vLLM Request/cache API, scheduler composition and router regression tests passed",
+  "candidate_files": {
+    "runtime/patches/task4_residual_work/routing.py": "d59eb4dad9618193b4ea72b7562b7dcbe07033e18c9b8d81f3ac919c19f9ba72",
+    "runtime/patches/task4_residual_work/request_events.py": "077be308340e68c9353f8ccda94e4e58e3c7e0d2daf1365ef29ebe0f27cdf185",
+    "runtime/patches/task4_residual_work/scheduler.py": "b9acac5e28ca26da6d5fd81fb0bc1eea7539a14c934194a70f450da37d850543",
+    "runtime/patches/task4_residual_work/telemetry.py": "4556994d6a401bb6b39c7c8690d13ff5ab7c8fe499c7a03cdfafda9e897ea084",
+    "runtime/patches/task4_residual_work/admission_policy.py": "da79c52c5d18efa1e44ca63dde13604ac3182124feda1f92f815d31c562ea925",
+    "runtime/patches/task4_residual_work/__init__.py": "775fce54c13a3a7e2d3fce91f671c3695b57ff790042e4f447d866211f49b774",
+    "runtime/patches/task4_residual_work/scheduler_logic.py": "c7fac8c16d0cedc5fd4ecf4ab13c25fa20fb311bbc3c37e63670cc6dcd72325f",
+    "runtime/patches/task4_residual_work/source-pins.json": "8aa12bb3d6d469e3164a591644c74df932830fc5815448525def12eac7b1ed51",
+    "runtime/candidates/residual_work/task4_workload_entry.py": "05b6bd9b25ac38e9aa9d1430c07c3dac4d491766f25006f11402189cea575382",
+    "runtime/candidates/residual_work/sitecustomize.py": "1d7bff27ebb5f09b7fc227bf29867fd4403644d49b8232921146664d342ca773"
+  },
+  "tests_sha256": "7efbf2e5ea2cf06d23f6be54cecac26e2a774f5db8addd373271a1ad2ae61cfa",
+  "baseline_module_sha256": {
+    "runtime/patches/task4_workload_router/routing.py": "6a3a8b32ad5387db25919e7e12ae4386d460ac335c196fef0a0820ec110e46d2",
+    "runtime/patches/task4_workload_router/request_events.py": "077be308340e68c9353f8ccda94e4e58e3c7e0d2daf1365ef29ebe0f27cdf185",
+    "runtime/patches/task4_workload_router/scheduler.py": "78e5f35b5384c275caf9cbea7bf6501e269d9b009e0e8c89c9edd9ca4a146e75",
+    "runtime/patches/task4_workload_router/telemetry.py": "ae3bb8d25a06f7df9703164210a8534666d2729ea33191a253b7274a06a9a720",
+    "runtime/patches/task4_workload_router/__init__.py": "775fce54c13a3a7e2d3fce91f671c3695b57ff790042e4f447d866211f49b774",
+    "runtime/patches/task4_workload_router/scheduler_logic.py": "c7fac8c16d0cedc5fd4ecf4ab13c25fa20fb311bbc3c37e63670cc6dcd72325f"
+  },
+  "prepared_updated_utc": "2026-11-21T03:54:01.115838+00:00"
+}

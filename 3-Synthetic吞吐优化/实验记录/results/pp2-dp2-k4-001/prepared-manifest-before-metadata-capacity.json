@@ -1,0 +1,43 @@
+{
+  "prepared_utc": "2026-11-29T10:08:20.895721+00:00",
+  "run": "pp2-dp2-k4-001",
+  "CPU_validated": true,
+  "launched": false,
+  "gpu_calls_by_preparation": false,
+  "pins": {
+    "configs/pp2-dp2-k4-001.json": "d11272998b13e3edc3b21d1a9c95450c0ef1c4f63b3b663f86a877bd4520707a",
+    "scripts/launch_pp2_dp2_native.py": "31d62f51273ec84d623848e75e86ee39c47597de944c4f64dbf229391f95dc40",
+    "scripts/validate_pp2_dp2_cpu.py": "5356d76f8ed8c2e4e78a26a4497ec7dece7f535591694880743070a3b0439f7c",
+    "runtime/patches/c64_pp2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime/patches/c64_pp2/metadata.py": "d40d215e615d6d4fb12e37cc8dcdedfc0f78bf20fafb9f85b3d66edb79d864c2",
+    "runtime/patches/c64_pp2/capacity.py": "4e1f3fdf74c90b89f0f85754212db6261ed03815c9cd744ec425a3b352fea820",
+    "results/pp2-dp2-k4-001/cpu-config-validation-001.json": "1caae3ce66418a2b25ac8c6f967ca8be69eebf7667af41e1ff794d2991cf9f35",
+    "results/pp2-dp2-k4-001/cpu-hook-validation-001.json": "e1a66e0dd167a910185bae32efb2f4f7cda703076de058ef173565fff51e8dcc",
+    "results/pp2-dp2-k4-001/cpu-KV-budget-002.json": "58724c46cb3cf7796b17ab7357a7cf1abbc05592e25af0902934b1989924aa5f",
+    "results/pp2-dp2-k4-001/cpu-KV-admission-simulation-001.json": "3ad693731c9d478c526582f7bcae327732cd1fe161618d584b897fd8a82cc2a7",
+    "results/pp2-dp2-k4-001/source-identity.json": "107b33546d8b48e7f1ec426f6aad43204f7415a876edff63a731f690221b1bed",
+    "results/pp2-dp2-k4-001/pp4-loaded-memory-reference.json": "fa39050538da05d795c0873513462da4a7d5e84eb95978a451adf76dbc434457"
+  },
+  "source_b12x_impl_sha256": "fdd204b790df0e237f52f1c2a754cc4e0433b701a7aacc20d8a0896c34a7b49e",
+  "memory_basis": {
+    "raw_stage_GiB": [
+      77.646,
+      77.772
+    ],
+    "extra_target_embed_stage1_GiB": 0.986328125,
+    "predicted_loaded_stage_GiB": [
+      78.4,
+      79.4
+    ],
+    "note": "Prediction from actualPP4 load and exact size-preservingB12X preparation; no PP2GPU measurement",
+    "gpu_utilization": 0.96,
+    "workspace_MiB": 432,
+    "minimum_KV_budget_GiB_for_full_context_startup": 5.74,
+    "CPU_native_admission": "32cold4100+1024requests perreplica fit6GiBpool with1.52GiBpeak under simulatedreclaimschedule",
+    "GPU_qualification_remaining": [
+      "startup weights/transient fit and measured KV>=6GiB perstage",
+      "all4metadata correct actualbounds,draftonlylaststages,graphcaptures",
+      "actualmodeltransitioncanary and originalformalbench"
+    ]
+  }
+}

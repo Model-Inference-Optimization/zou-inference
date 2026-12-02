@@ -1,0 +1,38 @@
+Metadata passed
+{"case": "short", "requests": 1, "errors": []}
+{"case": "heterogeneous", "requests": 8, "errors": []}
+{"case": "c64", "requests": 64, "errors": []}
+{"case": "short-after", "requests": 1, "errors": []}
+{"passed_smoke": true, "numerical_equivalence_established": false, "service_capacity_only_candidate": true, "requests": 74, "errors": [], "formal_benchmark": false, "input_sha256": "dec22561f8864864a9562871191ea22779c85392c3acc06d3f5c5b3c7cecf934"}
+Smoke passed; original formal bench next
+{"phase": "submitted", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "service": "draft-head-fp8-001"}
+{"utc": "2026-11-29T17:49:06.146693+00:00", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 31.033441414, "inflight": 64, "requests_finished": 59, "requests_ok": 0}}
+{"utc": "2026-11-29T17:49:37.021322+00:00", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 61.067133277, "inflight": 64, "requests_finished": 128, "requests_ok": 6}}
+{"utc": "2026-11-29T17:50:07.893357+00:00", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 92.100779112, "inflight": 64, "requests_finished": 211, "requests_ok": 89}}
+{"utc": "2026-11-29T17:50:38.748177+00:00", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 123.133389979, "inflight": 64, "requests_finished": 300, "requests_ok": 178}}
+{"utc": "2026-11-29T17:51:09.668912+00:00", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 154.167104155, "inflight": 52, "requests_finished": 380, "requests_ok": 258}}
+{"utc": "2026-11-29T17:51:21.442584+00:00", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 165.177954009, "inflight": 0, "requests_finished": 432, "requests_ok": 310, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "c0f71c87cb284ba3a71e76de15d0d37d", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/draft-head-fp8-001/synthetic-c64-01", "artifacts": 8}
+{
+  "service": "draft-head-fp8-001",
+  "round": "synthetic-c64-01",
+  "job": "c0f71c87cb284ba3a71e76de15d0d37d",
+  "window_tps": 2300.483333333333,
+  "complete_tps": 2342.250468034644,
+  "ok": 310,
+  "err": 0,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 3991.0575534741934,
+  "ttft_p95_ms": 6896.731633600002,
+  "tpot_mean_ms": 18.755253526515933,
+  "e2e_p95_s": 29.1056299681,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}

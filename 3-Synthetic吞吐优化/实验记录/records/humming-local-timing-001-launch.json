@@ -1,0 +1,40 @@
+{
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/timing001.py",
+    "--run-gpu",
+    "--gpu",
+    "0",
+    "--output",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-local-timing-001",
+    "--rows",
+    "320",
+    "--rounds",
+    "3",
+    "--iterations",
+    "10"
+  ],
+  "env": {
+    "PATH": "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin:/usr/local/cuda/bin:/usr/local/bin:/usr/bin:/bin",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "VLLM_NO_USAGE_STATS": "1",
+    "DO_NOT_TRACK": "1",
+    "CPATH": "/home/zoujiarui/aiinfra/task4/runtime/builddeps/python-headers/usr/include/python3.12:/home/zoujiarui/aiinfra/task4/runtime/builddeps/python-headers/usr/include",
+    "CUDA_HOME": "/usr/local/cuda",
+    "HF_HUB_OFFLINE": "1",
+    "XDG_CACHE_HOME": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/xdg",
+    "TRITON_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/triton",
+    "TORCH_EXTENSIONS_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/torch_extensions",
+    "CUDA_CACHE_PATH": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/cuda",
+    "B12X_COMPILE_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/b12x",
+    "HUMMING_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/humming",
+    "HUMMING_TMP_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/htmp",
+    "VLLM_CACHE_ROOT": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/vllm",
+    "DG_JIT_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-local-shard-gate-001/dg"
+  },
+  "source_sha256": "8c09fc9d8aa39e5804b522735090eacf0c1a119eae4e49909a9777ef85a6ff19",
+  "physicalGPU": 0,
+  "unqualified_timing_only": true
+}

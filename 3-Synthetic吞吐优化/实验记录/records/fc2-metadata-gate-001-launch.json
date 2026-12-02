@@ -1,0 +1,25 @@
+{
+  "pid": 851124,
+  "argv": [
+    "taskset",
+    "-c",
+    "0-95",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-u",
+    "-B",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/task4_fc2_metadata/gate_gpu_0123.py",
+    "--execute",
+    "--gpu",
+    "0",
+    "--experts",
+    "8",
+    "--output",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/fc2-metadata-gate-001",
+    "--rounds",
+    "7",
+    "--iterations",
+    "10"
+  ],
+  "cuda_visible_devices": "0",
+  "utc": "2026-11-29T04:24:31.121484+00:00"
+}

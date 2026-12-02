@@ -1,0 +1,34 @@
+{
+  "pid": 3790391,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--rdzv-backend",
+    "c10d",
+    "--rdzv-endpoint",
+    "127.0.0.1:29621",
+    "--rdzv-id",
+    "pciers005",
+    "--nproc-per-node",
+    "4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate_frozen_v2/gate.py",
+    "--output-dir",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pcie-rs-gate-005",
+    "--no-tune",
+    "--repeat",
+    "20",
+    "--warmup",
+    "5"
+  ],
+  "gate_source_sha256": "f8c05398a0c2cb6d138a3d46a47f6d72e0af64a440f042d8d8d15e027adce105",
+  "clean_PYTHONPATH": true,
+  "classification": "No qualification if preservedcrossNCCLnumericalcasesfail"
+}

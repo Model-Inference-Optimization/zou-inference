@@ -1,0 +1,220 @@
+{
+  "CPU_validated": true,
+  "CUDA_initialized": false,
+  "engine_created": false,
+  "model_created": false,
+  "gpu_allocated": false,
+  "config_sha256": "d11272998b13e3edc3b21d1a9c95450c0ef1c4f63b3b663f86a877bd4520707a",
+  "topology": {
+    "pp": 2,
+    "dp": 2,
+    "tp": 1,
+    "EP_enabled": false,
+    "DBO_enabled": false,
+    "world_size": 2,
+    "world_size_across_dp": 4,
+    "data_parallel_size_local": 2
+  },
+  "layer_bounds": [
+    [
+      0,
+      23
+    ],
+    [
+      23,
+      43
+    ]
+  ],
+  "rank_mapping": [
+    {
+      "dp": 0,
+      "pp": 0,
+      "local_rank": 0,
+      "gpu": 0,
+      "global_rank": 0
+    },
+    {
+      "dp": 0,
+      "pp": 1,
+      "local_rank": 1,
+      "gpu": 1,
+      "global_rank": 1
+    },
+    {
+      "dp": 1,
+      "pp": 0,
+      "local_rank": 0,
+      "gpu": 2,
+      "global_rank": 2
+    },
+    {
+      "dp": 1,
+      "pp": 1,
+      "local_rank": 1,
+      "gpu": 3,
+      "global_rank": 3
+    }
+  ],
+  "max_concurrent_batches": 3,
+  "seq_per_dp": 32,
+  "aggregate_seq": 64,
+  "budget": 8576,
+  "context": 327680,
+  "cache_dtype": "fp8",
+  "block_size": 256,
+  "quantization": "deepseek_v4_fp8",
+  "moe_backend": "b12x",
+  "attention_backend": "AttentionBackendEnum.FLASHINFER_MLA_SPARSE_DSV4",
+  "speculation": {
+    "method": "dspark",
+    "K": 4,
+    "draft_pp": 1,
+    "draft_tp": 1
+  },
+  "compilation": {
+    "mode": "FULL_DECODE_ONLY",
+    "max_capture_tokens": null
+  },
+  "capacity": {
+    "source": "native variant0 chunks=ceil(primary/64)+ceil(extra/64), scratchheads rounded16, bf16partial512+fp32partialLSE+fp32outputLSE",
+    "exact_upper_bound_bytes": 442163200,
+    "reserved_bytes": 452984832,
+    "rounding_bytes": 16777216,
+    "routes": [
+      {
+        "route": "target-swa",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 0,
+        "chunks": 2,
+        "requirements": [
+          [
+            [
+              10485760
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              20480
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 21094400
+      },
+      {
+        "route": "target-c4",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 512,
+        "chunks": 10,
+        "requirements": [
+          [
+            [
+              52428800
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              102400
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 105308160
+      },
+      {
+        "route": "target-c128",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 2560,
+        "chunks": 42,
+        "requirements": [
+          [
+            [
+              220200960
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              430080
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 442163200
+      },
+      {
+        "route": "draft-swa",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 192,
+        "extra_topk": 0,
+        "chunks": 3,
+        "requirements": [
+          [
+            [
+              15728640
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              30720
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 31621120
+      }
+    ]
+  },
+  "gpu_memory_utilization": 0.96,
+  "TMPDIR_socket_bytes": 103
+}

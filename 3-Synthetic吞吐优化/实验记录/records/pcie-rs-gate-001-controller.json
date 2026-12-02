@@ -1,0 +1,33 @@
+{
+  "pid": 3776366,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--rdzv-backend",
+    "c10d",
+    "--rdzv-endpoint",
+    "127.0.0.1:29621",
+    "--rdzv-id",
+    "pciers001",
+    "--nproc-per-node",
+    "4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py",
+    "--output-dir",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pcie-rs-gate-001",
+    "--no-tune",
+    "--repeat",
+    "20",
+    "--warmup",
+    "5"
+  ],
+  "gate_source_sha256": "8cca1ef6508a444ea743b2c4f20b8dd752758a19ee53a2d4e84af0dca72dbdcd",
+  "contract_source_sha256": "684c7ff748db43cda82687d5a61b2fca1a46091ac72653b9f138655869022847"
+}

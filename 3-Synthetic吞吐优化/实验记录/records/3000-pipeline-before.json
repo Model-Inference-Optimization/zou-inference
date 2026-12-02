@@ -1,0 +1,302 @@
+{
+  "results": [
+    {
+      "ragged": {
+        "installation": {
+          "enabled": true,
+          "real_per_lane_ep_counts": true,
+          "inter_rank_padding": false,
+          "additional_collectives": 0,
+          "pure_decode_graph_preserved": true,
+          "gpu_qualified": false,
+          "source_pins": {
+            "v1/worker/gpu/dp_utils.py": "7e4755b4d6ea47c777dfdd4db1446129bc24872db8e06ad6b18b5a0636eed39f",
+            "v1/worker/gpu/ubatch_utils.py": "840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b",
+            "v1/worker/ubatch_utils.py": "ef5593a6cd2f18e70e47213b0d0b9a0ab084e98d5cfde4c39cc02a493f59851c"
+          }
+        },
+        "counters": {
+          "decode_graph": 2490,
+          "ragged_eager": 102,
+          "real_rows": 1746120,
+          "avoided_padding_rows": 349760,
+          "prepared_ragged_steps": 102,
+          "native_unsplit": 2
+        }
+      },
+      "allocator_backend": "native",
+      "allocator": {
+        "num_alloc_retries": 0,
+        "num_ooms": 0,
+        "num_sync_all_streams": 69,
+        "num_device_alloc": 1334,
+        "num_device_free": 626,
+        "allocated_bytes.all.current": 55514367488,
+        "reserved_bytes.all.current": 60450406400,
+        "inactive_split_bytes.all.current": 456522240
+      },
+      "gather": {
+        "installed": true,
+        "overlay": "moe_gather_scoped_reuse",
+        "pool": {
+          "allocations": 25,
+          "reuses": 13876,
+          "leases": 13901,
+          "live_collision": 0,
+          "budget_fallback": 0,
+          "cross_stream_waits": 13876,
+          "nonblocking_evictions": 0,
+          "requested_bytes": 323784370496,
+          "legacy_capacity_bytes": 1614846885888,
+          "peak_cached_bytes": 192577024,
+          "cached_bytes": 192577024,
+          "active_leases": 0,
+          "slots": 25,
+          "owner_domains": 12,
+          "capacity_policy": "actual bytes, quarter-octave best fit",
+          "max_cached_bytes": 1073741824
+        },
+        "counters": {
+          "scopes": 10470,
+          "capture_fallback": 0,
+          "unsupported_fallback": 0,
+          "pooled_tensors": 13901,
+          "capacity_fallback": 43
+        },
+        "capture_policy": "original gather allocations; scratch excluded from CUDA graph capture"
+      },
+      "draft_kv": {
+        "installed": true,
+        "candidate_calls": 390,
+        "original_calls": 96
+      },
+      "mixed_packet": {
+        "installation": {
+          "installed": true,
+          "min_global_rows": 513,
+          "max_global_rows": 34304,
+          "transport": "one quantized packet AllGatherV replacing separate values/scales/weights/ids",
+          "pure_decode_capture": "explicit K4 row set through640",
+          "large_mixed_capture": false,
+          "additional_persistent_tensors": 0,
+          "unknown_shapes": "resolve actual loaded owner plan before dispatch",
+          "source_pins": {
+            "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/worker_bootstrap.py": "5eb69b4d521abcb34006e585298990c86d96bc1fe55e29898e8d6ff38c6d7deb",
+            "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/source_quant_packet.py": "d3883ef6a1619b21e3f3c017e5778bdc90a96e1cf18bb190953ae6d1f18b92de",
+            "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_layout.py": "29b8c32a08b2530782f6df82a75f725d1aaac7777a2b1d2a9192e524ccf1ce6a",
+            "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py": "0e3721cff6ae8ac92614d4c2c9754587642f7cf20de54d1f78ec19587c499693",
+            "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_dynamic.py": "ead9c44dd912330f91e1c085b62befbfd7fa415d5799b1bbe8cea70224a95e07",
+            "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_silu.py": "efa1c74f13947e6e01f8e06f30b80288276233b12137d79485f58aa3ddc365d7"
+          },
+          "GPU_qualified": false
+        },
+        "counters": {
+          "prepare_plan_resolutions": 4385,
+          "mixed_packet_selected": 8685,
+          "global_rows_selected": 76519064,
+          "mixed_expert_calls": 8643
+        }
+      },
+      "aux_reuse": {
+        "installed": true,
+        "counters": {
+          "calls": 2595,
+          "pooled": 83,
+          "original": 2512,
+          "capture_compile_bypass": 0,
+          "capacity_fallback": 0,
+          "cat_bytes_reused": 10675372032
+        },
+        "pool": {
+          "allocations": 1,
+          "reuses": 82,
+          "live_collision": 0,
+          "budget_fallback": 0,
+          "leases": 83,
+          "cross_stream_waits": 0,
+          "cached_bytes": 210763776,
+          "active_leases": 0,
+          "slots": 1
+        },
+        "min_rows": 256,
+        "original_sha256": "c5025269d75426a7b3bbbe0c70c473956c32b45cb568730ff54fb1c4fdd0d790",
+        "graph_policy": "original graph staging and captured path"
+      },
+      "gather_capacity": {
+        "installed": true,
+        "scope": "reviewed complete MoERunner consumer scope",
+        "pool": {
+          "allocations": 25,
+          "reuses": 13876,
+          "leases": 13901,
+          "live_collision": 0,
+          "budget_fallback": 0,
+          "cross_stream_waits": 13876,
+          "nonblocking_evictions": 0,
+          "requested_bytes": 323784370496,
+          "legacy_capacity_bytes": 1614846885888,
+          "peak_cached_bytes": 192577024,
+          "cached_bytes": 192577024,
+          "active_leases": 0,
+          "slots": 25,
+          "owner_domains": 12,
+          "capacity_policy": "actual bytes, quarter-octave best fit",
+          "max_cached_bytes": 1073741824
+        },
+        "capture": "native original allocations",
+        "GPU_qualified": false
+      },
+      "mhc_aux_fusion": {
+        "installed": true,
+        "min_rows": 256,
+        "fused_calls": 330,
+        "native_calls": 192,
+        "saved_reconstruction_bytes": 57717817344,
+        "source_pins": {
+          "models/deepseek_v4/nvidia/model.py": "f711e9ae79e06bdf58e435a90d47bdd0e29d5833c829221bd0072118586d81c9",
+          "model_executor/kernels/mhc/tilelang.py": "673413ca606581db44d772d3121b5f2397a4324f75d0081dc46cf8065f06d583",
+          "model_executor/kernels/mhc/tilelang_kernels.py": "bfb9703ccd862529f08e20eabf99faae99b0b77cdd64e4c222159df3120b9c24"
+        },
+        "policy": "nonfinal aux only; final recon and native small rows preserved"
+      },
+      "balanced_k4": {
+        "capacity": 8576,
+        "speculative_tokens": 4,
+        "decode_query_bound": 5,
+        "decode_max_rows": 160,
+        "complete_suffix": 4096,
+        "ragged": "actual per-rank rows; pure decode graphs preserved",
+        "base": "balanced_cohort_20261115 + materialized FC1",
+        "packet_capture_above512": "selected K4 packet rows through640; unknown mixed shapes remain eager-only"
+      },
+      "fc1_register_epilogue": {
+        "candidate": "materialized_fc1_regquant_20261115",
+        "factory_modules": [
+          "b12x.moe._shared.kernels.w4a8_phase1",
+          "b12x.moe._shared.kernels.dynamic",
+          "task3_dynamic_mapped",
+          "packed_fp8_transport_research.fused.packet_dynamic"
+        ],
+        "compiler_modules": [
+          "b12x._lib.compile",
+          "b12x._lib.compiler.compile",
+          "b12x._lib.dense_gemm.b12x_compile",
+          "b12x.moe.fused_moe._impl.b12x_compile",
+          "task3_fusion_impl.b12x_compile",
+          "source_quant.b12x_compile",
+          "b12x.gemm.bf16_gemv._kernel.b12x_compile",
+          "packed_fp8_transport_research.fused.source_quant_packet.b12x_compile",
+          "packed_fp8_transport_research.fused.packet_impl.b12x_compile"
+        ],
+        "compile_spec_source_digest": "f04fe51c2ab928849e36e6d57940f2c5ba8d05f8e9adbd988f28d12d1bf070a9",
+        "GPU_gate_passed": true,
+        "full_model_qualified": false,
+        "requires_fresh_workers": true,
+        "operator_gate": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/references/materialized-fc1-gate.json",
+        "loaded_packet_factory_verified": true,
+        "compile_calls_not_runtime_launches": 22
+      },
+      "balanced_k4_packet": {
+        "selected_global_rows": [
+          128,
+          140,
+          160,
+          180,
+          192,
+          200,
+          220,
+          224,
+          240,
+          256,
+          260,
+          280,
+          300,
+          320,
+          340,
+          360,
+          380,
+          384,
+          400,
+          420,
+          440,
+          448,
+          460,
+          480,
+          500,
+          512,
+          520,
+          540,
+          560,
+          580,
+          600,
+          620,
+          640
+        ],
+        "max_decode_rows": 640,
+        "mixed_capture": "unknown large mixed shapes remain eager only",
+        "math": "original FP8 packet, FC1 register epilogue and BF16 finalize",
+        "gate": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/balanced_k4_packet_20261115/gate-evidence.json",
+        "transport": {
+          "installed": true,
+          "configuration": {
+            "global_rows": [
+              128,
+              140,
+              160,
+              180,
+              192,
+              200,
+              220,
+              224,
+              240,
+              256,
+              260,
+              280,
+              300,
+              320,
+              340,
+              360,
+              380,
+              384,
+              400,
+              420,
+              440,
+              448,
+              460,
+              480,
+              500,
+              512,
+              520,
+              540,
+              560,
+              580,
+              600,
+              620,
+              640
+            ],
+            "DBO_required": false,
+            "transport_mode": "reviewed_async",
+            "source_pins_verified": {
+              "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_fp8_research/entry.py": "ab70e7bfd9c288b351deac234a93114f003704ac021fc0e63b5b24a1e907e191",
+              "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py": "7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a",
+              "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py": "0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a",
+              "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/distributed/device_communicators/all2all.py": "6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc",
+              "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_fp8_research/fp8_async_bridge.py": "f5f440f21fa6a62f0fb0585942b7ff18120bc9e632718b1b95650b544f3a5c5b",
+              "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/agrs_async_nightly/agrs_async_nightly.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70"
+            },
+            "native_async_ABI_retained": false,
+            "capture": "same stream; packet operations captured",
+            "unknown_or_mixed_rows": "original FP8/native prepare before packet quantization",
+            "combine": "original BF16 RS and lane/domain storage unchanged",
+            "install_before_model_load": true,
+            "GPU_operator_qualified": false
+          },
+          "python_dispatch_counts_not_graph_replays": {},
+          "hot_switch_supported": false,
+          "why_no_hot_switch": "CUDA graphs retain captured packet/native operations",
+          "full_model_qualified": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "candidate": "task4_attention_l2",
+  "module_name": "task4_sparse_mla_sm120_l2_2ffad907ff937398",
+  "factory_modules": [
+    "flashinfer.jit.mla",
+    "flashinfer.mla._sparse_mla_sm120._execution"
+  ],
+  "compiled_or_loaded_by_install": false,
+  "GPU_validated": false,
+  "real_JIT_spec_passed": true,
+  "CUDA_initialized": false,
+  "source_count": 13,
+  "cuda_flags": [
+    "-std=c++17",
+    "--threads=1",
+    "-use_fast_math",
+    "-Xfatbin=-compress-all",
+    "--compress-mode=size",
+    "-DFLASHINFER_ENABLE_F16",
+    "-DFLASHINFER_ENABLE_BF16",
+    "-DFLASHINFER_ENABLE_FP8_E4M3",
+    "-DFLASHINFER_ENABLE_FP8_E5M2",
+    "-DNDEBUG",
+    "-O3",
+    "-gencode=arch=compute_120a,code=sm_120a",
+    "-DFLASHINFER_ENABLE_FP8_E8M0",
+    "-DFLASHINFER_ENABLE_FP4_E2M1"
+  ],
+  "include_paths": [
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/csrc/sparse_mla_sm120"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "returncode": 0,
+  "seconds": 21.124970060947817,
+  "command": [
+    "/usr/local/cuda/bin/nvcc",
+    "-c",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/compile_probe.cu",
+    "-o",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/compile_probe.o",
+    "-std=c++17",
+    "--expt-relaxed-constexpr",
+    "-O3",
+    "--threads=1",
+    "-use_fast_math",
+    "-gencode=arch=compute_120a,code=sm_120a",
+    "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/cub",
+    "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/libcudacxx/include",
+    "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/thrust",
+    "-I/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include",
+    "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/include",
+    "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/csrc",
+    "-Xptxas=-v"
+  ],
+  "CUDA_VISIBLE_DEVICES": "",
+  "GPU_launched": false
+}

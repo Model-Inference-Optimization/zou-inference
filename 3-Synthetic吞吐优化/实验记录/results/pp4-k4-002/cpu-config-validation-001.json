@@ -1,0 +1,393 @@
+{
+  "CPU_validated": true,
+  "CUDA_initialized": false,
+  "capacity": {
+    "source": "native variant0 chunks=ceil(primary/64)+ceil(extra/64), scratchheads rounded16, bf16partial512+fp32partialLSE+fp32outputLSE",
+    "exact_upper_bound_bytes": 884326400,
+    "reserved_bytes": 889192448,
+    "rounding_bytes": 16777216,
+    "routes": [
+      {
+        "route": "target-swa",
+        "tokens": 320,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 0,
+        "chunks": 2,
+        "requirements": [
+          [
+            [
+              20971520
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              40960
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              320,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 42188800
+      },
+      {
+        "route": "target-c4",
+        "tokens": 320,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 512,
+        "chunks": 10,
+        "requirements": [
+          [
+            [
+              104857600
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              204800
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              320,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 210616320
+      },
+      {
+        "route": "target-c128",
+        "tokens": 320,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 2560,
+        "chunks": 42,
+        "requirements": [
+          [
+            [
+              440401920
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              860160
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              320,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 884326400
+      },
+      {
+        "route": "draft-swa",
+        "tokens": 320,
+        "heads": 64,
+        "primary_topk": 192,
+        "extra_topk": 0,
+        "chunks": 3,
+        "requirements": [
+          [
+            [
+              31457280
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              61440
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              320,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 63242240
+      }
+    ]
+  },
+  "actual_native_plan_metadata": [
+    {
+      "route": "target-swa",
+      "requirements": [
+        [
+          [
+            20971520
+          ],
+          "bfloat16",
+          41943040,
+          16
+        ],
+        [
+          [
+            40960
+          ],
+          "float32",
+          163840,
+          16
+        ],
+        [
+          [
+            320,
+            64
+          ],
+          "float32",
+          81920,
+          4
+        ]
+      ],
+      "computed_bytes": 42188800,
+      "inspect": {
+        "numeric_route": "fp8",
+        "implementation": "ordinary",
+        "merge": "general",
+        "cpb": 1,
+        "active_splits": 2,
+        "scratch_split_stride": 2,
+        "scratch_heads": 64,
+        "partial_bytes": 41943040,
+        "lse_bytes": 163840,
+        "block_threads": 288,
+        "shared_bytes": 90784,
+        "variant": 0,
+        "tokens": 320,
+        "row_stride_bytes": 584
+      }
+    },
+    {
+      "route": "target-c4",
+      "requirements": [
+        [
+          [
+            104857600
+          ],
+          "bfloat16",
+          209715200,
+          16
+        ],
+        [
+          [
+            204800
+          ],
+          "float32",
+          819200,
+          16
+        ],
+        [
+          [
+            320,
+            64
+          ],
+          "float32",
+          81920,
+          4
+        ]
+      ],
+      "computed_bytes": 210616320,
+      "inspect": {
+        "numeric_route": "fp8",
+        "implementation": "ordinary",
+        "merge": "general",
+        "cpb": 1,
+        "active_splits": 10,
+        "scratch_split_stride": 10,
+        "scratch_heads": 64,
+        "partial_bytes": 209715200,
+        "lse_bytes": 819200,
+        "block_threads": 288,
+        "shared_bytes": 90784,
+        "variant": 0,
+        "tokens": 320,
+        "row_stride_bytes": 584
+      }
+    },
+    {
+      "route": "target-c128",
+      "requirements": [
+        [
+          [
+            440401920
+          ],
+          "bfloat16",
+          880803840,
+          16
+        ],
+        [
+          [
+            860160
+          ],
+          "float32",
+          3440640,
+          16
+        ],
+        [
+          [
+            320,
+            64
+          ],
+          "float32",
+          81920,
+          4
+        ]
+      ],
+      "computed_bytes": 884326400,
+      "inspect": {
+        "numeric_route": "fp8",
+        "implementation": "ordinary",
+        "merge": "general",
+        "cpb": 1,
+        "active_splits": 42,
+        "scratch_split_stride": 42,
+        "scratch_heads": 64,
+        "partial_bytes": 880803840,
+        "lse_bytes": 3440640,
+        "block_threads": 288,
+        "shared_bytes": 90784,
+        "variant": 0,
+        "tokens": 320,
+        "row_stride_bytes": 584
+      }
+    },
+    {
+      "route": "draft-swa",
+      "requirements": [
+        [
+          [
+            31457280
+          ],
+          "bfloat16",
+          62914560,
+          16
+        ],
+        [
+          [
+            61440
+          ],
+          "float32",
+          245760,
+          16
+        ],
+        [
+          [
+            320,
+            64
+          ],
+          "float32",
+          81920,
+          4
+        ]
+      ],
+      "computed_bytes": 63242240,
+      "inspect": {
+        "numeric_route": "fp8",
+        "implementation": "ordinary",
+        "merge": "general",
+        "cpb": 1,
+        "active_splits": 3,
+        "scratch_split_stride": 3,
+        "scratch_heads": 64,
+        "partial_bytes": 62914560,
+        "lse_bytes": 245760,
+        "block_threads": 288,
+        "shared_bytes": 90784,
+        "variant": 0,
+        "tokens": 320,
+        "row_stride_bytes": 584
+      }
+    }
+  ],
+  "actual_native_CPU_workspace_views": [
+    {
+      "route": "target-swa",
+      "capacity": "128MiB",
+      "fits": true,
+      "bytes_end": 42188800
+    },
+    {
+      "route": "target-swa",
+      "capacity": "848MiB",
+      "fits": true,
+      "bytes_end": 42188800
+    },
+    {
+      "route": "target-c4",
+      "capacity": "128MiB",
+      "fits": false,
+      "bytes_end": 901120
+    },
+    {
+      "route": "target-c4",
+      "capacity": "848MiB",
+      "fits": true,
+      "bytes_end": 210616320
+    },
+    {
+      "route": "target-c128",
+      "capacity": "128MiB",
+      "fits": false,
+      "bytes_end": 3522560
+    },
+    {
+      "route": "target-c128",
+      "capacity": "848MiB",
+      "fits": true,
+      "bytes_end": 884326400
+    },
+    {
+      "route": "draft-swa",
+      "capacity": "128MiB",
+      "fits": true,
+      "bytes_end": 63242240
+    },
+    {
+      "route": "draft-swa",
+      "capacity": "848MiB",
+      "fits": true,
+      "bytes_end": 63242240
+    }
+  ],
+  "config_sha256": "fca449af1b4ac44d8e7a3a85716c47f4d2fa543892f94cc7b3c8a7a76c245aaf",
+  "native_module": {
+    "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/pp4-k4-001/flashinfer/.cache/flashinfer/0.7.3/120f/cached_ops/sparse_mla_sm120/sparse_mla_sm120.so",
+    "sha256": "a426d4b36e51ba9f1e66eb21ab09aeb2dedde0107bae6420f729c68875cd5525"
+  },
+  "engine_created": false,
+  "model_created": false,
+  "gpu_allocated": false,
+  "cli_frontend_model_tag_normalized_like_serve": true
+}

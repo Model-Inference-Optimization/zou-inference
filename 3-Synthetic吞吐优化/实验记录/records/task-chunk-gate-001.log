@@ -1,0 +1,106 @@
+W1129 04:38:39.334000 862775 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 04:38:39.335000 862775 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 04:38:39.336000 862775 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 04:38:39.336000 862773 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 04:38:39.337000 862773 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 04:38:39.338000 862773 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 04:38:39.347000 862772 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 04:38:39.348000 862772 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 04:38:39.349000 862772 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1129 04:38:39.363000 862774 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 04:38:39.364000 862774 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 04:38:39.365000 862774 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+{"rank": 0, "event": "failure", "traceback": "Traceback (most recent call last):\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/task_chunk_gpu_gate.py\", line 56, in <module>\n    packet_impl._get_dynamic_kernel=original if cap==1 else make_resolver(original,cap)\n                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_task_chunk/runtime.py\", line 16, in make_resolver\n    if original is not packet_impl._get_dynamic_kernel:raise RuntimeError('Unexpected resolver identity')\n                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Unexpected resolver identity\n"}
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/task_chunk_gpu_gate.py", line 56, in <module>
+[rank0]:     packet_impl._get_dynamic_kernel=original if cap==1 else make_resolver(original,cap)
+[rank0]:                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_task_chunk/runtime.py", line 16, in make_resolver
+[rank0]:     if original is not packet_impl._get_dynamic_kernel:raise RuntimeError('Unexpected resolver identity')
+[rank0]:                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: RuntimeError: Unexpected resolver identity
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/task_chunk_gpu_gate.py", line 56, in <module>
+[rank1]:     packet_impl._get_dynamic_kernel=original if cap==1 else make_resolver(original,cap)
+[rank1]:                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_task_chunk/runtime.py", line 16, in make_resolver
+[rank1]:     if original is not packet_impl._get_dynamic_kernel:raise RuntimeError('Unexpected resolver identity')
+[rank1]:                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: RuntimeError: Unexpected resolver identity
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/task_chunk_gpu_gate.py", line 56, in <module>
+[rank2]:     packet_impl._get_dynamic_kernel=original if cap==1 else make_resolver(original,cap)
+[rank2]:                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_task_chunk/runtime.py", line 16, in make_resolver
+[rank2]:     if original is not packet_impl._get_dynamic_kernel:raise RuntimeError('Unexpected resolver identity')
+[rank2]:                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]: RuntimeError: Unexpected resolver identity
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/task_chunk_gpu_gate.py", line 56, in <module>
+[rank3]:     packet_impl._get_dynamic_kernel=original if cap==1 else make_resolver(original,cap)
+[rank3]:                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_task_chunk/runtime.py", line 16, in make_resolver
+[rank3]:     if original is not packet_impl._get_dynamic_kernel:raise RuntimeError('Unexpected resolver identity')
+[rank3]:                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]: RuntimeError: Unexpected resolver identity
+W1129 04:39:02.226000 862749 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 862773 closing signal SIGTERM
+W1129 04:39:02.226000 862749 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 862774 closing signal SIGTERM
+W1129 04:39:02.226000 862749 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 862775 closing signal SIGTERM
+E1129 04:39:02.518000 862749 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 0 (pid: 862772) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/task_chunk_gpu_gate.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-29_04:39:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 862773) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-29_04:39:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 862774) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-29_04:39:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 862775)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 862775
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-29_04:39:02
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 862772) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,30 @@
+{
+  "pid": 1489151,
+  "rank": 3,
+  "physical_gpu": 3,
+  "target_head": {
+    "dtype": "torch.bfloat16",
+    "shape": [
+      129280,
+      4096
+    ],
+    "quant_method": "UnquantizedEmbeddingMethod"
+  },
+  "draft_head": {
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      4096,
+      129280
+    ],
+    "quant_method": "Fp8PtpcOnlineLinearMethod",
+    "kernel": "CutlassFP8ScaledMMLinearKernel"
+  },
+  "native_source_head_identity": true,
+  "target_head_weight_unmodified": true,
+  "rejection_sample_method": "standard",
+  "draft_sample_method": "greedy",
+  "native_rejection_logic_unmodified": true,
+  "capacity_only_sparse_workspace": true,
+  "loadedGiB": 46.56388807296753,
+  "KVGiB": 32.289383926428854
+}

@@ -1,0 +1,13 @@
+W1129 23:46:47.582000 1712518 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 23:46:47.583000 1712518 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 23:46:47.583000 1712518 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/4warp001.py", line 470, in <module>
+    run(a)
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/4warp001.py", line 347, in run
+    for lane in (0,1):engines[(arm,lane)]=fresh_engine(rows,arm,lane)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/4warp001.py", line 247, in fresh_engine
+    assert set(target)-fields<=set(('num_sms','use_pdl','evict_weights_first')),'Unmodeled native tactic fields changed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Unmodeled native tactic fields changed

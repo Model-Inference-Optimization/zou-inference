@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-21T08:24:12.629759+00:00",
+  "active": false,
+  "GPU_executed": false,
+  "sources": {
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/gate_gpu.py": "a18730cd94ee73c828bff90459b8553cca452db00e015a39130217605bee432a",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/api.py": "f73a718a4e07c5749bbe6292dc410f643efd5f873d6f51e0e8f50c5c44a815a3",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/verify_cpu.py": "8c3d3f513b1e3233976d57e3586506bfa6d2dfa8775a98638c955d3f54112b24",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/streaming_score.cu": "4409469c0e1389412d9b61c16ff77cf1051b2562bd9cb330a51b46616406ffe3",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/streaming_score.so": "95956f617c4ec47351754f5a1fd6dccd2ee320a75f3093b8af707e8b9696358b",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/common/sm120_utils.cuh": "18b8f99f38bb53f145b3861417e68511e77b31daad68599c1fa151223f08c45a",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/mma/sm120.cuh": "5199232b50c8b9518a60f377cb3b1286c8fb14e6129369e2e1c2415073b3217c",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/impls/sm120_fp8_mqa_logits.cuh": "6f6dbf1158c2e5571bb90835a673f74cfc64f4c28e22a0f3f77ce73c554d702c",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/_custom_ops.py": "42849e6af9b40dfc77d1f47ce38e916c33ca37adf7acc98fc3b0c746010ab63b",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/indexer_topk.py": "a40cb7da281c1e1690f97fa5edbe762f6d601b4ecd4e9562e1d105a6318f6587",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_ragged/integration.py": "8e83f7d3bacc9b35e4ee6270c559deb56de2126f79f59e6d315704a7481ab2b4",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_candidate/reference_sampler.cu": "2e8cf659932bf3caba373dc0affd6ef0fe4b6aee6a163aa83cebc405048a3a90",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/_C_stable_libtorch.abi3.so": "5c54a51b2ebd2e03007db2a0673f58f636f17f73e57b830fe5b3ea3ec33ae8d7"
+  },
+  "mechanism": "exact FP8 streaming score with local513th cutoff exclusion witness and reference fallback",
+  "topk": 512,
+  "head_dim": 128,
+  "heads": 64,
+  "chunks": [
+    2048,
+    4096
+  ],
+  "host_sync": true,
+  "graph_capturable": false
+}

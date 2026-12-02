@@ -1,0 +1,23 @@
+{
+  "pid": 1502406,
+  "pgid": 1502406,
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc_per_node=2",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_ep2_replicas/gate.py",
+    "ep2-native-gate-001"
+  ],
+  "physical_gpus": [
+    0,
+    1
+  ],
+  "sources": {
+    "adapter.py": "8f9aaf21eccac6b4267c891cea68f38b43893b8bf50dd8de41d07f90ee6b2e1d",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gate.py": "65f7902bc64b8bd44f70088d0b31e164827f0f49d3a59e69cfa8c3aa8db57afd"
+  }
+}

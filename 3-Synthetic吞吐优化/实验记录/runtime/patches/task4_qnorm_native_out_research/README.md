@@ -1,0 +1,5 @@
+# Native fused Qnorm in-place research (inactive)
+
+CPU compilation succeeded for SM120. Pinned be47189f3 upstream lines97-786 preserve native Q/KV math and dispatch; remove Q input/output restrict qualifiers to permit exact same storage. C ABI writes original Q pointer, no padded output allocation, true norm/rope, falseMXFP8/interleaving,64heads. All source bytes/headers/library pinned. No shared environment/weights/current graph modifications.
+
+The current eager repair runs native KV-only plus a separate Triton Qnorm; this candidate retains one native fused CUDA launch and avoids per-row JIT specialization. This is a hypothesis, not a measured speed/quality gain. Not GPU or model qualified and never auto-installed. Future gate: bitwise Q/KV against installed native op for full/partialslotmapping/negative slots/longpositions/zero/irregular rows, inputguards, two streams, output allocation delta, graph fallback changedinputs, runtime correctdevice/stream, isolated timings of complete APIs, then fresh worker/modellonghistory and official fullsuite. Alias safety must be audited for both warp-slot and reduced-grid variants.

@@ -1,0 +1,42 @@
+{
+  "experiment": "humming-graph-rs-fourrank-001",
+  "scope": "wholedecode capture exact new finalizer + nativeE64/V2prepare/BF16RS with BF16 sharedGEMM substitute, not native sharedMLP/DBO/fullmodel",
+  "rank_passed": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "rank0_numeric_cases": 48,
+  "timings": [
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "sync": 1.6227328300476076,
+        "async": 1.5413904190063477
+      },
+      "graph_RS_fullchain_speedup": 1.0527721011096574
+    },
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "sync": 1.629003143310547,
+        "async": 1.546444797515869
+      },
+      "graph_RS_fullchain_speedup": 1.053385899016438
+    }
+  ],
+  "formal_score": null
+}

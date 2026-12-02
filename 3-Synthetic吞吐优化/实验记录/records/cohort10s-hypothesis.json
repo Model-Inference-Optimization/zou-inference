@@ -1,0 +1,13 @@
+{
+  "parent": "baseline-004",
+  "single_change": {
+    "TASK3_PHASE_MAX_WAIT_MS": [
+      "5000",
+      "10000"
+    ]
+  },
+  "scheduler_restored": "balanced_k4_20261115.scheduler.BalancedK4Scheduler",
+  "reason": "Trace mixed prefill uneven rank compute and AllGatherV waits; allow accumulation of useful complete per-rank prefills",
+  "latency_tradeoff": true,
+  "workload_changes": false
+}

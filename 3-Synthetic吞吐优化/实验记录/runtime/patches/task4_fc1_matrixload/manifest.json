@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-11-21T07:27:44.540293+00:00",
+  "source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+  "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+  "variants": {
+    "matrix_a.py": "1e34b9aef600dd9715d160f1091168d509c465aad8e5284348244284c1aaedcb",
+    "paired_matrix_a.py": "88398e830a35d7f213576422476fe9969d57aa74e6a865d923cb2411252b0599"
+  },
+  "GPU_tested": false,
+  "active": false,
+  "intent": "Warp-cooperative ldmatrix.x4 loads replace lane-vector A fragment loads, alone and with paired K128 loop."
+}

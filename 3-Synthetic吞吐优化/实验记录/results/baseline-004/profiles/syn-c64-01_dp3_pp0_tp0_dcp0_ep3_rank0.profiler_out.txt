@@ -1,0 +1,107 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                 execute_context_0(0)_generation_16(80)         0.00%       0.000us         0.00%       0.000us       0.000us        2.507s       190.98%        2.507s       1.106ms          2266  
+ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsSt...         0.00%       0.000us         0.00%       0.000us       0.000us     363.904ms        27.72%     363.904ms       4.231ms            86  
+kernel_cutlass_kernel_packed_fp8_transport_researchf...         0.00%       0.000us         0.00%       0.000us       0.000us     304.059ms        23.16%     304.059ms     390.320us           779  
+ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelA...         0.00%       0.000us         0.00%       0.000us       0.000us     123.179ms         9.38%     123.179ms       1.432ms            86  
+ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDev...         0.00%       0.000us         0.00%       0.000us       0.000us      77.793ms         5.93%      77.793ms     112.256us           693  
+ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsSto...         0.00%       0.000us         0.00%       0.000us       0.000us      44.483ms         3.39%      44.483ms      64.190us           693  
+void deep_gemm::sm120_split_k_reduce_impl<cutlass::b...         0.00%       0.000us         0.00%       0.000us       0.000us      42.626ms         3.25%      42.626ms      17.993us          2369  
+kernel_cutlass_kernel_materialized_fc1_regquant_2026...         0.00%       0.000us         0.00%       0.000us       0.000us      41.926ms         3.19%      41.926ms     487.517us            86  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us      21.297ms         1.62%      21.297ms      33.018us           645  
+void sparse_mla_prefill_mg_dual_kernel<(ModelType)1,...         0.00%       0.000us         0.00%       0.000us       0.000us      20.310ms         1.55%      20.310ms      64.476us           315  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 327...         0.00%       0.000us         0.00%       0.000us       0.000us      19.638ms         1.50%      19.638ms      30.447us           645  
+kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phas...         0.00%       0.000us         0.00%       0.000us       0.000us      19.605ms         1.49%      19.605ms     227.970us            86  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 102...         0.00%       0.000us         0.00%       0.000us       0.000us      18.239ms         1.39%      18.239ms      28.278us           645  
+                                               aten::mm         0.07%     860.364us         0.08%       1.034ms      64.602us      11.716ms         0.89%      11.716ms     732.227us            16  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      11.716ms         0.89%      11.716ms     732.227us            16  
+                                                 kernel         0.00%       0.000us         0.00%       0.000us       0.000us      11.626ms         0.89%      11.626ms       3.788us          3069  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      11.584ms         0.88%      11.584ms     723.983us            16  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us      11.066ms         0.84%      11.066ms      17.157us           645  
+void sparse_mla_prefill_mg_dual_kernel<(ModelType)1,...         0.00%       0.000us         0.00%       0.000us       0.000us       8.862ms         0.68%       8.862ms      29.539us           300  
+void deep_gemm::sm120_tf32_hc_prenorm_gemm_impl<24u,...         0.00%       0.000us         0.00%       0.000us       0.000us       7.908ms         0.60%       7.908ms       5.131us          1541  
+void deep_gemm::sm120_split_k_reduce_impl<cutlass::b...         0.00%       0.000us         0.00%       0.000us       0.000us       7.739ms         0.59%       7.739ms       9.935us           779  
+void per_token_group_quant_8bit_packed_register_kern...         0.00%       0.000us         0.00%       0.000us       0.000us       7.642ms         0.58%       7.642ms       2.427us          3148  
+             mhc_pre_big_fuse_with_norm_tilelang_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       7.580ms         0.58%       7.580ms       4.919us          1541  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 153...         0.00%       0.000us         0.00%       0.000us       0.000us       7.545ms         0.57%       7.545ms      11.415us           661  
+void flashinfer::sparse_mla_sm120::sparse_mla_decode...         0.00%       0.000us         0.00%       0.000us       0.000us       7.288ms         0.56%       7.288ms      54.390us           134  
+                               mhc_post_tilelang_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       7.037ms         0.54%       7.037ms       4.420us          1592  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us       6.624ms         0.50%       6.624ms      10.270us           645  
+void cublasLt::splitKreduce_kernel<32, 16, int, floa...         0.00%       0.000us         0.00%       0.000us       0.000us       5.967ms         0.45%       5.967ms       3.255us          1833  
+kernel_cutlass_kernel_packed_fp8_transport_researchf...         0.00%       0.000us         0.00%       0.000us       0.000us       5.672ms         0.43%       5.672ms       7.281us           779  
+void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm...         0.00%       0.000us         0.00%       0.000us       0.000us       5.630ms         0.43%       5.630ms      17.873us           315  
+void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm...         0.00%       0.000us         0.00%       0.000us       0.000us       5.148ms         0.39%       5.148ms      17.160us           300  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 819...         0.00%       0.000us         0.00%       0.000us       0.000us       5.122ms         0.39%       5.122ms      16.260us           315  
+void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm...         0.00%       0.000us         0.00%       0.000us       0.000us       4.521ms         0.34%       4.521ms      12.735us           355  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_s1616...         0.00%       0.000us         0.00%       0.000us       0.000us       4.207ms         0.32%       4.207ms      11.784us           357  
+kernel_cutlass_device_kernel_tensorptrf32gmemalign16...         0.00%       0.000us         0.00%       0.000us       0.000us       4.099ms         0.31%       4.099ms      11.481us           357  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us       3.984ms         0.30%       3.984ms      29.732us           134  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 327...         0.00%       0.000us         0.00%       0.000us       0.000us       3.928ms         0.30%       3.928ms      29.310us           134  
+void vllm::deepseek_v4_fused_ops::fusedDeepseekV4QNo...         0.00%       0.000us         0.00%       0.000us       0.000us       3.867ms         0.29%       3.867ms       4.676us           827  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 102...         0.00%       0.000us         0.00%       0.000us       0.000us       3.728ms         0.28%       3.728ms      27.824us           134  
+void vllm::persistent::persistent_topk_kernel<512, 4...         0.00%       0.000us         0.00%       0.000us       0.000us       3.427ms         0.26%       3.427ms       9.599us           357  
+void deep_gemm::sm120_fp8_paged_mqa_logits<1u, 64u, ...         0.00%       0.000us         0.00%       0.000us       0.000us       3.143ms         0.24%       3.143ms       8.805us           357  
+void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm...         0.00%       0.000us         0.00%       0.000us       0.000us       3.114ms         0.24%       3.114ms       4.828us           645  
+void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bf...         0.00%       0.000us         0.00%       0.000us       0.000us       2.861ms         0.22%       2.861ms       3.673us           779  
+                                      _dsv4_topk_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       2.497ms         0.19%       2.497ms       3.430us           728  
+       _fused_kv_compress_norm_rope_insert_indexer_attn         0.00%       0.000us         0.00%       0.000us       0.000us       2.381ms         0.18%       2.381ms       6.670us           357  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us       2.174ms         0.17%       2.174ms      16.222us           134  
+void per_token_group_quant_8bit_packed_register_kern...         0.00%       0.000us         0.00%       0.000us       0.000us       2.019ms         0.15%       2.019ms       1.777us          1136  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.928ms         0.15%       1.928ms       0.989us          1949  
+kernel_cutlass_device_kernel_tensorptrf32gmemalign16...         0.00%       0.000us         0.00%       0.000us       0.000us       1.737ms         0.13%       1.737ms       5.108us           340  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us       1.647ms         0.13%       1.647ms      25.739us            64  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us       1.450ms         0.11%       1.450ms      10.824us           134  
+void cublasLt::splitKreduce_kernel<32, 16, int, floa...         0.00%       0.000us         0.00%       0.000us       0.000us       1.438ms         0.11%       1.438ms       4.029us           357  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 153...         0.00%       0.000us         0.00%       0.000us       0.000us       1.269ms         0.10%       1.269ms       9.471us           134  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.109ms         0.08%       1.109ms       1.424us           779  
+void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm...         0.00%       0.000us         0.00%       0.000us       0.000us       1.023ms         0.08%       1.023ms       5.810us           176  
+kernel_cutlass_device_kernel_tensorptri64gmemo1_tens...         0.00%       0.000us         0.00%       0.000us       0.000us     963.528us         0.07%     963.528us       2.699us           357  
+                                       _resample_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     915.267us         0.07%     915.267us      57.204us            16  
+                     _compute_local_logits_stats_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     852.836us         0.06%     852.836us      53.302us            16  
+                                       cuLaunchKernelEx         1.33%      17.347ms         1.33%      17.347ms       6.876us     810.308us         0.06%     810.308us       0.321us          2523  
+void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm...         0.00%       0.000us         0.00%       0.000us       0.000us     808.674us         0.06%     808.674us      19.254us            42  
+void flashinfer::sparse_mla_sm120::sparse_mla_decode...         0.00%       0.000us         0.00%       0.000us       0.000us     787.971us         0.06%     787.971us       5.880us           134  
+                                  cudaStreamIsCapturing         0.15%       1.973ms         0.15%       1.974ms       0.483us     731.842us         0.06%     731.842us       0.179us          4082  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 409...         0.00%       0.000us         0.00%       0.000us       0.000us     667.425us         0.05%     667.425us      41.714us            16  
+void sparse_mla_prefill_mg_kernel<(ModelType)1, (QkC...         0.00%       0.000us         0.00%       0.000us       0.000us     595.842us         0.05%     595.842us      19.861us            30  
+kernel_cutlass_device_kernel_tensorptrf32gmemo512512...         0.00%       0.000us         0.00%       0.000us       0.000us     538.988us         0.04%     538.988us       1.585us           340  
+                                            aten::copy_         0.11%       1.423ms         0.24%       3.153ms       7.599us     448.022us         0.03%     448.022us       1.080us           415  
+void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 819...         0.00%       0.000us         0.00%       0.000us       0.000us     442.593us         0.03%     442.593us      10.538us            42  
+void at::native::(anonymous namespace)::indexSelectS...         0.00%       0.000us         0.00%       0.000us       0.000us     428.930us         0.03%     428.930us       8.936us            48  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     357.984us         0.03%     357.984us      22.374us            16  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     340.061us         0.03%     340.061us       5.313us            64  
+                                           _bias_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     313.280us         0.02%     313.280us      19.580us            16  
+                                               memset32         0.00%       0.000us         0.00%       0.000us       0.000us     304.104us         0.02%     304.104us       0.965us           315  
+                           hc_head_fuse_tilelang_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     293.952us         0.02%     293.952us       8.908us            33  
+                                 _zero_kv_blocks_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     256.385us         0.02%     256.385us      16.024us            16  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     253.600us         0.02%     253.600us       4.973us            51  
+                                           aten::clamp_         0.05%     596.555us         0.09%       1.170ms      13.141us     250.691us         0.02%     250.691us       2.817us            89  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     250.691us         0.02%     250.691us       2.817us            89  
+void vllm::rms_norm_kernel<c10::BFloat16, 8, 2, true...         0.00%       0.000us         0.00%       0.000us       0.000us     210.621us         0.02%     210.621us       2.171us            97  
+                          _prepare_dflash_inputs_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     156.865us         0.01%     156.865us       4.902us            32  
+void at::native::(anonymous namespace)::indexSelectS...         0.00%       0.000us         0.00%       0.000us       0.000us     156.160us         0.01%     156.160us       9.760us            16  
+               deep_gemm::get_paged_mqa_logits_metadata         0.04%     585.769us         0.08%     988.168us      58.128us     136.161us         0.01%     136.161us       8.009us            17  
+void vllm::moe::dsv4HashTopkSoftplusSqrt<int, int>(f...         0.00%       0.000us         0.00%       0.000us       0.000us     130.914us         0.01%     130.914us       2.567us            51  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us     130.885us         0.01%     130.885us       1.616us            81  
+                                        _argmax_partial         0.00%       0.000us         0.00%       0.000us       0.000us     128.229us         0.01%     128.229us       2.004us            64  
+void deep_gemm::sched::sm120_paged_mqa_logits_metada...         0.00%       0.000us         0.00%       0.000us       0.000us     125.601us         0.01%     125.601us       8.373us            15  
+                            _gather_block_tables_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     117.824us         0.01%     117.824us       7.364us            16  
+                          _token_request_mapping_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      95.355us         0.01%      95.355us       1.946us            49  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      93.534us         0.01%      93.534us       1.949us            48  
+                                      _rejection_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      92.735us         0.01%      92.735us       5.796us            16  
+                                          memcpy32_post         0.00%       0.000us         0.00%       0.000us       0.000us      92.133us         0.01%      92.133us       1.212us            76  
+                                            aten::fill_         0.07%     963.181us         0.16%       2.035ms       5.470us      86.949us         0.01%      86.949us       0.234us           372  
+void deep_gemm::sm120_tf32_hc_prenorm_gemm_impl<24u,...         0.00%       0.000us         0.00%       0.000us       0.000us      84.896us         0.01%      84.896us       4.994us            17  
+mhc_pre_big_fuse_broadcast_with_norm_tilelang_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us      77.440us         0.01%      77.440us       4.555us            17  
+                                    _post_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      70.337us         0.01%      70.337us       4.396us            16  
+                                        Memset (Device)         0.00%       0.000us         0.00%       0.000us       0.000us      68.413us         0.01%      68.413us       1.629us            42  
+                   _compute_swa_indices_and_lens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      68.190us         0.01%      68.190us       2.006us            34  
+                               _insert_resampled_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      66.560us         0.01%      66.560us       4.160us            16  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      65.510us         0.00%      65.510us       0.993us            66  
+                                         _argmax_finish         0.00%       0.000us         0.00%       0.000us       0.000us      65.475us         0.00%      65.475us       1.023us            64  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us      62.873us         0.00%      62.873us       0.953us            66  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 1.309s
+Self CUDA time total: 1.313s
+

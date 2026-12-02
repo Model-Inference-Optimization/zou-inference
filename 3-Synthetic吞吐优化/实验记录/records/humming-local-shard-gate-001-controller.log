@@ -1,0 +1,28 @@
+W1129 21:00:25.683000 1598924 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 21:00:25.684000 1598924 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 21:00:25.684000 1598924 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+{"stage": "constructed", "native_humming_selected": "HummingGroupedExperts", "e64": true, "global_experts": 256, "layout": "gatew1/upw3", "clamp": 10.0}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "global", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "global", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "global", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "global", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "owned", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "owned", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "owned", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "owned", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "foreign", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "foreign", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "foreign", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "foreign", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "skew", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "skew", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "skew", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "skew", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "clamp", "generation": 0, "passed": false}
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/gate001.py", line 246, in <module>
+    run(a)
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/gate001.py", line 218, in run
+    assert row['passed'],('Independent original-FP4 oracle failed; stop',row)
+           ~~~^^^^^^^^^^
+AssertionError: ('Independent original-FP4 oracle failed; stop', {'rows': 320, 'dtype': 'torch.int32', 'lane': 0, 'distribution': 'clamp', 'generation': 0, 'graph_eager': {'humming': {'relative_l2': 0.0, 'cosine': 1.0000001192092896, 'max_abs': 0.0, 'finite': True, 'ref_norm': 39660.015625}, 'b12x': {'relative_l2': 0.0018788330489769578, 'cosine': 0.9999982118606567, 'max_abs': 1.0, 'finite': True, 'ref_norm': 39661.87109375}}, 'cross_backend': {'relative_l2': 0.006081435829401016, 'cosine': 0.9999815821647644, 'max_abs': 2.0, 'finite': True, 'ref_norm': 39661.76171875}, 'source_fp32_oracle': {'humming': {'relative_l2': 0.11412708461284637, 'cosine': 0.9939171671867371, 'max_abs': 16.53423309326172, 'finite': True, 'ref_norm': 3234.8740234375}, 'b12x': {'relative_l2': 0.1141003668308258, 'cosine': 0.9939191937446594, 'max_abs': 16.431350708007812, 'finite': True, 'ref_norm': 3234.8740234375}}, 'oracle_rows': [0, 1], 'clamped_values': 23566, 'passed': False})

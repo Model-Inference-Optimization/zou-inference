@@ -1,0 +1,153 @@
+{
+  "experiment": "humming-graph-rs-fourrank-003",
+  "utc": "2026-11-30T02:27:23.060410+00:00",
+  "ranks": [
+    {
+      "rank": 0,
+      "passed": true,
+      "numeric_cases": 384,
+      "changed_capture_cases": 8,
+      "reuse_cases": 8
+    },
+    {
+      "rank": 1,
+      "passed": true,
+      "numeric_cases": 384,
+      "changed_capture_cases": 8,
+      "reuse_cases": 8
+    },
+    {
+      "rank": 2,
+      "passed": true,
+      "numeric_cases": 384,
+      "changed_capture_cases": 8,
+      "reuse_cases": 8
+    },
+    {
+      "rank": 3,
+      "passed": true,
+      "numeric_cases": 384,
+      "changed_capture_cases": 8,
+      "reuse_cases": 8
+    }
+  ],
+  "timings": [
+    {
+      "counts": [
+        4175,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "sync": 7.152127838134765,
+        "async": 5.922019386291504
+      },
+      "graph_RS_fullchain_speedup": 1.2077177347123784
+    },
+    {
+      "counts": [
+        4175,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "sync": 7.174065780639648,
+        "async": 5.924452781677246
+      },
+      "graph_RS_fullchain_speedup": 1.2109246279803465
+    },
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "sync": 1.622860813140869,
+        "async": 1.5419807910919188
+      },
+      "graph_RS_fullchain_speedup": 1.0524520295688489
+    },
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "sync": 1.6287008285522462,
+        "async": 1.5473663806915283
+      },
+      "graph_RS_fullchain_speedup": 1.0525631478592476
+    },
+    {
+      "counts": [
+        1,
+        40,
+        80,
+        120
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "sync": 1.697417640686035,
+        "async": 1.6132607460021973
+      },
+      "graph_RS_fullchain_speedup": 1.0521657115208352
+    },
+    {
+      "counts": [
+        1,
+        40,
+        80,
+        120
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "sync": 1.6887007713317872,
+        "async": 1.619966411590576
+      },
+      "graph_RS_fullchain_speedup": 1.0424294968398289
+    },
+    {
+      "counts": [
+        0,
+        40,
+        80,
+        120
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "sync": 1.7190848350524903,
+        "async": 1.6356335639953614
+      },
+      "graph_RS_fullchain_speedup": 1.0510207621646517
+    },
+    {
+      "counts": [
+        0,
+        40,
+        80,
+        120
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "sync": 1.7233808517456053,
+        "async": 1.6385231971740724
+      },
+      "graph_RS_fullchain_speedup": 1.051789107848998
+    }
+  ],
+  "scope": "wholedecode graph new capture-only BF16RS/V2 prepare/native E64 MoE; sharedGEMM from originalsharedweights is substitute; not nativeSharedMLP/DBO/fullmodel",
+  "formal_score": null,
+  "native_shared_MLP_qualified": false,
+  "native_DBO_threads_qualified": false,
+  "source_sha256": "1a871fbd2df6a02c1006f40019df72a6600a50ffdeb8cbcd9a9779a055a81c80"
+}

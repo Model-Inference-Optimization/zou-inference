@@ -1,0 +1,63 @@
+{
+  "job_id": "da5e8cf678b145a5894d779e87eec605",
+  "url": "https://giant-knock-formats-temple.trycloudflare.com/v1",
+  "service": "decode-bins-001",
+  "utc": "2026-11-29T05:25:16.172934+00:00",
+  "request": {
+    "profile": "synthetic-v1",
+    "concurrency": [
+      64
+    ],
+    "continuous_usage": true,
+    "url": "https://giant-knock-formats-temple.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "gpus": 4,
+    "api_key": "[REDACTED]"
+  },
+  "response": {
+    "id": "da5e8cf678b145a5894d779e87eec605",
+    "status": "queued",
+    "created": 1795929916.0234993,
+    "updated": 1795929916.0234993,
+    "spec": {
+      "url": "https://giant-knock-formats-temple.trycloudflare.com/v1",
+      "model": "deepseek-v4-flash",
+      "profile": "synthetic-v1",
+      "suite": "synthetic",
+      "mode": "concurrency",
+      "concurrency": [
+        64
+      ],
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "arrival": "poisson",
+      "max_inflight": 128,
+      "warmup_s": 30.0,
+      "duration_s": 120.0,
+      "drain_s": 120.0,
+      "cooldown_s": 10.0,
+      "think_scale": 0.0,
+      "output_mode": "exact",
+      "continuous_usage": true,
+      "input_tokens": 4096,
+      "output_tokens": 1024,
+      "shared_prefix": 0.0,
+      "gpus": 4,
+      "thinking": false,
+      "temperature": 0.0,
+      "seed": 42,
+      "has_api_key": true
+    },
+    "progress": {},
+    "error": null,
+    "links": {
+      "self": "/v1/jobs/da5e8cf678b145a5894d779e87eec605",
+      "result": "/v1/jobs/da5e8cf678b145a5894d779e87eec605/result",
+      "cancel": "/v1/jobs/da5e8cf678b145a5894d779e87eec605/cancel"
+    },
+    "artifacts": {}
+  }
+}

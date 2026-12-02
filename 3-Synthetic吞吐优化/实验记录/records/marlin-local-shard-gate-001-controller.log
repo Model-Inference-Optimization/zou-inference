@@ -1,0 +1,21 @@
+W1129 23:04:09.201000 1681549 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 23:04:09.202000 1681549 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 23:04:09.202000 1681549 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/marlin001.py", line 289, in <module>
+    run(a)
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/marlin001.py", line 158, in run
+    mw1,mw2,ms1,ms2,mb1,mb2=prepare_moe_mxfp4_layer_for_marlin(ml,ml.w13_weight,ml.w2_weight,ml.w13_weight_scale,ml.w2_weight_scale,None,None)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp4.py", line 541, in prepare_moe_mxfp4_layer_for_marlin
+    w13 = repack_weight(w13, "w13")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp4.py", line 539, in repack_weight
+    return _repack_marlin_experts(weight, size_n, size_k)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp4.py", line 279, in _repack_marlin_experts
+    out = torch.empty(
+          ^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: the provided PTX was compiled with an unsupported toolchain.
+Search for `cudaErrorUnsupportedPtxVersion' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+

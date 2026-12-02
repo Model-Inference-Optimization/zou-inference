@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "cases": 225,
+  "physical_gpu": 0,
+  "instruction_only": true,
+  "model_quality_established": false,
+  "performance_claim": false,
+  "manifest": {
+    "mechanism": "standalone one-warp m16n8k32 E2M1(Aweight)/E4M3(Bactivation) UE8M0 transpose instruction proof, no service integration",
+    "sources": {
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/b12x/_lib/intrinsics.py": "7b9a28dd3a4f6339c8fa9c15cdc327b8de23802f4b529cc8aded9b65f97f8e3b",
+      "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_dynamic.py": "ead9c44dd912330f91e1c085b62befbfd7fa415d5799b1bbe8cea70224a95e07"
+    },
+    "files": {
+      "__init__.py": "9da3abfde47e06cdb9aeb9a625f7294ff75370d43a60e34a1219a322875beafb",
+      "cpu_check.py": "2c11093646c01edb54b0b49139fa414e1b79a28ef25f9cf33cd678eefff06a92",
+      "gate.py": "2084a1e45a063e23a19d15406223e35fb36b836d9c0e9a2150875bb3cbd4cee7",
+      "intrinsic.py": "255d73fdcd30ac8e354a9870b0758dae556c85e55b1dfb3e8f625b5d7eb8a471",
+      "kernel.py": "e3b60bc2fd00a28ccb880ecc65c46af01d347e69c2bd6802ff4a6f7336c5ee36",
+      "oracle.py": "e46ac047de8e540ec7eb9c5695152bb5cfc00795c8b1a658766f11d19566625e"
+    },
+    "gpu_run": false,
+    "compile_run": false
+  },
+  "torch": "2.14.0+cu130",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+}

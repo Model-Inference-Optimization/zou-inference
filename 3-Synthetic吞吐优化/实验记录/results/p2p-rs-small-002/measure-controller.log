@@ -1,0 +1,12 @@
+Ready; enable actual-partial audit
+{"case": "short", "requests": 1, "errors": []}
+{"case": "heterogeneous", "requests": 8, "errors": []}
+{"case": "c64", "requests": 64, "errors": []}
+{"case": "short-after", "requests": 1, "errors": []}
+{"passed_smoke": true, "numerical_equivalence_established": false, "service_capacity_only_candidate": true, "requests": 74, "errors": [], "formal_benchmark": false, "input_sha256": "dec22561f8864864a9562871191ea22779c85392c3acc06d3f5c5b3c7cecf934"}
+AUDIT {"results": [{"state": {"installed": true, "counts": {"fallback_shape": 516}, "audit": false, "samples": 0, "buffers": 0, "range": "nonuniform,allpositive,localrows<=160,BF16,H4096,SUM", "capture": "native", "full_model_quality_established": false}, "samples": [], "passed": false}]}
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/p2p_rs_measure_002.py", line 32, in <module>
+    rows=list(leaves(a));assert len(rows)==4 and all(x['passed'] and len(x['samples'])>0 for x in rows),'actual partial parity not established'
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: actual partial parity not established

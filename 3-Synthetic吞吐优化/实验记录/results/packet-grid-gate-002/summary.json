@@ -1,0 +1,1481 @@
+{
+  "passed": true,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "project_limits": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "records_by_rank": [
+    [
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5093423843383789,
+            1.508521556854248,
+            1.5099583625793458,
+            1.5097536087036132,
+            1.5088208198547364,
+            1.5085247993469237
+          ],
+          "32": [
+            2.923387145996094,
+            2.922960090637207,
+            2.922052764892578,
+            2.9230783462524412,
+            2.922665596008301,
+            2.9217456817626952
+          ],
+          "64": [
+            1.7322704315185546,
+            1.7297584533691406,
+            1.7322111129760742,
+            1.728990364074707,
+            1.730784034729004,
+            1.7299663543701171
+          ],
+          "96": [
+            1.5350496292114257,
+            1.5340224266052247,
+            1.5348400115966796,
+            1.5336591720581054,
+            1.534175968170166,
+            1.5338159561157227
+          ],
+          "128": [
+            1.5293168067932128,
+            1.5279775619506837,
+            1.5277759552001953,
+            1.5279744148254395,
+            1.527244758605957,
+            1.5268511772155762
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.511903953552246,
+            1.5135439872741698,
+            1.5156911849975585,
+            1.5125136375427246,
+            1.5135439872741698,
+            1.5142527580261231
+          ],
+          "32": [
+            2.927734375,
+            2.928505516052246,
+            2.926251220703125,
+            2.9278896331787108,
+            2.9250335693359375,
+            2.9290176391601563
+          ],
+          "64": [
+            1.7358015060424805,
+            1.7342575073242188,
+            1.733238410949707,
+            1.7344688415527343,
+            1.7344688415527343,
+            1.7348783493041993
+          ],
+          "96": [
+            1.5373472213745116,
+            1.5379136085510254,
+            1.5370944023132325,
+            1.536736011505127,
+            1.5380064010620118,
+            1.5397040367126464
+          ],
+          "128": [
+            1.533345603942871,
+            1.532691192626953,
+            1.5320240020751954,
+            1.5328944206237793,
+            1.5313599586486817,
+            1.5316672325134277
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 0,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.473089599609375,
+            1.4735936164855956,
+            1.4733983993530273,
+            1.47391357421875,
+            1.4734000205993651,
+            1.4731871604919433
+          ],
+          "32": [
+            2.844990348815918,
+            2.8415136337280273,
+            2.840800094604492,
+            2.8429471969604494,
+            2.8428367614746093,
+            2.842336082458496
+          ],
+          "64": [
+            1.6807615280151367,
+            1.6804527282714843,
+            1.6823823928833008,
+            1.680548858642578,
+            1.6807615280151367,
+            1.6809616088867188
+          ],
+          "96": [
+            1.492955207824707,
+            1.4919376373291016,
+            1.4933615684509278,
+            1.492140769958496,
+            1.4923439979553224,
+            1.4918352127075196
+          ],
+          "128": [
+            1.4790351867675782,
+            1.4807616233825684,
+            1.4799551963806152,
+            1.4792384147644042,
+            1.4794431686401368,
+            1.4794384002685548
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 0,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4752367973327636,
+            1.4752528190612793,
+            1.4743231773376464,
+            1.4745247840881348,
+            1.474835205078125,
+            1.4749407768249512
+          ],
+          "32": [
+            2.8449935913085938,
+            2.8448944091796875,
+            2.8413087844848635,
+            2.8416175842285156,
+            2.8424400329589843,
+            2.8424400329589843
+          ],
+          "64": [
+            1.6825023651123048,
+            1.6829984664916993,
+            1.6829120635986328,
+            1.6824943542480468,
+            1.6839183807373046,
+            1.6826047897338867
+          ],
+          "96": [
+            1.4942928314208985,
+            1.493883228302002,
+            1.4935759544372558,
+            1.492959976196289,
+            1.4938735961914062,
+            1.4935744285583497
+          ],
+          "128": [
+            1.481388759613037,
+            1.480776023864746,
+            1.482710361480713,
+            1.4804703712463378,
+            1.4819024085998536,
+            1.4818976402282715
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      }
+    ],
+    [
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5093392372131347,
+            1.508415985107422,
+            1.5099504470825196,
+            1.5097552299499513,
+            1.5090288162231444,
+            1.5087295532226563
+          ],
+          "32": [
+            2.9233903884887695,
+            2.922972869873047,
+            2.9222576141357424,
+            2.922670364379883,
+            2.9226608276367188,
+            2.9219488143920898
+          ],
+          "64": [
+            1.7320575714111328,
+            1.7295551300048828,
+            1.7320623397827148,
+            1.7291984558105469,
+            1.730784034729004,
+            1.7301712036132812
+          ],
+          "96": [
+            1.5352512359619142,
+            1.5340239524841308,
+            1.5348431587219238,
+            1.5338128089904786,
+            1.5338720321655273,
+            1.5339216232299804
+          ],
+          "128": [
+            1.529308795928955,
+            1.5278752326965332,
+            1.527768039703369,
+            1.5279680252075196,
+            1.5271632194519043,
+            1.5265184402465821
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5118016242980956,
+            1.513424015045166,
+            1.5155792236328125,
+            1.5126192092895507,
+            1.513424015045166,
+            1.514254379272461
+          ],
+          "32": [
+            2.927891159057617,
+            2.9284048080444336,
+            2.9261520385742186,
+            2.927988815307617,
+            2.924718475341797,
+            2.928913688659668
+          ],
+          "64": [
+            1.7361087799072266,
+            1.7343584060668946,
+            1.733193588256836,
+            1.734369659423828,
+            1.7345823287963866,
+            1.7348800659179688
+          ],
+          "96": [
+            1.5377103805541992,
+            1.5383184432983399,
+            1.5368895530700684,
+            1.5369919776916503,
+            1.538372802734375,
+            1.5397520065307617
+          ],
+          "128": [
+            1.5331952095031738,
+            1.5325872421264648,
+            1.5316672325134277,
+            1.5328911781311034,
+            1.5312543869018556,
+            1.5315631866455077
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 1,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.473095989227295,
+            1.4734000205993651,
+            1.4735024452209473,
+            1.47401762008667,
+            1.4734064102172852,
+            1.473192024230957
+          ],
+          "32": [
+            2.844783973693848,
+            2.8415088653564453,
+            2.8407983779907227,
+            2.842744064331055,
+            2.842638397216797,
+            2.8423376083374023
+          ],
+          "64": [
+            1.6805583953857421,
+            1.680344009399414,
+            1.6823984146118165,
+            1.6805599212646485,
+            1.6808143615722657,
+            1.6809663772583008
+          ],
+          "96": [
+            1.492959976196289,
+            1.4920368194580078,
+            1.4931648254394532,
+            1.492243194580078,
+            1.492454433441162,
+            1.4918368339538575
+          ],
+          "128": [
+            1.479132843017578,
+            1.4808719635009766,
+            1.4796480178833007,
+            1.479132843017578,
+            1.479535961151123,
+            1.4793375968933105
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 1,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4752431869506837,
+            1.4751152038574218,
+            1.4745152473449707,
+            1.4745264053344727,
+            1.474715232849121,
+            1.474835205078125
+          ],
+          "32": [
+            2.844892883300781,
+            2.845097541809082,
+            2.841414451599121,
+            2.841606330871582,
+            2.8425296783447265,
+            2.8423343658447267
+          ],
+          "64": [
+            1.682593536376953,
+            1.6828031539916992,
+            1.682899284362793,
+            1.6824991226196289,
+            1.6838159561157227,
+            1.6827056884765625
+          ],
+          "96": [
+            1.4942831993103027,
+            1.4938799858093261,
+            1.4934703826904296,
+            1.4930560111999511,
+            1.4941871643066407,
+            1.493671989440918
+          ],
+          "128": [
+            1.4813856124877929,
+            1.4808752059936523,
+            1.4827183723449706,
+            1.4804672241210937,
+            1.4821056365966796,
+            1.4817824363708496
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      }
+    ],
+    [
+      {
+        "rank": 2,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5092368125915527,
+            1.50862398147583,
+            1.5098544120788575,
+            1.5096559524536133,
+            1.5090288162231444,
+            1.5090352058410645
+          ],
+          "32": [
+            2.9235952377319334,
+            2.922871971130371,
+            2.922256088256836,
+            2.922974395751953,
+            2.922769546508789,
+            2.9216495513916017
+          ],
+          "64": [
+            1.7321680068969727,
+            1.7294559478759766,
+            1.7321088790893555,
+            1.7294063568115234,
+            1.7305791854858399,
+            1.7301263809204102
+          ],
+          "96": [
+            1.5354543685913087,
+            1.5338175773620606,
+            1.5350560188293456,
+            1.5338704109191894,
+            1.5340239524841308,
+            1.5339232444763184
+          ],
+          "128": [
+            1.5294095993041992,
+            1.5278767585754394,
+            1.5279824256896972,
+            1.5277775764465331,
+            1.5271615982055664,
+            1.5266431808471679
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 2,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.511903953552246,
+            1.5133279800415038,
+            1.515884780883789,
+            1.5128239631652831,
+            1.5132255554199219,
+            1.5142560005187988
+          ],
+          "32": [
+            2.927686309814453,
+            2.9286048889160154,
+            2.9264543533325194,
+            2.9279903411865233,
+            2.9247983932495116,
+            2.929118347167969
+          ],
+          "64": [
+            1.7362112045288085,
+            1.7343679428100587,
+            1.7332399368286133,
+            1.7342655181884765,
+            1.734774398803711,
+            1.7346687316894531
+          ],
+          "96": [
+            1.5377568244934081,
+            1.5380144119262695,
+            1.5370832443237306,
+            1.5368816375732421,
+            1.5381135940551758,
+            1.539748764038086
+          ],
+          "128": [
+            1.533244800567627,
+            1.5325776100158692,
+            1.5318127632141114,
+            1.5327839851379395,
+            1.5311535835266112,
+            1.53165922164917
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 2,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4732064247131347,
+            1.4734047889709472,
+            1.4735072135925293,
+            1.4740143775939942,
+            1.4735024452209473,
+            1.4731951713562013
+          ],
+          "32": [
+            2.844990348815918,
+            2.8414127349853517,
+            2.8406959533691407,
+            2.842849540710449,
+            2.8427455902099608,
+            2.8422239303588865
+          ],
+          "64": [
+            1.680556869506836,
+            1.6803472518920899,
+            1.6823951721191406,
+            1.6805583953857421,
+            1.6808671951293945,
+            1.6808656692504882
+          ],
+          "96": [
+            1.4931632041931153,
+            1.4918304443359376,
+            1.4932607650756835,
+            1.4921392440795898,
+            1.4925472259521484,
+            1.4918352127075196
+          ],
+          "128": [
+            1.4791376113891601,
+            1.4808783531188965,
+            1.4798543930053711,
+            1.479139232635498,
+            1.4794447898864747,
+            1.4795536041259765
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 2,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4752464294433594,
+            1.4751392364501954,
+            1.4747360229492188,
+            1.474836826324463,
+            1.474734401702881,
+            1.474836826324463
+          ],
+          "32": [
+            2.845102310180664,
+            2.844998359680176,
+            2.841315269470215,
+            2.8414064407348634,
+            2.8424367904663086,
+            2.842540740966797
+          ],
+          "64": [
+            1.6827056884765625,
+            1.682811164855957,
+            1.682811164855957,
+            1.6823999404907226,
+            1.6836240768432618,
+            1.6828016281127929
+          ],
+          "96": [
+            1.494491195678711,
+            1.4939871788024903,
+            1.4933664321899414,
+            1.4930607795715332,
+            1.4941871643066407,
+            1.4937583923339843
+          ],
+          "128": [
+            1.4812848091125488,
+            1.4808768272399901,
+            1.4827168464660645,
+            1.480361557006836,
+            1.4820063591003418,
+            1.4817935943603515
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      }
+    ],
+    [
+      {
+        "rank": 3,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5093423843383789,
+            1.5087200164794923,
+            1.5099568367004395,
+            1.5096495628356934,
+            1.5088239669799806,
+            1.50872802734375
+          ],
+          "32": [
+            2.92327995300293,
+            2.922755241394043,
+            2.922153663635254,
+            2.9228704452514647,
+            2.9226688385009765,
+            2.9215295791625975
+          ],
+          "64": [
+            1.7323711395263672,
+            1.7297168731689454,
+            1.7321632385253907,
+            1.7289936065673828,
+            1.7308191299438476,
+            1.7300575256347657
+          ],
+          "96": [
+            1.5354559898376465,
+            1.5339200019836425,
+            1.5350560188293456,
+            1.5339088439941406,
+            1.5342255592346192,
+            1.534227180480957
+          ],
+          "128": [
+            1.5293168067932128,
+            1.5280816078186035,
+            1.5279824256896972,
+            1.5278719902038573,
+            1.5271696090698241,
+            1.5266511917114258
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 3,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.51179838180542,
+            1.5135279655456544,
+            1.5157888412475586,
+            1.512617588043213,
+            1.5133328437805176,
+            1.514462375640869
+          ],
+          "32": [
+            2.927782440185547,
+            2.9287088394165037,
+            2.926247978210449,
+            2.927992057800293,
+            2.9247983932495116,
+            2.929007911682129
+          ],
+          "64": [
+            1.7360895156860352,
+            1.7343679428100587,
+            1.7333408355712892,
+            1.7343616485595703,
+            1.7345695495605469,
+            1.7347776412963867
+          ],
+          "96": [
+            1.537504005432129,
+            1.5380672454833983,
+            1.5371935844421387,
+            1.536678409576416,
+            1.5380144119262695,
+            1.5395343780517579
+          ],
+          "128": [
+            1.533302402496338,
+            1.5325887680053711,
+            1.5318559646606444,
+            1.5328960418701172,
+            1.5313488006591798,
+            1.531766414642334
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 3,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.473196792602539,
+            1.4733872413635254,
+            1.4736000061035157,
+            1.4740127563476562,
+            1.4735039710998534,
+            1.4732848167419434
+          ],
+          "32": [
+            2.8449775695800783,
+            2.8414159774780274,
+            2.8405887603759767,
+            2.8429424285888674,
+            2.8430303573608398,
+            2.8422319412231447
+          ],
+          "64": [
+            1.6807615280151367,
+            1.6804544448852539,
+            1.6825008392333984,
+            1.6805423736572265,
+            1.6808639526367188,
+            1.6807567596435546
+          ],
+          "96": [
+            1.4929583549499512,
+            1.4917296409606933,
+            1.4931504249572753,
+            1.4922320365905761,
+            1.4924480438232421,
+            1.4918335914611816
+          ],
+          "128": [
+            1.4790304183959961,
+            1.4808688163757324,
+            1.479748821258545,
+            1.479132843017578,
+            1.4795424461364746,
+            1.4792384147644042
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      },
+      {
+        "rank": 3,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 32,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 64,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 96,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 128,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4752287864685059,
+            1.4752431869506837,
+            1.4746272087097168,
+            1.474721622467041,
+            1.4748255729675293,
+            1.474726390838623
+          ],
+          "32": [
+            2.8449728012084963,
+            2.844883155822754,
+            2.8414112091064454,
+            2.8416015625,
+            2.842428779602051,
+            2.842635154724121
+          ],
+          "64": [
+            1.6825008392333984,
+            1.6828079223632812,
+            1.682899284362793,
+            1.6823936462402345,
+            1.6839328765869142,
+            1.6826000213623047
+          ],
+          "96": [
+            1.494495964050293,
+            1.493876838684082,
+            1.4934703826904296,
+            1.4929488182067872,
+            1.4940863609313966,
+            1.4937775611877442
+          ],
+          "128": [
+            1.4812623977661132,
+            1.4808575630187988,
+            1.4826160430908204,
+            1.4804608345031738,
+            1.48189115524292,
+            1.48189115524292
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 408
+      }
+    ]
+  ],
+  "model_quality_established": false,
+  "source_sha256": "44797ff4984e06b389c9e6edd46e47eb95e00976ef2df371f1568adfe9a963be"
+}

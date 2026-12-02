@@ -1,0 +1,11 @@
+{"label": "reference", "source_m": 16, "seconds": 0.3015892900293693, "shared_bytes": 22528}
+{"label": "reference", "source_m": 64, "seconds": 0.4810899090953171, "shared_bytes": 34816}
+{"label": "reference", "source_m": 128, "seconds": 0.45010746899060905, "shared_bytes": 34816}
+{"label": "candidate", "source_m": 16, "seconds": 0.24911226495169103, "shared_bytes": 22528}
+{"label": "candidate", "source_m": 64, "seconds": 0.43018360901623964, "shared_bytes": 34816}
+{"label": "candidate", "source_m": 128, "seconds": 0.4335978210438043, "shared_bytes": 34816}
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_fc2_metadata/compile_cpu.py", line 60, in <module>
+    result=dict(status="offline_compiled",offline_architecture_queries=metadata_queries,source_sha256={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/"candidate.py",ROOT/"gate_launch.py",ROOT/"compile_cpu.py",Path(__import__("b12x.moe._shared.kernels.w4a8_phase2",fromlist=["x"]).__file__))},rows=rows,driver_init_attempts=attempts,GPU_launched=False,architecture_metadata=dict(sm="sm_120a",max_shared_memory_per_multiprocessor=131072,attribute_reads=metadata_reads),launch_metadata=dict(min_blocks_per_mp=2,threads_per_cta=128,stages=2,grid="(1,1,max_active_clusters*2)",max_active_clusters=188),compile_options="CuTe default; identical baseline/candidate; no_jit_engine=True")
+                                                                       ^^^^^^^^^^^^^^^^
+NameError: name 'metadata_queries' is not defined. Did you mean: 'metadata_reads'?

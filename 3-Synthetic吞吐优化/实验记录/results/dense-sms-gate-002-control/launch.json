@@ -1,0 +1,28 @@
+{
+  "pid": 493936,
+  "pgid": 493936,
+  "command": [
+    "taskset",
+    "-c",
+    "0-95",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc_per_node=4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py",
+    "--run-gpu",
+    "--output-dir",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/dense-sms-gate-002"
+  ],
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "script_sha256": "e356aad28131f147646f64d8323c7d5fa03f4a1e9edfc92891fc2ed0054c215d",
+  "correction": "CPATH Python development headers and isolated Inductorcache; original failed001preserved",
+  "output": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/dense-sms-gate-002"
+}

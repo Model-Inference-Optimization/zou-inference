@@ -1,0 +1,78 @@
+{"phase": "submitted", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "service": "quota-own-001"}
+{"utc": "2026-11-28T14:32:29.391771+00:00", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 31.031020727, "inflight": 64, "requests_finished": 57, "requests_ok": 0}}
+{"utc": "2026-11-28T14:33:00.259025+00:00", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 61.065560868, "inflight": 64, "requests_finished": 127, "requests_ok": 10}}
+{"utc": "2026-11-28T14:33:31.436567+00:00", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 93.097323161, "inflight": 64, "requests_finished": 210, "requests_ok": 93}}
+{"utc": "2026-11-28T14:34:04.816826+00:00", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 126.131133949, "inflight": 64, "requests_finished": 308, "requests_ok": 191}}
+{"utc": "2026-11-28T14:34:35.687328+00:00", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 157.162692776, "inflight": 44, "requests_finished": 390, "requests_ok": 273}}
+{"utc": "2026-11-28T14:34:50.994400+00:00", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 171.180635111, "inflight": 0, "requests_finished": 434, "requests_ok": 317, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "aaf1a5b4e790437fa95e5d8a0ab0df32", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/quota-own-001/synthetic-c64-02", "artifacts": 8}
+{
+  "service": "quota-own-001",
+  "round": "synthetic-c64-02",
+  "job": "aaf1a5b4e790437fa95e5d8a0ab0df32",
+  "window_tps": 2347.6916666666666,
+  "complete_tps": 2288.824511219436,
+  "ok": 317,
+  "err": 2,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 3803.1705421671927,
+  "ttft_p95_ms": 6673.067513399999,
+  "tpot_mean_ms": 19.587259432867377,
+  "e2e_p95_s": 29.529219599,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}
+{
+  "service": "quota-own-001",
+  "round": "synthetic-c64-02",
+  "scope": "whole official job incl warmup and drain; not isolated formal phase",
+  "log_range": [
+    532831,
+    867891
+  ],
+  "log_range_sha256": "0c24f0c1d241b7edaeac7d3da13a09abba0755e78a2a181d995c824bf3019dc0",
+  "rows": 249,
+  "observed_release_epochs": 63,
+  "complete_four_rank_epochs": 62,
+  "duplicate_rank_epoch_rows": 0,
+  "mismatched_joint_states": [],
+  "release_reasons": {
+    "prefill_only_rank": 8,
+    "wall_age_release": 35,
+    "all_ranks_ready": 19
+  },
+  "ready_vectors": {
+    "(2, 2, 2, 2)": 26,
+    "(1, 0, 1, 1)": 1,
+    "(1, 2, 2, 1)": 1,
+    "(0, 2, 2, 2)": 1,
+    "(2, 1, 2, 2)": 8,
+    "(2, 1, 0, 1)": 1,
+    "(2, 2, 0, 1)": 2,
+    "(2, 2, 2, 1)": 6,
+    "(2, 2, 1, 1)": 4,
+    "(1, 1, 2, 2)": 1,
+    "(1, 2, 1, 2)": 1,
+    "(1, 2, 2, 2)": 6,
+    "(2, 0, 1, 2)": 1,
+    "(2, 2, 1, 2)": 2,
+    "(1, 1, 0, 0)": 1
+  },
+  "eligible_joint_epochs": 29,
+  "eligible_fraction": 0.46774193548387094,
+  "changed_joint_epochs": 29,
+  "potential_additional_admissions_at_eligible_releases": 80,
+  "actual_new_prefill_admissions": 432,
+  "actual_prefill_rows": 1771200,
+  "CPU_schedule_us_sum": 391582.233,
+  "CPU_schedule_us_median": 1532.917,
+  "dropped_events": 0,
+  "instrumentation_only": true
+}

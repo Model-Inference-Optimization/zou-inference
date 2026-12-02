@@ -1,0 +1,18 @@
+{
+  "pid": 1002269,
+  "argv": [
+    "taskset",
+    "-c",
+    "0-95",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-u",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--nproc_per_node=4",
+    "--master_port=29615",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/zeroq_packed_gpu_gate_v2.py"
+  ],
+  "utc": "2026-11-29T07:36:21.409551+00:00",
+  "guardfix": "packedphysical576data+8separatescaletail"
+}

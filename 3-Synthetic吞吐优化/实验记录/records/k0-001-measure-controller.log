@@ -1,0 +1,38 @@
+K0readyspecoff; model74requestcanary
+{"case": "short", "requests": 1, "errors": []}
+{"case": "heterogeneous", "requests": 8, "errors": []}
+{"case": "c64", "requests": 64, "errors": []}
+{"case": "short-after", "requests": 1, "errors": []}
+{"passed_smoke": true, "requests": 74, "errors": [], "formal_benchmark": false, "input_sha256": "f4a82ddaf449971643dcc59bec17cb08c4adc8f2778dc4c4e0967951059effe4"}
+K0canarypassed; officialsamebench
+{"phase": "submitted", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "service": "k0-dp4-001"}
+{"utc": "2026-11-29T09:03:57.838553+00:00", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 30.030832275, "inflight": 64, "requests_finished": 0, "requests_ok": 0}}
+{"utc": "2026-11-29T09:04:28.740931+00:00", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 61.062787268, "inflight": 64, "requests_finished": 64, "requests_ok": 0}}
+{"utc": "2026-11-29T09:04:59.626756+00:00", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 92.095954479, "inflight": 64, "requests_finished": 128, "requests_ok": 64}}
+{"utc": "2026-11-29T09:05:30.556508+00:00", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 123.13037037, "inflight": 64, "requests_finished": 192, "requests_ok": 128}}
+{"utc": "2026-11-29T09:06:02.431551+00:00", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 155.164554612, "inflight": 64, "requests_finished": 256, "requests_ok": 192}}
+{"utc": "2026-11-29T09:06:30.579389+00:00", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 182.191981722, "inflight": 0, "requests_finished": 320, "requests_ok": 256, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "004810bcadbd4e4b8d40cb39f676427b", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/k0-dp4-001/synthetic-c64-01", "artifacts": 8}
+{
+  "service": "k0-dp4-001",
+  "round": "synthetic-c64-01",
+  "job": "004810bcadbd4e4b8d40cb39f676427b",
+  "window_tps": 1638.8333333333333,
+  "complete_tps": 1792.7983973221665,
+  "ok": 256,
+  "err": 0,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 5588.576952812498,
+  "ttft_p95_ms": 8870.46868675,
+  "tpot_mean_ms": 29.826623933196633,
+  "e2e_p95_s": 36.842781544,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}

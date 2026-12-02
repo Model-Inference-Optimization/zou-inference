@@ -1,0 +1,9 @@
+# Guarded native Qnorm in-place candidate (inactive)
+
+This independent overlay reuses the existing CPU-compiled SM120 native library; it does not edit the live Qnorm implementation, the shared environment, or any prepared candidate. The native CUDA math remains byte-for-byte pinned except the previously documented removal of Q restrict. No library load or GPU execution has occurred.
+
+CPU review found the earlier research Python ABI omitted slotmapping from disjoint-storage checks, accepted malformed cache row byte counts, did not reject signed32 truncation, and checked capture before selecting the Q device. The new overlay validates all input-storage identities (including slots), byte sizes, alignment, positive finite epsilon, integer blocksize, signed32 dimensions, current-device capture and compiled SM120. An execution failure after a launch is propagated, not masked by fallback. Engine-owned position/slot bounds and uniqueness remain required; checking them by a host synchronization on every call would change serving behavior.
+
+22 inert CPU checks pass. This proves host guards and pointer plumbing only. GPU gate defaults to a stdlib plan with all sources pinned. Explicit --execute must wait until all permitted GPUs are free and current formal suite/service released. It requires 28 Q/KV bitwise cases, dispatch-boundary/shortslots/longpositions, both stream isolation, changed-input graph fallback, and allocation proof. Installation requires exact guarded and dependency source hashes plus a hashed stream/graph evidence file. Full-model correctness, long-history stability, runtime timings and official throughput remain unqualified.
+
+Priority remains the serving threadpolicy controlled test. Do not combine this new kernel with threadpolicy until that result has been analyzed.

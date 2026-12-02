@@ -1,0 +1,12 @@
+--- native_schedule
++++ phase_coordinated_schedule
+@@ -54,7 +54,8 @@
+     # DP prefill balancing: on a throttled (non-cadence-aligned) step, defer
+     # all prefill compute unless saturated.
+     defer_prefills = (
+-        throttle_prefills and not self.prefill_capacity_bound
++        self._task3_phase_defer
++        or (throttle_prefills and not self.prefill_capacity_bound)
+     ) and any(not r.is_prefill_chunk for r in self.running)
+ 
+     # `long_prefill_token_threshold` exists to stop a long prefill from

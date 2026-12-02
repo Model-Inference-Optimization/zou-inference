@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-11-21T08:06:57.560022+00:00",
+  "active": false,
+  "GPU_executed": false,
+  "sources": {
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming/gate_gpu.py": "292b1111ce6f4dbeb4de59d9b20c5b7c94edf59672fed8476d4dbb83d8ed1d1e",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming/api.py": "643bb103267063ca56fab131a02e741129fa6095e351a140e5e885b3ec7b1832",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming/verify_cpu.py": "5742329619e4be97105d0bd9d82e5f86b225cf816b6eb1dc73c1216dd902930b",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming/streaming_score.cu": "1ef1aeabe091251f9571f5fb6c69080a3b91e2736f37d50d650150e560abaab1",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming/streaming_score.so": "bf01f39cfdd5e1e1b6fc430758d517ba5b3441ff814114bb02567271215e7363",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/common/sm120_utils.cuh": "18b8f99f38bb53f145b3861417e68511e77b31daad68599c1fa151223f08c45a",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/mma/sm120.cuh": "5199232b50c8b9518a60f377cb3b1286c8fb14e6129369e2e1c2415073b3217c",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/kernels/attention/dsa/fused_mqa_topk.py": "753f960f7fe3882fa7321a4f7666a6d54d3dc5043d67514ce9fb8044092bd50f",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/indexer_topk.py": "a40cb7da281c1e1690f97fa5edbe762f6d601b4ecd4e9562e1d105a6318f6587",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_ragged/integration.py": "8e83f7d3bacc9b35e4ee6270c559deb56de2126f79f59e6d315704a7481ab2b4",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_candidate/reference_sampler.cu": "2e8cf659932bf3caba373dc0affd6ef0fe4b6aee6a163aa83cebc405048a3a90"
+  },
+  "mechanism": "exact current FP8 score plus bounded CTA local512 and actual backend merge",
+  "topk": 512,
+  "head_dim": 128,
+  "heads": 64,
+  "chunks": [
+    2048,
+    4096
+  ]
+}

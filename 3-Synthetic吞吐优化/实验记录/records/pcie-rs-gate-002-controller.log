@@ -1,0 +1,102 @@
+[rank2]:W1127 21:58:53.503000 3779083 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1127 21:58:53.503000 3779083 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1127 21:58:53.504000 3779083 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1127 21:58:53.515000 3779084 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1127 21:58:53.516000 3779084 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1127 21:58:53.516000 3779084 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1127 21:58:53.518000 3779082 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1127 21:58:53.519000 3779082 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1127 21:58:53.520000 3779082 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1127 21:58:53.520000 3779081 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1127 21:58:53.521000 3779081 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1127 21:58:53.521000 3779081 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026-11-27 21:58:57,585 - INFO - core.py:635 - flashinfer.jit: Building JIT module pcie_ipc_ag_rs; this can take several minutes on first use.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/pcie_rs_gate_entry.py", line 8, in <module>
+[rank3]:     gate.main()
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 260, in main
+[rank3]:     collective_assert(dist, cpu_group, all(t['passed'] for t in result['tests']), 'numerical/capture gate failed before timing')
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 77, in collective_assert
+[rank3]:     raise RuntimeError(message + ': ' + str(flags))
+[rank3]: RuntimeError: numerical/capture gate failed before timing: [False, False, False, False]
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/pcie_rs_gate_entry.py", line 8, in <module>
+[rank0]:     gate.main()
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 260, in main
+[rank0]:     collective_assert(dist, cpu_group, all(t['passed'] for t in result['tests']), 'numerical/capture gate failed before timing')
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 77, in collective_assert
+[rank0]:     raise RuntimeError(message + ': ' + str(flags))
+[rank0]: RuntimeError: numerical/capture gate failed before timing: [False, False, False, False]
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/pcie_rs_gate_entry.py", line 8, in <module>
+[rank1]:     gate.main()
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 260, in main
+[rank1]:     collective_assert(dist, cpu_group, all(t['passed'] for t in result['tests']), 'numerical/capture gate failed before timing')
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 77, in collective_assert
+[rank1]:     raise RuntimeError(message + ': ' + str(flags))
+[rank1]: RuntimeError: numerical/capture gate failed before timing: [False, False, False, False]
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/pcie_rs_gate_entry.py", line 8, in <module>
+[rank2]:     gate.main()
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 260, in main
+[rank2]:     collective_assert(dist, cpu_group, all(t['passed'] for t in result['tests']), 'numerical/capture gate failed before timing')
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/pcie_rs_gate/gate.py", line 77, in collective_assert
+[rank2]:     raise RuntimeError(message + ': ' + str(flags))
+[rank2]: RuntimeError: numerical/capture gate failed before timing: [False, False, False, False]
+W1127 21:59:27.779000 3779015 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3779081 closing signal SIGTERM
+W1127 21:59:27.780000 3779015 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3779082 closing signal SIGTERM
+W1127 21:59:27.780000 3779015 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3779083 closing signal SIGTERM
+E1127 21:59:28.121000 3779015 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 3 (pid: 3779084) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/pcie_rs_gate_entry.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-27_21:59:28
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3779081) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-27_21:59:28
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 3779082) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-27_21:59:28
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3779083) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-27_21:59:27
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 3779084) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

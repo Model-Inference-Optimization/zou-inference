@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "CPU_only": true,
+  "actual_native_schedule_executions": true,
+  "actual_async_counter_updates": true,
+  "actual_native_finish_and_output_settlement": true,
+  "actual_native_rejection_rollback_block": true,
+  "AST_outside_cap_identical": true,
+  "cases": 56,
+  "boundary_batch_sequences": {
+    "(1, None)": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "(1, 16)": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "(15, None)": [
+      15,
+      0,
+      0,
+      0
+    ],
+    "(15, 16)": [
+      15,
+      0,
+      0,
+      0
+    ],
+    "(16, None)": [
+      16,
+      0,
+      0,
+      0
+    ],
+    "(16, 16)": [
+      16,
+      0,
+      0,
+      0
+    ],
+    "(17, None)": [
+      17,
+      0,
+      0,
+      0
+    ],
+    "(17, 16)": [
+      16,
+      1,
+      0,
+      0
+    ],
+    "(31, None)": [
+      31,
+      0,
+      0,
+      0
+    ],
+    "(31, 16)": [
+      16,
+      15,
+      0,
+      0
+    ],
+    "(32, None)": [
+      32,
+      0,
+      0,
+      0
+    ],
+    "(32, 16)": [
+      16,
+      16,
+      0,
+      0
+    ],
+    "(63, None)": [
+      63,
+      0,
+      0,
+      0
+    ],
+    "(63, 16)": [
+      16,
+      16,
+      16,
+      15
+    ],
+    "(64, None)": [
+      64,
+      0,
+      0,
+      0
+    ],
+    "(64, 16)": [
+      16,
+      16,
+      16,
+      16
+    ]
+  },
+  "settlements": [
+    {
+      "accepted": 0,
+      "computed_after_settlement": 4201
+    },
+    {
+      "accepted": 1,
+      "computed_after_settlement": 4202
+    },
+    {
+      "accepted": 2,
+      "computed_after_settlement": 4203
+    },
+    {
+      "accepted": 3,
+      "computed_after_settlement": 4204
+    },
+    {
+      "accepted": 4,
+      "computed_after_settlement": 4205
+    }
+  ],
+  "GPU_qualified": false,
+  "model_loaded": false,
+  "source_pins": {
+    "vllm/v1/core/sched/scheduler.py": "7dada16d9fe3e72a00da95dd4949c3b705d47b58056077fa0defd582ea593a45",
+    "vllm/v1/core/sched/async_scheduler.py": "62b9d1d67e3df8c4c5194ddf237dd5d02a03af8b60c12d4ec5bee5d865212726",
+    "vllm/v1/request.py": "8f98093de8e61138a444ab3dfdb1a1cc77bced2d11363cf144a054fdae89c204"
+  },
+  "limitations": [
+    "KVallocationandtransportareinert",
+    "noGPUPPringorgenerationqualitytest",
+    "outputrejectionrollbackfragmentplusrealoutputmethod,notentireupdate_from_output"
+  ]
+}

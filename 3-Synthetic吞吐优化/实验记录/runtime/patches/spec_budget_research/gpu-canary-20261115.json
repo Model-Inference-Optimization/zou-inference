@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "physical_gpu": "7",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "native_admission_cases": 30,
+  "metadata_graph_replays": [
+    {
+      "device_lengths": [
+        1,
+        4,
+        4,
+        1
+      ],
+      "same_graph_bucket": 16
+    },
+    {
+      "device_lengths": [
+        4,
+        1,
+        1,
+        4
+      ],
+      "same_graph_bucket": 16
+    },
+    {
+      "device_lengths": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "same_graph_bucket": 16
+    },
+    {
+      "device_lengths": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_graph_bucket": 16
+    }
+  ],
+  "real_event_sample": {
+    "route": {
+      "mode": "FULL",
+      "padded_tokens": 16,
+      "padded_requests": 4
+    },
+    "num_tokens": 10,
+    "num_requests": 4,
+    "mean_context": 128000,
+    "mixed_prefill": false,
+    "target_ms": 8.996288299560547,
+    "between_ms": 0.14508800208568573,
+    "draft_ms": 0.02800000086426735
+  },
+  "full_model_quality_validated": false,
+  "throughput_validated": false,
+  "distributed_groups_validated": false
+}

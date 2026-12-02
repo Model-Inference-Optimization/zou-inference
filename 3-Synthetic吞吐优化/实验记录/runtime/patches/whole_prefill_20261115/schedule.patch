@@ -1,0 +1,51 @@
+--- native
++++ whole_prefill
+@@ -1,5 +1,7 @@
+ def schedule(self, throttle_prefills: bool = False) -> SchedulerOutput:
+     self.current_step += 1
++    _task3_remaining = {r.request_id: r.num_prompt_tokens-r.num_computed_tokens
++                        for r in self.running if r.is_prefill_chunk}
+     # NOTE(woosuk) on the scheduling algorithm:
+     # There's no "decoding phase" nor "prefill phase" in the scheduler.
+     # Each request just has the num_computed_tokens and
+@@ -54,7 +56,8 @@
+     # DP prefill balancing: on a throttled (non-cadence-aligned) step, defer
+     # all prefill compute unless saturated.
+     defer_prefills = (
+-        throttle_prefills and not self.prefill_capacity_bound
++        self._task3_phase_defer
++        or (throttle_prefills and not self.prefill_capacity_bound)
+     ) and any(not r.is_prefill_chunk for r in self.running)
+ 
+     # `long_prefill_token_threshold` exists to stop a long prefill from
+@@ -127,6 +130,11 @@
+         )
+         if 0 < long_prefill_token_threshold < num_new_tokens:
+             num_new_tokens = long_prefill_token_threshold
++        if (request.is_prefill_chunk and 4 < num_new_tokens <= 4096
++                and num_new_tokens > min(token_budget, input_budget-draft_slots)):
++            self._task3_whole_stats['deferred_running_whole'] += 1
++            req_index += 1
++            continue
+         num_new_tokens = min(
+             num_new_tokens, token_budget, input_budget - draft_slots
+         )
+@@ -678,6 +686,12 @@
+                     # we can stop the scheduling here.
+                     break
+ 
++                _task3_remaining[request_id] = request.num_prompt_tokens-num_computed_tokens
++                if (num_computed_tokens < request.num_prompt_tokens
++                        and 4 < num_new_tokens <= 4096
++                        and num_new_tokens > request_token_budget):
++                    self._task3_whole_stats['deferred_waiting_whole'] += 1
++                    break
+                 num_new_tokens = min(num_new_tokens, request_token_budget)
+                 assert num_new_tokens > 0
+ 
+@@ -1106,4 +1120,5 @@
+ 
+     with record_function_or_nullcontext("schedule: update_after_schedule"):
+         self._update_after_schedule(scheduler_output)
++    self._task3_observe_whole(scheduler_output, _task3_remaining)
+     return scheduler_output

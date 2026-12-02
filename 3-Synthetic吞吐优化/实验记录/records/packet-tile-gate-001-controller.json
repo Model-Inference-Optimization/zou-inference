@@ -1,0 +1,25 @@
+{
+  "pid": 3739197,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--rdzv-backend",
+    "c10d",
+    "--rdzv-endpoint",
+    "127.0.0.1:29621",
+    "--rdzv-id",
+    "packettile001",
+    "--nproc-per-node",
+    "4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/packet_tile_gpu_gate.py"
+  ],
+  "source_sha256": "7342e2ea3ce0655447c3a1d953139625df33a5602e1602de8fffe72e81e5a3d8"
+}

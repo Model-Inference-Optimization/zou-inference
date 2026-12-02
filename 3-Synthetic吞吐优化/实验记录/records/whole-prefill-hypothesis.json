@@ -1,0 +1,9 @@
+{
+  "change": "scheduler complete-short-prefill admission upper bound 4096 -> 4352",
+  "reason": "actual official prompts 4100 tokens; long-prefill split path currently bypasses whole-admission guard",
+  "workload_changes": false,
+  "kernel_changes": false,
+  "source_sha256": "05ec7a1c74e776d4d8b367844d2b8a5a988ca9c656a464bacc2acb64f188fbff",
+  "trace": "baseline-004/profiles/analysis.json",
+  "cache_copied_from_owned_baseline_only": true
+}

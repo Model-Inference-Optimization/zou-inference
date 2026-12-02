@@ -1,0 +1,32 @@
+{"phase": "submitted", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "service": "dp2tp2-k4-native-001"}
+{"utc": "2026-11-28T15:11:52.997464+00:00", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 31.033834986, "inflight": 64, "requests_finished": 0, "requests_ok": 0}}
+{"utc": "2026-11-28T15:12:23.776801+00:00", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 62.067140821, "inflight": 64, "requests_finished": 64, "requests_ok": 0}}
+{"utc": "2026-11-28T15:12:54.726586+00:00", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 93.100702473, "inflight": 64, "requests_finished": 124, "requests_ok": 60}}
+{"utc": "2026-11-28T15:13:25.559630+00:00", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 123.134062486, "inflight": 64, "requests_finished": 178, "requests_ok": 114}}
+{"utc": "2026-11-28T15:13:57.558400+00:00", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 155.169070978, "inflight": 40, "requests_finished": 247, "requests_ok": 183}}
+{"utc": "2026-11-28T15:14:07.746282+00:00", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 165.181332087, "inflight": 0, "requests_finished": 287, "requests_ok": 223, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "c25795de7e1b492f960affc0a1d27fbb", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/dp2tp2-k4-native-001/synthetic-c64-01", "artifacts": 8}
+{
+  "service": "dp2tp2-k4-native-001",
+  "round": "synthetic-c64-01",
+  "job": "c25795de7e1b492f960affc0a1d27fbb",
+  "window_tps": 1629.575,
+  "complete_tps": 1710.9180352727274,
+  "ok": 223,
+  "err": 0,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 1777.386829349775,
+  "ttft_p95_ms": 3233.6936317999975,
+  "tpot_mean_ms": 30.00147481253151,
+  "e2e_p95_s": 42.502489423299984,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}
+QUALIFIED NATIVE DP2TP2 FINISHED

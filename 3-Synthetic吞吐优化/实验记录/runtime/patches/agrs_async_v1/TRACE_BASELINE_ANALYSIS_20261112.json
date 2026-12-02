@@ -1,0 +1,82 @@
+[
+  {
+    "trace": "/home/zoujiarui/aiinfra/task4/results/agrs-micro-eager-20261112-a/rank0.trace.json",
+    "pid": 0,
+    "device": 0,
+    "comm_kernels": 2,
+    "gemm_kernels": 4,
+    "comm_union_us": 32.222,
+    "gemm_union_us": 16.67,
+    "comm_gemm_overlap_us": 0.0,
+    "overlapping_kernel_pairs": 0,
+    "comm_time_overlapped_percent": 0.0,
+    "gemm_time_overlapped_percent": 0.0,
+    "comm_streams": [
+      23
+    ],
+    "gemm_streams": [
+      19
+    ],
+    "limitation": "temporal kernel overlap includes NCCL waiting; it does not prove useful transfer or model speedup"
+  },
+  {
+    "trace": "/home/zoujiarui/aiinfra/task4/results/agrs-micro-eager-20261112-a/rank1.trace.json",
+    "pid": 1,
+    "device": 1,
+    "comm_kernels": 2,
+    "gemm_kernels": 4,
+    "comm_union_us": 15162.754,
+    "gemm_union_us": 16.64,
+    "comm_gemm_overlap_us": 16.64,
+    "overlapping_kernel_pairs": 4,
+    "comm_time_overlapped_percent": 0.1097434957117791,
+    "gemm_time_overlapped_percent": 100.0,
+    "comm_streams": [
+      23
+    ],
+    "gemm_streams": [
+      19
+    ],
+    "limitation": "temporal kernel overlap includes NCCL waiting; it does not prove useful transfer or model speedup"
+  },
+  {
+    "trace": "/home/zoujiarui/aiinfra/task4/results/agrs-micro-eager-20261112-a/rank2.trace.json",
+    "pid": 2,
+    "device": 2,
+    "comm_kernels": 2,
+    "gemm_kernels": 4,
+    "comm_union_us": 78085.069,
+    "gemm_union_us": 16.864,
+    "comm_gemm_overlap_us": 16.864,
+    "overlapping_kernel_pairs": 4,
+    "comm_time_overlapped_percent": 0.021597288779244238,
+    "gemm_time_overlapped_percent": 100.0,
+    "comm_streams": [
+      23
+    ],
+    "gemm_streams": [
+      19
+    ],
+    "limitation": "temporal kernel overlap includes NCCL waiting; it does not prove useful transfer or model speedup"
+  },
+  {
+    "trace": "/home/zoujiarui/aiinfra/task4/results/agrs-micro-eager-20261112-a/rank3.trace.json",
+    "pid": 3,
+    "device": 3,
+    "comm_kernels": 2,
+    "gemm_kernels": 4,
+    "comm_union_us": 23557.925,
+    "gemm_union_us": 16.512,
+    "comm_gemm_overlap_us": 16.512,
+    "overlapping_kernel_pairs": 4,
+    "comm_time_overlapped_percent": 0.07008986948933013,
+    "gemm_time_overlapped_percent": 100.0,
+    "comm_streams": [
+      23
+    ],
+    "gemm_streams": [
+      19
+    ],
+    "limitation": "temporal kernel overlap includes NCCL waiting; it does not prove useful transfer or model speedup"
+  }
+]

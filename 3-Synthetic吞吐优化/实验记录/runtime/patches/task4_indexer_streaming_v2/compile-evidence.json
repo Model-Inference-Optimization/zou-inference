@@ -1,0 +1,23 @@
+{
+  "cmd": [
+    "/usr/bin/nice",
+    "-n",
+    "15",
+    "/usr/local/cuda/bin/nvcc",
+    "-shared",
+    "-Xcompiler=-fPIC",
+    "-std=c++17",
+    "--expt-relaxed-constexpr",
+    "-O3",
+    "--threads=1",
+    "-gencode=arch=compute_120a,code=sm_120a",
+    "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include",
+    "-Xptxas=-v",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/streaming_score.cu",
+    "-o",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_indexer_streaming_v2/streaming_score.so"
+  ],
+  "exit_code": 0,
+  "seconds": 7.204306125640869,
+  "GPU_used": false
+}

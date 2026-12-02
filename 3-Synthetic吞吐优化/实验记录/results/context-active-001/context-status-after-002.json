@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "installed": true,
+      "counters": {
+        "calls": 177,
+        "native_fallback": 168,
+        "compacted_calls": 9,
+        "native_overflow_rows": 65455,
+        "compact_overflow_rows": 3036,
+        "saved_projection_rows": 62419
+      },
+      "gpu_qualified": false,
+      "model_quality_established": false,
+      "scratch": "fresh per-call, current-stream lifetime; no pooled state",
+      "scope": "fixed K4 DSpark FULL eager overflow only; native graph prefix",
+      "admission": {
+        "admitted": true,
+        "seal": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dspark_context/activation-seal-001.json",
+        "seal_sha256": "d42ff26aa1263e60d87753d758b5d5bbf184af0b734eaf1288a2af22fe6a45b3",
+        "sources": {
+          "runtime.py": "1f0e3407d84c2fc7dbf520ed10ce8d7c2ed524be8961e5e92186ad218b0d4ec3",
+          "policy.py": "15b2f46bff102ee13a0483dfa3e3ea96b1b638a6de5664019a7fd4b187c8b7dd",
+          "gpu_gate.py": "a393d1660bb623700d28002c8ffabde51e43fcabe6217f8c2ecac51d00e945b2",
+          "alias_gate.py": "bcb72204c609b6a50f346d24706ce77afaf7f98221490100111350169feb2577",
+          "alias_extension.py": "fecccdc543ba6cfbdbe9b8ffea92071eaa0ddedb392395be9bd0cffad97236da"
+        },
+        "native_source_pins": {
+          "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+          "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+          "models/deepseek_v4/nvidia/dspark.py": "84b575309b606640b972c5f0a9aec0c47d98fb6f57924e01a3f24eb591b3c3e3",
+          "models/deepseek_v4/attention.py": "f39d64f821baf90832dd6a7dccff6027f44eb3fd2b2ee781faf3e60c8aba0487",
+          "models/deepseek_v4/common/ops/cache_utils.py": "7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6",
+          "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54"
+        },
+        "alias_four_rank_gate": true,
+        "full_request_graph_qualified": false,
+        "draft_ids_qualified": false
+      },
+      "install": {
+        "installed": true,
+        "source_pins": {
+          "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+          "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+          "models/deepseek_v4/nvidia/dspark.py": "84b575309b606640b972c5f0a9aec0c47d98fb6f57924e01a3f24eb591b3c3e3",
+          "models/deepseek_v4/attention.py": "f39d64f821baf90832dd6a7dccff6027f44eb3fd2b2ee781faf3e60c8aba0487",
+          "models/deepseek_v4/common/ops/cache_utils.py": "7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6",
+          "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54"
+        },
+        "gpu_qualified": false
+      },
+      "physical_gpu": 0
+    }
+  ]
+}

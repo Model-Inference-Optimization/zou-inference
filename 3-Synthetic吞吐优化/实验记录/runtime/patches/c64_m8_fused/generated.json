@@ -1,0 +1,37 @@
+{
+  "mechanism": "CTAuniform validrows<=8 transpose weightFP4 A / activationFP8 B in FC1+FC2; nativeM16fallback unchanged; sameMXquant andBF16boundaries",
+  "original_dynamic": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_dynamic.py",
+  "sources": {
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_dynamic.py": "ead9c44dd912330f91e1c085b62befbfd7fa415d5799b1bbe8cea70224a95e07",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_silu.py": "efa1c74f13947e6e01f8e06f30b80288276233b12137d79485f58aa3ddc365d7",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/packed_fp8_transport_research/fused/packet_impl.py": "0e3721cff6ae8ac92614d4c2c9754587642f7cf20de54d1f78ec19587c499693",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_m8/intrinsic.py": "255d73fdcd30ac8e354a9870b0758dae556c85e55b1dfb3e8f625b5d7eb8a471"
+  },
+  "generated": {
+    "gate_fourrank.py": "1486be6d4fc8639f1923f2214750097c3fe8ac91663c8f80c2f5530abefbae2a",
+    "runtime.py": "18bc27297e108b5786aaf0daa55b980195a36e4f3629a8e5a0f367a5e640a7c8",
+    "dynamic.py": "e262c9e918b41f835eff0d62465141916cdc21217294ca200c4b3a8e7f48bc1c",
+    "silu.py": "81750d28e9bd14d9748c05e0fdec0fde6bbd06523c47f495b77dd65962ebfd1a",
+    "cpu_check.py": "5715d3b81e9d795185f884a45e79393c1ede430fc6989bcfea72b37963edfbc7",
+    "__init__.py": "e4ec80778a7311871cc3a124912107f41ad2544cfa80c17cbdccf417640ec87b",
+    "helpers.py": "9bfa64ede4dfb6f8f668bd608f92a3cd30ff874c1e8b97d16236f0eeededf9de"
+  },
+  "gpu_run": false,
+  "compile_run": false,
+  "revision": 2,
+  "constructor_guard_attrs": [
+    "deterministic_output",
+    "direct_routing",
+    "external_route_plan",
+    "is_gated",
+    "is_w4a8",
+    "materialize_intermediate",
+    "quant_recipe",
+    "share_input_across_experts",
+    "swap_ab",
+    "tile_shape_mnk",
+    "w4a8_n64_repacked",
+    "w4a8_named_pipeline",
+    "w4a8_repacked"
+  ]
+}

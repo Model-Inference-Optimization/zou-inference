@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-29T09:14:49.847234+00:00",
+  "GPU_smoke_passed": true,
+  "requests": 75,
+  "cases": [
+    {
+      "case": "short",
+      "requests": 1,
+      "elapsed": 1.2693211999721825,
+      "errors": []
+    },
+    {
+      "case": "short-repeat",
+      "requests": 1,
+      "elapsed": 1.1918539861217141,
+      "errors": []
+    },
+    {
+      "case": "heterogeneous",
+      "requests": 8,
+      "elapsed": 6.735923620173708,
+      "errors": []
+    },
+    {
+      "case": "c64",
+      "requests": 64,
+      "elapsed": 42.56825763802044,
+      "errors": []
+    },
+    {
+      "case": "short-after-c64",
+      "requests": 1,
+      "elapsed": 1.0883394698612392,
+      "errors": []
+    }
+  ],
+  "same_pp_repeat_exact": false,
+  "source_sha256": "2a43f45906f75b07d9e11a8e2e3f775231442941831e9c87fb7cc7bc34d6c248",
+  "formal_benchmark": false,
+  "full_model_quality_established": false,
+  "actual_graph_dispatch_instrumented": false,
+  "scope": "Native PP4/TP1/DP1 fixed-DSpark-K4 API, token-count, zero-cache, actual rank/draft metadata, variable-batch and mixed-eligible transition smoke. Greedy token differences are recorded for review."
+}

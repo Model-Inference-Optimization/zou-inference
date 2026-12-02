@@ -1,0 +1,30 @@
+{"stage": "constructed", "native_humming_selected": "HummingGroupedExperts", "e64": true, "global_experts": 256, "layout": "gatew1/upw3", "clamp": 10.0}
+{"stage": "unqualified_timing_diagnostic", "rows": 320, "dtype": "torch.int32", "two_lane_ms": {"b12x": [1.2573840141296386, 1.2536191940307617, 1.2533679962158204, 1.2514639854431153, 1.2529007911682128], "humming": [1.0734992027282715, 1.0722047805786132, 1.072385597229004, 1.0722399711608888, 1.0730624198913574]}, "numerical_qualification_pending": true, "formal_score": false, "speedup": 1.1687661597232066}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "global", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "global", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "global", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "global", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "owned", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "owned", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "owned", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "owned", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "foreign", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "foreign", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "foreign", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "foreign", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "skew", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "skew", "generation": 0, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "skew", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 1, "distribution": "skew", "generation": 1, "passed": true}
+{"stage": "numeric", "rows": 320, "dtype": "torch.int32", "lane": 0, "distribution": "clamp", "generation": 0, "passed": false}
+
+W1129 21:06:30.065000 1600996 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 21:06:30.065000 1600996 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 21:06:30.066000 1600996 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/timing001.py", line 263, in <module>
+    run(a)
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/timing001.py", line 235, in run
+    assert row['passed'],('Independent original-FP4 oracle failed; stop',row)
+           ~~~^^^^^^^^^^
+AssertionError: ('Independent original-FP4 oracle failed; stop', {'rows': 320, 'dtype': 'torch.int32', 'lane': 0, 'distribution': 'clamp', 'generation': 0, 'graph_eager': {'humming': {'relative_l2': 0.0, 'cosine': 1.0000001192092896, 'max_abs': 0.0, 'finite': True, 'ref_norm': 39660.015625}, 'b12x': {'relative_l2': 0.0017558155814185739, 'cosine': 0.9999984502792358, 'max_abs': 1.5, 'finite': True, 'ref_norm': 39661.90625}}, 'cross_backend': {'relative_l2': 0.006081592757254839, 'cosine': 0.9999815225601196, 'max_abs': 2.0, 'finite': True, 'ref_norm': 39661.9609375}, 'source_fp32_oracle': {'humming': {'relative_l2': 0.11412708461284637, 'cosine': 0.9939171671867371, 'max_abs': 16.53423309326172, 'finite': True, 'ref_norm': 3234.8740234375}, 'b12x': {'relative_l2': 0.1140982136130333, 'cosine': 0.9939199090003967, 'max_abs': 16.431350708007812, 'finite': True, 'ref_norm': 3234.8740234375}}, 'oracle_rows': [0, 1], 'clamped_values': 23566, 'passed': False})

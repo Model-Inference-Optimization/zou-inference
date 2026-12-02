@@ -1,0 +1,48 @@
+{
+  "status": "CPU_passed_GPU_not_run",
+  "GPU_used": false,
+  "selection_cases": 440,
+  "partition_cases": 182,
+  "real_work_shapes": [
+    {
+      "rows": 4288,
+      "width": 8577,
+      "chunk": 2048,
+      "splits": 5,
+      "scratch_bytes": 96617216,
+      "within_256MiB": true,
+      "dense_bytes": 149291008
+    },
+    {
+      "rows": 4288,
+      "width": 8577,
+      "chunk": 4096,
+      "splits": 3,
+      "scratch_bytes": 61489920,
+      "within_256MiB": true,
+      "dense_bytes": 149291008
+    },
+    {
+      "rows": 508,
+      "width": 131071,
+      "chunk": 2048,
+      "splits": 65,
+      "scratch_bytes": 136292336,
+      "within_256MiB": true,
+      "dense_bytes": 266338304
+    },
+    {
+      "rows": 508,
+      "width": 131071,
+      "chunk": 4096,
+      "splits": 33,
+      "scratch_bytes": 69707760,
+      "within_256MiB": true,
+      "dense_bytes": 266338304
+    }
+  ],
+  "host_sync": false,
+  "graph_capture": "implemented_pending_GPU_gate",
+  "tie_semantics": "exact score top512; unordered arbitrary tied-cutoff subset",
+  "end_to_end_speedup": null
+}

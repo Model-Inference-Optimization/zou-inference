@@ -1,0 +1,122 @@
+{
+  "rank_results": [
+    {
+      "rank": 0,
+      "passed": false,
+      "snapshot_bytes": 28640010240,
+      "forward_seconds": {
+        "A0": 0.029199684970080853,
+        "A1": 0.029131388990208507,
+        "B0": 0.04586196504533291,
+        "B1": 0.0452182930894196
+      },
+      "logit_pairs": {
+        "A0-A1": {
+          "relative_l2": 0.08516491204500198,
+          "argmax_agreement": 0.887499988079071
+        },
+        "B0-B1": {
+          "relative_l2": 0.08224271982908249,
+          "argmax_agreement": 0.925000011920929
+        },
+        "A0-B0": {
+          "relative_l2": 0.08108168095350266,
+          "argmax_agreement": 0.9000000357627869
+        },
+        "A1-B1": {
+          "relative_l2": 0.08216214179992676,
+          "argmax_agreement": 0.887499988079071
+        }
+      }
+    },
+    {
+      "rank": 1,
+      "passed": false,
+      "snapshot_bytes": 28640010240,
+      "forward_seconds": {
+        "A0": 0.029152219183743,
+        "A1": 0.028840678045526147,
+        "B0": 0.04575714794918895,
+        "B1": 0.04538672207854688
+      },
+      "logit_pairs": {
+        "A0-A1": {
+          "relative_l2": 0.0862114205956459,
+          "argmax_agreement": 0.9625000357627869
+        },
+        "B0-B1": {
+          "relative_l2": 0.08497505635023117,
+          "argmax_agreement": 0.9125000238418579
+        },
+        "A0-B0": {
+          "relative_l2": 0.08639606833457947,
+          "argmax_agreement": 0.9125000238418579
+        },
+        "A1-B1": {
+          "relative_l2": 0.08534332364797592,
+          "argmax_agreement": 0.9125000238418579
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "passed": false,
+      "snapshot_bytes": 28640010240,
+      "forward_seconds": {
+        "A0": 0.02916140202432871,
+        "A1": 0.028858093079179525,
+        "B0": 0.046092776814475656,
+        "B1": 0.045415486907586455
+      },
+      "logit_pairs": {
+        "A0-A1": {
+          "relative_l2": 0.07929248362779617,
+          "argmax_agreement": 0.824999988079071
+        },
+        "B0-B1": {
+          "relative_l2": 0.08364454656839371,
+          "argmax_agreement": 0.862500011920929
+        },
+        "A0-B0": {
+          "relative_l2": 0.0800352543592453,
+          "argmax_agreement": 0.8125
+        },
+        "A1-B1": {
+          "relative_l2": 0.08356685936450958,
+          "argmax_agreement": 0.800000011920929
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "passed": false,
+      "snapshot_bytes": 28640010240,
+      "forward_seconds": {
+        "A0": 0.028961388859897852,
+        "A1": 0.028673837892711163,
+        "B0": 0.04594530607573688,
+        "B1": 0.04559234296903014
+      },
+      "logit_pairs": {
+        "A0-A1": {
+          "relative_l2": 0.10082296282052994,
+          "argmax_agreement": 0.9125000238418579
+        },
+        "B0-B1": {
+          "relative_l2": 0.10580043494701385,
+          "argmax_agreement": 0.9125000238418579
+        },
+        "A0-B0": {
+          "relative_l2": 0.1090557873249054,
+          "argmax_agreement": 0.949999988079071
+        },
+        "A1-B1": {
+          "relative_l2": 0.10629833489656448,
+          "argmax_agreement": 0.862500011920929
+        }
+      }
+    }
+  ],
+  "formal_score": null,
+  "diagnostic_conclusion": "Bounded parity not established; native A-A itself differs, source of drift unresolved. Candidate diagnostic target forward slower, not selected. Do not equate drift with proven candidate quality failure."
+}

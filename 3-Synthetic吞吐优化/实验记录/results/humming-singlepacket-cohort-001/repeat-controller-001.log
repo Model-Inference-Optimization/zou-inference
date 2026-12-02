@@ -1,0 +1,31 @@
+{"phase": "submitted", "job_id": "888900ba03b2451293da407cba9496ef", "service": "humming-singlepacket-cohort-001"}
+{"utc": "2026-11-30T00:22:41.280942+00:00", "job_id": "888900ba03b2451293da407cba9496ef", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 30.034417118, "inflight": 64, "requests_finished": 57, "requests_ok": 0}}
+{"utc": "2026-11-30T00:23:12.194120+00:00", "job_id": "888900ba03b2451293da407cba9496ef", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 61.068968563, "inflight": 64, "requests_finished": 129, "requests_ok": 9}}
+{"utc": "2026-11-30T00:23:43.077439+00:00", "job_id": "888900ba03b2451293da407cba9496ef", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 92.103632647, "inflight": 64, "requests_finished": 206, "requests_ok": 85}}
+{"utc": "2026-11-30T00:24:14.004655+00:00", "job_id": "888900ba03b2451293da407cba9496ef", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 123.136678648, "inflight": 64, "requests_finished": 292, "requests_ok": 171}}
+{"utc": "2026-11-30T00:24:44.858204+00:00", "job_id": "888900ba03b2451293da407cba9496ef", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 154.168257883, "inflight": 57, "requests_finished": 370, "requests_ok": 249}}
+{"utc": "2026-11-30T00:25:02.441452+00:00", "job_id": "888900ba03b2451293da407cba9496ef", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 170.18371421, "inflight": 0, "requests_finished": 427, "requests_ok": 306, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "888900ba03b2451293da407cba9496ef", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-singlepacket-cohort-001/synthetic-c64-02", "artifacts": 8}
+{
+  "service": "humming-singlepacket-cohort-001",
+  "round": "synthetic-c64-02",
+  "job": "888900ba03b2451293da407cba9496ef",
+  "window_tps": 2244.233333333333,
+  "complete_tps": 2222.634476412827,
+  "ok": 306,
+  "err": 0,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 4183.3227437973865,
+  "ttft_p95_ms": 7570.73569975,
+  "tpot_mean_ms": 19.539415959461788,
+  "e2e_p95_s": 30.607161302,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}

@@ -1,0 +1,1348 @@
+{
+  "diagnostic": true,
+  "profiler_overhead": true,
+  "phase_method": "kernel launch correlation to local CPU execute annotation; local_decode may coincide with peer prefill; outside retains draft/other work",
+  "no_score_claim": true,
+  "traces": [
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-prequant-cohort-001/profiles/humming_pq_diag01_dp0_pp0_tp0_dcp0_ep0_rank0.1795992617869711225.pt.trace.json.gz",
+      "sha256": "0aa2f86848bd0d802aceb2a855ae540dfc22d6c3dbfd124992cc6065d3d347e7",
+      "overall": {
+        "kernel_count": 182336,
+        "span_ms": 4140.27978125,
+        "busy_ms": 3806.426720703125,
+        "busy_fraction": 0.9193646134595086,
+        "compute_ms": 3034.240361328125,
+        "comm_ms": 1405.1762861328125,
+        "exposed_comm_ms": 772.186359375,
+        "compute_comm_overlap_ms": 632.9899267578126,
+        "categories": {
+          "other": {
+            "count": 71981,
+            "sum_ms": 280.772832,
+            "union_ms": 258.2261015625
+          },
+          "indexer": {
+            "count": 2965,
+            "sum_ms": 28.443815999999998,
+            "union_ms": 28.443796875
+          },
+          "dense_gemm": {
+            "count": 46552,
+            "sum_ms": 1102.8454199999999,
+            "union_ms": 843.3906943359375
+          },
+          "quantization": {
+            "count": 28981,
+            "sum_ms": 138.634182,
+            "union_ms": 138.5768486328125
+          },
+          "norm_mhc": {
+            "count": 12642,
+            "sum_ms": 94.04490399999999,
+            "union_ms": 94.04498828125
+          },
+          "attention": {
+            "count": 3351,
+            "sum_ms": 308.928945,
+            "union_ms": 308.92896484375
+          },
+          "collective": {
+            "count": 6576,
+            "sum_ms": 1405.176308,
+            "union_ms": 1405.1762861328125
+          },
+          "moe_humming": {
+            "count": 6060,
+            "sum_ms": 1422.0865179999998,
+            "union_ms": 1422.0865185546875
+          },
+          "moe_other": {
+            "count": 3228,
+            "sum_ms": 27.931210999999998,
+            "union_ms": 27.9311455078125
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 1,
+        "local_decode": 63
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 5210,
+          "span_ms": 925.1647783203125,
+          "busy_ms": 904.75475390625,
+          "busy_fraction": 0.9779390386530732,
+          "compute_ms": 856.816357421875,
+          "comm_ms": 643.918576171875,
+          "exposed_comm_ms": 47.938396484375,
+          "compute_comm_overlap_ms": 595.9801796875,
+          "categories": {
+            "other": {
+              "count": 2090,
+              "sum_ms": 56.945473,
+              "union_ms": 56.53913671875
+            },
+            "indexer": {
+              "count": 149,
+              "sum_ms": 6.902578,
+              "union_ms": 6.902572265625
+            },
+            "dense_gemm": {
+              "count": 982,
+              "sum_ms": 261.276782,
+              "union_ms": 252.1451123046875
+            },
+            "norm_mhc": {
+              "count": 350,
+              "sum_ms": 43.068502,
+              "union_ms": 43.0685048828125
+            },
+            "quantization": {
+              "count": 816,
+              "sum_ms": 71.691163,
+              "union_ms": 71.67217578125
+            },
+            "attention": {
+              "count": 129,
+              "sum_ms": 170.00614000000002,
+              "union_ms": 170.0061357421875
+            },
+            "moe_other": {
+              "count": 92,
+              "sum_ms": 15.924684,
+              "union_ms": 15.924681640625
+            },
+            "collective": {
+              "count": 430,
+              "sum_ms": 643.918577,
+              "union_ms": 643.918576171875
+            },
+            "moe_humming": {
+              "count": 172,
+              "sum_ms": 252.3195,
+              "union_ms": 252.319494140625
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 13902,
+          "span_ms": 3215.1126982421874,
+          "busy_ms": 282.6793798828125,
+          "busy_fraction": 0.08792207502939571,
+          "compute_ms": 240.313939453125,
+          "comm_ms": 42.3654404296875,
+          "exposed_comm_ms": 42.3654404296875,
+          "compute_comm_overlap_ms": 0.0,
+          "categories": {
+            "other": {
+              "count": 6275,
+              "sum_ms": 26.869202,
+              "union_ms": 26.577640625
+            },
+            "dense_gemm": {
+              "count": 3138,
+              "sum_ms": 147.201177,
+              "union_ms": 132.9717265625
+            },
+            "quantization": {
+              "count": 2053,
+              "sum_ms": 7.092289,
+              "union_ms": 7.09230078125
+            },
+            "norm_mhc": {
+              "count": 1092,
+              "sum_ms": 3.788311,
+              "union_ms": 3.7882802734375
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 12.32249,
+              "union_ms": 12.322486328125
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 42.365445,
+              "union_ms": 42.3654404296875
+            },
+            "moe_humming": {
+              "count": 384,
+              "sum_ms": 57.267632,
+              "union_ms": 57.26763671875
+            },
+            "moe_other": {
+              "count": 192,
+              "sum_ms": 0.663356,
+              "union_ms": 0.663357421875
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 163224,
+          "span_ms": 3200.7084306640627,
+          "busy_ms": 2618.9925869140625,
+          "busy_fraction": 0.8182540345828035,
+          "compute_ms": 1937.110064453125,
+          "comm_ms": 718.89226953125,
+          "exposed_comm_ms": 681.8825224609375,
+          "compute_comm_overlap_ms": 37.0097470703125,
+          "categories": {
+            "other": {
+              "count": 63616,
+              "sum_ms": 196.958157,
+              "union_ms": 175.10932421875
+            },
+            "indexer": {
+              "count": 2816,
+              "sum_ms": 21.541238,
+              "union_ms": 21.541224609375
+            },
+            "dense_gemm": {
+              "count": 42432,
+              "sum_ms": 694.367461,
+              "union_ms": 458.27385546875
+            },
+            "norm_mhc": {
+              "count": 11200,
+              "sum_ms": 47.188091,
+              "union_ms": 47.188203125
+            },
+            "quantization": {
+              "count": 26112,
+              "sum_ms": 59.850730000000006,
+              "union_ms": 59.8123720703125
+            },
+            "attention": {
+              "count": 2838,
+              "sum_ms": 126.60031500000001,
+              "union_ms": 126.6003427734375
+            },
+            "moe_other": {
+              "count": 2944,
+              "sum_ms": 11.343171,
+              "union_ms": 11.3431064453125
+            },
+            "collective": {
+              "count": 5762,
+              "sum_ms": 718.892286,
+              "union_ms": 718.89226953125
+            },
+            "moe_humming": {
+              "count": 5504,
+              "sum_ms": 1112.499386,
+              "union_ms": 1112.4993876953124
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 742.4720869999996
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 688,
+          "sum_ms": 446.3572529999998
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 369.6967250000006
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 172,
+          "sum_ms": 366.5658820000001
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 326.7621619999996
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 265.4910109999999
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1365,
+          "sum_ms": 192.95789400000004
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 184.96771800000002
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8960,
+          "sum_ms": 159.44134900000032
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 92.50089300000015
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1300,
+          "sum_ms": 91.832743
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 87.53396599999972
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 78.6724339999998
+        },
+        {
+          "name": "Kernel",
+          "count": 11997,
+          "sum_ms": 74.55858599999979
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 73.70854299999999
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 67.351782
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6192,
+          "sum_ms": 53.53450800000016
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 48.225004999999996
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 47.390027999999994
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 47.017647000000004
+        }
+      ]
+    },
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-prequant-cohort-001/profiles/humming_pq_diag01_dp1_pp0_tp0_dcp0_ep1_rank0.1795992617913447858.pt.trace.json.gz",
+      "sha256": "8531bdfba69c8806807ffc1e1344ef1ea45131a13cdd5505d35df21647a21961",
+      "overall": {
+        "kernel_count": 182336,
+        "span_ms": 4141.456708984375,
+        "busy_ms": 4046.7430380859373,
+        "busy_fraction": 0.977130348678288,
+        "compute_ms": 3047.14345703125,
+        "comm_ms": 1689.155208984375,
+        "exposed_comm_ms": 999.5995810546875,
+        "compute_comm_overlap_ms": 689.5556279296875,
+        "categories": {
+          "other": {
+            "count": 71981,
+            "sum_ms": 279.562027,
+            "union_ms": 257.1837568359375
+          },
+          "dense_gemm": {
+            "count": 46552,
+            "sum_ms": 1104.528457,
+            "union_ms": 842.808646484375
+          },
+          "norm_mhc": {
+            "count": 12642,
+            "sum_ms": 95.860223,
+            "union_ms": 95.8601767578125
+          },
+          "quantization": {
+            "count": 28981,
+            "sum_ms": 135.033524,
+            "union_ms": 134.997189453125
+          },
+          "attention": {
+            "count": 3351,
+            "sum_ms": 309.039412,
+            "union_ms": 309.0394208984375
+          },
+          "moe_other": {
+            "count": 3228,
+            "sum_ms": 26.813704,
+            "union_ms": 26.8136494140625
+          },
+          "collective": {
+            "count": 6576,
+            "sum_ms": 1689.155226,
+            "union_ms": 1689.155208984375
+          },
+          "moe_humming": {
+            "count": 6060,
+            "sum_ms": 1439.84483,
+            "union_ms": 1439.8448203125
+          },
+          "indexer": {
+            "count": 2965,
+            "sum_ms": 28.191067999999998,
+            "union_ms": 28.1910595703125
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 1,
+        "local_decode": 63
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 5210,
+          "span_ms": 926.4781708984375,
+          "busy_ms": 903.734130859375,
+          "busy_fraction": 0.9754510783378665,
+          "compute_ms": 833.7020986328125,
+          "comm_ms": 666.171564453125,
+          "exposed_comm_ms": 70.0320322265625,
+          "compute_comm_overlap_ms": 596.1395322265626,
+          "categories": {
+            "other": {
+              "count": 2090,
+              "sum_ms": 56.558373,
+              "union_ms": 56.2211689453125
+            },
+            "dense_gemm": {
+              "count": 982,
+              "sum_ms": 260.675397,
+              "union_ms": 251.4681884765625
+            },
+            "norm_mhc": {
+              "count": 350,
+              "sum_ms": 43.170834,
+              "union_ms": 43.170833984375
+            },
+            "quantization": {
+              "count": 816,
+              "sum_ms": 69.198211,
+              "union_ms": 69.1892587890625
+            },
+            "attention": {
+              "count": 129,
+              "sum_ms": 170.15005,
+              "union_ms": 170.1500498046875
+            },
+            "moe_other": {
+              "count": 92,
+              "sum_ms": 14.627385,
+              "union_ms": 14.62738671875
+            },
+            "collective": {
+              "count": 430,
+              "sum_ms": 666.1715529999999,
+              "union_ms": 666.171564453125
+            },
+            "moe_humming": {
+              "count": 172,
+              "sum_ms": 233.32498500000003,
+              "union_ms": 233.324982421875
+            },
+            "indexer": {
+              "count": 149,
+              "sum_ms": 6.9247939999999994,
+              "union_ms": 6.9247958984375
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 163224,
+          "span_ms": 3200.698513671875,
+          "busy_ms": 2857.013509765625,
+          "busy_fraction": 0.8926218753693328,
+          "compute_ms": 1962.929859375,
+          "comm_ms": 987.49974609375,
+          "exposed_comm_ms": 894.083650390625,
+          "compute_comm_overlap_ms": 93.416095703125,
+          "categories": {
+            "other": {
+              "count": 63616,
+              "sum_ms": 195.631731,
+              "union_ms": 173.8885400390625
+            },
+            "dense_gemm": {
+              "count": 42432,
+              "sum_ms": 696.103412,
+              "union_ms": 457.960220703125
+            },
+            "norm_mhc": {
+              "count": 11200,
+              "sum_ms": 48.846647,
+              "union_ms": 48.8466298828125
+            },
+            "quantization": {
+              "count": 26112,
+              "sum_ms": 58.736642999999994,
+              "union_ms": 58.709267578125
+            },
+            "attention": {
+              "count": 2838,
+              "sum_ms": 126.554091,
+              "union_ms": 126.5541044921875
+            },
+            "moe_other": {
+              "count": 2944,
+              "sum_ms": 11.481897,
+              "union_ms": 11.48184375
+            },
+            "collective": {
+              "count": 5762,
+              "sum_ms": 987.499773,
+              "union_ms": 987.49974609375
+            },
+            "moe_humming": {
+              "count": 5504,
+              "sum_ms": 1140.099307,
+              "union_ms": 1140.0993037109374
+            },
+            "indexer": {
+              "count": 2816,
+              "sum_ms": 21.266274000000003,
+              "union_ms": 21.266263671875
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 13902,
+          "span_ms": 3214.976650390625,
+          "busy_ms": 285.9953974609375,
+          "busy_fraction": 0.08895722381877598,
+          "compute_ms": 250.5114990234375,
+          "comm_ms": 35.4838984375,
+          "exposed_comm_ms": 35.4838984375,
+          "compute_comm_overlap_ms": 0.0,
+          "categories": {
+            "other": {
+              "count": 6275,
+              "sum_ms": 27.371923,
+              "union_ms": 27.0740478515625
+            },
+            "dense_gemm": {
+              "count": 3138,
+              "sum_ms": 147.74964799999998,
+              "union_ms": 133.3802373046875
+            },
+            "quantization": {
+              "count": 2053,
+              "sum_ms": 7.09867,
+              "union_ms": 7.0986630859375
+            },
+            "norm_mhc": {
+              "count": 1092,
+              "sum_ms": 3.842742,
+              "union_ms": 3.842712890625
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 12.335271,
+              "union_ms": 12.3352666015625
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 35.4839,
+              "union_ms": 35.4838984375
+            },
+            "moe_humming": {
+              "count": 384,
+              "sum_ms": 66.420538,
+              "union_ms": 66.4205341796875
+            },
+            "moe_other": {
+              "count": 192,
+              "sum_ms": 0.704422,
+              "union_ms": 0.7044189453125
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 758.2527350000009
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 688,
+          "sum_ms": 659.2212369999987
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 172,
+          "sum_ms": 460.84174899999977
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 377.913915
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 302.38987800000024
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 266.7023620000008
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1365,
+          "sum_ms": 193.2852530000002
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 168.40864499999998
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8960,
+          "sum_ms": 160.01751900000022
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 93.2748970000001
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1300,
+          "sum_ms": 91.58249999999975
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 86.758434
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 79.21525200000006
+        },
+        {
+          "name": "Kernel",
+          "count": 11997,
+          "sum_ms": 74.34538099999882
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 73.422193
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 64.91633999999999
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6192,
+          "sum_ms": 55.16524799999968
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<64u, 256u, 64u>, Shape<64u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 48.213885
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 48.10584299999998
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 47.506971000000014
+        }
+      ]
+    },
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-prequant-cohort-001/profiles/humming_pq_diag01_dp2_pp0_tp0_dcp0_ep2_rank0.1795992617885224404.pt.trace.json.gz",
+      "sha256": "ba0d4a643ec5b6fb83a5b9b8439f07b07a3285516177ea2d773383d378355fe6",
+      "overall": {
+        "kernel_count": 182421,
+        "span_ms": 4143.055793945313,
+        "busy_ms": 3977.62251171875,
+        "busy_fraction": 0.9600697430943779,
+        "compute_ms": 2810.2935849609376,
+        "comm_ms": 1801.6960693359374,
+        "exposed_comm_ms": 1167.3289267578125,
+        "compute_comm_overlap_ms": 634.367142578125,
+        "categories": {
+          "other": {
+            "count": 72066,
+            "sum_ms": 251.024043,
+            "union_ms": 229.24024609375
+          },
+          "indexer": {
+            "count": 2965,
+            "sum_ms": 24.60781,
+            "union_ms": 24.607822265625
+          },
+          "dense_gemm": {
+            "count": 46552,
+            "sum_ms": 973.8181999999999,
+            "union_ms": 719.6888935546875
+          },
+          "quantization": {
+            "count": 28981,
+            "sum_ms": 114.28297500000001,
+            "union_ms": 114.257345703125
+          },
+          "norm_mhc": {
+            "count": 12642,
+            "sum_ms": 68.919614,
+            "union_ms": 68.9197080078125
+          },
+          "attention": {
+            "count": 3351,
+            "sum_ms": 228.012544,
+            "union_ms": 228.0125556640625
+          },
+          "collective": {
+            "count": 6576,
+            "sum_ms": 1801.696078,
+            "union_ms": 1801.6960693359374
+          },
+          "moe_humming": {
+            "count": 6060,
+            "sum_ms": 1478.543793,
+            "union_ms": 1478.543828125
+          },
+          "moe_other": {
+            "count": 3228,
+            "sum_ms": 28.403892,
+            "union_ms": 28.40385546875
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 1,
+        "local_decode": 63
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 5295,
+          "span_ms": 927.621423828125,
+          "busy_ms": 898.1143828125,
+          "busy_fraction": 0.9681906430170027,
+          "compute_ms": 602.2646728515625,
+          "comm_ms": 835.604123046875,
+          "exposed_comm_ms": 295.8497099609375,
+          "compute_comm_overlap_ms": 539.7544130859375,
+          "categories": {
+            "other": {
+              "count": 2175,
+              "sum_ms": 30.838212,
+              "union_ms": 30.3386748046875
+            },
+            "indexer": {
+              "count": 149,
+              "sum_ms": 3.80877,
+              "union_ms": 3.8087666015625
+            },
+            "dense_gemm": {
+              "count": 982,
+              "sum_ms": 135.497532,
+              "union_ms": 131.0508505859375
+            },
+            "norm_mhc": {
+              "count": 350,
+              "sum_ms": 17.108984,
+              "union_ms": 17.10897265625
+            },
+            "quantization": {
+              "count": 816,
+              "sum_ms": 48.802089,
+              "union_ms": 48.80210546875
+            },
+            "attention": {
+              "count": 129,
+              "sum_ms": 91.109509,
+              "union_ms": 91.1095078125
+            },
+            "moe_other": {
+              "count": 92,
+              "sum_ms": 16.149106,
+              "union_ms": 16.1491083984375
+            },
+            "collective": {
+              "count": 430,
+              "sum_ms": 835.6041319999999,
+              "union_ms": 835.604123046875
+            },
+            "moe_humming": {
+              "count": 172,
+              "sum_ms": 270.51272700000004,
+              "union_ms": 270.512728515625
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 13902,
+          "span_ms": 3215.43177734375,
+          "busy_ms": 285.631705078125,
+          "busy_fraction": 0.08883152399336046,
+          "compute_ms": 239.7255859375,
+          "comm_ms": 45.906119140625,
+          "exposed_comm_ms": 45.906119140625,
+          "compute_comm_overlap_ms": 0.0,
+          "categories": {
+            "other": {
+              "count": 6275,
+              "sum_ms": 26.172396,
+              "union_ms": 25.8821005859375
+            },
+            "dense_gemm": {
+              "count": 3138,
+              "sum_ms": 146.437238,
+              "union_ms": 132.27629296875
+            },
+            "quantization": {
+              "count": 2053,
+              "sum_ms": 5.820774999999999,
+              "union_ms": 5.8208408203125
+            },
+            "norm_mhc": {
+              "count": 1092,
+              "sum_ms": 3.756585,
+              "union_ms": 3.7565888671875
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 10.926509,
+              "union_ms": 10.9265087890625
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 45.906116000000004,
+              "union_ms": 45.906119140625
+            },
+            "moe_humming": {
+              "count": 384,
+              "sum_ms": 60.768497,
+              "union_ms": 60.76850390625
+            },
+            "moe_other": {
+              "count": 192,
+              "sum_ms": 0.6730259999999999,
+              "union_ms": 0.6730263671875
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 163224,
+          "span_ms": 3200.7029013671877,
+          "busy_ms": 2793.876423828125,
+          "busy_fraction": 0.8728946453089146,
+          "compute_ms": 1968.303326171875,
+          "comm_ms": 920.1858271484375,
+          "exposed_comm_ms": 825.57309765625,
+          "compute_comm_overlap_ms": 94.6127294921875,
+          "categories": {
+            "other": {
+              "count": 63616,
+              "sum_ms": 194.013435,
+              "union_ms": 173.019470703125
+            },
+            "indexer": {
+              "count": 2816,
+              "sum_ms": 20.79904,
+              "union_ms": 20.7990556640625
+            },
+            "dense_gemm": {
+              "count": 42432,
+              "sum_ms": 691.8834300000001,
+              "union_ms": 456.36175
+            },
+            "norm_mhc": {
+              "count": 11200,
+              "sum_ms": 48.054044999999995,
+              "union_ms": 48.054146484375
+            },
+            "quantization": {
+              "count": 26112,
+              "sum_ms": 59.660111,
+              "union_ms": 59.6343994140625
+            },
+            "attention": {
+              "count": 2838,
+              "sum_ms": 125.97652599999999,
+              "union_ms": 125.9765390625
+            },
+            "moe_other": {
+              "count": 2944,
+              "sum_ms": 11.581760000000001,
+              "union_ms": 11.581720703125
+            },
+            "collective": {
+              "count": 5762,
+              "sum_ms": 920.18583,
+              "union_ms": 920.1858271484375
+            },
+            "moe_humming": {
+              "count": 5504,
+              "sum_ms": 1147.262569,
+              "union_ms": 1147.262595703125
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 756.3060139999995
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 688,
+          "sum_ms": 739.3797030000009
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 172,
+          "sum_ms": 481.5133119999998
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 377.65002099999924
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 305.1704230000001
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 275.6326400000002
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 191.11525699999993
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8960,
+          "sum_ms": 158.73566500000018
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1365,
+          "sum_ms": 142.80366599999996
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 91.89099099999986
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 86.33984999999979
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 79.39746999999998
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 77.57421799999993
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1300,
+          "sum_ms": 64.73861799999986
+        },
+        {
+          "name": "Kernel",
+          "count": 11997,
+          "sum_ms": 57.859115999999496
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<64u, 256u, 64u>, Shape<64u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 50.74877500000001
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 47.32771500000001
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.92784699999999
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 4096u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 44.831592999999906
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 37.524417000000014
+        }
+      ]
+    },
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-prequant-cohort-001/profiles/humming_pq_diag01_dp3_pp0_tp0_dcp0_ep3_rank0.1795992617824645172.pt.trace.json.gz",
+      "sha256": "38f6360d6618b0328766822fec41b57915c8d2f6e3c9866c297d6a30aecd9722",
+      "overall": {
+        "kernel_count": 181959,
+        "span_ms": 4140.234251953125,
+        "busy_ms": 4037.3208720703124,
+        "busy_fraction": 0.9751431021483231,
+        "compute_ms": 3313.0518154296874,
+        "comm_ms": 1467.163103515625,
+        "exposed_comm_ms": 724.269056640625,
+        "compute_comm_overlap_ms": 742.894046875,
+        "categories": {
+          "other": {
+            "count": 71919,
+            "sum_ms": 299.279509,
+            "union_ms": 276.8085087890625
+          },
+          "indexer": {
+            "count": 3026,
+            "sum_ms": 31.658397,
+            "union_ms": 31.6583779296875
+          },
+          "dense_gemm": {
+            "count": 46210,
+            "sum_ms": 1202.561768,
+            "union_ms": 942.0057392578125
+          },
+          "quantization": {
+            "count": 28986,
+            "sum_ms": 158.641034,
+            "union_ms": 158.5764443359375
+          },
+          "norm_mhc": {
+            "count": 12646,
+            "sum_ms": 112.885632,
+            "union_ms": 112.885802734375
+          },
+          "attention": {
+            "count": 3308,
+            "sum_ms": 393.497651,
+            "union_ms": 393.4976455078125
+          },
+          "collective": {
+            "count": 6576,
+            "sum_ms": 1467.163141,
+            "union_ms": 1467.163103515625
+          },
+          "moe_humming": {
+            "count": 6060,
+            "sum_ms": 1462.975291,
+            "union_ms": 1462.9753212890625
+          },
+          "moe_other": {
+            "count": 3228,
+            "sum_ms": 28.623782,
+            "union_ms": 28.6237578125
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 2,
+        "local_decode": 62
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 10501,
+          "span_ms": 1397.5868603515626,
+          "busy_ms": 1355.0503759765625,
+          "busy_fraction": 0.9695643357978481,
+          "compute_ms": 1194.1592607421876,
+          "comm_ms": 903.7806328125,
+          "exposed_comm_ms": 160.891115234375,
+          "compute_comm_overlap_ms": 742.889517578125,
+          "categories": {
+            "other": {
+              "count": 4261,
+              "sum_ms": 85.888318,
+              "union_ms": 84.838521484375
+            },
+            "indexer": {
+              "count": 298,
+              "sum_ms": 10.700258,
+              "union_ms": 10.70025390625
+            },
+            "dense_gemm": {
+              "count": 1964,
+              "sum_ms": 372.514896,
+              "union_ms": 360.7963232421875
+            },
+            "norm_mhc": {
+              "count": 700,
+              "sum_ms": 62.481542999999995,
+              "union_ms": 62.48155078125
+            },
+            "quantization": {
+              "count": 1632,
+              "sum_ms": 94.93255,
+              "union_ms": 94.885978515625
+            },
+            "attention": {
+              "count": 258,
+              "sum_ms": 258.626803,
+              "union_ms": 258.6268056640625
+            },
+            "moe_other": {
+              "count": 184,
+              "sum_ms": 17.658733,
+              "union_ms": 17.6587294921875
+            },
+            "collective": {
+              "count": 860,
+              "sum_ms": 903.7806360000001,
+              "union_ms": 903.7806328125
+            },
+            "moe_humming": {
+              "count": 344,
+              "sum_ms": 324.59899099999996,
+              "union_ms": 324.5989931640625
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 13854,
+          "span_ms": 3214.8989873046876,
+          "busy_ms": 285.870892578125,
+          "busy_fraction": 0.08892064531638487,
+          "compute_ms": 244.8245888671875,
+          "comm_ms": 41.0463037109375,
+          "exposed_comm_ms": 41.0463037109375,
+          "compute_comm_overlap_ms": 0.0,
+          "categories": {
+            "other": {
+              "count": 6216,
+              "sum_ms": 25.945995,
+              "union_ms": 25.65595703125
+            },
+            "dense_gemm": {
+              "count": 3140,
+              "sum_ms": 148.610419,
+              "union_ms": 134.109099609375
+            },
+            "quantization": {
+              "count": 2058,
+              "sum_ms": 8.302839,
+              "union_ms": 8.302853515625
+            },
+            "norm_mhc": {
+              "count": 1096,
+              "sum_ms": 3.929578,
+              "union_ms": 3.929576171875
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 11.576066,
+              "union_ms": 11.5760576171875
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 41.046305999999994,
+              "union_ms": 41.0463037109375
+            },
+            "moe_humming": {
+              "count": 384,
+              "sum_ms": 60.962464999999995,
+              "union_ms": 60.9624638671875
+            },
+            "moe_other": {
+              "count": 192,
+              "sum_ms": 0.660039,
+              "union_ms": 0.6600361328125
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 157604,
+          "span_ms": 2730.2725478515626,
+          "busy_ms": 2396.399603515625,
+          "busy_fraction": 0.8777144264961165,
+          "compute_ms": 1874.0679658203126,
+          "comm_ms": 522.3361669921875,
+          "exposed_comm_ms": 522.3316376953125,
+          "compute_comm_overlap_ms": 0.004529296875,
+          "categories": {
+            "other": {
+              "count": 61442,
+              "sum_ms": 187.445196,
+              "union_ms": 166.3140302734375
+            },
+            "indexer": {
+              "count": 2728,
+              "sum_ms": 20.958139,
+              "union_ms": 20.9581240234375
+            },
+            "dense_gemm": {
+              "count": 41106,
+              "sum_ms": 681.436453,
+              "union_ms": 447.10031640625
+            },
+            "norm_mhc": {
+              "count": 10850,
+              "sum_ms": 46.474511,
+              "union_ms": 46.47467578125
+            },
+            "quantization": {
+              "count": 25296,
+              "sum_ms": 55.405645,
+              "union_ms": 55.3876123046875
+            },
+            "attention": {
+              "count": 2666,
+              "sum_ms": 123.29478200000001,
+              "union_ms": 123.2947822265625
+            },
+            "moe_other": {
+              "count": 2852,
+              "sum_ms": 10.30501,
+              "union_ms": 10.3049921875
+            },
+            "collective": {
+              "count": 5332,
+              "sum_ms": 522.3361990000001,
+              "union_ms": 522.3361669921875
+            },
+            "moe_humming": {
+              "count": 5332,
+              "sum_ms": 1077.413835,
+              "union_ms": 1077.4138642578125
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 759.8505669999984
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 688,
+          "sum_ms": 469.550727
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 172,
+          "sum_ms": 434.22990899999996
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<16u, 256u, 64u>, Shape<16u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 2858,
+          "sum_ms": 378.5257329999999
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 300.37934600000017
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2858,
+          "sum_ms": 263.0031589999997
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1428,
+          "sum_ms": 251.2310010000006
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 187.50906100000003
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8702,
+          "sum_ms": 157.18341899999925
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2752,
+          "sum_ms": 121.98630200000039
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1360,
+          "sum_ms": 121.10231200000005
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 87.601986
+        },
+        {
+          "name": "Kernel",
+          "count": 12064,
+          "sum_ms": 83.87978799999834
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2666,
+          "sum_ms": 79.52074000000006
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 75.678396
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6192,
+          "sum_ms": 67.74244999999976
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 2048u>, Shape<96u, 256u, 128u>, Shape<96u, 32u, 128u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 67.70073199999999
+        },
+        {
+          "name": "void vllm::deepseek_v4_fused_ops::fusedDeepseekV4QNormRopeKVRopeQuantInsertKernelReducedGrid<c10::BFloat16, 64, true, false>(c10::BFloat16 const*, c10::BFloat16*, c10::BFloat16 const*, unsigned char*, long const*, long const*, float const*, float, int, int, int, int, int, bool, bool)",
+          "count": 178,
+          "sum_ms": 50.017829999999975
+        },
+        {
+          "name": "void humming<MmaOpClass, Shape<0u, 4096u, 4096u>, Shape<64u, 256u, 64u>, Shape<64u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+          "count": 86,
+          "sum_ms": 47.625409999999995
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 47.609125
+        }
+      ]
+    }
+  ]
+}

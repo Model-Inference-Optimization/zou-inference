@@ -1,0 +1,1448 @@
+{
+  "diagnostic": true,
+  "profiler_overhead": true,
+  "phase_method": "kernel launch correlation to local CPU execute annotation; local_decode may coincide with peer prefill; outside retains draft/other work",
+  "no_score_claim": true,
+  "traces": [
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/decode-bins-001/profiles/c64_mixed_diag02_dp0_pp0_tp0_dcp0_ep0_rank0.1795930414802643354.pt.trace.json.gz",
+      "sha256": "edd9db4f7afb33e90144e37154e8ee68c3e5726b19fe27ed9e162b441cf46684",
+      "overall": {
+        "kernel_count": 150596,
+        "span_ms": 4881.736025390625,
+        "busy_ms": 4785.354625976563,
+        "busy_fraction": 0.9802567367606997,
+        "compute_ms": 2998.330669921875,
+        "comm_ms": 2356.5985751953126,
+        "exposed_comm_ms": 1787.0239560546875,
+        "compute_comm_overlap_ms": 569.574619140625,
+        "categories": {
+          "other": {
+            "count": 51219,
+            "sum_ms": 210.93071700000002,
+            "union_ms": 192.175013671875
+          },
+          "indexer": {
+            "count": 3070,
+            "sum_ms": 27.256458,
+            "union_ms": 27.2564765625
+          },
+          "dense_gemm": {
+            "count": 46873,
+            "sum_ms": 1068.301245,
+            "union_ms": 826.0336474609375
+          },
+          "quantization": {
+            "count": 23248,
+            "sum_ms": 123.22394800000001,
+            "union_ms": 123.13190625
+          },
+          "norm_mhc": {
+            "count": 12813,
+            "sum_ms": 87.24047900000001,
+            "union_ms": 87.24010546875
+          },
+          "attention": {
+            "count": 3437,
+            "sum_ms": 314.576166,
+            "union_ms": 314.5761669921875
+          },
+          "collective": {
+            "count": 6146,
+            "sum_ms": 2356.5985699999997,
+            "union_ms": 2356.5985751953126
+          },
+          "moe_packet": {
+            "count": 3073,
+            "sum_ms": 1172.2895859999999,
+            "union_ms": 1172.2896015625
+          },
+          "moe_other": {
+            "count": 201,
+            "sum_ms": 0.511262,
+            "union_ms": 0.511248046875
+          },
+          "moe_fc1_external": {
+            "count": 258,
+            "sum_ms": 220.694133,
+            "union_ms": 220.6941435546875
+          },
+          "moe_fc2_external": {
+            "count": 258,
+            "sum_ms": 119.831345,
+            "union_ms": 119.831353515625
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 2,
+        "local_decode": 62
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 8174,
+          "span_ms": 4342.9383046875,
+          "busy_ms": 1639.94325390625,
+          "busy_fraction": 0.3776114553909726,
+          "compute_ms": 868.010279296875,
+          "comm_ms": 1221.2710126953125,
+          "exposed_comm_ms": 771.932974609375,
+          "compute_comm_overlap_ms": 449.3380380859375,
+          "categories": {
+            "other": {
+              "count": 2802,
+              "sum_ms": 48.869361,
+              "union_ms": 47.9224501953125
+            },
+            "indexer": {
+              "count": 298,
+              "sum_ms": 7.3349660000000005,
+              "union_ms": 7.33496875
+            },
+            "dense_gemm": {
+              "count": 1964,
+              "sum_ms": 259.689714,
+              "union_ms": 252.5916904296875
+            },
+            "norm_mhc": {
+              "count": 692,
+              "sum_ms": 33.385360999999996,
+              "union_ms": 33.385357421875
+            },
+            "quantization": {
+              "count": 1288,
+              "sum_ms": 55.119574,
+              "union_ms": 55.1195654296875
+            },
+            "attention": {
+              "count": 258,
+              "sum_ms": 180.06741,
+              "union_ms": 180.06740625
+            },
+            "moe_other": {
+              "count": 12,
+              "sum_ms": 0.044002,
+              "union_ms": 0.0440009765625
+            },
+            "collective": {
+              "count": 344,
+              "sum_ms": 1221.2710160000001,
+              "union_ms": 1221.2710126953125
+            },
+            "moe_packet": {
+              "count": 172,
+              "sum_ms": 24.51716,
+              "union_ms": 24.51716015625
+            },
+            "moe_fc1_external": {
+              "count": 172,
+              "sum_ms": 177.900864,
+              "union_ms": 177.900873046875
+            },
+            "moe_fc2_external": {
+              "count": 172,
+              "sum_ms": 101.55525999999999,
+              "union_ms": 101.5552666015625
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 11798,
+          "span_ms": 3868.387013671875,
+          "busy_ms": 276.3336689453125,
+          "busy_fraction": 0.07143382189234898,
+          "compute_ms": 234.48511328125,
+          "comm_ms": 44.81416796875,
+          "exposed_comm_ms": 41.8485556640625,
+          "compute_comm_overlap_ms": 2.9656123046875,
+          "categories": {
+            "other": {
+              "count": 4928,
+              "sum_ms": 24.446913000000002,
+              "union_ms": 24.1583408203125
+            },
+            "dense_gemm": {
+              "count": 3140,
+              "sum_ms": 143.83735000000001,
+              "union_ms": 130.30515625
+            },
+            "quantization": {
+              "count": 1674,
+              "sum_ms": 5.00913,
+              "union_ms": 5.0091396484375
+            },
+            "norm_mhc": {
+              "count": 1096,
+              "sum_ms": 4.026948,
+              "union_ms": 4.0269013671875
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 10.918964,
+              "union_ms": 10.91896484375
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 44.814171,
+              "union_ms": 44.81416796875
+            },
+            "moe_packet": {
+              "count": 192,
+              "sum_ms": 60.435970999999995,
+              "union_ms": 60.435970703125
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 130624,
+          "span_ms": 3857.0369990234376,
+          "busy_ms": 2869.077703125,
+          "busy_fraction": 0.7438553749552885,
+          "compute_ms": 1895.83527734375,
+          "comm_ms": 1090.51339453125,
+          "exposed_comm_ms": 973.24242578125,
+          "compute_comm_overlap_ms": 117.27096875,
+          "categories": {
+            "other": {
+              "count": 43489,
+              "sum_ms": 137.614443,
+              "union_ms": 120.09422265625
+            },
+            "indexer": {
+              "count": 2772,
+              "sum_ms": 19.921491999999997,
+              "union_ms": 19.9215078125
+            },
+            "dense_gemm": {
+              "count": 41769,
+              "sum_ms": 664.774181,
+              "union_ms": 443.13680078125
+            },
+            "norm_mhc": {
+              "count": 11025,
+              "sum_ms": 49.82817,
+              "union_ms": 49.8278466796875
+            },
+            "quantization": {
+              "count": 20286,
+              "sum_ms": 63.095244,
+              "union_ms": 63.003201171875
+            },
+            "attention": {
+              "count": 2795,
+              "sum_ms": 123.589792,
+              "union_ms": 123.5897958984375
+            },
+            "moe_other": {
+              "count": 189,
+              "sum_ms": 0.46726,
+              "union_ms": 0.4672470703125
+            },
+            "collective": {
+              "count": 5418,
+              "sum_ms": 1090.513383,
+              "union_ms": 1090.51339453125
+            },
+            "moe_packet": {
+              "count": 2709,
+              "sum_ms": 1087.3364550000001,
+              "union_ms": 1087.336470703125
+            },
+            "moe_fc1_external": {
+              "count": 86,
+              "sum_ms": 42.793269,
+              "union_ms": 42.7932705078125
+            },
+            "moe_fc2_external": {
+              "count": 86,
+              "sum_ms": 18.276085,
+              "union_ms": 18.2760869140625
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 1257.2849110000002
+        },
+        {
+          "name": "kernel_cutlass_kernel_packed_fp8_transport_researchfusedpacket_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409642881_tensorptri8gmemalign16o12842881_tensorptri32gmemo610721_0",
+          "count": 3073,
+          "sum_ms": 1172.289585999999
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 607.189265
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 326.07734600000015
+        },
+        {
+          "name": "kernel_cutlass_kernel_materialized_fc1_regquant_20261115phase1_registerW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1_1",
+          "count": 258,
+          "sum_ms": 220.694133
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1407,
+          "sum_ms": 198.5428959999997
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 166.04704799999996
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8831,
+          "sum_ms": 160.62307899999965
+        },
+        {
+          "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+          "count": 258,
+          "sum_ms": 119.83134499999996
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1340,
+          "sum_ms": 93.10873999999995
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 85.75019899999997
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 79.57936600000016
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 75.042275
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 73.793474
+        },
+        {
+          "name": "Kernel",
+          "count": 12237,
+          "sum_ms": 64.03204700000028
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 50.60269199999997
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6272,
+          "sum_ms": 50.28361899999992
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.44892800000001
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.283615000000005
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 4096u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 45.202528999999956
+        }
+      ]
+    },
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/decode-bins-001/profiles/c64_mixed_diag02_dp1_pp0_tp0_dcp0_ep1_rank0.1795930414784576416.pt.trace.json.gz",
+      "sha256": "d6520049519d430375b4fc2aba2b35156eb73a41401419f64304bea68f056512",
+      "overall": {
+        "kernel_count": 150485,
+        "span_ms": 4910.868997070313,
+        "busy_ms": 4604.0366435546875,
+        "busy_fraction": 0.9375197437156901,
+        "compute_ms": 3237.512814453125,
+        "comm_ms": 1832.6120107421875,
+        "exposed_comm_ms": 1366.5238291015626,
+        "compute_comm_overlap_ms": 466.088181640625,
+        "categories": {
+          "other": {
+            "count": 51108,
+            "sum_ms": 233.587895,
+            "union_ms": 215.219494140625
+          },
+          "indexer": {
+            "count": 3070,
+            "sum_ms": 29.327099999999998,
+            "union_ms": 29.3271474609375
+          },
+          "dense_gemm": {
+            "count": 46873,
+            "sum_ms": 1162.197463,
+            "union_ms": 919.0769384765625
+          },
+          "quantization": {
+            "count": 23248,
+            "sum_ms": 151.989215,
+            "union_ms": 151.911365234375
+          },
+          "norm_mhc": {
+            "count": 12813,
+            "sum_ms": 113.411015,
+            "union_ms": 113.410853515625
+          },
+          "attention": {
+            "count": 3437,
+            "sum_ms": 393.675631,
+            "union_ms": 393.6756298828125
+          },
+          "collective": {
+            "count": 6146,
+            "sum_ms": 1832.61202,
+            "union_ms": 1832.6120107421875
+          },
+          "moe_packet": {
+            "count": 3073,
+            "sum_ms": 1187.30222,
+            "union_ms": 1187.30219921875
+          },
+          "moe_other": {
+            "count": 201,
+            "sum_ms": 0.505093,
+            "union_ms": 0.5050771484375
+          },
+          "moe_fc1_external": {
+            "count": 258,
+            "sum_ms": 203.70132800000002,
+            "union_ms": 203.701330078125
+          },
+          "moe_fc2_external": {
+            "count": 258,
+            "sum_ms": 110.002242,
+            "union_ms": 110.00224609375
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 2,
+        "local_decode": 62
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 8089,
+          "span_ms": 4372.368822265625,
+          "busy_ms": 1462.8479990234375,
+          "busy_fraction": 0.33456646922695676,
+          "compute_ms": 1092.8517412109375,
+          "comm_ms": 715.4956708984375,
+          "exposed_comm_ms": 369.9962578125,
+          "compute_comm_overlap_ms": 345.4994130859375,
+          "categories": {
+            "other": {
+              "count": 2717,
+              "sum_ms": 74.708974,
+              "union_ms": 74.21328515625
+            },
+            "indexer": {
+              "count": 298,
+              "sum_ms": 8.875866,
+              "union_ms": 8.875865234375
+            },
+            "dense_gemm": {
+              "count": 1964,
+              "sum_ms": 355.43719500000003,
+              "union_ms": 345.880314453125
+            },
+            "norm_mhc": {
+              "count": 692,
+              "sum_ms": 59.188204,
+              "union_ms": 59.1882060546875
+            },
+            "quantization": {
+              "count": 1288,
+              "sum_ms": 84.296811,
+              "union_ms": 84.292689453125
+            },
+            "attention": {
+              "count": 258,
+              "sum_ms": 256.512565,
+              "union_ms": 256.512556640625
+            },
+            "moe_other": {
+              "count": 12,
+              "sum_ms": 0.037889000000000006,
+              "union_ms": 0.0378896484375
+            },
+            "collective": {
+              "count": 344,
+              "sum_ms": 715.495672,
+              "union_ms": 715.4956708984375
+            },
+            "moe_packet": {
+              "count": 172,
+              "sum_ms": 24.044974999999997,
+              "union_ms": 24.0449736328125
+            },
+            "moe_fc1_external": {
+              "count": 172,
+              "sum_ms": 162.663707,
+              "union_ms": 162.6637109375
+            },
+            "moe_fc2_external": {
+              "count": 172,
+              "sum_ms": 92.453859,
+              "union_ms": 92.453861328125
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 11785,
+          "span_ms": 3867.56120703125,
+          "busy_ms": 273.065859375,
+          "busy_fraction": 0.07060414684027873,
+          "compute_ms": 243.750603515625,
+          "comm_ms": 32.312818359375,
+          "exposed_comm_ms": 29.315255859375,
+          "compute_comm_overlap_ms": 2.9975625,
+          "categories": {
+            "other": {
+              "count": 4915,
+              "sum_ms": 22.095857,
+              "union_ms": 21.806650390625
+            },
+            "dense_gemm": {
+              "count": 3140,
+              "sum_ms": 144.444898,
+              "union_ms": 130.8932041015625
+            },
+            "quantization": {
+              "count": 1674,
+              "sum_ms": 5.127657,
+              "union_ms": 5.1276201171875
+            },
+            "norm_mhc": {
+              "count": 1096,
+              "sum_ms": 4.084296,
+              "union_ms": 4.084259765625
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 12.436641,
+              "union_ms": 12.4366357421875
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 32.312821,
+              "union_ms": 32.312818359375
+            },
+            "moe_packet": {
+              "count": 192,
+              "sum_ms": 69.763712,
+              "union_ms": 69.76370703125
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 130611,
+          "span_ms": 3857.0372958984376,
+          "busy_ms": 2868.12278515625,
+          "busy_fraction": 0.7436077396000821,
+          "compute_ms": 1900.9104697265625,
+          "comm_ms": 1084.803521484375,
+          "exposed_comm_ms": 967.2123154296875,
+          "compute_comm_overlap_ms": 117.5912060546875,
+          "categories": {
+            "other": {
+              "count": 43476,
+              "sum_ms": 136.78306400000002,
+              "union_ms": 119.19955859375
+            },
+            "indexer": {
+              "count": 2772,
+              "sum_ms": 20.451234,
+              "union_ms": 20.4512822265625
+            },
+            "dense_gemm": {
+              "count": 41769,
+              "sum_ms": 662.31537,
+              "union_ms": 442.303419921875
+            },
+            "norm_mhc": {
+              "count": 11025,
+              "sum_ms": 50.138515,
+              "union_ms": 50.1383876953125
+            },
+            "quantization": {
+              "count": 20286,
+              "sum_ms": 62.564747000000004,
+              "union_ms": 62.4910556640625
+            },
+            "attention": {
+              "count": 2795,
+              "sum_ms": 124.726425,
+              "union_ms": 124.7264375
+            },
+            "moe_other": {
+              "count": 189,
+              "sum_ms": 0.467204,
+              "union_ms": 0.4671875
+            },
+            "collective": {
+              "count": 5418,
+              "sum_ms": 1084.803527,
+              "union_ms": 1084.803521484375
+            },
+            "moe_packet": {
+              "count": 2709,
+              "sum_ms": 1093.493533,
+              "union_ms": 1093.4935185546874
+            },
+            "moe_fc1_external": {
+              "count": 86,
+              "sum_ms": 41.037621,
+              "union_ms": 41.037619140625
+            },
+            "moe_fc2_external": {
+              "count": 86,
+              "sum_ms": 17.548383,
+              "union_ms": 17.548384765625
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "kernel_cutlass_kernel_packed_fp8_transport_researchfusedpacket_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409642881_tensorptri8gmemalign16o12842881_tensorptri32gmemo610721_0",
+          "count": 3073,
+          "sum_ms": 1187.302220000004
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 775.1223540000002
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 586.1722099999997
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 310.74771800000013
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1407,
+          "sum_ms": 247.84732199999974
+        },
+        {
+          "name": "kernel_cutlass_kernel_materialized_fc1_regquant_20261115phase1_registerW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1_1",
+          "count": 258,
+          "sum_ms": 203.7013280000001
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 160.56973800000023
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8831,
+          "sum_ms": 160.36070799999976
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1340,
+          "sum_ms": 119.194285
+        },
+        {
+          "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+          "count": 258,
+          "sum_ms": 110.00224199999995
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 98.74163100000003
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 85.24202599999985
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 79.45671500000002
+        },
+        {
+          "name": "Kernel",
+          "count": 12237,
+          "sum_ms": 77.15529199999997
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 73.53203200000004
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6272,
+          "sum_ms": 69.2600439999997
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 58.71576999999999
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 50.90300499999998
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.47040900000001
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.235167000000004
+        }
+      ]
+    },
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/decode-bins-001/profiles/c64_mixed_diag02_dp2_pp0_tp0_dcp0_ep2_rank0.1795930414827587765.pt.trace.json.gz",
+      "sha256": "d345efc680a23f24aa8bc67523c051d19e3dbfef842f81ba98f7dcaa9531834c",
+      "overall": {
+        "kernel_count": 150485,
+        "span_ms": 4867.345900390625,
+        "busy_ms": 4780.998184570312,
+        "busy_fraction": 0.982259794642213,
+        "compute_ms": 3272.3228994140627,
+        "comm_ms": 2054.827818359375,
+        "exposed_comm_ms": 1508.67528515625,
+        "compute_comm_overlap_ms": 546.152533203125,
+        "categories": {
+          "other": {
+            "count": 51108,
+            "sum_ms": 237.908028,
+            "union_ms": 218.6649912109375
+          },
+          "dense_gemm": {
+            "count": 46873,
+            "sum_ms": 1179.418332,
+            "union_ms": 933.5138134765625
+          },
+          "norm_mhc": {
+            "count": 12813,
+            "sum_ms": 113.388643,
+            "union_ms": 113.3885068359375
+          },
+          "quantization": {
+            "count": 23248,
+            "sum_ms": 152.395408,
+            "union_ms": 152.2820205078125
+          },
+          "attention": {
+            "count": 3437,
+            "sum_ms": 392.626031,
+            "union_ms": 392.6260302734375
+          },
+          "moe_other": {
+            "count": 201,
+            "sum_ms": 0.50861,
+            "union_ms": 0.508595703125
+          },
+          "collective": {
+            "count": 6146,
+            "sum_ms": 2054.82784,
+            "union_ms": 2054.827818359375
+          },
+          "moe_packet": {
+            "count": 3073,
+            "sum_ms": 1178.9874240000001,
+            "union_ms": 1178.9874052734374
+          },
+          "moe_fc1_external": {
+            "count": 258,
+            "sum_ms": 220.786789,
+            "union_ms": 220.786798828125
+          },
+          "moe_fc2_external": {
+            "count": 258,
+            "sum_ms": 120.891351,
+            "union_ms": 120.89136328125
+          },
+          "indexer": {
+            "count": 3070,
+            "sum_ms": 30.151638,
+            "union_ms": 30.1516474609375
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 2,
+        "local_decode": 62
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 8089,
+          "span_ms": 4328.580319335938,
+          "busy_ms": 1636.7415908203125,
+          "busy_fraction": 0.3781243433346781,
+          "compute_ms": 1132.53851171875,
+          "comm_ms": 929.8606640625,
+          "exposed_comm_ms": 504.2030791015625,
+          "compute_comm_overlap_ms": 425.6575849609375,
+          "categories": {
+            "other": {
+              "count": 2717,
+              "sum_ms": 74.373157,
+              "union_ms": 73.64865625
+            },
+            "dense_gemm": {
+              "count": 1964,
+              "sum_ms": 371.14459700000003,
+              "union_ms": 359.6524462890625
+            },
+            "norm_mhc": {
+              "count": 692,
+              "sum_ms": 58.87984,
+              "union_ms": 58.8798486328125
+            },
+            "quantization": {
+              "count": 1288,
+              "sum_ms": 84.925675,
+              "union_ms": 84.8730341796875
+            },
+            "attention": {
+              "count": 258,
+              "sum_ms": 256.512938,
+              "union_ms": 256.512935546875
+            },
+            "moe_other": {
+              "count": 12,
+              "sum_ms": 0.037407,
+              "union_ms": 0.0374072265625
+            },
+            "collective": {
+              "count": 344,
+              "sum_ms": 929.860667,
+              "union_ms": 929.8606640625
+            },
+            "moe_packet": {
+              "count": 172,
+              "sum_ms": 25.091047,
+              "union_ms": 25.091052734375
+            },
+            "moe_fc1_external": {
+              "count": 172,
+              "sum_ms": 178.493944,
+              "union_ms": 178.493951171875
+            },
+            "moe_fc2_external": {
+              "count": 172,
+              "sum_ms": 102.59957,
+              "union_ms": 102.5995849609375
+            },
+            "indexer": {
+              "count": 298,
+              "sum_ms": 9.641314,
+              "union_ms": 9.6413154296875
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 130611,
+          "span_ms": 3857.0352255859375,
+          "busy_ms": 2868.8000830078126,
+          "busy_fraction": 0.743783739380291,
+          "compute_ms": 1900.3297568359376,
+          "comm_ms": 1085.9491513671876,
+          "exposed_comm_ms": 968.470326171875,
+          "compute_comm_overlap_ms": 117.4788251953125,
+          "categories": {
+            "other": {
+              "count": 43476,
+              "sum_ms": 138.79601300000002,
+              "union_ms": 120.566232421875
+            },
+            "dense_gemm": {
+              "count": 41769,
+              "sum_ms": 664.047402,
+              "union_ms": 443.1327099609375
+            },
+            "norm_mhc": {
+              "count": 11025,
+              "sum_ms": 50.423776,
+              "union_ms": 50.423658203125
+            },
+            "quantization": {
+              "count": 20286,
+              "sum_ms": 62.34368,
+              "union_ms": 62.2829365234375
+            },
+            "attention": {
+              "count": 2795,
+              "sum_ms": 124.782359,
+              "union_ms": 124.78235546875
+            },
+            "moe_other": {
+              "count": 189,
+              "sum_ms": 0.471203,
+              "union_ms": 0.4711884765625
+            },
+            "collective": {
+              "count": 5418,
+              "sum_ms": 1085.949167,
+              "union_ms": 1085.9491513671876
+            },
+            "moe_packet": {
+              "count": 2709,
+              "sum_ms": 1089.7861340000002,
+              "union_ms": 1089.7861142578124
+            },
+            "moe_fc1_external": {
+              "count": 86,
+              "sum_ms": 42.292845,
+              "union_ms": 42.29284765625
+            },
+            "moe_fc2_external": {
+              "count": 86,
+              "sum_ms": 18.291781,
+              "union_ms": 18.2917783203125
+            },
+            "indexer": {
+              "count": 2772,
+              "sum_ms": 20.510324,
+              "union_ms": 20.51033203125
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 11785,
+          "span_ms": 3867.61990234375,
+          "busy_ms": 275.4565107421875,
+          "busy_fraction": 0.07122119486851922,
+          "compute_ms": 239.454630859375,
+          "comm_ms": 39.0180029296875,
+          "exposed_comm_ms": 36.0018798828125,
+          "compute_comm_overlap_ms": 3.016123046875,
+          "categories": {
+            "other": {
+              "count": 4915,
+              "sum_ms": 24.738858,
+              "union_ms": 24.4501025390625
+            },
+            "quantization": {
+              "count": 1674,
+              "sum_ms": 5.126053,
+              "union_ms": 5.1260498046875
+            },
+            "dense_gemm": {
+              "count": 3140,
+              "sum_ms": 144.226333,
+              "union_ms": 130.7286572265625
+            },
+            "norm_mhc": {
+              "count": 1096,
+              "sum_ms": 4.085027,
+              "union_ms": 4.085
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 11.330734,
+              "union_ms": 11.3307392578125
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 39.018006,
+              "union_ms": 39.0180029296875
+            },
+            "moe_packet": {
+              "count": 192,
+              "sum_ms": 64.110243,
+              "union_ms": 64.11023828125
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "kernel_cutlass_kernel_packed_fp8_transport_researchfusedpacket_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409642881_tensorptri8gmemalign16o12842881_tensorptri32gmemo610721_0",
+          "count": 3073,
+          "sum_ms": 1178.9874240000042
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 967.8185780000001
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 605.7574299999999
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 320.2448400000005
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1407,
+          "sum_ms": 247.40335199999978
+        },
+        {
+          "name": "kernel_cutlass_kernel_materialized_fc1_regquant_20261115phase1_registerW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1_1",
+          "count": 258,
+          "sum_ms": 220.78678900000025
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 161.00699199999977
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8831,
+          "sum_ms": 160.4211370000001
+        },
+        {
+          "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+          "count": 258,
+          "sum_ms": 120.89135099999996
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1340,
+          "sum_ms": 119.78431999999995
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 110.76821100000002
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 85.34474400000026
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 80.16578899999998
+        },
+        {
+          "name": "Kernel",
+          "count": 12237,
+          "sum_ms": 79.80572999999967
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 73.02394299999997
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6272,
+          "sum_ms": 69.51322899999987
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 60.340059
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 172,
+          "sum_ms": 51.02985199999999
+        },
+        {
+          "name": "void vllm::deepseek_v4_fused_ops::fusedDeepseekV4QNormRopeKVRopeQuantInsertKernelReducedGrid<c10::BFloat16, 64, true, false>(c10::BFloat16 const*, c10::BFloat16*, c10::BFloat16 const*, unsigned char*, long const*, long const*, float const*, float, int, int, int, int, int, bool, bool)",
+          "count": 172,
+          "sum_ms": 46.55966799999998
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.46974699999999
+        }
+      ]
+    },
+    {
+      "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/decode-bins-001/profiles/c64_mixed_diag02_dp3_pp0_tp0_dcp0_ep3_rank0.1795930414792522619.pt.trace.json.gz",
+      "sha256": "10983e2b211db441b3c1bde23d3af66276a26c13938542a35e0159210a97373e",
+      "overall": {
+        "kernel_count": 150384,
+        "span_ms": 4867.9610927734375,
+        "busy_ms": 4412.456763671875,
+        "busy_fraction": 0.9064281081092112,
+        "compute_ms": 3262.9091494140625,
+        "comm_ms": 1551.2673544921875,
+        "exposed_comm_ms": 1149.5476142578125,
+        "compute_comm_overlap_ms": 401.719740234375,
+        "categories": {
+          "other": {
+            "count": 51007,
+            "sum_ms": 236.326723,
+            "union_ms": 217.4163798828125
+          },
+          "indexer": {
+            "count": 3070,
+            "sum_ms": 29.508,
+            "union_ms": 29.507994140625
+          },
+          "dense_gemm": {
+            "count": 46873,
+            "sum_ms": 1157.2863189999998,
+            "union_ms": 913.213220703125
+          },
+          "quantization": {
+            "count": 23248,
+            "sum_ms": 150.784786,
+            "union_ms": 150.680197265625
+          },
+          "norm_mhc": {
+            "count": 12813,
+            "sum_ms": 115.06540799999999,
+            "union_ms": 115.0651826171875
+          },
+          "attention": {
+            "count": 3437,
+            "sum_ms": 393.298428,
+            "union_ms": 393.29841796875
+          },
+          "collective": {
+            "count": 6146,
+            "sum_ms": 1551.267358,
+            "union_ms": 1551.2673544921875
+          },
+          "moe_packet": {
+            "count": 3073,
+            "sum_ms": 1188.384578,
+            "union_ms": 1188.3845888671874
+          },
+          "moe_other": {
+            "count": 201,
+            "sum_ms": 0.50182,
+            "union_ms": 0.5018037109375
+          },
+          "moe_fc1_external": {
+            "count": 258,
+            "sum_ms": 222.153432,
+            "union_ms": 222.1534287109375
+          },
+          "moe_fc2_external": {
+            "count": 258,
+            "sum_ms": 121.798482,
+            "union_ms": 121.798478515625
+          }
+        }
+      },
+      "annotation_counts": {
+        "local_prefill": 2,
+        "local_decode": 62
+      },
+      "phase_kernel_stats": {
+        "local_prefill": {
+          "kernel_count": 8085,
+          "span_ms": 1716.876953125,
+          "busy_ms": 1315.4649677734376,
+          "busy_fraction": 0.7661964157530764,
+          "compute_ms": 1073.1767802734375,
+          "comm_ms": 523.08958984375,
+          "exposed_comm_ms": 242.2881875,
+          "compute_comm_overlap_ms": 280.80140234375,
+          "categories": {
+            "other": {
+              "count": 2713,
+              "sum_ms": 75.37933500000001,
+              "union_ms": 74.9954990234375
+            },
+            "indexer": {
+              "count": 298,
+              "sum_ms": 8.788272000000001,
+              "union_ms": 8.7882685546875
+            },
+            "dense_gemm": {
+              "count": 1964,
+              "sum_ms": 348.586068,
+              "union_ms": 339.3053369140625
+            },
+            "norm_mhc": {
+              "count": 692,
+              "sum_ms": 60.797396,
+              "union_ms": 60.7974091796875
+            },
+            "quantization": {
+              "count": 1288,
+              "sum_ms": 83.16105400000001,
+              "union_ms": 83.12255078125
+            },
+            "attention": {
+              "count": 258,
+              "sum_ms": 256.022831,
+              "union_ms": 256.0228369140625
+            },
+            "moe_other": {
+              "count": 12,
+              "sum_ms": 0.032862,
+              "union_ms": 0.03286328125
+            },
+            "collective": {
+              "count": 344,
+              "sum_ms": 523.089586,
+              "union_ms": 523.08958984375
+            },
+            "moe_packet": {
+              "count": 172,
+              "sum_ms": 20.622343,
+              "union_ms": 20.6223447265625
+            },
+            "moe_fc1_external": {
+              "count": 172,
+              "sum_ms": 158.57858,
+              "union_ms": 158.5785791015625
+            },
+            "moe_fc2_external": {
+              "count": 172,
+              "sum_ms": 86.85727,
+              "union_ms": 86.8572666015625
+            }
+          }
+        },
+        "outside_target_annotation": {
+          "kernel_count": 11736,
+          "span_ms": 3867.5649443359375,
+          "busy_ms": 272.085505859375,
+          "busy_fraction": 0.07035059779871188,
+          "compute_ms": 237.0434990234375,
+          "comm_ms": 37.980599609375,
+          "exposed_comm_ms": 35.0420068359375,
+          "compute_comm_overlap_ms": 2.9385927734375,
+          "categories": {
+            "other": {
+              "count": 4866,
+              "sum_ms": 22.185188999999998,
+              "union_ms": 21.894884765625
+            },
+            "dense_gemm": {
+              "count": 3140,
+              "sum_ms": 144.625344,
+              "union_ms": 131.031046875
+            },
+            "quantization": {
+              "count": 1674,
+              "sum_ms": 5.120208,
+              "union_ms": 5.12023828125
+            },
+            "norm_mhc": {
+              "count": 1096,
+              "sum_ms": 4.096609,
+              "union_ms": 4.0966015625
+            },
+            "attention": {
+              "count": 384,
+              "sum_ms": 11.620595,
+              "union_ms": 11.6205888671875
+            },
+            "collective": {
+              "count": 384,
+              "sum_ms": 37.980612,
+              "union_ms": 37.980599609375
+            },
+            "moe_packet": {
+              "count": 192,
+              "sum_ms": 63.651542,
+              "union_ms": 63.651537109375
+            }
+          }
+        },
+        "local_decode": {
+          "kernel_count": 130563,
+          "span_ms": 3139.776955078125,
+          "busy_ms": 2824.9062900390627,
+          "busy_fraction": 0.899715594596678,
+          "compute_ms": 1952.6888701171874,
+          "comm_ms": 990.1971650390625,
+          "exposed_comm_ms": 872.217419921875,
+          "compute_comm_overlap_ms": 117.9797451171875,
+          "categories": {
+            "other": {
+              "count": 43428,
+              "sum_ms": 138.76219899999998,
+              "union_ms": 120.52599609375
+            },
+            "indexer": {
+              "count": 2772,
+              "sum_ms": 20.719728,
+              "union_ms": 20.7197255859375
+            },
+            "dense_gemm": {
+              "count": 41769,
+              "sum_ms": 664.074907,
+              "union_ms": 442.8768369140625
+            },
+            "norm_mhc": {
+              "count": 11025,
+              "sum_ms": 50.171403,
+              "union_ms": 50.171171875
+            },
+            "quantization": {
+              "count": 20286,
+              "sum_ms": 62.503524,
+              "union_ms": 62.437408203125
+            },
+            "attention": {
+              "count": 2795,
+              "sum_ms": 125.655002,
+              "union_ms": 125.6549921875
+            },
+            "moe_other": {
+              "count": 189,
+              "sum_ms": 0.468958,
+              "union_ms": 0.4689404296875
+            },
+            "collective": {
+              "count": 5418,
+              "sum_ms": 990.19716,
+              "union_ms": 990.1971650390625
+            },
+            "moe_packet": {
+              "count": 2709,
+              "sum_ms": 1104.110693,
+              "union_ms": 1104.11070703125
+            },
+            "moe_fc1_external": {
+              "count": 86,
+              "sum_ms": 63.574852,
+              "union_ms": 63.574849609375
+            },
+            "moe_fc2_external": {
+              "count": 86,
+              "sum_ms": 34.941212,
+              "union_ms": 34.9412119140625
+            }
+          }
+        }
+      },
+      "top_kernels": [
+        {
+          "name": "kernel_cutlass_kernel_packed_fp8_transport_researchfusedpacket_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409642881_tensorptri8gmemalign16o12842881_tensorptri32gmemo610721_0",
+          "count": 3073,
+          "sum_ms": 1188.3845779999988
+        },
+        {
+          "name": "ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 594.4018350000002
+        },
+        {
+          "name": "ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 258,
+          "sum_ms": 487.43130800000006
+        },
+        {
+          "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 309.5460290000008
+        },
+        {
+          "name": "kernel_cutlass_kernel_materialized_fc1_regquant_20261115phase1_registerW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1_1",
+          "count": 258,
+          "sum_ms": 222.15343200000007
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 0, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1386,
+          "sum_ms": 217.11642499999977
+        },
+        {
+          "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+          "count": 8831,
+          "sum_ms": 159.8962689999998
+        },
+        {
+          "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+          "count": 2815,
+          "sum_ms": 159.88818599999968
+        },
+        {
+          "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+          "count": 258,
+          "sum_ms": 121.79848199999995
+        },
+        {
+          "name": "void sparse_mla_prefill_mg_dual_kernel<(ModelType)1, (QkComputeMode)1, 64, 0, 2, 2>(__nv_bfloat16 const*, unsigned char const*, int const*, unsigned char const*, int const*, __nv_bfloat16*, float*, float const*, PrefillColdParams)",
+          "count": 1340,
+          "sum_ms": 119.98947200000008
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2709,
+          "sum_ms": 98.80702900000003
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 8192u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 84.72544600000015
+        },
+        {
+          "name": "Kernel",
+          "count": 12216,
+          "sum_ms": 80.12906199999986
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 32768u, 1024u, 128u, 128u, 1u, 128u, 128u, 64u, 64u, 64u, 128u, 4u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 64u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 86,
+          "sum_ms": 75.99406300000001
+        },
+        {
+          "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 1024u, 4096u, 128u, 128u, 8u, 128u, 64u, 128u, 128u, 128u, 128u, 3u, 128u, 256u, 188u, (deep_gemm::GemmType)4, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 1u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+          "count": 2623,
+          "sum_ms": 73.17527299999986
+        },
+        {
+          "name": "mhc_post_tilelang_kernel",
+          "count": 6272,
+          "sum_ms": 69.47565199999995
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.54753000000002
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)",
+          "count": 64,
+          "sum_ms": 46.292939999999994
+        },
+        {
+          "name": "kernel_cutlass_kernel_packed_fp8_transport_researchfusedsource_quant_packetSourceQuantPacket_object_at__tensorptrbf16gmemalign16o1_tensorptri8gmemo1_tensorptri8gmemo1_tensorptri8gmemalign_0",
+          "count": 3073,
+          "sum_ms": 45.79516200000006
+        },
+        {
+          "name": "void vllm::deepseek_v4_fused_ops::fusedDeepseekV4QNormRopeKVRopeQuantInsertKernelReducedGrid<c10::BFloat16, 64, true, false>(c10::BFloat16 const*, c10::BFloat16*, c10::BFloat16 const*, unsigned char*, long const*, long const*, float const*, float, int, int, int, int, int, bool, bool)",
+          "count": 172,
+          "sum_ms": 45.52153599999998
+        }
+      ]
+    }
+  ]
+}

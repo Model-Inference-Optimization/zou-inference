@@ -1,0 +1,392 @@
+{
+  "passed": true,
+  "rank": 0,
+  "physical_gpu": 0,
+  "records": [
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 1,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.017696000635623932,
+          0.016339200735092162,
+          0.01642560064792633,
+          0.016816000640392303
+        ],
+        "zeroq": [
+          0.014470399916172027,
+          0.0118367999792099,
+          0.010480000078678131,
+          0.011897599697113037
+        ]
+      },
+      "speedup": 1.4005663400654673
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 5,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.019596800208091736,
+          0.01672320067882538,
+          0.016607999801635742,
+          0.018345600366592406
+        ],
+        "zeroq": [
+          0.012380799651145935,
+          0.01401280015707016,
+          0.012089599668979645,
+          0.012076800316572189
+        ]
+      },
+      "speedup": 1.4331111064695863
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 80,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.01863040030002594,
+          0.01767359972000122,
+          0.016956800222396852,
+          0.015846399962902068
+        ],
+        "zeroq": [
+          0.012150400131940842,
+          0.012089599668979645,
+          0.012361600250005721,
+          0.012028799951076507
+        ]
+      },
+      "speedup": 1.4286468740434155
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 128,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.018156799674034118,
+          0.017231999337673186,
+          0.017321600019931792,
+          0.017369599640369417
+        ],
+        "zeroq": [
+          0.014646400511264802,
+          0.01231359988451004,
+          0.012108799815177918,
+          0.01186240017414093
+        ]
+      },
+      "speedup": 1.4204664605806305
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 132,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.01980479955673218,
+          0.018220800161361694,
+          0.017206400632858276,
+          0.01724800020456314
+        ],
+        "zeroq": [
+          0.012191999703645706,
+          0.01199679970741272,
+          0.013100799918174744,
+          0.012121599912643433
+        ]
+      },
+      "speedup": 1.4588049867433925
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 256,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.020444799959659577,
+          0.017948800325393678,
+          0.017817600071430205,
+          0.01791999936103821
+        ],
+        "zeroq": [
+          0.012195199728012085,
+          0.011903999745845795,
+          0.015148800611495972,
+          0.011840000003576278
+        ]
+      },
+      "speedup": 1.4883813765407992
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 4100,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.5494783878326416,
+          0.5493760108947754,
+          0.5498879909515381,
+          0.5495808124542236
+        ],
+        "zeroq": [
+          0.01226240023970604,
+          0.013366399705410004,
+          0.012220799922943115,
+          0.01345279961824417
+        ]
+      },
+      "speedup": 42.88375587778185
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.bfloat16",
+      "rows": 8192,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          1.0974207878112794,
+          1.0976256370544433,
+          1.0980352401733398,
+          1.0974207878112794
+        ],
+        "zeroq": [
+          0.012371200323104858,
+          0.013459199666976928,
+          0.012169600278139115,
+          0.011776000261306763
+        ]
+      },
+      "speedup": 89.44477649822295
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 1,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.027820798754692077,
+          0.024915200471878052,
+          0.026793599128723145,
+          0.024991999566555022
+        ],
+        "zeroq": [
+          0.014975999295711518,
+          0.014732800424098969,
+          0.014854399859905243,
+          0.016070400178432465
+        ]
+      },
+      "speedup": 1.7360008635864153
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 5,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.026601600646972656,
+          0.02696320116519928,
+          0.025884801149368288,
+          0.026156800985336303
+        ],
+        "zeroq": [
+          0.015091200172901154,
+          0.014659200608730317,
+          0.01515520066022873,
+          0.014617599546909332
+        ]
+      },
+      "speedup": 1.7733677613137606
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 80,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.027100801467895508,
+          0.025379198789596557,
+          0.02447039932012558,
+          0.025724801421165466
+        ],
+        "zeroq": [
+          0.015065599977970124,
+          0.0172447994351387,
+          0.014825600385665893,
+          0.014688000082969666
+        ]
+      },
+      "speedup": 1.7096670454536957
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 128,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.02812800109386444,
+          0.021779200434684752,
+          0.02570880055427551,
+          0.021987199783325195
+        ],
+        "zeroq": [
+          0.0150751993060112,
+          0.016489599645137788,
+          0.014524799585342408,
+          0.01581120043992996
+        ]
+      },
+      "speedup": 1.544239559480173
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 132,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.02496960014104843,
+          0.024825599789619446,
+          0.0247296005487442,
+          0.027039998769760133
+        ],
+        "zeroq": [
+          0.017312000691890716,
+          0.015248000621795654,
+          0.015340800583362579,
+          0.014764800667762756
+        ]
+      },
+      "speedup": 1.6278898802438468
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 256,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.026233598589897156,
+          0.026761600375175477,
+          0.02290560007095337,
+          0.02678079903125763
+        ],
+        "zeroq": [
+          0.01764799952507019,
+          0.014912000298500061,
+          0.014735999703407287,
+          0.014752000570297241
+        ]
+      },
+      "speedup": 1.7865155546437683
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 4100,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          0.5404416084289551,
+          0.5398784160614014,
+          0.5398784160614014,
+          0.5403039932250977
+        ],
+        "zeroq": [
+          0.017584000527858735,
+          0.015161600708961488,
+          0.016473600268363954,
+          0.013964800536632538
+        ]
+      },
+      "speedup": 34.14495169671028
+    },
+    {
+      "rank": 0,
+      "dtype": "torch.float8_e4m3fn",
+      "rows": 8192,
+      "cache_byte_exact": true,
+      "immutable_inputs": true,
+      "guard_unchanged": true,
+      "changed_input_graph_replays": 3,
+      "timings_ms": {
+        "native": [
+          1.0799296379089356,
+          1.0813664436340331,
+          1.0805567741394042,
+          1.0795328140258789
+        ],
+        "zeroq": [
+          0.015199999511241912,
+          0.012828800082206725,
+          0.01583999991416931,
+          0.016022400557994844
+        ]
+      },
+      "speedup": 69.6033006456706
+    }
+  ],
+  "source_sha": "8e211fa82754f37675d04718d322db2cea2ced643f57432df8f016ef4167197f"
+}

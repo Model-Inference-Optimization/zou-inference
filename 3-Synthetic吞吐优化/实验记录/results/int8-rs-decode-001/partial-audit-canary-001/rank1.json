@@ -1,0 +1,110 @@
+{
+  "rank": 1,
+  "pid": 1570725,
+  "state": {
+    "installed": true,
+    "counts": {
+      "fallback": 3760,
+      "eager_int8_calls": 221,
+      "capture_int8_calls": 135
+    },
+    "sample_shapes": {
+      "(160, 160, 160, 160)": 2,
+      "(80, 80, 80, 80)": 2,
+      "(40, 40, 40, 40)": 2
+    },
+    "buffers": 6,
+    "eligible": "uniform40,80,160rows/rank BF16H4096 SUM",
+    "quantization": "INT8 symmetric per128 dynamicFP32scale,FP32sum",
+    "full_model_quality_established": false
+  },
+  "samples": [
+    {
+      "counts": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "index": 0,
+      "input_nonzero": 184259,
+      "relL2": 0.01242552325129509,
+      "cosine": 0.9999227523803711,
+      "finite": true,
+      "passed": true
+    },
+    {
+      "counts": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "index": 1,
+      "input_nonzero": 184259,
+      "relL2": 0.01242552325129509,
+      "cosine": 0.9999227523803711,
+      "finite": true,
+      "passed": true
+    },
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "index": 0,
+      "input_nonzero": 409469,
+      "relL2": 0.01187286339700222,
+      "cosine": 0.9999295473098755,
+      "finite": true,
+      "passed": true
+    },
+    {
+      "counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "index": 1,
+      "input_nonzero": 409469,
+      "relL2": 0.01187286339700222,
+      "cosine": 0.9999295473098755,
+      "finite": true,
+      "passed": true
+    },
+    {
+      "counts": [
+        160,
+        160,
+        160,
+        160
+      ],
+      "index": 0,
+      "input_nonzero": 409469,
+      "relL2": 0.011561650782823563,
+      "cosine": 0.9999330639839172,
+      "finite": true,
+      "passed": true
+    },
+    {
+      "counts": [
+        160,
+        160,
+        160,
+        160
+      ],
+      "index": 1,
+      "input_nonzero": 409469,
+      "relL2": 0.011561650782823563,
+      "cosine": 0.9999330639839172,
+      "finite": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "same_actual_model_partial_input": true,
+  "full_model_quality_established": false
+}

@@ -1,0 +1,546 @@
+{
+  "status": "CPU_source_address_and_offline_compile_passed",
+  "GPU_executed": false,
+  "address_cases": 18432,
+  "ordered_valid_stores": 192768,
+  "predicated_invalid_stores": 286464,
+  "unchanged_methods": [
+    "__call__",
+    "_stage_n64_b",
+    "_stage_n64_sfb",
+    "_stage_slice",
+    "kernel"
+  ],
+  "unchanged_compute_prefix": true,
+  "comparisons": [
+    {
+      "source_m": 16,
+      "mode": "store",
+      "per_expert_global": false,
+      "static_instructions": [
+        561,
+        505
+      ],
+      "LDG": [
+        21,
+        9
+      ],
+      "FMUL": [
+        25,
+        19
+      ],
+      "IMAD_WIDE": [
+        27,
+        15
+      ],
+      "LEA": [
+        13,
+        7
+      ],
+      "resources": [
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        22528,
+        22528
+      ],
+      "mma_count": 16
+    },
+    {
+      "source_m": 16,
+      "mode": "store",
+      "per_expert_global": true,
+      "static_instructions": [
+        561,
+        505
+      ],
+      "LDG": [
+        21,
+        9
+      ],
+      "FMUL": [
+        25,
+        19
+      ],
+      "IMAD_WIDE": [
+        28,
+        16
+      ],
+      "LEA": [
+        13,
+        7
+      ],
+      "resources": [
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        22528,
+        22528
+      ],
+      "mma_count": 16
+    },
+    {
+      "source_m": 16,
+      "mode": "atomic",
+      "per_expert_global": false,
+      "static_instructions": [
+        593,
+        537
+      ],
+      "LDG": [
+        21,
+        9
+      ],
+      "FMUL": [
+        25,
+        19
+      ],
+      "IMAD_WIDE": [
+        27,
+        15
+      ],
+      "LEA": [
+        13,
+        7
+      ],
+      "resources": [
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        22528,
+        22528
+      ],
+      "mma_count": 16
+    },
+    {
+      "source_m": 16,
+      "mode": "atomic",
+      "per_expert_global": true,
+      "static_instructions": [
+        593,
+        537
+      ],
+      "LDG": [
+        21,
+        9
+      ],
+      "FMUL": [
+        25,
+        19
+      ],
+      "IMAD_WIDE": [
+        28,
+        16
+      ],
+      "LEA": [
+        13,
+        7
+      ],
+      "resources": [
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 90,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        22528,
+        22528
+      ],
+      "mma_count": 16
+    },
+    {
+      "source_m": 64,
+      "mode": "store",
+      "per_expert_global": false,
+      "static_instructions": [
+        1154,
+        946
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        57,
+        27
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 64,
+      "mode": "store",
+      "per_expert_global": true,
+      "static_instructions": [
+        1154,
+        946
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        58,
+        28
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 64,
+      "mode": "atomic",
+      "per_expert_global": false,
+      "static_instructions": [
+        1274,
+        1082
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        57,
+        27
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 64,
+      "mode": "atomic",
+      "per_expert_global": true,
+      "static_instructions": [
+        1274,
+        1082
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        58,
+        28
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 164,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 128,
+      "mode": "store",
+      "per_expert_global": false,
+      "static_instructions": [
+        1162,
+        962
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        57,
+        27
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 128,
+      "mode": "store",
+      "per_expert_global": true,
+      "static_instructions": [
+        1162,
+        962
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        58,
+        28
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 128,
+      "mode": "atomic",
+      "per_expert_global": false,
+      "static_instructions": [
+        1282,
+        1090
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        57,
+        27
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    },
+    {
+      "source_m": 128,
+      "mode": "atomic",
+      "per_expert_global": true,
+      "static_instructions": [
+        1282,
+        1090
+      ],
+      "LDG": [
+        69,
+        21
+      ],
+      "FMUL": [
+        97,
+        73
+      ],
+      "IMAD_WIDE": [
+        58,
+        28
+      ],
+      "LEA": [
+        38,
+        14
+      ],
+      "resources": [
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        },
+        {
+          "REG": 166,
+          "STACK": 0,
+          "SHARED": 1024,
+          "LOCAL": 0
+        }
+      ],
+      "dynamic_shared": [
+        34816,
+        34816
+      ],
+      "mma_count": 64
+    }
+  ],
+  "semantic_limit": "No GPU numeric, model correctness or speedup conclusion. Atomic collisions may change arrival order; dedicated gate uses exact sums and unique routing for byte equality."
+}

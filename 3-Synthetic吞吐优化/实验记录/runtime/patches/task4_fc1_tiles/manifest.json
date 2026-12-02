@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-21T06:41:23.591943+00:00",
+  "source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+  "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+  "variants": {
+    "tile32_cta3.py": "ad471f4abbae90c77cbdfc51c05f3c0cf49100a889bede2382029bfc413f669f",
+    "tile16_cta3.py": "065fe07c0ef7bbb18b6e10791c21fc27371e035e0539b342d99904f34ae018ec",
+    "tile32_cta2.py": "b5ef7019b87a95d862c1548cd129571c7f3683b650651277c9ea65deb4b48053",
+    "tile32_stage3_cta2.py": "473da2013058f14ee4c1cedacbeb049f13ad680f926aec9331aba3d11eee1574"
+  },
+  "intent": "Reduce FC1 per-CTA accumulator/register footprint and tail waste through M32/M16 tasks; optionally three CTAs per SM. Same K accumulation and register epilogue. Stage3 variant composes M32 with a three-slot cp.async pipeline; explicit modulo replaces power-of-two ring masking.",
+  "GPU_tested": false,
+  "active": false
+}

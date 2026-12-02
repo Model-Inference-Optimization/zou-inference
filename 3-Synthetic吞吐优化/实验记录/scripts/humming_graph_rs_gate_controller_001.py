@@ -1,0 +1,15 @@
+import subprocess,json,os,signal,time
+from pathlib import Path
+R=Path('/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127'); D=Path('/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-graph-rs-fourrank-001')
+cmd=['/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python', '-B', '-m', 'torch.distributed.run', '--nproc_per_node=4', '--master_addr=127.0.0.1', '--master_port=29651', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/graph_rs001.py', '--run-gpu', '--output', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-graph-rs-fourrank-001', '--shapes', '80,80,80,80', '--routes', 'global,zero,invalid', '--timeout', '180', '--rounds', '3', '--iterations', '10']
+env={'HOME': '/home/zoujiarui', 'USER': 'zoujiarui', 'LANG': 'C.UTF-8', 'PATH': '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin:/usr/local/cuda/bin:/usr/local/bin:/usr/bin:/bin', 'CUDA_VISIBLE_DEVICES': '0,1,2,3', 'TASK4_RUNTIME': '0', 'PYTHONDONTWRITEBYTECODE': '1', 'HUMMING_CACHE_DIR': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/humming', 'HUMMING_TMP_DIR': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/htmp', 'TRITON_CACHE_DIR': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/triton', 'TORCH_EXTENSIONS_DIR': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/torch_extensions', 'CUDA_CACHE_PATH': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/cuda', 'XDG_CACHE_HOME': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/xdg', 'VLLM_CACHE_ROOT': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/vllm', 'TMPDIR': '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-graph-rs-fourrank-001/tmp', 'CPATH': '/home/zoujiarui/aiinfra/task4/runtime/builddeps/python-headers/usr/include/python3.12:/home/zoujiarui/aiinfra/task4/runtime/builddeps/python-headers/usr/include', 'CUDA_MODULE_LOADING': 'EAGER', 'VLLM_NO_USAGE_STATS': '1', 'DO_NOT_TRACK': '1', 'OMP_NUM_THREADS': '4'}
+with (D/'run.log').open('xb') as log:
+ p=subprocess.Popen(cmd,env=env,cwd=R,stdout=log,stderr=subprocess.STDOUT,stdin=subprocess.DEVNULL,start_new_session=True)
+ (D/'process.json').write_text(json.dumps({'pid':p.pid,'pgid':os.getpgid(p.pid),'command':cmd,'environment':env},indent=2))
+ try:code=p.wait(timeout=1200)
+ except subprocess.TimeoutExpired:
+  os.killpg(p.pid,signal.SIGTERM)
+  try:code=p.wait(timeout=20)
+  except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);code=p.wait(timeout=20)
+  (D/'timeout.json').write_text(json.dumps({'timeout_seconds':1200,'exact_owned_pgid':p.pid}))
+ (D/'exit.json').write_text(json.dumps({'returncode':code}))

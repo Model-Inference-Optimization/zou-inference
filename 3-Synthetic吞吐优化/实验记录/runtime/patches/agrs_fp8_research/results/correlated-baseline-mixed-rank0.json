@@ -1,0 +1,759 @@
+{
+  "schema": 1,
+  "status": "cpu_correlated_analysis_complete",
+  "phase_declared": "prefill_mixed",
+  "gpu_work_executed": false,
+  "baseline": [
+    {
+      "cpu_semantic_anchors": {
+        "vllm::moe_forward_shared": 344,
+        "task3_b12x::tp_moe_dynamic_mapped_launch": 344
+      },
+      "join_coverage": {
+        "gpu_with_runtime_correlation": 20039,
+        "gpu_with_cpu_owner": 18738,
+        "gpu_external_id": 14016,
+        "cuda_correlation_to_cpu_interval_ancestry": 4722,
+        "no_cpu_join": 1325
+      },
+      "devices": [
+        {
+          "device": "0",
+          "gpu_events": 20063,
+          "gpu_sum_us": 12862671.346,
+          "gpu_union_us": 12776493.296875,
+          "gpu_envelope_us": 12808685.221679688,
+          "strict_attributed_event_fraction": 0.12002193091760953,
+          "strict_attributed_summed_duration_fraction": 0.5029857266011809,
+          "stages": {
+            "b12x_moe": {
+              "count": 1720,
+              "sum_us": 1714083.395,
+              "median_us": 458.2415,
+              "p95_us": 3269.735,
+              "max_us": 4019.146,
+              "union_us": 1714083.3393554688,
+              "evidence": [
+                {
+                  "event_index": 208241,
+                  "device": "0",
+                  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+                  "ts": 3620080698595.894,
+                  "dur": 1.216,
+                  "stream": 19,
+                  "stage": "b12x_moe",
+                  "semantic_reason": "exact_b12x_launch_cpu_op",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320016,
+                  "cuda_correlation": 13558152,
+                  "runtime_name": "cudaLaunchKernel",
+                  "runtime_external_id": 320016,
+                  "cpu_external_id": 320016,
+                  "cpu_anchor": "aten::fill_",
+                  "cpu_ancestry": [
+                    "aten::fill_",
+                    "aten::zero_",
+                    "task3_b12x::tp_moe_dynamic_mapped_launch",
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208245,
+                  "device": "0",
+                  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+                  "ts": 3620080698600.022,
+                  "dur": 0.8,
+                  "stream": 19,
+                  "stage": "b12x_moe",
+                  "semantic_reason": "exact_b12x_launch_cpu_op",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320018,
+                  "cuda_correlation": 13558162,
+                  "runtime_name": "cudaLaunchKernel",
+                  "runtime_external_id": 320018,
+                  "cpu_external_id": 320018,
+                  "cpu_anchor": "aten::fill_",
+                  "cpu_ancestry": [
+                    "aten::fill_",
+                    "aten::zero_",
+                    "task3_b12x::tp_moe_dynamic_mapped_launch",
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208249,
+                  "device": "0",
+                  "name": "kernel_cutlass_kernel_task3_silu_mappedMoEDynamicKernelSilu_object_at__tensorptrbf16gmemalign16o409640961_tensorptri32gmemo1_tensorptri32gmemo1_tensorptrf32gmemo1_tensorptri8gmemalign16o1_0",
+                  "ts": 3620080698602.262,
+                  "dur": 455.457,
+                  "stream": 19,
+                  "stage": "b12x_moe",
+                  "semantic_reason": "exact_b12x_launch_cpu_op",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320014,
+                  "cuda_correlation": 13558187,
+                  "runtime_name": "cudaLaunchKernelExC",
+                  "runtime_external_id": 320014,
+                  "cpu_external_id": 320014,
+                  "cpu_anchor": "task3_b12x::tp_moe_dynamic_mapped_launch",
+                  "cpu_ancestry": [
+                    "task3_b12x::tp_moe_dynamic_mapped_launch",
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208253,
+                  "device": "0",
+                  "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase1W4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tensorp_1",
+                  "ts": 3620080699058.807,
+                  "dur": 2865.0,
+                  "stream": 19,
+                  "stage": "b12x_moe",
+                  "semantic_reason": "exact_b12x_launch_cpu_op",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320014,
+                  "cuda_correlation": 13558189,
+                  "runtime_name": "cudaLaunchKernelExC",
+                  "runtime_external_id": 320014,
+                  "cpu_external_id": 320014,
+                  "cpu_anchor": "task3_b12x::tp_moe_dynamic_mapped_launch",
+                  "cpu_ancestry": [
+                    "task3_b12x::tp_moe_dynamic_mapped_launch",
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208257,
+                  "device": "0",
+                  "name": "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2",
+                  "ts": 3620080701926.367,
+                  "dur": 1555.877,
+                  "stream": 19,
+                  "stage": "b12x_moe",
+                  "semantic_reason": "exact_b12x_launch_cpu_op",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320014,
+                  "cuda_correlation": 13558191,
+                  "runtime_name": "cudaLaunchKernelExC",
+                  "runtime_external_id": 320014,
+                  "cpu_external_id": 320014,
+                  "cpu_anchor": "task3_b12x::tp_moe_dynamic_mapped_launch",
+                  "cpu_ancestry": [
+                    "task3_b12x::tp_moe_dynamic_mapped_launch",
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                }
+              ],
+              "cpu_invocations": 1032
+            },
+            "bf16_rs": {
+              "count": 344,
+              "sum_us": 2482323.629,
+              "median_us": 6995.091,
+              "p95_us": 8606.263,
+              "max_us": 9535.928,
+              "union_us": 2482323.6259765625,
+              "evidence": [
+                {
+                  "event_index": 208275,
+                  "device": "0",
+                  "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080703484.771,
+                  "dur": 7037.076,
+                  "stream": 19,
+                  "stage": "bf16_rs",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 319786,
+                  "cuda_correlation": 13558204,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 319786,
+                  "cpu_external_id": 319786,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208687,
+                  "device": "0",
+                  "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080742666.158,
+                  "dur": 7393.396,
+                  "stream": 19,
+                  "stage": "bf16_rs",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320475,
+                  "cuda_correlation": 13559489,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 320475,
+                  "cpu_external_id": 320475,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208950,
+                  "device": "0",
+                  "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080777747.629,
+                  "dur": 8505.463,
+                  "stream": 19,
+                  "stage": "bf16_rs",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320949,
+                  "cuda_correlation": 13560250,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 320949,
+                  "cpu_external_id": 320949,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 209362,
+                  "device": "0",
+                  "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080819346.59,
+                  "dur": 6516.529,
+                  "stream": 19,
+                  "stage": "bf16_rs",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 321638,
+                  "cuda_correlation": 13561535,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 321638,
+                  "cpu_external_id": 321638,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 209625,
+                  "device": "0",
+                  "name": "ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080852655.192,
+                  "dur": 8747.032,
+                  "stream": 19,
+                  "stage": "bf16_rs",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 322112,
+                  "cuda_correlation": 13562296,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 322112,
+                  "cpu_external_id": 322112,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                }
+              ],
+              "cpu_invocations": 344
+            },
+            "unattributed": {
+              "count": 16410,
+              "sum_us": 6366181.648,
+              "median_us": 96.2085,
+              "p95_us": 857.538,
+              "max_us": 9552.599,
+              "union_us": 6282335.36328125,
+              "evidence": [
+                {
+                  "event_index": 208286,
+                  "device": "0",
+                  "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul>, false>(int, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul>)",
+                  "ts": 3620080710523.574,
+                  "dur": 110.337,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320027,
+                  "cuda_correlation": 13558217,
+                  "runtime_name": "cudaLaunchKernel",
+                  "runtime_external_id": 320027,
+                  "cpu_external_id": 320027,
+                  "cpu_anchor": "aten::add",
+                  "cpu_ancestry": [
+                    "aten::add",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208290,
+                  "device": "0",
+                  "name": "mhc_post_tilelang_kernel",
+                  "ts": 3620080710634.871,
+                  "dur": 391.329,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "cuda_correlation_to_cpu_interval_ancestry",
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13558245,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": null,
+                  "cpu_external_id": 303097,
+                  "cpu_anchor": "execute_context_3(8128)_generation_16(64)",
+                  "cpu_ancestry": [
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208296,
+                  "device": "0",
+                  "name": "void deep_gemm::sm120_tf32_hc_prenorm_gemm_impl<24u, 16384u, 128u, 32u, 64u, 1u, 4u, 256u, 128u>(unsigned int, CUtensorMap_st, CUtensorMap_st, float*, float*, long, long)",
+                  "ts": 3620080711023.864,
+                  "dur": 216.385,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320039,
+                  "cuda_correlation": 13558265,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 320039,
+                  "cpu_external_id": 320039,
+                  "cpu_anchor": "deep_gemm::tf32_hc_prenorm_gemm",
+                  "cpu_ancestry": [
+                    "deep_gemm::tf32_hc_prenorm_gemm",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208300,
+                  "device": "0",
+                  "name": "mhc_pre_big_fuse_with_norm_tilelang_kernel",
+                  "ts": 3620080711240.504,
+                  "dur": 189.857,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "cuda_correlation_to_cpu_interval_ancestry",
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13558269,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": null,
+                  "cpu_external_id": 303097,
+                  "cpu_anchor": "execute_context_3(8128)_generation_16(64)",
+                  "cpu_ancestry": [
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208306,
+                  "device": "0",
+                  "name": "void per_token_group_quant_8bit_packed_register_kernel<c10::BFloat16, c10::Float8_e4m3fn, 128, 16, 1>(c10::BFloat16 const*, void*, unsigned int*, int, int, int, int, int, long, float, float, float)",
+                  "ts": 3620080711428.665,
+                  "dur": 42.88,
+                  "stream": 19,
+                  "stage": "unattributed",
+                  "semantic_reason": null,
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320049,
+                  "cuda_correlation": 13558294,
+                  "runtime_name": "cudaLaunchKernelExC",
+                  "runtime_external_id": 320049,
+                  "cpu_external_id": 320049,
+                  "cpu_anchor": "_C::per_token_group_fp8_quant_packed",
+                  "cpu_ancestry": [
+                    "_C::per_token_group_fp8_quant_packed",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                }
+              ],
+              "cpu_invocations": 11096
+            },
+            "moe_ag": {
+              "count": 344,
+              "sum_us": 2273333.069,
+              "median_us": 6609.314,
+              "p95_us": 6888.658,
+              "max_us": 7351.636,
+              "union_us": 2273333.0712890625,
+              "evidence": [
+                {
+                  "event_index": 208641,
+                  "device": "0",
+                  "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080730991.374,
+                  "dur": 6751.474,
+                  "stream": 19,
+                  "stage": "moe_ag",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320475,
+                  "cuda_correlation": 13559411,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 320475,
+                  "cpu_external_id": 320475,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 208906,
+                  "device": "0",
+                  "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080766456.878,
+                  "dur": 6508.754,
+                  "stream": 19,
+                  "stage": "moe_ag",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 320949,
+                  "cuda_correlation": 13560172,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 320949,
+                  "cpu_external_id": 320949,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 209316,
+                  "device": "0",
+                  "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080806734.908,
+                  "dur": 6531.281,
+                  "stream": 19,
+                  "stage": "moe_ag",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 321638,
+                  "cuda_correlation": 13561457,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 321638,
+                  "cpu_external_id": 321638,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 209581,
+                  "device": "0",
+                  "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080842301.788,
+                  "dur": 6702.226,
+                  "stream": 19,
+                  "stage": "moe_ag",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 322112,
+                  "cuda_correlation": 13562218,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 322112,
+                  "cpu_external_id": 322112,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                },
+                {
+                  "event_index": 209991,
+                  "device": "0",
+                  "name": "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)",
+                  "ts": 3620080881883.527,
+                  "dur": 6628.755,
+                  "stream": 19,
+                  "stage": "moe_ag",
+                  "semantic_reason": "moe_cpu_scope_plus_nccl_operation_kind",
+                  "join_method": "gpu_external_id",
+                  "gpu_external_id": 322801,
+                  "cuda_correlation": 13563503,
+                  "runtime_name": "cuLaunchKernelEx",
+                  "runtime_external_id": 322801,
+                  "cpu_external_id": 322801,
+                  "cpu_anchor": "vllm::moe_forward_shared",
+                  "cpu_ancestry": [
+                    "vllm::moe_forward_shared",
+                    "execute_context_3(8128)_generation_16(64)"
+                  ],
+                  "graph_key": null,
+                  "opaque_graph": false
+                }
+              ],
+              "cpu_invocations": 344
+            },
+            "opaque_graph": {
+              "count": 1245,
+              "sum_us": 26749.605,
+              "median_us": 3.968,
+              "p95_us": 66.433,
+              "max_us": 723.586,
+              "union_us": 24417.89697265625,
+              "evidence": [
+                {
+                  "event_index": 213669,
+                  "device": "0",
+                  "name": "void per_token_group_quant_8bit_packed_register_kernel<c10::BFloat16, c10::Float8_e4m3fn, 128, 16, 1>(c10::BFloat16 const*, void*, unsigned int*, int, int, int, int, int, long, float, float, float)",
+                  "ts": 3620081283968.523,
+                  "dur": 4.64,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13574668,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2579,
+                    11076720656384
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 213671,
+                  "device": "0",
+                  "name": "void deep_gemm::sm120_fp8_fp4_gemm_1d1d_impl<0u, 4096u, 12288u, 128u, 128u, 1u, 128u, 128u, 128u, 128u, 128u, 128u, 2u, 128u, 256u, 188u, (deep_gemm::GemmType)0, false, cutlass::bfloat16_t, deep_gemm::epilogue::operators::Identity, false, false, false, true, false, 128u, 4u, 128u>(cutlass::bfloat16_t*, cutlass::bfloat16_t const*, __nv_fp8_e4m3*, __nv_fp8_e4m3*, int*, CUtensorMap_st*, float*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, deep_gemm::epilogue::operators::Identity, unsigned int, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)",
+                  "ts": 3620081283975.723,
+                  "dur": 57.76,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13574668,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2579,
+                    11076720656385
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 213673,
+                  "device": "0",
+                  "name": "void deep_gemm::sm120_split_k_reduce_impl<cutlass::bfloat16_t, 4u, deep_gemm::epilogue::operators::Identity>(cutlass::bfloat16_t*, float const*, unsigned int, unsigned int, int, int, cutlass::bfloat16_t const*, int, int, bool, float)",
+                  "ts": 3620081283977.195,
+                  "dur": 57.728,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13574668,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2579,
+                    11076720656386
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 213675,
+                  "device": "0",
+                  "name": "void vllm::rms_norm_kernel<c10::BFloat16, 8, 2, true>(c10::BFloat16*, c10::BFloat16 const*, long, long, long, long, long, c10::BFloat16 const*, long, float, int, int)",
+                  "ts": 3620081284035.403,
+                  "dur": 2.272,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13574668,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2579,
+                    11076720656387
+                  ],
+                  "opaque_graph": true
+                },
+                {
+                  "event_index": 213677,
+                  "device": "0",
+                  "name": "memcpy32_post",
+                  "ts": 3620081284038.155,
+                  "dur": 0.96,
+                  "stream": 19,
+                  "stage": "opaque_graph",
+                  "semantic_reason": null,
+                  "join_method": null,
+                  "gpu_external_id": null,
+                  "cuda_correlation": 13574668,
+                  "runtime_name": "cudaGraphLaunch",
+                  "runtime_external_id": null,
+                  "cpu_external_id": null,
+                  "cpu_anchor": null,
+                  "cpu_ancestry": [],
+                  "graph_key": [
+                    "0",
+                    "1",
+                    2579,
+                    11076720656388
+                  ],
+                  "opaque_graph": true
+                }
+              ],
+              "cpu_invocations": 0
+            }
+          },
+          "name_only_hypotheses_NOT_attribution": {
+            "name_only_ag": {
+              "count": 24,
+              "sum_us": 1709.985,
+              "median_us": 72.176,
+              "p95_us": 82.24,
+              "max_us": 90.4
+            },
+            "name_only_moe": {
+              "count": 24,
+              "sum_us": 7721.5869999999995,
+              "median_us": 317.2645,
+              "p95_us": 418.337,
+              "max_us": 432.705
+            },
+            "name_only_rs": {
+              "count": 24,
+              "sum_us": 2094.114,
+              "median_us": 80.2555,
+              "p95_us": 129.408,
+              "max_us": 151.808
+            }
+          }
+        }
+      ],
+      "declared_activation_transport": "bf16",
+      "graph_node_conflicts": 0,
+      "source": "/home/zoujiarui/aiinfra/task4/results/profiles/20261112T095131Z-profile-hot-c128-cd2c657c_dp0_pp0_tp0_dcp0_ep0_rank0.1794477111280815765.pt.trace.json.gz",
+      "sha256": "135c1826c066d982a715ed05de95ee50945b780b309da1ac7258c35ddc868834",
+      "file_bytes": 6586829
+    }
+  ],
+  "candidate": [],
+  "comparison": [
+    {
+      "set": "baseline",
+      "trace": "/home/zoujiarui/aiinfra/task4/results/profiles/20261112T095131Z-profile-hot-c128-cd2c657c_dp0_pp0_tp0_dcp0_ep0_rank0.1794477111280815765.pt.trace.json.gz",
+      "device": "0",
+      "strict_duration_coverage": 0.5029857266011809,
+      "source_quant_cpu_calls": 0,
+      "stages": {
+        "b12x_moe": {
+          "count": 1720,
+          "sum_us": 1714083.395,
+          "median_us": 458.2415,
+          "per_cpu_invocation_us": 1660.9335222868217
+        },
+        "bf16_rs": {
+          "count": 344,
+          "sum_us": 2482323.629,
+          "median_us": 6995.091,
+          "per_cpu_invocation_us": 7216.057061046512
+        },
+        "unattributed": {
+          "count": 16410,
+          "sum_us": 6366181.648,
+          "median_us": 96.2085,
+          "per_cpu_invocation_us": 573.7366301369863
+        },
+        "moe_ag": {
+          "count": 344,
+          "sum_us": 2273333.069,
+          "median_us": 6609.314,
+          "per_cpu_invocation_us": 6608.526363372093
+        },
+        "opaque_graph": {
+          "count": 1245,
+          "sum_us": 26749.605,
+          "median_us": 3.968,
+          "per_cpu_invocation_us": null
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Ownership requires external-ID/correlation plus CPU ancestry; GPU names only refine collective kind after MoE ownership is proven.",
+    "Opaque graph launches cannot recover missing node CPU attribution. Name-only hypotheses are separate and must not be quoted as strict attribution.",
+    "Graph context/node identity is propagated only within the same trace; cross-process or cross-trace graph ID matching is forbidden.",
+    "AG tensor dtype is inferred only from a source-quant op inside the exact MoE call or explicit declared run contract; raw traces may not contain operand byte counts.",
+    "Summed GPU durations and interval unions are distinct. Neither is a full model critical path or accepted throughput score.",
+    "Compare identical workload/phase/window policy; normalization per CPU invocation does not repair mismatched workloads."
+  ]
+}

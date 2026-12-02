@@ -1,0 +1,472 @@
+[rank1]:W1128 14:37:28.508000 493233 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1128 14:37:28.508000 493233 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1128 14:37:28.509000 493233 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1128 14:37:28.510000 493232 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1128 14:37:28.511000 493232 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1128 14:37:28.512000 493232 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1128 14:37:28.512000 493234 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1128 14:37:28.513000 493234 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1128 14:37:28.513000 493234 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1128 14:37:28.513000 493235 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1128 14:37:28.513000 493235 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1128 14:37:28.514000 493235 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+{"rank": 0, "event": "initialized", "sources": {"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/_C.py": "17d10da82da55d9eab32902c4fbcba5dbac0cbb32c480f772ddc3585237e40d7", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/_C_extension.abi3.so": "78f743004a9cdb6e90e01ac8acd9586084f7491587a4ddec881e66e641167157", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/__init__.py": "6659e2171435545cac1d4170156263ef53a559598846d1b0052eb120a6d12aac", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/utils/math.py": "c32cf6f3607c4f2f00dbf4b86ca21300810a5194cedf2cf06aa8e32f4a75161b", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/utils/deep_gemm.py": "e1374206aa0f943a3ef3f69b6c7739e0872670624c386bb51eacd417fe7fef86", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py": "5368c8f5472762ee800c4629bca433762304a25aff15b52611944dcb8da517e5", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/kernels/linear/scaled_mm/deep_gemm.py": "2b0d1aafbccefe64067ff27b0cfe0460526aea471fc1f8619a431445da335379", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/impls/sm120_fp8_fp4_gemm_1d1d.cuh": "946e8bb1b19065696031e107c7789413fd21ff7c4e3e9994025e1e606930c3fa", "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/third_party/deep_gemm/include/deep_gemm/impls/sm120_split_k_reduce.cuh": "43d0de402a7f8b786c560d16b22eb733c71fe0247d6b8cc9c82dae811a03758a"}, "baseline_sms": 188, "PDL": true, "limits": {"relative_l2": 0.03, "cosine": 0.999}, "scope": "standalone normal dense GEMM+reduction; no batched wo_a/no service/no model quality score"}
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 218, in <module>
+[rank1]:     if __name__=='__main__':main()
+[rank1]:                             ^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 124, in main
+[rank1]:     wq,ws=deepgemm_post_process_fp8_weight_block(wq,ws,(128,128),use_e8m0=True)
+[rank1]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1214, in deepgemm_post_process_fp8_weight_block
+[rank1]:     requant_weight_ue8m0_inplace(wq, ws, block_size=quant_block_shape)
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1148, in requant_weight_ue8m0_inplace
+[rank1]:     w_requant, s_requant = per_block_cast_to_fp8(
+[rank1]:                            ^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1278, in compile_wrapper
+[rank1]:     raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+[rank1]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1192, in _compile_fx_inner
+[rank1]:     raise InductorError(e, currentframe()).with_traceback(
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1169, in _compile_fx_inner
+[rank1]:     mb_compiled_graph = fx_codegen_and_compile(
+[rank1]:                         ^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 2001, in fx_codegen_and_compile
+[rank1]:     return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1749, in codegen_and_compile
+[rank1]:     compiled_module = graph.compile_to_module()
+[rank1]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3060, in compile_to_module
+[rank1]:     return self._compile_to_module()
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3066, in _compile_to_module
+[rank1]:     self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+[rank1]:                                                              ^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3002, in codegen
+[rank1]:     self.scheduler.codegen()
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10015, in codegen
+[rank1]:     self._codegen_partitions()
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10167, in _codegen_partitions
+[rank1]:     self._codegen(partition)
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10363, in _codegen
+[rank1]:     self.get_backend(device).codegen_node(node)
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 205, in codegen_node
+[rank1]:     return self._triton_scheduling.codegen_node(node)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3070, in codegen_node
+[rank1]:     return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3041, in _codegen_nodes
+[rank1]:     return self.codegen_node_schedule(
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3167, in codegen_node_schedule
+[rank1]:     src_code = kernel.codegen_kernel()
+[rank1]:                ^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 7327, in codegen_kernel
+[rank1]:     **self.inductor_meta_common(),
+[rank1]:       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 6968, in inductor_meta_common
+[rank1]:     "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+[rank1]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 278, in triton_hash_with_backend
+[rank1]:     backend = triton_backend()
+[rank1]:               ^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 248, in triton_backend
+[rank1]:     target = driver.active.get_current_target()
+[rank1]:              ^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank1]:     self._active = self.default
+[rank1]:                    ^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank1]:     self._default = _create_driver()
+[rank1]:                     ^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank1]:     return active_drivers[0]()
+[rank1]:            ^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank1]:     self.utils = CudaUtils()  # TODO: make static
+[rank1]:                  ^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank1]:     mod = compile_module_from_file(
+[rank1]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank1]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank1]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank1]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank1]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank1]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank1]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank1]:     raise CalledProcessError(retcode, cmd)
+[rank1]: torch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmps0is3i50/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmps0is3i50', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+
+[rank1]: Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c:9:10: fatal error: Python.h: No such file or directory
+    9 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 218, in <module>
+[rank3]:     if __name__=='__main__':main()
+[rank3]:                             ^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 124, in main
+[rank3]:     wq,ws=deepgemm_post_process_fp8_weight_block(wq,ws,(128,128),use_e8m0=True)
+[rank3]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1214, in deepgemm_post_process_fp8_weight_block
+[rank3]:     requant_weight_ue8m0_inplace(wq, ws, block_size=quant_block_shape)
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1148, in requant_weight_ue8m0_inplace
+[rank3]:     w_requant, s_requant = per_block_cast_to_fp8(
+[rank3]:                            ^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1278, in compile_wrapper
+[rank3]:     raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+[rank3]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1192, in _compile_fx_inner
+[rank3]:     raise InductorError(e, currentframe()).with_traceback(
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1169, in _compile_fx_inner
+[rank3]:     mb_compiled_graph = fx_codegen_and_compile(
+[rank3]:                         ^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 2001, in fx_codegen_and_compile
+[rank3]:     return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1749, in codegen_and_compile
+[rank3]:     compiled_module = graph.compile_to_module()
+[rank3]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3060, in compile_to_module
+[rank3]:     return self._compile_to_module()
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3066, in _compile_to_module
+[rank3]:     self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+[rank3]:                                                              ^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3002, in codegen
+[rank3]:     self.scheduler.codegen()
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10015, in codegen
+[rank3]:     self._codegen_partitions()
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10167, in _codegen_partitions
+[rank3]:     self._codegen(partition)
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10363, in _codegen
+[rank3]:     self.get_backend(device).codegen_node(node)
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 205, in codegen_node
+[rank3]:     return self._triton_scheduling.codegen_node(node)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3070, in codegen_node
+[rank3]:     return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3041, in _codegen_nodes
+[rank3]:     return self.codegen_node_schedule(
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3167, in codegen_node_schedule
+[rank3]:     src_code = kernel.codegen_kernel()
+[rank3]:                ^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 7327, in codegen_kernel
+[rank3]:     **self.inductor_meta_common(),
+[rank3]:       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 6968, in inductor_meta_common
+[rank3]:     "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+[rank3]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 278, in triton_hash_with_backend
+[rank3]:     backend = triton_backend()
+[rank3]:               ^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 248, in triton_backend
+[rank3]:     target = driver.active.get_current_target()
+[rank3]:              ^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank3]:     self._active = self.default
+[rank3]:                    ^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank3]:     self._default = _create_driver()
+[rank3]:                     ^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank3]:     return active_drivers[0]()
+[rank3]:            ^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank3]:     self.utils = CudaUtils()  # TODO: make static
+[rank3]:                  ^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank3]:     mod = compile_module_from_file(
+[rank3]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank3]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank3]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank3]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank3]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank3]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank3]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank3]:     raise CalledProcessError(retcode, cmd)
+[rank3]: torch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmpii2ow5sg/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmpii2ow5sg', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+
+[rank3]: Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 218, in <module>
+[rank2]:     if __name__=='__main__':main()
+[rank2]:                             ^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 124, in main
+[rank2]:     wq,ws=deepgemm_post_process_fp8_weight_block(wq,ws,(128,128),use_e8m0=True)
+[rank2]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1214, in deepgemm_post_process_fp8_weight_block
+[rank2]:     requant_weight_ue8m0_inplace(wq, ws, block_size=quant_block_shape)
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1148, in requant_weight_ue8m0_inplace
+[rank2]:     w_requant, s_requant = per_block_cast_to_fp8(
+[rank2]:                            ^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1278, in compile_wrapper
+[rank2]:     raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+[rank2]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1192, in _compile_fx_inner
+[rank2]:     raise InductorError(e, currentframe()).with_traceback(
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1169, in _compile_fx_inner
+[rank2]:     mb_compiled_graph = fx_codegen_and_compile(
+[rank2]:                         ^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 2001, in fx_codegen_and_compile
+[rank2]:     return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1749, in codegen_and_compile
+[rank2]:     compiled_module = graph.compile_to_module()
+[rank2]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3060, in compile_to_module
+[rank2]:     return self._compile_to_module()
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3066, in _compile_to_module
+[rank2]:     self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+[rank2]:                                                              ^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3002, in codegen
+[rank2]:     self.scheduler.codegen()
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10015, in codegen
+[rank2]:     self._codegen_partitions()
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10167, in _codegen_partitions
+[rank2]:     self._codegen(partition)
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10363, in _codegen
+[rank2]:     self.get_backend(device).codegen_node(node)
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 205, in codegen_node
+[rank2]:     return self._triton_scheduling.codegen_node(node)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3070, in codegen_node
+[rank2]:     return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3041, in _codegen_nodes
+[rank2]:     return self.codegen_node_schedule(
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3167, in codegen_node_schedule
+[rank2]:     src_code = kernel.codegen_kernel()
+[rank2]:                ^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 7327, in codegen_kernel
+[rank2]:     **self.inductor_meta_common(),
+[rank2]:       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 6968, in inductor_meta_common
+[rank2]:     "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+[rank2]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 278, in triton_hash_with_backend
+[rank2]:     backend = triton_backend()
+[rank2]:               ^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 248, in triton_backend
+[rank2]:     target = driver.active.get_current_target()
+[rank2]:              ^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank2]:     self._active = self.default
+[rank2]:                    ^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank2]:     self._default = _create_driver()
+[rank2]:                     ^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank2]:     return active_drivers[0]()
+[rank2]:            ^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank2]:     self.utils = CudaUtils()  # TODO: make static
+[rank2]:                  ^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank2]:     mod = compile_module_from_file(
+[rank2]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank2]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank2]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank2]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank2]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank2]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank2]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank2]:     raise CalledProcessError(retcode, cmd)
+[rank2]: torch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmp4d7esqp3/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmp4d7esqp3', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+
+[rank2]: Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+{"rank": 0, "event": "failure", "traceback": "Traceback (most recent call last):\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py\", line 124, in main\n    wq,ws=deepgemm_post_process_fp8_weight_block(wq,ws,(128,128),use_e8m0=True)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py\", line 1214, in deepgemm_post_process_fp8_weight_block\n    requant_weight_ue8m0_inplace(wq, ws, block_size=quant_block_shape)\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py\", line 1148, in requant_weight_ue8m0_inplace\n    w_requant, s_requant = per_block_cast_to_fp8(\n                           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 1278, in compile_wrapper\n    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py\", line 1192, in _compile_fx_inner\n    raise InductorError(e, currentframe()).with_traceback(\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py\", line 1169, in _compile_fx_inner\n    mb_compiled_graph = fx_codegen_and_compile(\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py\", line 2001, in fx_codegen_and_compile\n    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py\", line 1749, in codegen_and_compile\n    compiled_module = graph.compile_to_module()\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py\", line 3060, in compile_to_module\n    return self._compile_to_module()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py\", line 3066, in _compile_to_module\n    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()\n                                                             ^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py\", line 3002, in codegen\n    self.scheduler.codegen()\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py\", line 10015, in codegen\n    self._codegen_partitions()\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py\", line 10167, in _codegen_partitions\n    self._codegen(partition)\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py\", line 10363, in _codegen\n    self.get_backend(device).codegen_node(node)\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py\", line 205, in codegen_node\n    return self._triton_scheduling.codegen_node(node)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py\", line 3070, in codegen_node\n    return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py\", line 3041, in _codegen_nodes\n    return self.codegen_node_schedule(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py\", line 3167, in codegen_node_schedule\n    src_code = kernel.codegen_kernel()\n               ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py\", line 7327, in codegen_kernel\n    **self.inductor_meta_common(),\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py\", line 6968, in inductor_meta_common\n    \"backend_hash\": torch.utils._triton.triton_hash_with_backend(),\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py\", line 278, in triton_hash_with_backend\n    backend = triton_backend()\n              ^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py\", line 248, in triton_backend\n    target = driver.active.get_current_target()\n             ^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py\", line 39, in active\n    self._active = self.default\n                   ^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py\", line 33, in default\n    self._default = _create_driver()\n                    ^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py\", line 21, in _create_driver\n    return active_drivers[0]()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py\", line 342, in __init__\n    self.utils = CudaUtils()  # TODO: make static\n                 ^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py\", line 101, in __init__\n    mod = compile_module_from_file(\n          ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py\", line 196, in compile_module_from_file\n    return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py\", line 165, in _compile_so_from_file\n    return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py\", line 149, in _compile_so\n    so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py\", line 83, in _build\n    subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)\n  File \"/usr/lib/python3.12/subprocess.py\", line 413, in check_call\n    raise CalledProcessError(retcode, cmd)\ntorch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmpejjlg9wi/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmpejjlg9wi', '-I/usr/include/python3.12']' returned non-zero exit status 1.\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS=\"+dynamo\"\n\n"}
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 218, in <module>
+[rank0]:     if __name__=='__main__':main()
+[rank0]:                             ^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py", line 124, in main
+[rank0]:     wq,ws=deepgemm_post_process_fp8_weight_block(wq,ws,(128,128),use_e8m0=True)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1214, in deepgemm_post_process_fp8_weight_block
+[rank0]:     requant_weight_ue8m0_inplace(wq, ws, block_size=quant_block_shape)
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/utils/fp8_utils.py", line 1148, in requant_weight_ue8m0_inplace
+[rank0]:     w_requant, s_requant = per_block_cast_to_fp8(
+[rank0]:                            ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1278, in compile_wrapper
+[rank0]:     raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+[rank0]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1192, in _compile_fx_inner
+[rank0]:     raise InductorError(e, currentframe()).with_traceback(
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1169, in _compile_fx_inner
+[rank0]:     mb_compiled_graph = fx_codegen_and_compile(
+[rank0]:                         ^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 2001, in fx_codegen_and_compile
+[rank0]:     return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1749, in codegen_and_compile
+[rank0]:     compiled_module = graph.compile_to_module()
+[rank0]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3060, in compile_to_module
+[rank0]:     return self._compile_to_module()
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3066, in _compile_to_module
+[rank0]:     self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+[rank0]:                                                              ^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/graph.py", line 3002, in codegen
+[rank0]:     self.scheduler.codegen()
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10015, in codegen
+[rank0]:     self._codegen_partitions()
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10167, in _codegen_partitions
+[rank0]:     self._codegen(partition)
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 10363, in _codegen
+[rank0]:     self.get_backend(device).codegen_node(node)
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 205, in codegen_node
+[rank0]:     return self._triton_scheduling.codegen_node(node)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3070, in codegen_node
+[rank0]:     return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3041, in _codegen_nodes
+[rank0]:     return self.codegen_node_schedule(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 3167, in codegen_node_schedule
+[rank0]:     src_code = kernel.codegen_kernel()
+[rank0]:                ^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 7327, in codegen_kernel
+[rank0]:     **self.inductor_meta_common(),
+[rank0]:       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 6968, in inductor_meta_common
+[rank0]:     "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 278, in triton_hash_with_backend
+[rank0]:     backend = triton_backend()
+[rank0]:               ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/utils/_triton.py", line 248, in triton_backend
+[rank0]:     target = driver.active.get_current_target()
+[rank0]:              ^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+[rank0]:     self._active = self.default
+[rank0]:                    ^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+[rank0]:     self._default = _create_driver()
+[rank0]:                     ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/driver.py", line 21, in _create_driver
+[rank0]:     return active_drivers[0]()
+[rank0]:            ^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 342, in __init__
+[rank0]:     self.utils = CudaUtils()  # TODO: make static
+[rank0]:                  ^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 101, in __init__
+[rank0]:     mod = compile_module_from_file(
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 196, in compile_module_from_file
+[rank0]:     return _compile_so_from_file(src_path, name, library_dirs, include_dirs, libraries, ccflags, load_module=True)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 165, in _compile_so_from_file
+[rank0]:     return _compile_so(src=src, src_path=src_path, name=name, library_dirs=library_dirs, include_dirs=include_dirs,
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 149, in _compile_so
+[rank0]:     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [],
+[rank0]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/build.py", line 83, in _build
+[rank0]:     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[rank0]:   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[rank0]:     raise CalledProcessError(retcode, cmd)
+[rank0]: torch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/driver.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmpejjlg9wi/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-l:libcuda.so.1', '-L/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/dg1/tmpejjlg9wi', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+
+[rank0]: Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+W1128 14:37:37.088000 493213 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 493232 closing signal SIGTERM
+W1128 14:37:37.088000 493213 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 493234 closing signal SIGTERM
+W1128 14:37:37.088000 493213 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 493235 closing signal SIGTERM
+E1128 14:37:37.403000 493213 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 1 (pid: 493233) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dense_sms_gate/gate.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-28_14:37:37
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 493232) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-28_14:37:37
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 493234) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-28_14:37:37
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 493235) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-28_14:37:37
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 493233) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

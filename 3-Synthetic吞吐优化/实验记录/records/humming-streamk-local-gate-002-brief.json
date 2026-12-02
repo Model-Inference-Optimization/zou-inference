@@ -1,0 +1,89 @@
+{
+  "id": "humming-streamk-local-gate-002",
+  "passed": true,
+  "numeric_cases": 112,
+  "timings": [
+    {
+      "rows": 160,
+      "dtype": "torch.int32",
+      "lanes": 1,
+      "median_ms": {
+        "streamk_on": 0.5493647813796998,
+        "streamk_off": 0.5540832042694092
+      },
+      "streamk_off_speedup": 0.9914842701360513
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int32",
+      "lanes": 2,
+      "median_ms": {
+        "streamk_on": 1.0420432090759277,
+        "streamk_off": 1.0322144031524658
+      },
+      "streamk_off_speedup": 1.009522058492348
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int64",
+      "lanes": 1,
+      "median_ms": {
+        "streamk_on": 0.5506880044937134,
+        "streamk_off": 0.5556911945343017
+      },
+      "streamk_off_speedup": 0.9909964561436297
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int64",
+      "lanes": 2,
+      "median_ms": {
+        "streamk_on": 1.0451216220855712,
+        "streamk_off": 1.0325504302978517
+      },
+      "streamk_off_speedup": 1.0121748937570956
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int32",
+      "lanes": 1,
+      "median_ms": {
+        "streamk_on": 0.5608608007431031,
+        "streamk_off": 0.5609600067138671
+      },
+      "streamk_off_speedup": 0.9998231496549188
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int32",
+      "lanes": 2,
+      "median_ms": {
+        "streamk_on": 1.0727728366851808,
+        "streamk_off": 1.0642048358917235
+      },
+      "streamk_off_speedup": 1.0080510823710718
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int64",
+      "lanes": 1,
+      "median_ms": {
+        "streamk_on": 0.5626271963119507,
+        "streamk_off": 0.5631168127059937
+      },
+      "streamk_off_speedup": 0.9991305242837801
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int64",
+      "lanes": 2,
+      "median_ms": {
+        "streamk_on": 1.0760528087615966,
+        "streamk_off": 1.0690799713134767
+      },
+      "streamk_off_speedup": 1.006522278627625
+    }
+  ],
+  "selected": false,
+  "formal_score": null
+}

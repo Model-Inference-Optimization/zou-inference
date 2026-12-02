@@ -1,0 +1,526 @@
+{
+  "identity": {
+    "launch": {
+      "utc": "2026-11-29T10:20:30.257935+00:00",
+      "run": "pp2-dp2-k4-001",
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "model_port": 18011,
+      "config": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/pp2-dp2-k4-001.json",
+      "config_sha256": "d11272998b13e3edc3b21d1a9c95450c0ef1c4f63b3b663f86a877bd4520707a",
+      "log": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/service.log",
+      "command": [
+        "taskset",
+        "-c",
+        "0-95",
+        "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+        "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/vllm",
+        "serve",
+        "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18011",
+        "--served-model-name",
+        "deepseek-v4-flash",
+        "--trust-remote-code",
+        "--distributed-executor-backend",
+        "mp",
+        "--tensor-parallel-size",
+        "1",
+        "--data-parallel-size",
+        "2",
+        "--kv-cache-dtype",
+        "fp8",
+        "--block-size",
+        "256",
+        "--enable-prefix-caching",
+        "--enable-chunked-prefill",
+        "--enable-prompt-tokens-details",
+        "--max-model-len",
+        "327680",
+        "--max-num-seqs",
+        "32",
+        "--max-num-batched-tokens",
+        "8576",
+        "--gpu-memory-utilization",
+        "0.96",
+        "--attention_config.indexer_kv_dtype",
+        "fp8",
+        "--attention-backend",
+        "FLASHINFER_MLA_SPARSE_DSV4",
+        "--moe-backend",
+        "b12x",
+        "--disable-uvicorn-access-log",
+        "--api-server-count",
+        "1",
+        "--compilation-config",
+        "{\"cudagraph_mode\": \"FULL_DECODE_ONLY\", \"prefill_cudagraph_capture_token_sizes\": [], \"decode_cudagraph_capture_request_sizes\": [1, 2, 4, 8, 12, 16, 20, 24, 28, 32], \"max_decode_cudagraph_capture_requests\": 32, \"max_decode_cudagraph_capture_tokens\": 160}",
+        "--no-enable-flashinfer-autotune",
+        "--speculative-config",
+        "{\"method\": \"dspark\", \"num_speculative_tokens\": 4, \"draft_sample_method\": \"greedy\", \"disable_eagle_block_drop\": false}",
+        "--sse-keep-alive-interval",
+        "10",
+        "--master-port",
+        "29631",
+        "--pipeline-parallel-size",
+        "2",
+        "--no-enable-expert-parallel",
+        "--no-enable-dbo",
+        "--ubatch-size",
+        "1",
+        "--async-scheduling",
+        "--worker-extension-cls",
+        "c64_pp2.metadata.PP2MetadataExtension",
+        "--profiler-config",
+        "{\"profiler\": \"torch\", \"torch_profiler_dir\": \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/profiles\", \"ignore_frontend\": true, \"torch_profiler_activities\": [\"CPU\", \"CUDA\"], \"torch_profiler_with_stack\": false, \"torch_profiler_record_shapes\": false, \"torch_profiler_with_memory\": false, \"torch_profiler_with_flops\": false, \"torch_profiler_use_gzip\": true, \"capture_torch_profiler\": false, \"delay_iterations\": 0, \"max_iterations\": 8}",
+        "--data-parallel-size-local",
+        "2",
+        "--data-parallel-rpc-port",
+        "29632"
+      ],
+      "pid": 1144351,
+      "pgid": 1144351
+    },
+    "live_cmdline": [
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/vllm",
+      "serve",
+      "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18011",
+      "--served-model-name",
+      "deepseek-v4-flash",
+      "--trust-remote-code",
+      "--distributed-executor-backend",
+      "mp",
+      "--tensor-parallel-size",
+      "1",
+      "--data-parallel-size",
+      "2",
+      "--kv-cache-dtype",
+      "fp8",
+      "--block-size",
+      "256",
+      "--enable-prefix-caching",
+      "--enable-chunked-prefill",
+      "--enable-prompt-tokens-details",
+      "--max-model-len",
+      "327680",
+      "--max-num-seqs",
+      "32",
+      "--max-num-batched-tokens",
+      "8576",
+      "--gpu-memory-utilization",
+      "0.96",
+      "--attention_config.indexer_kv_dtype",
+      "fp8",
+      "--attention-backend",
+      "FLASHINFER_MLA_SPARSE_DSV4",
+      "--moe-backend",
+      "b12x",
+      "--disable-uvicorn-access-log",
+      "--api-server-count",
+      "1",
+      "--compilation-config",
+      "{\"cudagraph_mode\": \"FULL_DECODE_ONLY\", \"prefill_cudagraph_capture_token_sizes\": [], \"decode_cudagraph_capture_request_sizes\": [1, 2, 4, 8, 12, 16, 20, 24, 28, 32], \"max_decode_cudagraph_capture_requests\": 32, \"max_decode_cudagraph_capture_tokens\": 160}",
+      "--no-enable-flashinfer-autotune",
+      "--speculative-config",
+      "{\"method\": \"dspark\", \"num_speculative_tokens\": 4, \"draft_sample_method\": \"greedy\", \"disable_eagle_block_drop\": false}",
+      "--sse-keep-alive-interval",
+      "10",
+      "--master-port",
+      "29631",
+      "--pipeline-parallel-size",
+      "2",
+      "--no-enable-expert-parallel",
+      "--no-enable-dbo",
+      "--ubatch-size",
+      "1",
+      "--async-scheduling",
+      "--worker-extension-cls",
+      "c64_pp2.metadata.PP2MetadataExtension",
+      "--profiler-config",
+      "{\"profiler\": \"torch\", \"torch_profiler_dir\": \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/profiles\", \"ignore_frontend\": true, \"torch_profiler_activities\": [\"CPU\", \"CUDA\"], \"torch_profiler_with_stack\": false, \"torch_profiler_record_shapes\": false, \"torch_profiler_with_memory\": false, \"torch_profiler_with_flops\": false, \"torch_profiler_use_gzip\": true, \"capture_torch_profiler\": false, \"delay_iterations\": 0, \"max_iterations\": 8}",
+      "--data-parallel-size-local",
+      "2",
+      "--data-parallel-rpc-port",
+      "29632"
+    ],
+    "prepared_manifest_sha256": "06d467d77ed4324c84dd1005487496bb71e3864372992cc3aa9b5d117b4b360a"
+  },
+  "script_sha256": "5be2b5099e4fb83a207f939360c9bdcb6eddd47593377595bd8917d0d455db04",
+  "common_sha256": "c655709eec33dcf839527a98ac5106af7542f43f8b9b4fbe65c5b2f6b5c8ac14",
+  "metadata": [
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/metadata-startup-001/dp0-pp0.json",
+      "sha256": "7471d6c600fbd9ef1be627e69092ae154f8b12401d569fac5809fb215f7c7863",
+      "dp": 0,
+      "pp": 0,
+      "physical_gpu": 0,
+      "pid": 1145537,
+      "target_layers": [
+        0,
+        23
+      ],
+      "draft_layers": 0,
+      "available_KV_GiB": 46.30790298525244,
+      "pool": {
+        "bytes_per_block": 524160,
+        "capacity_blocks": 94861,
+        "committed_blocks": 93034,
+        "physical_bytes": 48765075456
+      },
+      "allocated_GiB": 43.07348012924194,
+      "graphs": {
+        "mode": "FULL_DECODE_ONLY",
+        "captured": true,
+        "descriptors": {
+          "FULL": [
+            {
+              "tokens": 160,
+              "requests": 32,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 140,
+              "requests": 28,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 120,
+              "requests": 24,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 100,
+              "requests": 20,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 80,
+              "requests": 16,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 60,
+              "requests": 12,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 40,
+              "requests": 8,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 20,
+              "requests": 4,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 10,
+              "requests": 2,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 5,
+              "requests": 1,
+              "query": null,
+              "ubatches": 1
+            }
+          ]
+        }
+      },
+      "backend_metadata_exposed": false,
+      "backend_metadata_limit": "running metadata does not traverse nonmodule layer.quant_method.moe_kernel.fused_experts; pinned config/source selectsB12X"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/metadata-startup-001/dp0-pp1.json",
+      "sha256": "64a76bb35b8c07a1c131e70207f9e77ab7f322f3f304b5164eae7f8a07dabbca",
+      "dp": 0,
+      "pp": 1,
+      "physical_gpu": 1,
+      "pid": 1145538,
+      "target_layers": [
+        23,
+        43
+      ],
+      "draft_layers": 3,
+      "available_KV_GiB": 44.39676826540381,
+      "pool": {
+        "bytes_per_block": 478080,
+        "capacity_blocks": 94861,
+        "committed_blocks": 93034,
+        "physical_bytes": 44478496768
+      },
+      "allocated_GiB": 44.77433109283447,
+      "graphs": {
+        "mode": "FULL_DECODE_ONLY",
+        "captured": true,
+        "descriptors": {
+          "FULL": [
+            {
+              "tokens": 160,
+              "requests": 32,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 140,
+              "requests": 28,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 120,
+              "requests": 24,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 100,
+              "requests": 20,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 80,
+              "requests": 16,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 60,
+              "requests": 12,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 40,
+              "requests": 8,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 20,
+              "requests": 4,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 10,
+              "requests": 2,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 5,
+              "requests": 1,
+              "query": null,
+              "ubatches": 1
+            }
+          ]
+        }
+      },
+      "backend_metadata_exposed": false,
+      "backend_metadata_limit": "running metadata does not traverse nonmodule layer.quant_method.moe_kernel.fused_experts; pinned config/source selectsB12X"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/metadata-startup-001/dp1-pp0.json",
+      "sha256": "05a608248e014fa8efc70c90824c9afdd434456041c834c5dc79efe90cb25f60",
+      "dp": 1,
+      "pp": 0,
+      "physical_gpu": 2,
+      "pid": 1145531,
+      "target_layers": [
+        0,
+        23
+      ],
+      "draft_layers": 0,
+      "available_KV_GiB": 46.30790298525244,
+      "pool": {
+        "bytes_per_block": 524160,
+        "capacity_blocks": 94861,
+        "committed_blocks": 93034,
+        "physical_bytes": 48765075456
+      },
+      "allocated_GiB": 43.07348012924194,
+      "graphs": {
+        "mode": "FULL_DECODE_ONLY",
+        "captured": true,
+        "descriptors": {
+          "FULL": [
+            {
+              "tokens": 160,
+              "requests": 32,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 140,
+              "requests": 28,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 120,
+              "requests": 24,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 100,
+              "requests": 20,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 80,
+              "requests": 16,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 60,
+              "requests": 12,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 40,
+              "requests": 8,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 20,
+              "requests": 4,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 10,
+              "requests": 2,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 5,
+              "requests": 1,
+              "query": null,
+              "ubatches": 1
+            }
+          ]
+        }
+      },
+      "backend_metadata_exposed": false,
+      "backend_metadata_limit": "running metadata does not traverse nonmodule layer.quant_method.moe_kernel.fused_experts; pinned config/source selectsB12X"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp2-dp2-k4-001/metadata-startup-001/dp1-pp1.json",
+      "sha256": "243381ab4c5e619ebc79f0b908198781cb2f0065cc4a3466b2e9e7e72cf80a90",
+      "dp": 1,
+      "pp": 1,
+      "physical_gpu": 3,
+      "pid": 1145534,
+      "target_layers": [
+        23,
+        43
+      ],
+      "draft_layers": 3,
+      "available_KV_GiB": 44.39676826540381,
+      "pool": {
+        "bytes_per_block": 478080,
+        "capacity_blocks": 94861,
+        "committed_blocks": 93034,
+        "physical_bytes": 44478496768
+      },
+      "allocated_GiB": 44.77433109283447,
+      "graphs": {
+        "mode": "FULL_DECODE_ONLY",
+        "captured": true,
+        "descriptors": {
+          "FULL": [
+            {
+              "tokens": 160,
+              "requests": 32,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 140,
+              "requests": 28,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 120,
+              "requests": 24,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 100,
+              "requests": 20,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 80,
+              "requests": 16,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 60,
+              "requests": 12,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 40,
+              "requests": 8,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 20,
+              "requests": 4,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 10,
+              "requests": 2,
+              "query": null,
+              "ubatches": 1
+            },
+            {
+              "tokens": 5,
+              "requests": 1,
+              "query": null,
+              "ubatches": 1
+            }
+          ]
+        }
+      },
+      "backend_metadata_exposed": false,
+      "backend_metadata_limit": "running metadata does not traverse nonmodule layer.quant_method.moe_kernel.fused_experts; pinned config/source selectsB12X"
+    }
+  ]
+}

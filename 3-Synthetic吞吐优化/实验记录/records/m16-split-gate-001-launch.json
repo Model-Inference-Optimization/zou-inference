@@ -1,0 +1,17 @@
+{
+  "pid": 877305,
+  "argv": [
+    "taskset",
+    "-c",
+    "0-95",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-u",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--nproc_per_node=4",
+    "--master_port=29615",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/m16_split_gpu_gate.py"
+  ],
+  "utc": "2026-11-29T04:57:36.507769+00:00"
+}

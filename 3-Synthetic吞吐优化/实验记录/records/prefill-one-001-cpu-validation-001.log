@@ -1,0 +1,34 @@
+W1129 16:15:34.930000 1381666 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 16:15:34.930000 1381666 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 16:15:34.931000 1381666 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[task3-overlay] nightly AgRs: {'runtime_sources': {'model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py': '7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a', 'model_executor/layers/fused_moe/modular_kernel.py': '0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a', 'v1/worker/ubatching.py': 'a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974', 'v1/worker/workspace.py': '94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233', 'distributed/device_communicators/all2all.py': '6742f0a423c98cdef2e73b808d84c6773271f4738a6ebab356dd21b2f241b5dc'}, 'config_sha256': 'cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8', 'eager_dbo_async': True, 'graph': 'same-stream synchronous fallback'}
+[task3-overlay] DBO+spec config gate patched
+[task3-overlay] B12x EP v2 installed; planner=ownership; fused_map=1
+[task3-overlay] source-local FP8 AgRs installed; BF16 combine unchanged
+[task3-overlay] asynchronous source-local FP8 bridge installed
+[task3-overlay] startup module preload: {'installed': True, 'entry': 'gpu_worker.kernel_warmup process-local prelude', 'sources': {'v1/worker/gpu_worker.py': 'df796198fbfc1576d6c8c647ba875b7f1bca3e70a9c5a09cbc45f733f84512e4', 'models/deepseek_v4/common/ops/cache_utils.py': '7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6'}}
+[task3-overlay] DBO aligned persistent positions + slot mappings installed
+[task3-overlay] DBO aligned token maps: {'installed': True, 'already_installed': False, 'flag': 'TASK3_DBO_ALIGN_TOKEN_MAPS', 'ubatch_source_sha256': '840dd480c54e18549bcc07e8b7efcf45092640c6457e44166abf9b53405c699b', 'alignment_bytes': 64, 'copied_inputs': 'token_to_req_indices once per lane per prepare', 'changes_slicing_or_token_values': False, 'position_slot_overlay_modified': False}
+[task3 DBO immediate exceptions installed] pid=1381666 source=/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/dbo_varlen_research/<nightly_aligned_dbo_methods>
+[task3-overlay] nightly zero-query dispatch: {'flashinfer_sparse': '6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3', 'overlay_sha256': 'eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2'}
+b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered
+(MainProcess pid=1381666) WARNING 11-29 16:15:50 [interface.py:1526] VLLM_USE_V2_MODEL_RUNNER=1 is redundant and can be unset: Model Runner V1 has been removed.
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [config.py:1016] Detected quantization_config.scale_fmt=ue8m0; enabling UE8M0 for DeepGEMM.
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [model.py:764] Resolved architecture: DeepseekV4ForCausalLM
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [model.py:792] Defaulting to tokenizer_mode='deepseek_v4' for DeepseekV4ForCausalLM
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [model.py:2203] Using max model len 327680
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [cache.py:516] Using fp8 data type to store kv cache. It reduces the GPU memory footprint and boosts the performance. Meanwhile, it may cause accuracy drop without a proper scaling factor
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [model.py:764] Resolved architecture: DeepSeekV4MTPModel
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [model.py:2203] Using max model len 1048576
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [speculative.py:1599] Overriding draft model max model len from 1048576 to 327680
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [scheduler.py:368] Chunked prefill is enabled with max_num_batched_tokens=4288.
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [vllm.py:1647] Disabling NCCL for DP synchronization when using async scheduling.
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [vllm.py:819] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [kernel.py:530] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=1381666) WARNING 11-29 16:15:50 [vllm.py:2301] max_num_scheduled_tokens is set to 4288 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+(MainProcess pid=1381666) INFO 11-29 16:15:50 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/validate_prefill_one_cpu.py", line 27, in <module>
+    assert policy.admission_quota([Snapshot(0,0,demand)]*4,0)==1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

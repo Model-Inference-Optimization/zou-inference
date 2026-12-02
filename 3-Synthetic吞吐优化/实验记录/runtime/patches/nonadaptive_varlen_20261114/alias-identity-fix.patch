@@ -1,0 +1,71 @@
+--- overlay.py.before
++++ overlay.py
+@@ -114,6 +114,40 @@
+         return result
+     return init
+ 
++def validate_zero_query_dispatch(cls, vllm_root, loaded_modules=None):
++    """Validate the already-installed module, including sitecustomize's alias.
++    Never import this overlay a second time: identical source loaded under a
++    second module name creates a distinct function and a fresh _installed flag.
++    """
++    import sys
++    loaded_modules = sys.modules if loaded_modules is None else loaded_modules
++    fn = cls._forward_sparse_impl
++    module_name = getattr(fn, "__module__", None)
++    allowed = {"task3_sparse_zero_nightly", "dbo_varlen_research.zero_query_nightly"}
++    module = loaded_modules.get(module_name)
++    expected = TASK / "runtime/patches/dbo_varlen_research/zero_query_nightly.py"
++    expected_hash = json.loads((HERE/"source-pins.json").read_text())[
++        "runtime/patches/dbo_varlen_research/zero_query_nightly.py"]
++    if module_name not in allowed or module is None:
++        raise RuntimeError("Reviewed zero-query sparse module was not installed")
++    if (Path(getattr(module,"__file__","")).resolve() != expected
++            or hashlib.sha256(expected.read_bytes()).hexdigest() != expected_hash):
++        raise RuntimeError("Zero-query sparse module source identity changed")
++    if (getattr(module,"_installed",False) is not True
++            or getattr(module,"forward_sparse_nonempty",None) is not fn
++            or fn.__globals__ is not vars(module)
++            or Path(fn.__code__.co_filename).resolve() != expected):
++        raise RuntimeError("Zero-query sparse runtime binding changed")
++    original = getattr(cls,"_task3_original_sparse_impl",None)
++    native_path = vllm_root / "models/deepseek_v4/nvidia/flashinfer_sparse.py"
++    if (original is None
++            or getattr(original,"__module__",None) != "vllm.models.deepseek_v4.nvidia.flashinfer_sparse"
++            or Path(original.__code__.co_filename).resolve() != native_path):
++        raise RuntimeError("Zero-query sparse original dispatcher identity changed")
++    return {"module":module_name,"source":str(expected),"sha256":expected_hash,
++            "installed":True,"class_method_identity_verified":True,
++            "native_original_identity_verified":True}
++
+ def install(worker):
+     global _STATE
+     if _STATE is not None: raise RuntimeError("Fresh worker required; no hot switch")
+@@ -124,7 +158,6 @@
+     from vllm.v1.worker.gpu import cudagraph_utils as cg, model_runner as mr
+     from vllm.v1.worker.gpu.attn_utils import get_varlen_cudagraph_unsupported_backend
+     from vllm.model_executor.layers.fused_moe import b12x
+-    from dbo_varlen_research import zero_query_nightly
+     from vllm.models.deepseek_v4.nvidia import flashinfer_sparse
+     config=worker.vllm_config
+     root=Path(vllm.__file__).resolve().parent
+@@ -136,8 +169,8 @@
+         raise RuntimeError("Native adaptive state must remain absent")
+     if not getattr(b12x.B12xExperts,"_task3_ep_research_v2",False):
+         raise RuntimeError("Task3 B12X EP v2 must be installed first")
+-    if flashinfer_sparse.DeepseekV4FlashInferSM120Attention._forward_sparse_impl is not zero_query_nightly.forward_sparse_nonempty:
+-        raise RuntimeError("Reviewed zero-query sparse correction must be installed first")
++    zero_query = validate_zero_query_dispatch(
++        flashinfer_sparse.DeepseekV4FlashInferSM120Attention,root)
+     tp,dp,ep=get_tp_group(),get_dp_group(),get_ep_group()
+     if (tp.world_size,dp.world_size,ep.world_size)!=(1,4,4) or ep.rank_in_group!=dp.rank_in_group:
+         raise RuntimeError("EP expert ownership must align with rank-local DP attention")
+@@ -188,7 +221,7 @@
+     cg.ModelCudaGraphManager.capture=capture
+     mr.GPUModelRunner.prepare_inputs=patched_inputs
+     _STATE={"installed":True,"profile":PROFILE,"source_hashes":hashes,
+-            "lifecycle":lifecycle,"dp_rank":dp.rank_in_group,
++            "lifecycle":lifecycle,"dp_rank":dp.rank_in_group,"zero_query":zero_query,
+             "target":"native token-keyed FULL graph grid up to 128, query bound 4",
+             "indexer":"device-QSL metadata, persistent zero-query dummy, bounded varlen scatter",
+             "draft":"native DSpark fixed K3 DFlash graphs, unchanged",

@@ -1,0 +1,46 @@
+[task4-fc2-metadata] {"active": true, "candidate_manifest_sha256": "89211ffd6f45ad81c3853e2a8dbd41d43ffa0eb033fbf6797c39c68c359e03ef", "captured_graph_hot_switch": false, "compile_closure_digest": "898e550b4813d697c0d696542719ac48d86e0d16cfb9e538efe26b7f3e40ffaa", "compiler_modules": ["packed_fp8_transport_research.fused.packet_impl.b12x_compile", "moe_fp8_packet_regquant_20261114.packet_impl.b12x_compile", "b12x._lib.compiler.compile"], "data_parallel_rank": 2, "end_to_end_gain": null, "factory_modules": ["b12x.moe._shared.kernels.w4a8_phase2", "b12x.moe._shared.kernels.dynamic", "packed_fp8_transport_research.fused.packet_dynamic", "moe_fp8_packet_regquant_20261114.packet_dynamic"], "gate": "/home/zoujiarui/aiinfra/task4/results/CPU-FIXTURE-NOT-GPU-FC2.json", "gate_sha256": "311f4d0de44232b3e6c70e01d455891deb0500c75111913edf8bb19d6080fae2", "generation": null, "manifest_sha256": "2dc679d01721f885a0c72090b4ca37ed1c5c2466bef601bee0134e1b74b45673", "model_correctness": "pending", "parent_fc1_stats": {"compile_calls": 3, "compute_shapes": {"(64, 64, 2)": 3}}, "pid": 2290102, "stats": {"compile_calls": 1, "compile_shape_fallback_calls": 2, "compute_shapes": {"(64, 64, 2, True)": 1}, "factory_candidate_calls": 5, "factory_fallback_calls": 3}}
+{
+  "status": "CPU_fake_composition_passed",
+  "GPU_used": false,
+  "CUDA_imported": false,
+  "synthetic_gate_fixtures": "in-memory ONLY; not files and not actual GPU evidence",
+  "checks": [
+    "actual_FC1_installer_bound_regquant",
+    "actual_FC2_installer_bound_all_factories",
+    "actual_final_compiler_identity",
+    "supported_factory_candidate",
+    "trellis_factory_parent",
+    "direct_factory_parent",
+    "N64_factory_parent",
+    "combined_compile_executed",
+    "combined_cache_key_FC1_and_FC2",
+    "FC1_stats_increment_under_FC2",
+    "unsupported_shape_declines_parent",
+    "unsupported_dtype_declines_parent",
+    "missing_explicit_key_rejected",
+    "gate_rejects_incomplete",
+    "gate_rejects_not_completed",
+    "gate_rejects_wrong_experts",
+    "gate_rejects_bad_guards",
+    "gate_rejects_stale_source",
+    "reject_loaded_worker",
+    "reject_loaded_worker",
+    "extension_parent_then_FC2",
+    "extension_preserves_parent_status"
+  ],
+  "FC1_stats": {
+    "compile_calls": 3,
+    "compute_shapes": {
+      "(64, 64, 2)": 3
+    }
+  },
+  "FC2_stats": {
+    "factory_candidate_calls": 5,
+    "factory_fallback_calls": 3,
+    "compile_shape_fallback_calls": 2,
+    "compile_calls": 1,
+    "compute_shapes": {
+      "(64, 64, 2, True)": 1
+    }
+  }
+}

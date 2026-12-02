@@ -1,0 +1,37 @@
+Restoring tested configuration
+{"stopped": "partial-prefill-001", "pid": 3561606, "authorized_gpu_set_free": true, "record": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/records/partial-prefill-001-stop-1795802993629753444.json"}
+{"pid": 3574412, "run": "cohort10s-selected-001", "gpu_ids": [0, 1, 2, 3], "model_port": 18011, "utc": "2026-11-27T18:10:04.189588+00:00", "config": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/cohort10s-selected-001.json", "log": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/cohort10s-selected-001/service.log"}
+Waiting for health and confirmation benchmark
+service ready; starting official C64
+{"phase": "submitted", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "service": "cohort10s-selected-001"}
+{"utc": "2026-11-27T18:15:39.394099+00:00", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 30.031333621, "inflight": 64, "requests_finished": 51, "requests_ok": 0}}
+{"utc": "2026-11-27T18:16:10.209276+00:00", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 61.06267139, "inflight": 64, "requests_finished": 125, "requests_ok": 10}}
+{"utc": "2026-11-27T18:16:41.012039+00:00", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 92.095770149, "inflight": 64, "requests_finished": 194, "requests_ok": 79}}
+{"utc": "2026-11-27T18:17:11.865540+00:00", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 123.131062848, "inflight": 64, "requests_finished": 274, "requests_ok": 159}}
+{"utc": "2026-11-27T18:17:42.693184+00:00", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 153.162751348, "inflight": 52, "requests_finished": 359, "requests_ok": 244}}
+{"utc": "2026-11-27T18:17:55.997512+00:00", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 166.17732734, "inflight": 0, "requests_finished": 411, "requests_ok": 296, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "4f79dd999ec34a22ad06f39a4e37d18f", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/cohort10s-selected-001/synthetic-c64-01", "artifacts": 8}
+confirmation controller returned 0
+{
+  "service": "cohort10s-selected-001",
+  "round": "synthetic-c64-01",
+  "job": "4f79dd999ec34a22ad06f39a4e37d18f",
+  "window_tps": 2227.125,
+  "complete_tps": 2239.2316415934497,
+  "ok": 296,
+  "err": 0,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 3129.614187905405,
+  "ttft_p95_ms": 5583.758355000001,
+  "tpot_mean_ms": 20.509477378497262,
+  "e2e_p95_s": 29.84700402175,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}

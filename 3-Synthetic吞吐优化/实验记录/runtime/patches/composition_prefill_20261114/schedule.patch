@@ -1,0 +1,60 @@
+--- native_schedule
++++ composition_schedule
+@@ -24,7 +24,8 @@
+ 
+     req_to_new_blocks: dict[str, KVCacheBlocks] = {}
+     num_scheduled_tokens: dict[str, int] = {}
+-    token_budget = self.max_num_scheduled_tokens
++    _task3_plan = self._task3_planner.plan(self)
++    token_budget = _task3_plan.token_budget
+     spec = self.vllm_config.speculative_config
+     draft_slots = spec.max_num_new_slots_for_drafting if spec is not None else 0
+     input_budget = self.scheduler_config.max_num_batched_tokens
+@@ -127,6 +128,7 @@
+         )
+         if 0 < long_prefill_token_threshold < num_new_tokens:
+             num_new_tokens = long_prefill_token_threshold
++        num_new_tokens = _task3_plan.limit(request, request.num_computed_tokens, num_new_tokens)
+         num_new_tokens = min(
+             num_new_tokens, token_budget, input_budget - draft_slots
+         )
+@@ -263,6 +265,7 @@
+                     drop_stale_output=self.requires_kv_delivery,
+                 )
+                 preempted_reqs.append(preempted_req)
++                _task3_plan.release(preempted_req.request_id)
+                 if preempted_req == request:
+                     # No more request to preempt. Cannot schedule this request.
+                     break
+@@ -287,6 +290,7 @@
+         request_id = request.request_id
+         req_to_new_blocks[request_id] = new_blocks
+         num_scheduled_tokens[request_id] = num_new_tokens
++        _task3_plan.commit(request, request.num_computed_tokens, num_new_tokens)
+         token_budget -= num_new_tokens
+         input_budget -= num_new_tokens + draft_slots
+         req_index += 1
+@@ -678,6 +682,9 @@
+                     # we can stop the scheduling here.
+                     break
+ 
++                num_new_tokens = _task3_plan.limit(request, num_computed_tokens, num_new_tokens)
++                if num_new_tokens <= 0:
++                    break
+                 num_new_tokens = min(num_new_tokens, request_token_budget)
+                 assert num_new_tokens > 0
+ 
+@@ -911,6 +918,7 @@
+                 request_id
+             )
+             num_scheduled_tokens[request_id] = num_new_tokens
++            _task3_plan.commit(request, num_computed_tokens, num_new_tokens)
+             token_budget -= num_new_tokens
+             input_budget -= num_new_tokens + draft_slots
+             request.status = RequestStatus.RUNNING
+@@ -1106,4 +1114,5 @@
+ 
+     with record_function_or_nullcontext("schedule: update_after_schedule"):
+         self._update_after_schedule(scheduler_output)
++    self._task3_observe(_task3_plan, scheduler_output)
+     return scheduler_output

@@ -1,0 +1,12 @@
+{
+  "id": "deepgemm-local-shard-gate-002",
+  "raw_numeric_screen_passed": true,
+  "independent_same_precision_qualification": false,
+  "reason": [
+    "B12X oracle omits tactic-dependent intermediate/route BF16 accumulation boundaries",
+    "invalid sampled oracle skipped all-no-local rows; whole-output zero and finite assertions absent"
+  ],
+  "raw_results_unchanged": true,
+  "performance_screen_negative": true,
+  "action": "Do not integrate. Preserve raw records and downgrade correctness claim; DeepGEMM source recipe supported but sampled gate incomplete."
+}

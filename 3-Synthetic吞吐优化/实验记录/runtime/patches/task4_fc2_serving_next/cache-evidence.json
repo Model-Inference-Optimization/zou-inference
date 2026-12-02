@@ -1,0 +1,824 @@
+{
+  "status": "saved_source_and_cache_evidence_verified",
+  "GPU_used": false,
+  "activation_path": "/home/zoujiarui/aiinfra/task4/results/candidate-next-operators-20261121T092213Z-66d32168d14c/next-operator-activation.json",
+  "activation_sha256": "6a9bdc3843212905d17bb541afaa75a6ee6ea284b2130c0a2181e90f63dbb459",
+  "saved_fc2_stats": {
+    "factory_candidate_calls": 22,
+    "factory_fallback_calls": 0,
+    "compile_shape_fallback_calls": 20,
+    "compile_calls": 2,
+    "compute_shapes": {
+      "(64, 64, 2, False)": 2
+    }
+  },
+  "saved_fc1_stats": {
+    "compile_calls": 22,
+    "compute_shapes": {
+      "(64, 64, 2)": 6,
+      "(128, 64, 2)": 16
+    }
+  },
+  "cache_entries": [
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/runtime/cache/xdg/b12x/compile/9f/9face649ab767ea62096a6cb1bbc74a2cd9cc8d519a86a0a3224b1ccf925e7a6.json",
+      "sha256": "c751f19f074fa4f609b502e85997c5afa4514281fe04ff0d8f923b0f9fb79fa0",
+      "target_identity": {
+        "call": "task3_fusion_impl._DynamicMoEW4A8Launch.__call__",
+        "kind": "callable_instance",
+        "type": "task3_fusion_impl._DynamicMoEW4A8Launch"
+      },
+      "compile_spec": {
+        "facts": [
+          {
+            "facts": [
+              "legacy",
+              "integration.task3_fused_expert_map.dynamic",
+              1,
+              [
+                [
+                  "field",
+                  "arg0",
+                  "w4a8_mx"
+                ],
+                [
+                  "field",
+                  "arg1",
+                  "dynamic"
+                ],
+                [
+                  "field",
+                  "arg2",
+                  64
+                ],
+                [
+                  "field",
+                  "arg3",
+                  4096
+                ],
+                [
+                  "field",
+                  "arg4",
+                  2048
+                ],
+                [
+                  "field",
+                  "arg5",
+                  6
+                ],
+                [
+                  "field",
+                  "arg6",
+                  [
+                    64,
+                    128
+                  ]
+                ],
+                [
+                  "field",
+                  "arg7",
+                  [
+                    "repr",
+                    "torch",
+                    "dtype",
+                    "torch.int32"
+                  ]
+                ],
+                [
+                  "field",
+                  "arg8",
+                  true
+                ],
+                [
+                  "field",
+                  "arg9",
+                  "silu"
+                ],
+                [
+                  "field",
+                  "arg10",
+                  10.0
+                ],
+                [
+                  "field",
+                  "arg11",
+                  1.0
+                ],
+                [
+                  "field",
+                  "arg12",
+                  0.0
+                ],
+                [
+                  "field",
+                  "arg13",
+                  false
+                ],
+                [
+                  "field",
+                  "arg14",
+                  true
+                ],
+                [
+                  "field",
+                  "arg15",
+                  false
+                ],
+                [
+                  "field",
+                  "arg16",
+                  false
+                ],
+                [
+                  "field",
+                  "arg17",
+                  false
+                ],
+                [
+                  "field",
+                  "arg18",
+                  false
+                ],
+                [
+                  "field",
+                  "arg19",
+                  "materialized_queue"
+                ],
+                [
+                  "field",
+                  "arg20",
+                  true
+                ],
+                [
+                  "field",
+                  "arg21",
+                  false
+                ],
+                [
+                  "field",
+                  "arg22",
+                  false
+                ],
+                [
+                  "field",
+                  "arg23",
+                  false
+                ],
+                [
+                  "field",
+                  "arg24",
+                  true
+                ],
+                [
+                  "field",
+                  "arg25",
+                  0
+                ],
+                [
+                  "field",
+                  "arg26",
+                  false
+                ]
+              ]
+            ],
+            "kernel": "integration.task3_fused_expert_map.dynamic",
+            "version": 1
+          },
+          "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+          "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+          "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e"
+        ],
+        "kernel": "task4.fc1.schedule.frontend",
+        "version": 2
+      },
+      "has_fc2_candidate": false,
+      "has_fc2_parent": true,
+      "has_fc1_candidate": true,
+      "launch_metadata": {
+        "launch_dynamic_smem_bytes": {
+          "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2": [
+            34816
+          ],
+          "kernel_cutlass_kernel_task3_silu_mappedMoEDynamicKernelSilu_object_at__tensorptrbf16gmemalign16o409640961_tensorptri32gmemo1_tensorptri32gmemo1_tensorptrf32gmemo1_tensorptri8gmemalign16o1_0": [
+            61440
+          ],
+          "kernel_cutlass_kernel_task4_fc1_schedulepaired_compact_aW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tenso_1": [
+            27648
+          ]
+        },
+        "source": "cutlass-final-llvm-launch-config-field-2",
+        "status": "exact"
+      },
+      "FC2_compile_closure_key": false
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/runtime/cache/xdg/b12x/compile/22/229832b9ae4523080c87a87166294c377624b04185247160311b78157ffdb817.json",
+      "sha256": "2413dd4610a2f2aecc1e9a9566dffd67c89f1e2c8b44695d4c50fd421eec0fd1",
+      "target_identity": {
+        "call": "task3_fp8_impl._DynamicMoEW4A8Launch.__call__",
+        "kind": "callable_instance",
+        "type": "task3_fp8_impl._DynamicMoEW4A8Launch"
+      },
+      "compile_spec": {
+        "facts": [
+          {
+            "facts": [
+              "legacy",
+              "integration.task3_agrs_prequant_fp8.dynamic",
+              1,
+              [
+                [
+                  "field",
+                  "arg0",
+                  "w4a8_mx"
+                ],
+                [
+                  "field",
+                  "arg1",
+                  "dynamic"
+                ],
+                [
+                  "field",
+                  "arg2",
+                  64
+                ],
+                [
+                  "field",
+                  "arg3",
+                  4096
+                ],
+                [
+                  "field",
+                  "arg4",
+                  2048
+                ],
+                [
+                  "field",
+                  "arg5",
+                  6
+                ],
+                [
+                  "field",
+                  "arg6",
+                  [
+                    64,
+                    128
+                  ]
+                ],
+                [
+                  "field",
+                  "arg7",
+                  [
+                    "repr",
+                    "torch",
+                    "dtype",
+                    "torch.int64"
+                  ]
+                ],
+                [
+                  "field",
+                  "arg8",
+                  true
+                ],
+                [
+                  "field",
+                  "arg9",
+                  "silu"
+                ],
+                [
+                  "field",
+                  "arg10",
+                  10.0
+                ],
+                [
+                  "field",
+                  "arg11",
+                  1.0
+                ],
+                [
+                  "field",
+                  "arg12",
+                  0.0
+                ],
+                [
+                  "field",
+                  "arg13",
+                  false
+                ],
+                [
+                  "field",
+                  "arg14",
+                  true
+                ],
+                [
+                  "field",
+                  "arg15",
+                  false
+                ],
+                [
+                  "field",
+                  "arg16",
+                  false
+                ],
+                [
+                  "field",
+                  "arg17",
+                  false
+                ],
+                [
+                  "field",
+                  "arg18",
+                  false
+                ],
+                [
+                  "field",
+                  "arg19",
+                  "materialized_queue"
+                ],
+                [
+                  "field",
+                  "arg20",
+                  true
+                ],
+                [
+                  "field",
+                  "arg21",
+                  false
+                ],
+                [
+                  "field",
+                  "arg22",
+                  false
+                ],
+                [
+                  "field",
+                  "arg23",
+                  false
+                ],
+                [
+                  "field",
+                  "arg24",
+                  true
+                ],
+                [
+                  "field",
+                  "arg25",
+                  0
+                ],
+                [
+                  "field",
+                  "arg26",
+                  false
+                ]
+              ]
+            ],
+            "kernel": "integration.task3_agrs_prequant_fp8.dynamic",
+            "version": 1
+          },
+          "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+          "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+          "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e"
+        ],
+        "kernel": "task4.fc1.schedule.frontend",
+        "version": 2
+      },
+      "has_fc2_candidate": false,
+      "has_fc2_parent": true,
+      "has_fc1_candidate": true,
+      "launch_metadata": {
+        "launch_dynamic_smem_bytes": {
+          "kernel_cutlass_kernel_b12xmoe_sharedkernelsw4a8_phase2W4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041__2": [
+            34816
+          ],
+          "kernel_cutlass_kernel_task3_fp8_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409640961_tensorptri8gmemalign16o1281281_tensorptri64gmemo1_tensorptri32gmemo1_tensorptrf32gmemo_0": [
+            61440
+          ],
+          "kernel_cutlass_kernel_task4_fc1_schedulepaired_compact_aW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tenso_1": [
+            27648
+          ]
+        },
+        "source": "cutlass-final-llvm-launch-config-field-2",
+        "status": "exact"
+      },
+      "FC2_compile_closure_key": false
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/runtime/cache/xdg/b12x/compile/cf/cf19bc7cc1c06174a52e624eabcedf6ed1564667c75b5788c86019ae23298446.json",
+      "sha256": "9478cc7564b4e4099380e9d7339b3ea67a381428dacba5f05472650d5cd6949c",
+      "target_identity": {
+        "call": "packed_fp8_transport_research.fused.packet_impl._DynamicMoEW4A8Launch.__call__",
+        "kind": "callable_instance",
+        "type": "packed_fp8_transport_research.fused.packet_impl._DynamicMoEW4A8Launch"
+      },
+      "compile_spec": {
+        "facts": [
+          {
+            "facts": [
+              {
+                "facts": [
+                  "legacy",
+                  "integration.task3_agrs_packet_strided.dynamic",
+                  1,
+                  [
+                    [
+                      "field",
+                      "arg0",
+                      "packet-strided-v1"
+                    ],
+                    [
+                      "field",
+                      "arg1",
+                      "w4a8_mx"
+                    ],
+                    [
+                      "field",
+                      "arg2",
+                      "dynamic"
+                    ],
+                    [
+                      "field",
+                      "arg3",
+                      64
+                    ],
+                    [
+                      "field",
+                      "arg4",
+                      4096
+                    ],
+                    [
+                      "field",
+                      "arg5",
+                      2048
+                    ],
+                    [
+                      "field",
+                      "arg6",
+                      6
+                    ],
+                    [
+                      "field",
+                      "arg7",
+                      [
+                        64,
+                        128
+                      ]
+                    ],
+                    [
+                      "field",
+                      "arg8",
+                      [
+                        "repr",
+                        "torch",
+                        "dtype",
+                        "torch.int64"
+                      ]
+                    ],
+                    [
+                      "field",
+                      "arg9",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg10",
+                      "silu"
+                    ],
+                    [
+                      "field",
+                      "arg11",
+                      10.0
+                    ],
+                    [
+                      "field",
+                      "arg12",
+                      1.0
+                    ],
+                    [
+                      "field",
+                      "arg13",
+                      0.0
+                    ],
+                    [
+                      "field",
+                      "arg14",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg15",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg16",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg17",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg18",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg19",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg20",
+                      "materialized_queue"
+                    ],
+                    [
+                      "field",
+                      "arg21",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg22",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg23",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg24",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg25",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg26",
+                      0
+                    ],
+                    [
+                      "field",
+                      "arg27",
+                      false
+                    ]
+                  ]
+                ],
+                "kernel": "integration.task3_agrs_packet_strided.dynamic",
+                "version": 1
+              },
+              "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+              4096,
+              2048,
+              64,
+              "Float32-route-down-global",
+              "BF16-output"
+            ],
+            "kernel": "task4.fc2.metadata.frontend",
+            "version": 1
+          },
+          "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+          "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+          "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e"
+        ],
+        "kernel": "task4.fc1.schedule.frontend",
+        "version": 2
+      },
+      "has_fc2_candidate": true,
+      "has_fc2_parent": false,
+      "has_fc1_candidate": true,
+      "launch_metadata": {
+        "launch_dynamic_smem_bytes": {
+          "kernel_cutlass_kernel_packed_fp8_transport_researchfusedpacket_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409643041_tensorptri8gmemalign16o12843041_tensorptri64gmemo65381__0": [
+            61440
+          ],
+          "kernel_cutlass_kernel_task4_fc1_schedulepaired_compact_aW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tenso_1": [
+            27648
+          ],
+          "kernel_cutlass_kernel_task4_fc2_metadatacandidateW4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041_tenso_2": [
+            34816
+          ]
+        },
+        "source": "cutlass-final-llvm-launch-config-field-2",
+        "status": "exact"
+      },
+      "FC2_compile_closure_key": true
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/runtime/cache/xdg/b12x/compile/3e/3e3f022787cfbab9087e4053638008ed075a01fefe07283cb3a663b3554e1cea.json",
+      "sha256": "a1024deeaa4bdb24071652b5452ba1df99a2662c677204b65a2a25528f01c44b",
+      "target_identity": {
+        "call": "packed_fp8_transport_research.fused.packet_impl._DynamicMoEW4A8Launch.__call__",
+        "kind": "callable_instance",
+        "type": "packed_fp8_transport_research.fused.packet_impl._DynamicMoEW4A8Launch"
+      },
+      "compile_spec": {
+        "facts": [
+          {
+            "facts": [
+              {
+                "facts": [
+                  "legacy",
+                  "integration.task3_agrs_packet_strided.dynamic",
+                  1,
+                  [
+                    [
+                      "field",
+                      "arg0",
+                      "packet-strided-v1"
+                    ],
+                    [
+                      "field",
+                      "arg1",
+                      "w4a8_mx"
+                    ],
+                    [
+                      "field",
+                      "arg2",
+                      "dynamic"
+                    ],
+                    [
+                      "field",
+                      "arg3",
+                      64
+                    ],
+                    [
+                      "field",
+                      "arg4",
+                      4096
+                    ],
+                    [
+                      "field",
+                      "arg5",
+                      2048
+                    ],
+                    [
+                      "field",
+                      "arg6",
+                      6
+                    ],
+                    [
+                      "field",
+                      "arg7",
+                      [
+                        64,
+                        128
+                      ]
+                    ],
+                    [
+                      "field",
+                      "arg8",
+                      [
+                        "repr",
+                        "torch",
+                        "dtype",
+                        "torch.int64"
+                      ]
+                    ],
+                    [
+                      "field",
+                      "arg9",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg10",
+                      "silu"
+                    ],
+                    [
+                      "field",
+                      "arg11",
+                      10.0
+                    ],
+                    [
+                      "field",
+                      "arg12",
+                      1.0
+                    ],
+                    [
+                      "field",
+                      "arg13",
+                      0.0
+                    ],
+                    [
+                      "field",
+                      "arg14",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg15",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg16",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg17",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg18",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg19",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg20",
+                      "materialized_queue"
+                    ],
+                    [
+                      "field",
+                      "arg21",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg22",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg23",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg24",
+                      false
+                    ],
+                    [
+                      "field",
+                      "arg25",
+                      true
+                    ],
+                    [
+                      "field",
+                      "arg26",
+                      0
+                    ],
+                    [
+                      "field",
+                      "arg27",
+                      false
+                    ]
+                  ]
+                ],
+                "kernel": "integration.task3_agrs_packet_strided.dynamic",
+                "version": 1
+              },
+              "93d49d33d27c8f364f6c322585c3e35bf89c178c0defcca8480d2886ebb0e4e1",
+              4096,
+              2048,
+              64,
+              "Float32-route-down-global",
+              "BF16-output"
+            ],
+            "kernel": "task4.fc2.metadata.frontend",
+            "version": 1
+          },
+          "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+          "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+          "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e"
+        ],
+        "kernel": "task4.fc1.schedule.frontend",
+        "version": 2
+      },
+      "has_fc2_candidate": true,
+      "has_fc2_parent": false,
+      "has_fc1_candidate": true,
+      "launch_metadata": {
+        "launch_dynamic_smem_bytes": {
+          "kernel_cutlass_kernel_packed_fp8_transport_researchfusedpacket_siluMoEDynamicKernelSilu_object_at__tensorptri8gmemalign16o409643041_tensorptri8gmemalign16o12843041_tensorptri64gmemo65381__0": [
+            61440
+          ],
+          "kernel_cutlass_kernel_task4_fc1_schedulepaired_compact_aW4A8MaterializedPhase1Kernel_object_at__tensorptri32gmemalign16o1_tensorptri8gmemalign16o1_tensorptri32gmemalign16o1342177281_tenso_1": [
+            27648
+          ],
+          "kernel_cutlass_kernel_task4_fc2_metadatacandidateW4A8MaterializedPhase2Kernel_object_at__tensorptri32gmemalign16o1_tensorptri32gmemalign16o671088641_tensorptri32gmemalign16o41943041_tenso_2": [
+            34816
+          ]
+        },
+        "source": "cutlass-final-llvm-launch-config-field-2",
+        "status": "exact"
+      },
+      "FC2_compile_closure_key": true
+    }
+  ],
+  "conclusion": "Both excluded aliases have actual external phase2 parent symbols in saved native H4096/I2048/E64 compile manifests. The old module guard is a false negative for these reviewed supported contexts.",
+  "limits": "Cache records are shared across ranks and generations; they do not count current DP0 calls.20/22 fallback includes inert phase2 objects for nonsplit frontends; do not call all20 missed executions or infer runtime sourceM workload mix. No runtime timing gain is established."
+}

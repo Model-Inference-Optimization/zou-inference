@@ -1,0 +1,168 @@
+{
+  "passed": false,
+  "physical_gpu": 0,
+  "error_type": "NameError",
+  "error": "name 'PAD_SLOT_ID' is not defined",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dspark_context/gpu_gate.py\", line 263, in run\n    result=_run(worker,generations=generations,_progress=progress)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_dspark_context/gpu_gate.py\", line 172, in _run\n    native['_prepare_graph_replay'](ref,batch,reqs,None,aux,rejects,False)\n  File \"/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/worker/gpu/spec_decode/dflash/speculator.py\", line 242, in _prepare_graph_replay\n    PAD_SLOT_ID\nNameError: name 'PAD_SLOT_ID' is not defined\n",
+  "partial": {
+    "actual_cache_descriptors": {
+      "physical_gpu": 0,
+      "pid": 1022558,
+      "dp_rank": 0,
+      "layers": [
+        {
+          "layer": 0,
+          "cache": {
+            "dtype": "torch.uint8",
+            "shape": [
+              30317,
+              64,
+              584
+            ],
+            "stride": [
+              1002240,
+              584,
+              1
+            ],
+            "device": "cuda:0",
+            "numel": 1133128192,
+            "element_size": 1,
+            "storage_offset": 786240,
+            "is_contiguous": false,
+            "data_ptr": 434027364160
+          },
+          "block_size": 64,
+          "head_dim": 512,
+          "n_local_heads": 64,
+          "padded_heads": 64,
+          "window": 128,
+          "compress_ratio": 1,
+          "prefix": "model.layers.43.attn.swa_cache",
+          "cache_dtype": "torch.uint8",
+          "packed_bytes_per_token": 584,
+          "packed_page_alignment": 576,
+          "packed_block_stride_alignment": null
+        },
+        {
+          "layer": 1,
+          "cache": {
+            "dtype": "torch.uint8",
+            "shape": [
+              30317,
+              64,
+              584
+            ],
+            "stride": [
+              1002240,
+              584,
+              1
+            ],
+            "device": "cuda:0",
+            "numel": 1133128192,
+            "element_size": 1,
+            "storage_offset": 823680,
+            "is_contiguous": false,
+            "data_ptr": 434027401600
+          },
+          "block_size": 64,
+          "head_dim": 512,
+          "n_local_heads": 64,
+          "padded_heads": 64,
+          "window": 128,
+          "compress_ratio": 1,
+          "prefix": "model.layers.44.attn.swa_cache",
+          "cache_dtype": "torch.uint8",
+          "packed_bytes_per_token": 584,
+          "packed_page_alignment": 576,
+          "packed_block_stride_alignment": null
+        },
+        {
+          "layer": 2,
+          "cache": {
+            "dtype": "torch.uint8",
+            "shape": [
+              30317,
+              64,
+              584
+            ],
+            "stride": [
+              1002240,
+              584,
+              1
+            ],
+            "device": "cuda:0",
+            "numel": 1133128192,
+            "element_size": 1,
+            "storage_offset": 823680,
+            "is_contiguous": false,
+            "data_ptr": 434027401600
+          },
+          "block_size": 64,
+          "head_dim": 512,
+          "n_local_heads": 64,
+          "padded_heads": 64,
+          "window": 128,
+          "compress_ratio": 1,
+          "prefix": "model.layers.45.attn.swa_cache",
+          "cache_dtype": "torch.uint8",
+          "packed_bytes_per_token": 584,
+          "packed_page_alignment": 576,
+          "packed_block_stride_alignment": null
+        }
+      ],
+      "hidden_states": {
+        "dtype": "torch.bfloat16",
+        "shape": [
+          8576,
+          4096
+        ],
+        "stride": [
+          4096,
+          1
+        ],
+        "device": "cuda:0",
+        "numel": 35127296,
+        "element_size": 2,
+        "storage_offset": 0,
+        "is_contiguous": true,
+        "data_ptr": 139385244745728
+      },
+      "context_slots": {
+        "dtype": "torch.int64",
+        "shape": [
+          2,
+          8576
+        ],
+        "stride": [
+          8576,
+          1
+        ],
+        "device": "cuda:0",
+        "numel": 17152,
+        "element_size": 8,
+        "storage_offset": 0,
+        "is_contiguous": true,
+        "data_ptr": 469254537216
+      },
+      "layer_group_idx": [
+        1,
+        0,
+        1
+      ],
+      "draft_kv_cache_group_ids": [
+        0,
+        1
+      ],
+      "num_speculative_steps": 4,
+      "num_query_per_req": 4,
+      "native_graph_context_rows": 5,
+      "metadata_only": true,
+      "cuda_synchronized": false,
+      "production_mutation": false
+    },
+    "cases": []
+  },
+  "source_sha256": "ae14e43a93f5f3f4a9b1b35052ad0aa66a936d2cefe968aba76b52a8a9ef29cb",
+  "rank_evidence": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-projection-gate-002/rank0.json",
+  "model_quality_established": false
+}

@@ -1,0 +1,41 @@
+{
+  "pid": 3788795,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--rdzv-backend",
+    "c10d",
+    "--rdzv-endpoint",
+    "127.0.0.1:29621",
+    "--rdzv-id",
+    "pciers004",
+    "--nproc-per-node",
+    "4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/pcie_rs_gate_entry_v2.py",
+    "--output-dir",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pcie-rs-gate-004",
+    "--no-tune",
+    "--repeat",
+    "20",
+    "--warmup",
+    "5"
+  ],
+  "source_sha256": "7a36cc633c55ad1befe6416d768fdcd599a12d0a511862cde9df4a00e18ca987",
+  "frozen_candidate": {
+    "source-manifest.json": "ecb726d0702f19888ec21b1bd5117e005541ecdbcc64368e5ea882cb61129de9",
+    "README.md": "bbb81696f6ebc06bc27cc841e62bb7725c438c5633e1116bf8bb90e82fcfb282",
+    "cpu-evidence.json": "5d96fecb222619c12f173469ae5b589ac80ac7351d438df2432a5246205170a5",
+    "contract.py": "684c7ff748db43cda82687d5a61b2fca1a46091ac72653b9f138655869022847",
+    "verify_cpu.py": "8700965f8b1c7122d2c4f6dabacdbf9de6f0093b71941285643a536195a481ce",
+    "gate.py": "f8c05398a0c2cb6d138a3d46a47f6d72e0af64a440f042d8d8d15e027adce105"
+  },
+  "classification": "Preserve all numerical failures; timings remain diagnostic if gate fails"
+}

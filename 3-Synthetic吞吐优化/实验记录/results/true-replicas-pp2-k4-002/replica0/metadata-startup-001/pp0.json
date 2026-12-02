@@ -1,0 +1,1010 @@
+{
+  "UTC": "2026-11-29T13:03:26.693524+00:00",
+  "pid": 1234246,
+  "replica": 0,
+  "physical_gpu": 0,
+  "logical_gpu": 0,
+  "pp_rank": 0,
+  "configured": {
+    "pp": 2,
+    "dp": 1,
+    "tp": 1,
+    "EP": false
+  },
+  "target": {
+    "class": "vllm.models.deepseek_v4.nvidia.model.DeepseekV4ForCausalLM",
+    "start_layer": 0,
+    "end_layer": 23,
+    "num_layers": 43,
+    "aux": [
+      41,
+      42,
+      43
+    ],
+    "unique_parameter_and_prepared_storage_bytes": 79293474172,
+    "backends": [
+      {
+        "name": "model.layers.0.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.1.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.2.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.3.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.4.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.5.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.6.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.7.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.8.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.9.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.10.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.11.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.12.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.13.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.14.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.15.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.16.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.17.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.18.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.19.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.20.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.21.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      },
+      {
+        "name": "model.layers.22.ffn.experts.routed_experts",
+        "class": "vllm.model_executor.layers.fused_moe.b12x.B12xExperts",
+        "quant_mode": "w4a8_mx",
+        "source_format": "fp4_e8m0_k32",
+        "parallel": {
+          "tp_size": 1,
+          "dp_size": 1,
+          "ep_size": 1,
+          "use_ep": false
+        },
+        "prepared": [
+          {
+            "name": "w1_fp4",
+            "shape": [
+              256,
+              16,
+              32,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 2147483648,
+            "dtype": "torch.int32"
+          },
+          {
+            "name": "w2_fp4",
+            "shape": [
+              256,
+              16,
+              16,
+              4,
+              8,
+              32,
+              4
+            ],
+            "bytes": 1073741824,
+            "dtype": "torch.int32"
+          }
+        ]
+      }
+    ]
+  },
+  "draft": null,
+  "available_KV_bytes": 10640207545,
+  "loaded_model_bytes": 83964125184,
+  "allocated_bytes": 85613145600,
+  "reserved_bytes": 86073409536,
+  "graphs": {
+    "mode": "FULL_DECODE_ONLY",
+    "captured": true
+  },
+  "kv_pool": {
+    "bytes_per_block": 524160,
+    "committed_blocks": 13344,
+    "physical_bytes": 6996099072
+  },
+  "no_cross_replica_process_group": true,
+  "metadata_only": true
+}

@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-21T07:44:07.586402+00:00",
+  "source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+  "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+  "derived_paired_source": "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_fc1_mainloop/paired_k128.py",
+  "derived_paired_sha256": "c8ace9389d6b5b77c114e18cb4d3adb0b741f3883ae84f6a3eeec1e7e535fe52",
+  "variants": {
+    "compact_a.py": "9d0854c15a9d4f7a538973cfd7a4b386bf59d38552b6855852a9139016b004a9",
+    "paired_compact_a.py": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+    "paired_compact_a_cta3.py": "72952cd542195770c317cb7b68af3955ea9e133c67f8c05a7f73e077cd27fbeb"
+  },
+  "GPU_tested": false,
+  "active": false,
+  "intent": "Remove half-empty A shared rows with bijective 4-vector XOR; preserve MMA operand bits and accumulation order; combine paired loop and higher occupancy",
+  "helper_source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/register_quant.py",
+  "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+  "gate_sources": {
+    "gate_gpu.py": "427abcdc7fd908796fc0e5478716d02839eaa0de7c0d51c471f533970ec6ada7",
+    "gate_launch.py": "25562fe1150c8272fcc28bdb4e3773e76a4e8881a07681aa89964b35a2d381be",
+    "run_screen.py": "515057a7fb162c7dea51ef97d0b0b09e672057715de111246461bcc77a654381",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verify_cpu.py": "f3d51e79bf7434cfb9275437f9ca5312c22b9f294cf910b305737b5363638fcb"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "physical_gpu": 0,
+  "pid": 1022558,
+  "dp_rank": 0,
+  "layers": [
+    {
+      "layer": 0,
+      "cache": {
+        "dtype": "torch.uint8",
+        "shape": [
+          30317,
+          64,
+          584
+        ],
+        "stride": [
+          1002240,
+          584,
+          1
+        ],
+        "device": "cuda:0",
+        "numel": 1133128192,
+        "element_size": 1,
+        "storage_offset": 786240,
+        "is_contiguous": false,
+        "data_ptr": 434027364160
+      },
+      "block_size": 64,
+      "head_dim": 512,
+      "n_local_heads": 64,
+      "padded_heads": 64,
+      "window": 128,
+      "compress_ratio": 1,
+      "prefix": "model.layers.43.attn.swa_cache",
+      "cache_dtype": "torch.uint8",
+      "packed_bytes_per_token": 584,
+      "packed_page_alignment": 576,
+      "packed_block_stride_alignment": null
+    },
+    {
+      "layer": 1,
+      "cache": {
+        "dtype": "torch.uint8",
+        "shape": [
+          30317,
+          64,
+          584
+        ],
+        "stride": [
+          1002240,
+          584,
+          1
+        ],
+        "device": "cuda:0",
+        "numel": 1133128192,
+        "element_size": 1,
+        "storage_offset": 823680,
+        "is_contiguous": false,
+        "data_ptr": 434027401600
+      },
+      "block_size": 64,
+      "head_dim": 512,
+      "n_local_heads": 64,
+      "padded_heads": 64,
+      "window": 128,
+      "compress_ratio": 1,
+      "prefix": "model.layers.44.attn.swa_cache",
+      "cache_dtype": "torch.uint8",
+      "packed_bytes_per_token": 584,
+      "packed_page_alignment": 576,
+      "packed_block_stride_alignment": null
+    },
+    {
+      "layer": 2,
+      "cache": {
+        "dtype": "torch.uint8",
+        "shape": [
+          30317,
+          64,
+          584
+        ],
+        "stride": [
+          1002240,
+          584,
+          1
+        ],
+        "device": "cuda:0",
+        "numel": 1133128192,
+        "element_size": 1,
+        "storage_offset": 823680,
+        "is_contiguous": false,
+        "data_ptr": 434027401600
+      },
+      "block_size": 64,
+      "head_dim": 512,
+      "n_local_heads": 64,
+      "padded_heads": 64,
+      "window": 128,
+      "compress_ratio": 1,
+      "prefix": "model.layers.45.attn.swa_cache",
+      "cache_dtype": "torch.uint8",
+      "packed_bytes_per_token": 584,
+      "packed_page_alignment": 576,
+      "packed_block_stride_alignment": null
+    }
+  ],
+  "hidden_states": {
+    "dtype": "torch.bfloat16",
+    "shape": [
+      8576,
+      4096
+    ],
+    "stride": [
+      4096,
+      1
+    ],
+    "device": "cuda:0",
+    "numel": 35127296,
+    "element_size": 2,
+    "storage_offset": 0,
+    "is_contiguous": true,
+    "data_ptr": 139385244745728
+  },
+  "context_slots": {
+    "dtype": "torch.int64",
+    "shape": [
+      2,
+      8576
+    ],
+    "stride": [
+      8576,
+      1
+    ],
+    "device": "cuda:0",
+    "numel": 17152,
+    "element_size": 8,
+    "storage_offset": 0,
+    "is_contiguous": true,
+    "data_ptr": 469254537216
+  },
+  "layer_group_idx": [
+    1,
+    0,
+    1
+  ],
+  "draft_kv_cache_group_ids": [
+    0,
+    1
+  ],
+  "num_speculative_steps": 4,
+  "num_query_per_req": 4,
+  "native_graph_context_rows": 5,
+  "metadata_only": true,
+  "cuda_synchronized": false,
+  "production_mutation": false
+}

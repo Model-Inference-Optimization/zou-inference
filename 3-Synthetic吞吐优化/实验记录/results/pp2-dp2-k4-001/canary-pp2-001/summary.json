@@ -1,0 +1,53 @@
+{
+  "UTC": "2026-11-29T10:27:50.585439+00:00",
+  "passed_smoke": true,
+  "requests": 74,
+  "cases": [
+    {
+      "case": "short",
+      "requests": 1,
+      "elapsed": 1.024202570086345,
+      "errors": []
+    },
+    {
+      "case": "heterogeneous",
+      "requests": 8,
+      "elapsed": 6.808905414072797,
+      "errors": []
+    },
+    {
+      "case": "c64",
+      "requests": 64,
+      "elapsed": 19.336651662830263,
+      "errors": []
+    },
+    {
+      "case": "short-after",
+      "requests": 1,
+      "elapsed": 0.7339994879439473,
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "service_errors": [],
+  "forbidden_overlays": [],
+  "repeat": {
+    "tokens": {
+      "equal": false,
+      "common_prefix": 0,
+      "current_tokens": 64,
+      "reference_tokens": 64,
+      "first_difference": 0
+    },
+    "logprobs_equal": false
+  },
+  "baseline_compared": 74,
+  "baseline_token_exact_matches": 25,
+  "input_sha256": "f4a82ddaf449971643dcc59bec17cb08c4adc8f2778dc4c4e0967951059effe4",
+  "script_sha256": "5be2b5099e4fb83a207f939360c9bdcb6eddd47593377595bd8917d0d455db04",
+  "formal_benchmark": false,
+  "model_quality_established": false,
+  "draft_ids_qualified": false,
+  "actual_graph_dispatch_instrumented": false,
+  "interpretation": "Native PP2 chain/API/token/count/cache/metadata smoke. Exact repeats and prior-reference differences preserved; success or acceptance is not accuracy proof."
+}

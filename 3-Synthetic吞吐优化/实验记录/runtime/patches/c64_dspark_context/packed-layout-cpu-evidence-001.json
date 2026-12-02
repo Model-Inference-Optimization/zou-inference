@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "cuda_initialized": false,
+  "cases": [
+    {
+      "block_size": 32,
+      "physical_mapping_exact": true,
+      "fp8_bf16_ue8m0_decode_exact": true
+    },
+    {
+      "block_size": 64,
+      "physical_mapping_exact": true,
+      "fp8_bf16_ue8m0_decode_exact": true
+    },
+    {
+      "block_size": 128,
+      "physical_mapping_exact": true,
+      "fp8_bf16_ue8m0_decode_exact": true
+    },
+    {
+      "block_size": 256,
+      "physical_mapping_exact": true,
+      "fp8_bf16_ue8m0_decode_exact": true
+    }
+  ],
+  "source_sha256": "ed2d2223b925df5bbc6f97f8939aeed74ec50d86c8737966b8a3694ad3f8bbc2",
+  "limitation": "CPU page layout/decode only; GPU quantization/projection and model not qualified"
+}

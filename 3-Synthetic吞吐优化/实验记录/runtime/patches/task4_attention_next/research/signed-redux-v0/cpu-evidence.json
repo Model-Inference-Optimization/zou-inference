@@ -1,0 +1,29 @@
+{
+  "status": "CPU_contract_passed",
+  "GPU_launched": false,
+  "GPU_validated": false,
+  "service_activated": false,
+  "module_name": "task4_sparse_mla_sm120_subgroup_max_5d2c6ae537f806b1",
+  "reduction_property_cases": 14096,
+  "signed_integer_domain": "all int32 order, including float NaN/Inf/negative-zero bit patterns",
+  "atomics_per_64_entry_tile": {
+    "baseline": 7168,
+    "candidate": 1792,
+    "destinations": 224
+  },
+  "new_shared_bytes": 0,
+  "new_barriers": 0,
+  "checks": [
+    "pinned_sources",
+    "one_reversible_semantic_edit",
+    "Python_AST",
+    "lane_subgroup_ownership",
+    "signed_max_reassociation",
+    "private_include_closure",
+    "lazy_no_torch_import",
+    "private_JIT_identity",
+    "original_JIT_spec_preserved",
+    "duplicate_or_missing_dispatcher_rejected",
+    "no_auto_install"
+  ]
+}

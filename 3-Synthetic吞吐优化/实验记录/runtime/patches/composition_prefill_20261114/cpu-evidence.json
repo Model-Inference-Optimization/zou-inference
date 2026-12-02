@@ -1,0 +1,61 @@
+{
+  "CPU_only": true,
+  "full_native_schedule_executions": 327,
+  "paired_native_modified_cases": 162,
+  "native_counter_updates": true,
+  "cached_prefix_lookup_126976_preserved": true,
+  "decode_reservation_checked": true,
+  "native_K3_spec_token_lists_preserved": true,
+  "pause_and_throttle_checked": true,
+  "KV_allocation_failure_no_phantom_charge": true,
+  "preemption_charge_refund_checked": true,
+  "age_boost_and_final_prefill_drain_checked": true,
+  "GPU_qualified": false,
+  "examples": [
+    {
+      "decode_requests": 8,
+      "waiting": 32,
+      "prefill_quota": 6144,
+      "actual_total_rows": 6176,
+      "native_total_rows": 8162,
+      "native_decode_rows": 32,
+      "candidate_decode_rows": 32
+    },
+    {
+      "decode_requests": 16,
+      "waiting": 32,
+      "prefill_quota": 4096,
+      "actual_total_rows": 4160,
+      "native_total_rows": 8138,
+      "native_decode_rows": 64,
+      "candidate_decode_rows": 64
+    },
+    {
+      "decode_requests": 24,
+      "waiting": 32,
+      "prefill_quota": 2048,
+      "actual_total_rows": 2144,
+      "native_total_rows": 8114,
+      "native_decode_rows": 96,
+      "candidate_decode_rows": 96
+    },
+    {
+      "decode_requests": 28,
+      "waiting": 32,
+      "prefill_quota": 1024,
+      "actual_total_rows": 1136,
+      "native_total_rows": 8102,
+      "native_decode_rows": 112,
+      "candidate_decode_rows": 112
+    },
+    {
+      "decode_requests": 31,
+      "waiting": 32,
+      "prefill_quota": 1024,
+      "actual_total_rows": 1148,
+      "native_total_rows": 4220,
+      "native_decode_rows": 124,
+      "candidate_decode_rows": 124
+    }
+  ]
+}

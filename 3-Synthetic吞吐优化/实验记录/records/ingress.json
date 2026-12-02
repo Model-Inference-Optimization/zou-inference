@@ -1,0 +1,24 @@
+{
+  "gateway": {
+    "pid": 3254513,
+    "argv": [
+      "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+      "-B",
+      "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/gateway.py"
+    ]
+  },
+  "tunnel": {
+    "pid": 3254514,
+    "argv": [
+      "/home/zoujiarui/aiinfra/task3/runtime/serving/claude-code/cloudflared",
+      "tunnel",
+      "--url",
+      "http://127.0.0.1:18012",
+      "--protocol",
+      "http2",
+      "--no-autoupdate",
+      "--metrics",
+      "127.0.0.1:20246"
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "rank": 2,
+  "requests": 16,
+  "tokens": 80,
+  "label": "short-greedy-001",
+  "same_actual_inputs": true,
+  "all_KV_backing_storage_restored_each_arm": true,
+  "snapshot_bytes": 28640010240,
+  "snapshot_storages": 1,
+  "comparisons": {
+    "A0-A1": {
+      "output/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 0.6875,
+        "relative_l2": 0.09872493892908096,
+        "cosine": 0.9951278567314148,
+        "exact_fraction": 0.01320495642721653
+      },
+      "output/1/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 2.96875,
+        "relative_l2": 0.14957362413406372,
+        "cosine": 0.9888320565223694,
+        "exact_fraction": 0.013165283016860485
+      },
+      "output/1/1": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 3.53125,
+        "relative_l2": 0.15478338301181793,
+        "cosine": 0.9880487322807312,
+        "exact_fraction": 0.012677001766860485
+      },
+      "output/1/2": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 7.0,
+        "relative_l2": 0.10775870084762573,
+        "cosine": 0.9942061901092529,
+        "exact_fraction": 0.014880371280014515
+      },
+      "logits": {
+        "shape": [
+          80,
+          129280
+        ],
+        "finite": true,
+        "max_abs": 3.9375,
+        "relative_l2": 0.07929248362779617,
+        "cosine": 0.9968582987785339,
+        "exact_fraction": 0.02525612898170948,
+        "argmax_agreement": 0.824999988079071
+      }
+    },
+    "B0-B1": {
+      "output/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 0.8125,
+        "relative_l2": 0.10116351395845413,
+        "cosine": 0.9948782920837402,
+        "exact_fraction": 0.01303710974752903
+      },
+      "output/1/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 2.978515625,
+        "relative_l2": 0.1483839750289917,
+        "cosine": 0.989000678062439,
+        "exact_fraction": 0.01288452185690403
+      },
+      "output/1/1": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 3.8125,
+        "relative_l2": 0.15351128578186035,
+        "cosine": 0.9882218241691589,
+        "exact_fraction": 0.012469482608139515
+      },
+      "output/1/2": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 16.0,
+        "relative_l2": 0.10818827152252197,
+        "cosine": 0.9941323399543762,
+        "exact_fraction": 0.0142974853515625
+      },
+      "logits": {
+        "shape": [
+          80,
+          129280
+        ],
+        "finite": true,
+        "max_abs": 5.0,
+        "relative_l2": 0.08364454656839371,
+        "cosine": 0.9965000152587891,
+        "exact_fraction": 0.024616627022624016,
+        "argmax_agreement": 0.862500011920929
+      }
+    },
+    "A0-B0": {
+      "output/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 0.62890625,
+        "relative_l2": 0.09944960474967957,
+        "cosine": 0.9950577020645142,
+        "exact_fraction": 0.012582398019731045
+      },
+      "output/1/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 3.0625,
+        "relative_l2": 0.15232403576374054,
+        "cosine": 0.9884277582168579,
+        "exact_fraction": 0.01254882849752903
+      },
+      "output/1/1": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 3.5703125,
+        "relative_l2": 0.1574898362159729,
+        "cosine": 0.9876237511634827,
+        "exact_fraction": 0.012490845285356045
+      },
+      "output/1/2": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 10.0,
+        "relative_l2": 0.11092660576105118,
+        "cosine": 0.9938898682594299,
+        "exact_fraction": 0.014279174618422985
+      },
+      "logits": {
+        "shape": [
+          80,
+          129280
+        ],
+        "finite": true,
+        "max_abs": 4.5,
+        "relative_l2": 0.0800352543592453,
+        "cosine": 0.9967991709709167,
+        "exact_fraction": 0.024787573143839836,
+        "argmax_agreement": 0.8125
+      }
+    },
+    "A1-B1": {
+      "output/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 0.875,
+        "relative_l2": 0.10297726094722748,
+        "cosine": 0.9946943521499634,
+        "exact_fraction": 0.012805175967514515
+      },
+      "output/1/0": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 2.96875,
+        "relative_l2": 0.15171465277671814,
+        "cosine": 0.9885108470916748,
+        "exact_fraction": 0.013104247860610485
+      },
+      "output/1/1": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 2.84765625,
+        "relative_l2": 0.15685510635375977,
+        "cosine": 0.9877002239227295,
+        "exact_fraction": 0.012164306826889515
+      },
+      "output/1/2": {
+        "shape": [
+          80,
+          4096
+        ],
+        "finite": true,
+        "max_abs": 13.5,
+        "relative_l2": 0.11094021052122116,
+        "cosine": 0.9938413500785828,
+        "exact_fraction": 0.0148773193359375
+      },
+      "logits": {
+        "shape": [
+          80,
+          129280
+        ],
+        "finite": true,
+        "max_abs": 4.71875,
+        "relative_l2": 0.08356685936450958,
+        "cosine": 0.9965064525604248,
+        "exact_fraction": 0.02427840791642666,
+        "argmax_agreement": 0.800000011920929
+      }
+    }
+  },
+  "model_forward_seconds": {
+    "A0": 0.02916140202432871,
+    "A1": 0.028858093079179525,
+    "B0": 0.046092776814475656,
+    "B1": 0.045415486907586455
+  },
+  "passed_bounded_numerical_screen": false,
+  "full_model_quality_established": false,
+  "input_sha256": {
+    "input_ids": "56c205f9c7fd608687dda5f5f671770cc5a886da5a435c3e0cd734e31b7655e3",
+    "positions": "1cb4687942b4faf506bdc1191267876925ccea4f0cb611f13028925f14794f98",
+    "query_start_loc": "230c33434d6590492f9c6b1855d00aab299d1d8d2f06d11ab23bdc65f25ce7ef",
+    "seq_lens": "210e3d04e09fe53aaebece6c11419e876460d39b741b589c22f7a48834e080e8",
+    "is_padding": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8",
+    "idx_mapping": "742052cf62522cf4fa9862c28f3d494b5ce6b02a4494e915238515061e8b5b05"
+  },
+  "tolerance": {
+    "relative_l2_max": 0.01,
+    "cosine_min": 0.9999,
+    "cross_logits_argmax_min": 0.99
+  }
+}

@@ -1,0 +1,1193 @@
+{
+  "passed": true,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "project_limits": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "records_by_rank": [
+    [
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5095487594604493,
+            1.5083184242248535,
+            1.5087295532226563,
+            1.5086223602294921,
+            1.5096511840820312,
+            1.5090368270874024
+          ],
+          "188": [
+            1.5015616416931152,
+            1.5008383750915528,
+            1.5014592170715333,
+            1.5007360458374024,
+            1.5016752243041993,
+            1.5012543678283692
+          ],
+          "256": [
+            1.5203984260559082,
+            1.5209168434143066,
+            1.520094394683838,
+            1.521119976043701,
+            1.5193728446960448,
+            1.5215312004089356
+          ],
+          "320": [
+            1.5288991928100586,
+            1.5293567657470704,
+            1.5300751686096192,
+            1.5286959648132323,
+            1.529310417175293,
+            1.5290047645568847
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.514356803894043,
+            1.5123120307922364,
+            1.5124143600463866,
+            1.5137439727783204,
+            1.5166144371032715,
+            1.5146672248840332
+          ],
+          "188": [
+            1.5067855834960937,
+            1.5058688163757323,
+            1.5059663772583007,
+            1.5054495811462403,
+            1.5057583808898927,
+            1.5050432205200195
+          ],
+          "256": [
+            1.5258288383483887,
+            1.5241920471191406,
+            1.5259344100952148,
+            1.5263407707214356,
+            1.525932788848877,
+            1.5250127792358399
+          ],
+          "320": [
+            1.5340208053588866,
+            1.5346223831176757,
+            1.5344304084777831,
+            1.5333056449890137,
+            1.5345264434814454,
+            1.5340144157409668
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 0,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4718624114990235,
+            1.473198413848877,
+            1.4725824356079102,
+            1.470638370513916,
+            1.4712495803833008,
+            1.4724847793579101
+          ],
+          "188": [
+            1.4616288185119628,
+            1.4614224433898926,
+            1.4617216110229492,
+            1.461728000640869,
+            1.461404800415039,
+            1.4612192153930663
+          ],
+          "256": [
+            1.4845647811889648,
+            1.4854816436767577,
+            1.4842559814453125,
+            1.4831295967102052,
+            1.4845647811889648,
+            1.48538236618042
+          ],
+          "320": [
+            1.4902895927429198,
+            1.4900879859924316,
+            1.4889679908752442,
+            1.4907072067260743,
+            1.4915231704711913,
+            1.4908047676086427
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 0,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.474937629699707,
+            1.4743215560913085,
+            1.4748335838317872,
+            1.47401762008667,
+            1.474015998840332,
+            1.475857639312744
+          ],
+          "188": [
+            1.4638768196105958,
+            1.4633472442626954,
+            1.4635680198669434,
+            1.4628543853759766,
+            1.4645888328552246,
+            1.4638768196105958
+          ],
+          "256": [
+            1.4866064071655274,
+            1.4856863975524903,
+            1.4859888076782226,
+            1.4859968185424806,
+            1.4863967895507812,
+            1.4858847618103028
+          ],
+          "320": [
+            1.4921232223510743,
+            1.492140769958496,
+            1.4926495552062988,
+            1.4917280197143554,
+            1.4914223670959472,
+            1.4924480438232421
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      }
+    ],
+    [
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.509652805328369,
+            1.5079104423522949,
+            1.5089360237121583,
+            1.5089360237121583,
+            1.5097519874572753,
+            1.5087295532226563
+          ],
+          "188": [
+            1.501852798461914,
+            1.5009471893310546,
+            1.5014096260070802,
+            1.5007424354553223,
+            1.5017647743225098,
+            1.5010527610778808
+          ],
+          "256": [
+            1.5204048156738281,
+            1.5208095550537108,
+            1.5203951835632323,
+            1.5210063934326172,
+            1.5191760063171387,
+            1.5216320037841797
+          ],
+          "320": [
+            1.5289024353027343,
+            1.5294143676757812,
+            1.530129623413086,
+            1.5286992073059082,
+            1.5291088104248047,
+            1.5286975860595704
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5143631935119628,
+            1.5123151779174804,
+            1.5126208305358886,
+            1.5138447761535645,
+            1.5166144371032715,
+            1.5149663925170898
+          ],
+          "188": [
+            1.5068863868713378,
+            1.5057600021362305,
+            1.5059663772583007,
+            1.5054559707641602,
+            1.5057600021362305,
+            1.5049424171447754
+          ],
+          "256": [
+            1.525715160369873,
+            1.524294376373291,
+            1.526035213470459,
+            1.5262415885925293,
+            1.5257247924804687,
+            1.5251152038574218
+          ],
+          "320": [
+            1.5339200019836425,
+            1.5346367835998536,
+            1.5345328330993653,
+            1.5336079597473145,
+            1.5345343589782714,
+            1.5340751647949218
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 1,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4718640327453614,
+            1.4733023643493652,
+            1.4725808143615722,
+            1.4706368446350098,
+            1.4715583801269532,
+            1.4726832389831543
+          ],
+          "188": [
+            1.4616239547729493,
+            1.4614224433898926,
+            1.4620304107666016,
+            1.461832046508789,
+            1.461627197265625,
+            1.4612159729003906
+          ],
+          "256": [
+            1.484547233581543,
+            1.4852751731872558,
+            1.4842495918273926,
+            1.483127975463867,
+            1.4843584060668946,
+            1.4852800369262695
+          ],
+          "320": [
+            1.4900912284851073,
+            1.4900943756103515,
+            1.4889663696289062,
+            1.490503978729248,
+            1.491423988342285,
+            1.4910112380981446
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 1,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4745200157165528,
+            1.4742143630981446,
+            1.4748319625854491,
+            1.474015998840332,
+            1.474015998840332,
+            1.4758591651916504
+          ],
+          "188": [
+            1.4638735771179199,
+            1.4632559776306153,
+            1.4634672164916993,
+            1.4628512382507324,
+            1.4646944046020507,
+            1.463980770111084
+          ],
+          "256": [
+            1.4866111755371094,
+            1.485585594177246,
+            1.4860912322998048,
+            1.4858960151672362,
+            1.4864959716796875,
+            1.4859871864318848
+          ],
+          "320": [
+            1.492131233215332,
+            1.4921392440795898,
+            1.4925456047058105,
+            1.4915072441101074,
+            1.4915136337280273,
+            1.4924351692199707
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      }
+    ],
+    [
+      {
+        "rank": 2,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5097519874572753,
+            1.5080047607421876,
+            1.5089327812194824,
+            1.5089200019836426,
+            1.5096495628356934,
+            1.5089232444763183
+          ],
+          "188": [
+            1.5016480445861817,
+            1.5008336067199708,
+            1.5013567924499511,
+            1.5008447647094727,
+            1.501756763458252,
+            1.5013423919677735
+          ],
+          "256": [
+            1.5204015731811524,
+            1.5207023620605469,
+            1.5203968048095704,
+            1.5213184356689453,
+            1.5191791534423829,
+            1.5214207649230957
+          ],
+          "320": [
+            1.5286848068237304,
+            1.5293055534362794,
+            1.5301152229309083,
+            1.5287919998168946,
+            1.529308795928955,
+            1.5287887573242187
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 2,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5141599655151368,
+            1.5126208305358886,
+            1.5128175735473632,
+            1.5136447906494142,
+            1.5164015769958497,
+            1.5149776458740234
+          ],
+          "188": [
+            1.5066767692565919,
+            1.5056575775146483,
+            1.5058560371398926,
+            1.5055520057678222,
+            1.5058639526367188,
+            1.5048368453979493
+          ],
+          "256": [
+            1.5258319854736329,
+            1.5240863800048827,
+            1.526036834716797,
+            1.5262384414672852,
+            1.5258192062377929,
+            1.525318431854248
+          ],
+          "320": [
+            1.5338128089904786,
+            1.5345343589782714,
+            1.5344207763671875,
+            1.5337151527404784,
+            1.5345279693603515,
+            1.5340144157409668
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 2,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4721599578857423,
+            1.4734016418457032,
+            1.4726799964904784,
+            1.470635223388672,
+            1.4713552474975586,
+            1.4727840423583984
+          ],
+          "188": [
+            1.4616239547729493,
+            1.4614144325256349,
+            1.4620335578918457,
+            1.461832046508789,
+            1.4617263793945312,
+            1.4614208221435547
+          ],
+          "256": [
+            1.4844559669494628,
+            1.4851696014404296,
+            1.4841520309448242,
+            1.4831199645996094,
+            1.484663963317871,
+            1.4852831840515137
+          ],
+          "320": [
+            1.4900927543640137,
+            1.489964771270752,
+            1.4890671730041505,
+            1.4907072067260743,
+            1.491420841217041,
+            1.4910127639770507
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 2,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4745264053344727,
+            1.4743200302124024,
+            1.4749327659606934,
+            1.4742207527160645,
+            1.473910427093506,
+            1.4759599685668945
+          ],
+          "188": [
+            1.4637568473815918,
+            1.463366413116455,
+            1.4636719703674317,
+            1.4629568099975585,
+            1.464799976348877,
+            1.4640800476074218
+          ],
+          "256": [
+            1.4866064071655274,
+            1.4856880187988282,
+            1.4860976219177247,
+            1.4859951972961425,
+            1.4863856315612793,
+            1.485977554321289
+          ],
+          "320": [
+            1.4921392440795898,
+            1.492140769958496,
+            1.4923456192016602,
+            1.4917296409606933,
+            1.4915247917175294,
+            1.4923456192016602
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      }
+    ],
+    [
+      {
+        "rank": 3,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5095456123352051,
+            1.5082176208496094,
+            1.50862398147583,
+            1.5087231636047362,
+            1.5096495628356934,
+            1.509023952484131
+          ],
+          "188": [
+            1.5016495704650878,
+            1.5006416320800782,
+            1.501467227935791,
+            1.5007408142089844,
+            1.5016655921936035,
+            1.5011391639709473
+          ],
+          "256": [
+            1.520195198059082,
+            1.5208080291748047,
+            1.520241641998291,
+            1.5210176467895509,
+            1.5195808410644531,
+            1.5215264320373536
+          ],
+          "320": [
+            1.5286928176879884,
+            1.529361629486084,
+            1.5301247596740724,
+            1.5286959648132323,
+            1.5294495582580567,
+            1.5288960456848144
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 3,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 320,
+            "routed_rows": 1920,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5143712043762207,
+            1.512395191192627,
+            1.5129247665405274,
+            1.513849639892578,
+            1.5164992332458496,
+            1.5145648002624512
+          ],
+          "188": [
+            1.50698881149292,
+            1.5059632301330566,
+            1.506065559387207,
+            1.5055520057678222,
+            1.505857563018799,
+            1.5048352241516114
+          ],
+          "256": [
+            1.5259296417236328,
+            1.5239760398864746,
+            1.525931167602539,
+            1.5262335777282714,
+            1.5262255668640137,
+            1.5252127647399902
+          ],
+          "320": [
+            1.5338175773620606,
+            1.5346287727355956,
+            1.5341232299804688,
+            1.5333040237426758,
+            1.5346320152282715,
+            1.5340208053588866
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 3,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int32",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4719663619995118,
+            1.4734016418457032,
+            1.4725791931152343,
+            1.470742416381836,
+            1.4712592124938966,
+            1.4725839614868164
+          ],
+          "188": [
+            1.461524772644043,
+            1.461616039276123,
+            1.4618160247802734,
+            1.4619327545166017,
+            1.4615183830261231,
+            1.4613200187683106
+          ],
+          "256": [
+            1.4846624374389648,
+            1.4853839874267578,
+            1.48405122756958,
+            1.4832176208496093,
+            1.4846816062927246,
+            1.4853856086730957
+          ],
+          "320": [
+            1.4901951789855956,
+            1.489992046356201,
+            1.4889632225036622,
+            1.49060001373291,
+            1.4914303779602052,
+            1.491220760345459
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      },
+      {
+        "rank": 3,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 188,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 256,
+            "applied": true
+          },
+          {
+            "event": "capture",
+            "global_rows": 256,
+            "routed_rows": 1536,
+            "planned_tile_m": 16,
+            "ids_dtype": "torch.int64",
+            "parent_ctas": 376,
+            "selected_ctas": 320,
+            "applied": true
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4747167587280274,
+            1.4743151664733887,
+            1.4749360084533691,
+            1.474015998840332,
+            1.474015998840332,
+            1.475857639312744
+          ],
+          "188": [
+            1.4636735916137695,
+            1.4634608268737792,
+            1.4634688377380372,
+            1.4628560066223144,
+            1.464795207977295,
+            1.4640768051147461
+          ],
+          "256": [
+            1.4866047859191895,
+            1.4856880187988282,
+            1.4859968185424806,
+            1.4859968185424806,
+            1.4866127967834473,
+            1.4857935905456543
+          ],
+          "320": [
+            1.492142391204834,
+            1.492243194580078,
+            1.492347240447998,
+            1.4915231704711913,
+            1.491312026977539,
+            1.4923456192016602
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 312
+      }
+    ]
+  ],
+  "model_quality_established": false,
+  "source_sha256": "1e83a89005b898c2ae8a414939d653297a1f85b17212b97f8da29b2a358eafba"
+}

@@ -1,0 +1,143 @@
+{
+  "capacity": {
+    "source": "native variant0 chunks=ceil(primary/64)+ceil(extra/64), scratchheads rounded16, bf16partial512+fp32partialLSE+fp32outputLSE",
+    "exact_upper_bound_bytes": 221081600,
+    "reserved_bytes": 234881024,
+    "rounding_bytes": 16777216,
+    "routes": [
+      {
+        "route": "target-swa",
+        "tokens": 160,
+        "heads": 32,
+        "primary_topk": 128,
+        "extra_topk": 0,
+        "chunks": 2,
+        "requirements": [
+          [
+            [
+              5242880
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              10240
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              32
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 10547200
+      },
+      {
+        "route": "target-c4",
+        "tokens": 160,
+        "heads": 32,
+        "primary_topk": 128,
+        "extra_topk": 512,
+        "chunks": 10,
+        "requirements": [
+          [
+            [
+              26214400
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              51200
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              32
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 52654080
+      },
+      {
+        "route": "target-c128",
+        "tokens": 160,
+        "heads": 32,
+        "primary_topk": 128,
+        "extra_topk": 2560,
+        "chunks": 42,
+        "requirements": [
+          [
+            [
+              110100480
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              215040
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              32
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 221081600
+      },
+      {
+        "route": "draft-swa",
+        "tokens": 160,
+        "heads": 32,
+        "primary_topk": 192,
+        "extra_topk": 0,
+        "chunks": 3,
+        "requirements": [
+          [
+            [
+              7864320
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              15360
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              32
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 15810560
+      }
+    ]
+  },
+  "math_changed": false
+}

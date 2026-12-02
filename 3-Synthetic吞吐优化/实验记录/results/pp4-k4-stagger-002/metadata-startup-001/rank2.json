@@ -1,0 +1,772 @@
+{
+  "utc": "2026-11-29T09:13:52.954699+00:00",
+  "label": "startup-001",
+  "pid": 1091780,
+  "physical_gpu": 2,
+  "device": "cuda:2",
+  "pp_rank": 2,
+  "tp_rank": 0,
+  "dp_rank": 0,
+  "group_sizes": {
+    "pp": 4,
+    "tp": 1,
+    "dp": 1,
+    "ep": 1
+  },
+  "runner": "vllm.v1.worker.gpu.model_runner.GPUModelRunner",
+  "max_num_seqs": 64,
+  "max_num_batched_tokens": 8576,
+  "async_scheduling": true,
+  "cache_dtype_config": "fp8_ds_mla",
+  "target": {
+    "class": "vllm.models.deepseek_v4.nvidia.model.DeepseekV4ForCausalLM",
+    "start_layer": 22,
+    "end_layer": 33,
+    "aux_hidden_layers": [
+      41,
+      42,
+      43
+    ],
+    "num_layers": 43,
+    "cuda_unique_storage_bytes": 2014369372,
+    "cache_layers": [
+      {
+        "layer": "model.layers.22.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.22.attn.indexer.k_cache",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          132
+        ],
+        "stride": [
+          285120,
+          132,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.22.attn.indexer.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          512
+        ],
+        "stride": [
+          71280,
+          512,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.22.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.22.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          2048
+        ],
+        "stride": [
+          71280,
+          2048,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.23.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          2,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.23.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.23.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          8,
+          1024
+        ],
+        "stride": [
+          71280,
+          1024,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.24.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.24.attn.indexer.k_cache",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          132
+        ],
+        "stride": [
+          285120,
+          132,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.24.attn.indexer.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          512
+        ],
+        "stride": [
+          71280,
+          512,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.24.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.24.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          2048
+        ],
+        "stride": [
+          71280,
+          2048,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.25.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          2,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.25.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.25.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          8,
+          1024
+        ],
+        "stride": [
+          71280,
+          1024,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.26.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.26.attn.indexer.k_cache",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          132
+        ],
+        "stride": [
+          285120,
+          132,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.26.attn.indexer.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          512
+        ],
+        "stride": [
+          71280,
+          512,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.26.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.26.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          2048
+        ],
+        "stride": [
+          71280,
+          2048,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.27.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          2,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.27.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.27.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          8,
+          1024
+        ],
+        "stride": [
+          71280,
+          1024,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.28.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.28.attn.indexer.k_cache",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          132
+        ],
+        "stride": [
+          285120,
+          132,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.28.attn.indexer.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          512
+        ],
+        "stride": [
+          71280,
+          512,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.28.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.28.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          2048
+        ],
+        "stride": [
+          71280,
+          2048,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.29.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          2,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.29.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.29.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          8,
+          1024
+        ],
+        "stride": [
+          71280,
+          1024,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.30.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.30.attn.indexer.k_cache",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          132
+        ],
+        "stride": [
+          285120,
+          132,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.30.attn.indexer.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          512
+        ],
+        "stride": [
+          71280,
+          512,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.30.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.30.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          2048
+        ],
+        "stride": [
+          71280,
+          2048,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.31.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          2,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.31.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.31.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          8,
+          1024
+        ],
+        "stride": [
+          71280,
+          1024,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.32.attn",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.32.attn.indexer.k_cache",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          132
+        ],
+        "stride": [
+          285120,
+          132,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.32.attn.indexer.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          512
+        ],
+        "stride": [
+          71280,
+          512,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.32.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          285120,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.32.attn.compressor.state_cache",
+        "dtype": "torch.float32",
+        "shape": [
+          128959,
+          4,
+          2048
+        ],
+        "stride": [
+          71280,
+          2048,
+          1
+        ]
+      }
+    ],
+    "moe_backends": []
+  },
+  "draft": null,
+  "speculator": null,
+  "graphs": {
+    "mode": "FULL_DECODE_ONLY",
+    "captured": true,
+    "descriptors": {
+      "FULL": [
+        {
+          "tokens": 320,
+          "requests": 64,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 280,
+          "requests": 56,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 240,
+          "requests": 48,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 200,
+          "requests": 40,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 160,
+          "requests": 32,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 140,
+          "requests": 28,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 120,
+          "requests": 24,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 100,
+          "requests": 20,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 80,
+          "requests": 16,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 60,
+          "requests": 12,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 40,
+          "requests": 8,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 20,
+          "requests": 4,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 10,
+          "requests": 2,
+          "query": null,
+          "ubatches": 1
+        },
+        {
+          "tokens": 5,
+          "requests": 1,
+          "query": null,
+          "ubatches": 1
+        }
+      ]
+    }
+  },
+  "memory": {
+    "allocated": 41817078784,
+    "reserved": 42156949504
+  },
+  "algorithms_modified": false,
+  "workspace_capacity_bytes": 889192448,
+  "workspace_actual_buffers": [
+    {
+      "device": "cuda:2",
+      "bytes": 889192448
+    }
+  ]
+}

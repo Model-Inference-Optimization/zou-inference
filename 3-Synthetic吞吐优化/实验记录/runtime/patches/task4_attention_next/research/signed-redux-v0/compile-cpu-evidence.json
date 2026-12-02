@@ -1,0 +1,95 @@
+{
+  "status": "offline_compiled",
+  "CUDA_VISIBLE_DEVICES": "",
+  "GPU_launched": false,
+  "GPU_module_loaded": false,
+  "service_activated": false,
+  "rows": [
+    {
+      "label": "reference",
+      "returncode": 0,
+      "seconds": 2.6448100259294733,
+      "command": [
+        "/usr/local/cuda/bin/nvcc",
+        "-cubin",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_next/reference_probe.cu",
+        "-o",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_next/reference.cubin",
+        "-std=c++17",
+        "--expt-relaxed-constexpr",
+        "-O3",
+        "--threads=1",
+        "-use_fast_math",
+        "-gencode=arch=compute_120a,code=sm_120a",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/cub",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/libcudacxx/include",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/thrust",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/include",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/csrc",
+        "-Xptxas=-v"
+      ],
+      "cubin_sha256": "b464eabdc5f1b7f5c5fc6ce201449d5456d94b3122a595641cea5ac9db525d4f",
+      "disassembly_returncode": 0,
+      "functions": [
+        {
+          "symbol": "_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams",
+          "redux_count": 0,
+          "shared_atomic_count": 28
+        },
+        {
+          "symbol": "_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi64ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams",
+          "redux_count": 0,
+          "shared_atomic_count": 28
+        },
+        {
+          "symbol": "_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams",
+          "redux_count": 0,
+          "shared_atomic_count": 28
+        }
+      ]
+    },
+    {
+      "label": "candidate",
+      "returncode": 0,
+      "seconds": 2.6847487509949133,
+      "command": [
+        "/usr/local/cuda/bin/nvcc",
+        "-cubin",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_next/compile_probe.cu",
+        "-o",
+        "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_next/candidate.cubin",
+        "-std=c++17",
+        "--expt-relaxed-constexpr",
+        "-O3",
+        "--threads=1",
+        "-use_fast_math",
+        "-gencode=arch=compute_120a,code=sm_120a",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/cub",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/libcudacxx/include",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/cccl/thrust",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/include",
+        "-I/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/flashinfer/data/csrc",
+        "-Xptxas=-v"
+      ],
+      "cubin_sha256": "cec5559fbf43bc8d6a382bba735ab1c1f48838f83d78dff29ccf873821d9c4a9",
+      "disassembly_returncode": 0,
+      "functions": [
+        {
+          "symbol": "_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams",
+          "redux_count": 0,
+          "shared_atomic_count": 28
+        },
+        {
+          "symbol": "_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi64ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams",
+          "redux_count": 69,
+          "shared_atomic_count": 28
+        },
+        {
+          "symbol": "_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams",
+          "redux_count": 69,
+          "shared_atomic_count": 28
+        }
+      ]
+    }
+  ]
+}

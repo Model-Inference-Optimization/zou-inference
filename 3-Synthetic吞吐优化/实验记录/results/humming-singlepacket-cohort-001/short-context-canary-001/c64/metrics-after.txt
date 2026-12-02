@@ -1,0 +1,1955 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 19018.0
+python_gc_objects_collected_total{generation="1"} 3220.0
+python_gc_objects_collected_total{generation="2"} 348.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 2043.0
+python_gc_collections_total{generation="1"} 186.0
+python_gc_collections_total{generation="2"} 11.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="3",version="3.12.3"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 2.8308594688e+10
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 1.42227456e+09
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79599714011e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 29.439999999999998
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 86.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 65535.0
+# HELP vllm:spec_decode_num_drafts_total Number of spec decoding drafts.
+# TYPE vllm:spec_decode_num_drafts_total counter
+vllm:spec_decode_num_drafts_total{engine="0",model_name="deepseek-v4-flash"} 3733.0
+vllm:spec_decode_num_drafts_total{engine="1",model_name="deepseek-v4-flash"} 3679.0
+vllm:spec_decode_num_drafts_total{engine="2",model_name="deepseek-v4-flash"} 3730.0
+vllm:spec_decode_num_drafts_total{engine="3",model_name="deepseek-v4-flash"} 3689.0
+# HELP vllm:spec_decode_num_drafts_created Number of spec decoding drafts.
+# TYPE vllm:spec_decode_num_drafts_created gauge
+vllm:spec_decode_num_drafts_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647608235e+09
+vllm:spec_decode_num_drafts_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647608333e+09
+vllm:spec_decode_num_drafts_created{engine="2",model_name="deepseek-v4-flash"} 1.795997664760839e+09
+vllm:spec_decode_num_drafts_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647608454e+09
+# HELP vllm:spec_decode_num_draft_tokens_total Number of draft tokens.
+# TYPE vllm:spec_decode_num_draft_tokens_total counter
+vllm:spec_decode_num_draft_tokens_total{engine="0",model_name="deepseek-v4-flash"} 14932.0
+vllm:spec_decode_num_draft_tokens_total{engine="1",model_name="deepseek-v4-flash"} 14716.0
+vllm:spec_decode_num_draft_tokens_total{engine="2",model_name="deepseek-v4-flash"} 14920.0
+vllm:spec_decode_num_draft_tokens_total{engine="3",model_name="deepseek-v4-flash"} 14756.0
+# HELP vllm:spec_decode_num_draft_tokens_created Number of draft tokens.
+# TYPE vllm:spec_decode_num_draft_tokens_created gauge
+vllm:spec_decode_num_draft_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647608607e+09
+vllm:spec_decode_num_draft_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664760865e+09
+vllm:spec_decode_num_draft_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647608683e+09
+vllm:spec_decode_num_draft_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647608716e+09
+# HELP vllm:spec_decode_num_accepted_tokens_total Number of accepted tokens.
+# TYPE vllm:spec_decode_num_accepted_tokens_total counter
+vllm:spec_decode_num_accepted_tokens_total{engine="0",model_name="deepseek-v4-flash"} 12984.0
+vllm:spec_decode_num_accepted_tokens_total{engine="1",model_name="deepseek-v4-flash"} 12965.0
+vllm:spec_decode_num_accepted_tokens_total{engine="2",model_name="deepseek-v4-flash"} 12923.0
+vllm:spec_decode_num_accepted_tokens_total{engine="3",model_name="deepseek-v4-flash"} 12974.0
+# HELP vllm:spec_decode_num_accepted_tokens_created Number of accepted tokens.
+# TYPE vllm:spec_decode_num_accepted_tokens_created gauge
+vllm:spec_decode_num_accepted_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647608817e+09
+vllm:spec_decode_num_accepted_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664760885e+09
+vllm:spec_decode_num_accepted_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647608883e+09
+vllm:spec_decode_num_accepted_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.795997664760894e+09
+# HELP vllm:spec_decode_num_accepted_tokens_per_pos_total Accepted tokens per draft position.
+# TYPE vllm:spec_decode_num_accepted_tokens_per_pos_total counter
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="0",model_name="deepseek-v4-flash",position="0"} 3651.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="0",model_name="deepseek-v4-flash",position="1"} 3479.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="0",model_name="deepseek-v4-flash",position="2"} 3142.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="0",model_name="deepseek-v4-flash",position="3"} 2712.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="1",model_name="deepseek-v4-flash",position="0"} 3615.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="1",model_name="deepseek-v4-flash",position="1"} 3447.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="1",model_name="deepseek-v4-flash",position="2"} 3161.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="1",model_name="deepseek-v4-flash",position="3"} 2742.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="2",model_name="deepseek-v4-flash",position="0"} 3624.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="2",model_name="deepseek-v4-flash",position="1"} 3466.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="2",model_name="deepseek-v4-flash",position="2"} 3144.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="2",model_name="deepseek-v4-flash",position="3"} 2689.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="3",model_name="deepseek-v4-flash",position="0"} 3610.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="3",model_name="deepseek-v4-flash",position="1"} 3450.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="3",model_name="deepseek-v4-flash",position="2"} 3172.0
+vllm:spec_decode_num_accepted_tokens_per_pos_total{engine="3",model_name="deepseek-v4-flash",position="3"} 2742.0
+# HELP vllm:spec_decode_num_accepted_tokens_per_pos_created Accepted tokens per draft position.
+# TYPE vllm:spec_decode_num_accepted_tokens_per_pos_created gauge
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="0",model_name="deepseek-v4-flash",position="0"} 1.7959976647609107e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="0",model_name="deepseek-v4-flash",position="1"} 1.795997664760915e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="0",model_name="deepseek-v4-flash",position="2"} 1.795997664760919e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="0",model_name="deepseek-v4-flash",position="3"} 1.795997664760923e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="1",model_name="deepseek-v4-flash",position="0"} 1.7959976647609274e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="1",model_name="deepseek-v4-flash",position="1"} 1.7959976647609315e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="1",model_name="deepseek-v4-flash",position="2"} 1.7959976647609348e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="1",model_name="deepseek-v4-flash",position="3"} 1.7959976647609386e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="2",model_name="deepseek-v4-flash",position="0"} 1.795997664760943e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="2",model_name="deepseek-v4-flash",position="1"} 1.7959976647609472e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="2",model_name="deepseek-v4-flash",position="2"} 1.7959976647609508e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="2",model_name="deepseek-v4-flash",position="3"} 1.7959976647609546e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="3",model_name="deepseek-v4-flash",position="0"} 1.7959976647609582e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="3",model_name="deepseek-v4-flash",position="1"} 1.7959976647609615e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="3",model_name="deepseek-v4-flash",position="2"} 1.7959976647609649e+09
+vllm:spec_decode_num_accepted_tokens_per_pos_created{engine="3",model_name="deepseek-v4-flash",position="3"} 1.7959976647609687e+09
+# HELP vllm:estimated_flops_per_gpu_total Estimated number of floating point operations per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_flops_per_gpu_total counter
+vllm:estimated_flops_per_gpu_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_flops_per_gpu_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_flops_per_gpu_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_flops_per_gpu_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:estimated_flops_per_gpu_created Estimated number of floating point operations per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_flops_per_gpu_created gauge
+vllm:estimated_flops_per_gpu_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647609916e+09
+vllm:estimated_flops_per_gpu_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664760995e+09
+vllm:estimated_flops_per_gpu_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647609985e+09
+vllm:estimated_flops_per_gpu_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647610016e+09
+# HELP vllm:estimated_read_bytes_per_gpu_total Estimated number of bytes read from memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_read_bytes_per_gpu_total counter
+vllm:estimated_read_bytes_per_gpu_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_read_bytes_per_gpu_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_read_bytes_per_gpu_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_read_bytes_per_gpu_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:estimated_read_bytes_per_gpu_created Estimated number of bytes read from memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_read_bytes_per_gpu_created gauge
+vllm:estimated_read_bytes_per_gpu_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647610142e+09
+vllm:estimated_read_bytes_per_gpu_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647610173e+09
+vllm:estimated_read_bytes_per_gpu_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647610204e+09
+vllm:estimated_read_bytes_per_gpu_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647610238e+09
+# HELP vllm:estimated_write_bytes_per_gpu_total Estimated number of bytes written to memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_write_bytes_per_gpu_total counter
+vllm:estimated_write_bytes_per_gpu_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_write_bytes_per_gpu_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_write_bytes_per_gpu_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:estimated_write_bytes_per_gpu_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:estimated_write_bytes_per_gpu_created Estimated number of bytes written to memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_write_bytes_per_gpu_created gauge
+vllm:estimated_write_bytes_per_gpu_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664761034e+09
+vllm:estimated_write_bytes_per_gpu_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664761037e+09
+vllm:estimated_write_bytes_per_gpu_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647610402e+09
+vllm:estimated_write_bytes_per_gpu_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647610636e+09
+# HELP vllm:num_requests_running Number of requests in model execution batches.
+# TYPE vllm:num_requests_running gauge
+vllm:num_requests_running{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:num_requests_running{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:num_requests_running{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:num_requests_running{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:num_requests_waiting Number of requests waiting to be processed.
+# TYPE vllm:num_requests_waiting gauge
+vllm:num_requests_waiting{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:num_requests_waiting{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:num_requests_waiting{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:num_requests_waiting{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:num_requests_waiting_by_reason Number of waiting requests by reason. Reason labels: 'capacity' = waiting for scheduling capacity; 'deferred' = deferred by transient constraints (LoRA budget, KV transfer, blocked status). Sum of all reasons equals vllm:num_requests_waiting.
+# TYPE vllm:num_requests_waiting_by_reason gauge
+vllm:num_requests_waiting_by_reason{engine="0",model_name="deepseek-v4-flash",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="1",model_name="deepseek-v4-flash",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="2",model_name="deepseek-v4-flash",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="3",model_name="deepseek-v4-flash",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="deepseek-v4-flash",reason="deferred"} 0.0
+vllm:num_requests_waiting_by_reason{engine="1",model_name="deepseek-v4-flash",reason="deferred"} 0.0
+vllm:num_requests_waiting_by_reason{engine="2",model_name="deepseek-v4-flash",reason="deferred"} 0.0
+vllm:num_requests_waiting_by_reason{engine="3",model_name="deepseek-v4-flash",reason="deferred"} 0.0
+# HELP vllm:engine_sleep_state Engine sleep state; awake = 0 means engine is sleeping; awake = 1 means engine is awake; weights_offloaded = 1 means sleep level 1; discard_all = 1 means sleep level 2.
+# TYPE vllm:engine_sleep_state gauge
+vllm:engine_sleep_state{engine="0",model_name="deepseek-v4-flash",sleep_state="awake"} 1.0
+vllm:engine_sleep_state{engine="1",model_name="deepseek-v4-flash",sleep_state="awake"} 1.0
+vllm:engine_sleep_state{engine="2",model_name="deepseek-v4-flash",sleep_state="awake"} 1.0
+vllm:engine_sleep_state{engine="3",model_name="deepseek-v4-flash",sleep_state="awake"} 1.0
+vllm:engine_sleep_state{engine="0",model_name="deepseek-v4-flash",sleep_state="weights_offloaded"} 0.0
+vllm:engine_sleep_state{engine="1",model_name="deepseek-v4-flash",sleep_state="weights_offloaded"} 0.0
+vllm:engine_sleep_state{engine="2",model_name="deepseek-v4-flash",sleep_state="weights_offloaded"} 0.0
+vllm:engine_sleep_state{engine="3",model_name="deepseek-v4-flash",sleep_state="weights_offloaded"} 0.0
+vllm:engine_sleep_state{engine="0",model_name="deepseek-v4-flash",sleep_state="discard_all"} 0.0
+vllm:engine_sleep_state{engine="1",model_name="deepseek-v4-flash",sleep_state="discard_all"} 0.0
+vllm:engine_sleep_state{engine="2",model_name="deepseek-v4-flash",sleep_state="discard_all"} 0.0
+vllm:engine_sleep_state{engine="3",model_name="deepseek-v4-flash",sleep_state="discard_all"} 0.0
+# HELP vllm:kv_cache_usage_perc KV-cache usage. 1 means 100 percent usage.
+# TYPE vllm:kv_cache_usage_perc gauge
+vllm:kv_cache_usage_perc{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:kv_cache_usage_perc{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:kv_cache_usage_perc{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:kv_cache_usage_perc{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:prefix_cache_queries_total Prefix cache queries, in terms of number of queried tokens.
+# TYPE vllm:prefix_cache_queries_total counter
+vllm:prefix_cache_queries_total{engine="0",model_name="deepseek-v4-flash"} 65981.0
+vllm:prefix_cache_queries_total{engine="1",model_name="deepseek-v4-flash"} 67648.0
+vllm:prefix_cache_queries_total{engine="2",model_name="deepseek-v4-flash"} 73800.0
+vllm:prefix_cache_queries_total{engine="3",model_name="deepseek-v4-flash"} 77888.0
+# HELP vllm:prefix_cache_queries_created Prefix cache queries, in terms of number of queried tokens.
+# TYPE vllm:prefix_cache_queries_created gauge
+vllm:prefix_cache_queries_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664761317e+09
+vllm:prefix_cache_queries_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647613204e+09
+vllm:prefix_cache_queries_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647613235e+09
+vllm:prefix_cache_queries_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647613268e+09
+# HELP vllm:prefix_cache_hits_total Prefix cache hits, in terms of number of cached tokens.
+# TYPE vllm:prefix_cache_hits_total counter
+vllm:prefix_cache_hits_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:prefix_cache_hits_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:prefix_cache_hits_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:prefix_cache_hits_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:prefix_cache_hits_created Prefix cache hits, in terms of number of cached tokens.
+# TYPE vllm:prefix_cache_hits_created gauge
+vllm:prefix_cache_hits_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647613354e+09
+vllm:prefix_cache_hits_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647613385e+09
+vllm:prefix_cache_hits_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647613413e+09
+vllm:prefix_cache_hits_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647613444e+09
+# HELP vllm:external_prefix_cache_queries_total External prefix cache queries from KV connector cross-instance cache sharing, in terms of number of queried tokens.
+# TYPE vllm:external_prefix_cache_queries_total counter
+vllm:external_prefix_cache_queries_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:external_prefix_cache_queries_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:external_prefix_cache_queries_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:external_prefix_cache_queries_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:external_prefix_cache_queries_created External prefix cache queries from KV connector cross-instance cache sharing, in terms of number of queried tokens.
+# TYPE vllm:external_prefix_cache_queries_created gauge
+vllm:external_prefix_cache_queries_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664761354e+09
+vllm:external_prefix_cache_queries_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664761357e+09
+vllm:external_prefix_cache_queries_created{engine="2",model_name="deepseek-v4-flash"} 1.79599766476136e+09
+vllm:external_prefix_cache_queries_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647613623e+09
+# HELP vllm:external_prefix_cache_hits_total External prefix cache hits from KV connector cross-instance cache sharing, in terms of number of cached tokens.
+# TYPE vllm:external_prefix_cache_hits_total counter
+vllm:external_prefix_cache_hits_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:external_prefix_cache_hits_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:external_prefix_cache_hits_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:external_prefix_cache_hits_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:external_prefix_cache_hits_created External prefix cache hits from KV connector cross-instance cache sharing, in terms of number of cached tokens.
+# TYPE vllm:external_prefix_cache_hits_created gauge
+vllm:external_prefix_cache_hits_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647613707e+09
+vllm:external_prefix_cache_hits_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647613742e+09
+vllm:external_prefix_cache_hits_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647613778e+09
+vllm:external_prefix_cache_hits_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647613807e+09
+# HELP vllm:mm_cache_queries_total Multi-modal cache queries, in terms of number of queried items.
+# TYPE vllm:mm_cache_queries_total counter
+vllm:mm_cache_queries_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:mm_cache_queries_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:mm_cache_queries_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:mm_cache_queries_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:mm_cache_queries_created Multi-modal cache queries, in terms of number of queried items.
+# TYPE vllm:mm_cache_queries_created gauge
+vllm:mm_cache_queries_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647613893e+09
+vllm:mm_cache_queries_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647613928e+09
+vllm:mm_cache_queries_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647613955e+09
+vllm:mm_cache_queries_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647613983e+09
+# HELP vllm:mm_cache_hits_total Multi-modal cache hits, in terms of number of cached items.
+# TYPE vllm:mm_cache_hits_total counter
+vllm:mm_cache_hits_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:mm_cache_hits_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:mm_cache_hits_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:mm_cache_hits_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:mm_cache_hits_created Multi-modal cache hits, in terms of number of cached items.
+# TYPE vllm:mm_cache_hits_created gauge
+vllm:mm_cache_hits_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647614067e+09
+vllm:mm_cache_hits_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647614098e+09
+vllm:mm_cache_hits_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647614129e+09
+vllm:mm_cache_hits_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647614155e+09
+# HELP vllm:num_preemptions_total Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_total counter
+vllm:num_preemptions_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:num_preemptions_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:num_preemptions_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:num_preemptions_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:num_preemptions_created Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_created gauge
+vllm:num_preemptions_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647614248e+09
+vllm:num_preemptions_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664761428e+09
+vllm:num_preemptions_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647614307e+09
+vllm:num_preemptions_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647614338e+09
+# HELP vllm:prompt_tokens_total Number of prefill tokens processed.
+# TYPE vllm:prompt_tokens_total counter
+vllm:prompt_tokens_total{engine="0",model_name="deepseek-v4-flash"} 65981.0
+vllm:prompt_tokens_total{engine="1",model_name="deepseek-v4-flash"} 67648.0
+vllm:prompt_tokens_total{engine="2",model_name="deepseek-v4-flash"} 73800.0
+vllm:prompt_tokens_total{engine="3",model_name="deepseek-v4-flash"} 77888.0
+# HELP vllm:prompt_tokens_created Number of prefill tokens processed.
+# TYPE vllm:prompt_tokens_created gauge
+vllm:prompt_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647614448e+09
+vllm:prompt_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664761448e+09
+vllm:prompt_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647614515e+09
+vllm:prompt_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647614548e+09
+# HELP vllm:prompt_tokens_by_source_total Number of prompt tokens by source.
+# TYPE vllm:prompt_tokens_by_source_total counter
+vllm:prompt_tokens_by_source_total{engine="0",model_name="deepseek-v4-flash",source="local_compute"} 65981.0
+vllm:prompt_tokens_by_source_total{engine="1",model_name="deepseek-v4-flash",source="local_compute"} 67648.0
+vllm:prompt_tokens_by_source_total{engine="2",model_name="deepseek-v4-flash",source="local_compute"} 73800.0
+vllm:prompt_tokens_by_source_total{engine="3",model_name="deepseek-v4-flash",source="local_compute"} 77888.0
+vllm:prompt_tokens_by_source_total{engine="0",model_name="deepseek-v4-flash",source="local_cache_hit"} 0.0
+vllm:prompt_tokens_by_source_total{engine="1",model_name="deepseek-v4-flash",source="local_cache_hit"} 0.0
+vllm:prompt_tokens_by_source_total{engine="2",model_name="deepseek-v4-flash",source="local_cache_hit"} 0.0
+vllm:prompt_tokens_by_source_total{engine="3",model_name="deepseek-v4-flash",source="local_cache_hit"} 0.0
+vllm:prompt_tokens_by_source_total{engine="0",model_name="deepseek-v4-flash",source="external_kv_transfer"} 0.0
+vllm:prompt_tokens_by_source_total{engine="1",model_name="deepseek-v4-flash",source="external_kv_transfer"} 0.0
+vllm:prompt_tokens_by_source_total{engine="2",model_name="deepseek-v4-flash",source="external_kv_transfer"} 0.0
+vllm:prompt_tokens_by_source_total{engine="3",model_name="deepseek-v4-flash",source="external_kv_transfer"} 0.0
+# HELP vllm:prompt_tokens_by_source_created Number of prompt tokens by source.
+# TYPE vllm:prompt_tokens_by_source_created gauge
+vllm:prompt_tokens_by_source_created{engine="0",model_name="deepseek-v4-flash",source="local_compute"} 1.7959976647614686e+09
+vllm:prompt_tokens_by_source_created{engine="1",model_name="deepseek-v4-flash",source="local_compute"} 1.7959976647614727e+09
+vllm:prompt_tokens_by_source_created{engine="2",model_name="deepseek-v4-flash",source="local_compute"} 1.7959976647614777e+09
+vllm:prompt_tokens_by_source_created{engine="3",model_name="deepseek-v4-flash",source="local_compute"} 1.7959976647614818e+09
+vllm:prompt_tokens_by_source_created{engine="0",model_name="deepseek-v4-flash",source="local_cache_hit"} 1.7959976647614858e+09
+vllm:prompt_tokens_by_source_created{engine="1",model_name="deepseek-v4-flash",source="local_cache_hit"} 1.7959976647614892e+09
+vllm:prompt_tokens_by_source_created{engine="2",model_name="deepseek-v4-flash",source="local_cache_hit"} 1.7959976647614925e+09
+vllm:prompt_tokens_by_source_created{engine="3",model_name="deepseek-v4-flash",source="local_cache_hit"} 1.7959976647614954e+09
+vllm:prompt_tokens_by_source_created{engine="0",model_name="deepseek-v4-flash",source="external_kv_transfer"} 1.7959976647615333e+09
+vllm:prompt_tokens_by_source_created{engine="1",model_name="deepseek-v4-flash",source="external_kv_transfer"} 1.7959976647615368e+09
+vllm:prompt_tokens_by_source_created{engine="2",model_name="deepseek-v4-flash",source="external_kv_transfer"} 1.7959976647615402e+09
+vllm:prompt_tokens_by_source_created{engine="3",model_name="deepseek-v4-flash",source="external_kv_transfer"} 1.795997664761544e+09
+# HELP vllm:prompt_tokens_cached_total Number of cached prompt tokens (local + external).
+# TYPE vllm:prompt_tokens_cached_total counter
+vllm:prompt_tokens_cached_total{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:prompt_tokens_cached_total{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:prompt_tokens_cached_total{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:prompt_tokens_cached_total{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:prompt_tokens_cached_created Number of cached prompt tokens (local + external).
+# TYPE vllm:prompt_tokens_cached_created gauge
+vllm:prompt_tokens_cached_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647615542e+09
+vllm:prompt_tokens_cached_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647615573e+09
+vllm:prompt_tokens_cached_created{engine="2",model_name="deepseek-v4-flash"} 1.79599766476156e+09
+vllm:prompt_tokens_cached_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647615628e+09
+# HELP vllm:prompt_tokens_cached_by_source_total Prefix-cache hit tokens by the cache tier that supplied them: device (local HBM), host (offloaded to DRAM), disk, p2p (transferred from another vLLM instance) or external_unspecified. Counted at admission; sums to vllm:prefix_cache_hits + vllm:external_prefix_cache_hits.
+# TYPE vllm:prompt_tokens_cached_by_source_total counter
+vllm:prompt_tokens_cached_by_source_total{engine="0",model_name="deepseek-v4-flash",source="device"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="1",model_name="deepseek-v4-flash",source="device"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="2",model_name="deepseek-v4-flash",source="device"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="3",model_name="deepseek-v4-flash",source="device"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="0",model_name="deepseek-v4-flash",source="host"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="1",model_name="deepseek-v4-flash",source="host"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="2",model_name="deepseek-v4-flash",source="host"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="3",model_name="deepseek-v4-flash",source="host"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="0",model_name="deepseek-v4-flash",source="p2p"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="1",model_name="deepseek-v4-flash",source="p2p"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="2",model_name="deepseek-v4-flash",source="p2p"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="3",model_name="deepseek-v4-flash",source="p2p"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="0",model_name="deepseek-v4-flash",source="disk"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="1",model_name="deepseek-v4-flash",source="disk"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="2",model_name="deepseek-v4-flash",source="disk"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="3",model_name="deepseek-v4-flash",source="disk"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="0",model_name="deepseek-v4-flash",source="external_unspecified"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="1",model_name="deepseek-v4-flash",source="external_unspecified"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="2",model_name="deepseek-v4-flash",source="external_unspecified"} 0.0
+vllm:prompt_tokens_cached_by_source_total{engine="3",model_name="deepseek-v4-flash",source="external_unspecified"} 0.0
+# HELP vllm:prompt_tokens_cached_by_source_created Prefix-cache hit tokens by the cache tier that supplied them: device (local HBM), host (offloaded to DRAM), disk, p2p (transferred from another vLLM instance) or external_unspecified. Counted at admission; sums to vllm:prefix_cache_hits + vllm:external_prefix_cache_hits.
+# TYPE vllm:prompt_tokens_cached_by_source_created gauge
+vllm:prompt_tokens_cached_by_source_created{engine="0",model_name="deepseek-v4-flash",source="device"} 1.7959976647615833e+09
+vllm:prompt_tokens_cached_by_source_created{engine="1",model_name="deepseek-v4-flash",source="device"} 1.7959976647615876e+09
+vllm:prompt_tokens_cached_by_source_created{engine="2",model_name="deepseek-v4-flash",source="device"} 1.795997664761591e+09
+vllm:prompt_tokens_cached_by_source_created{engine="3",model_name="deepseek-v4-flash",source="device"} 1.7959976647615943e+09
+vllm:prompt_tokens_cached_by_source_created{engine="0",model_name="deepseek-v4-flash",source="host"} 1.7959976647615993e+09
+vllm:prompt_tokens_cached_by_source_created{engine="1",model_name="deepseek-v4-flash",source="host"} 1.795997664761603e+09
+vllm:prompt_tokens_cached_by_source_created{engine="2",model_name="deepseek-v4-flash",source="host"} 1.7959976647616184e+09
+vllm:prompt_tokens_cached_by_source_created{engine="3",model_name="deepseek-v4-flash",source="host"} 1.7959976647616234e+09
+vllm:prompt_tokens_cached_by_source_created{engine="0",model_name="deepseek-v4-flash",source="p2p"} 1.795997664761629e+09
+vllm:prompt_tokens_cached_by_source_created{engine="1",model_name="deepseek-v4-flash",source="p2p"} 1.7959976647616327e+09
+vllm:prompt_tokens_cached_by_source_created{engine="2",model_name="deepseek-v4-flash",source="p2p"} 1.795997664761637e+09
+vllm:prompt_tokens_cached_by_source_created{engine="3",model_name="deepseek-v4-flash",source="p2p"} 1.7959976647616415e+09
+vllm:prompt_tokens_cached_by_source_created{engine="0",model_name="deepseek-v4-flash",source="disk"} 1.7959976647616463e+09
+vllm:prompt_tokens_cached_by_source_created{engine="1",model_name="deepseek-v4-flash",source="disk"} 1.7959976647616498e+09
+vllm:prompt_tokens_cached_by_source_created{engine="2",model_name="deepseek-v4-flash",source="disk"} 1.7959976647616534e+09
+vllm:prompt_tokens_cached_by_source_created{engine="3",model_name="deepseek-v4-flash",source="disk"} 1.7959976647616565e+09
+vllm:prompt_tokens_cached_by_source_created{engine="0",model_name="deepseek-v4-flash",source="external_unspecified"} 1.7959976647616608e+09
+vllm:prompt_tokens_cached_by_source_created{engine="1",model_name="deepseek-v4-flash",source="external_unspecified"} 1.7959976647616646e+09
+vllm:prompt_tokens_cached_by_source_created{engine="2",model_name="deepseek-v4-flash",source="external_unspecified"} 1.7959976647616682e+09
+vllm:prompt_tokens_cached_by_source_created{engine="3",model_name="deepseek-v4-flash",source="external_unspecified"} 1.7959976647616715e+09
+# HELP vllm:generation_tokens_total Number of generation tokens processed.
+# TYPE vllm:generation_tokens_total counter
+vllm:generation_tokens_total{engine="0",model_name="deepseek-v4-flash"} 16704.0
+vllm:generation_tokens_total{engine="1",model_name="deepseek-v4-flash"} 16640.0
+vllm:generation_tokens_total{engine="2",model_name="deepseek-v4-flash"} 16640.0
+vllm:generation_tokens_total{engine="3",model_name="deepseek-v4-flash"} 16640.0
+# HELP vllm:generation_tokens_created Number of generation tokens processed.
+# TYPE vllm:generation_tokens_created gauge
+vllm:generation_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647616825e+09
+vllm:generation_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647616858e+09
+vllm:generation_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647616892e+09
+vllm:generation_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647616918e+09
+# HELP vllm:request_success_total Count of successfully processed requests.
+# TYPE vllm:request_success_total counter
+vllm:request_success_total{engine="0",finished_reason="stop",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="1",finished_reason="stop",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="2",finished_reason="stop",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="3",finished_reason="stop",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="0",finished_reason="length",model_name="deepseek-v4-flash"} 19.0
+vllm:request_success_total{engine="1",finished_reason="length",model_name="deepseek-v4-flash"} 18.0
+vllm:request_success_total{engine="2",finished_reason="length",model_name="deepseek-v4-flash"} 18.0
+vllm:request_success_total{engine="3",finished_reason="length",model_name="deepseek-v4-flash"} 18.0
+vllm:request_success_total{engine="0",finished_reason="abort",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="1",finished_reason="abort",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="2",finished_reason="abort",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="3",finished_reason="abort",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="0",finished_reason="error",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="1",finished_reason="error",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="2",finished_reason="error",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="3",finished_reason="error",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="0",finished_reason="repetition",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="1",finished_reason="repetition",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="2",finished_reason="repetition",model_name="deepseek-v4-flash"} 0.0
+vllm:request_success_total{engine="3",finished_reason="repetition",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:request_success_created Count of successfully processed requests.
+# TYPE vllm:request_success_created gauge
+vllm:request_success_created{engine="0",finished_reason="stop",model_name="deepseek-v4-flash"} 1.7959976647617114e+09
+vllm:request_success_created{engine="1",finished_reason="stop",model_name="deepseek-v4-flash"} 1.7959976647617161e+09
+vllm:request_success_created{engine="2",finished_reason="stop",model_name="deepseek-v4-flash"} 1.7959976647617204e+09
+vllm:request_success_created{engine="3",finished_reason="stop",model_name="deepseek-v4-flash"} 1.795997664761725e+09
+vllm:request_success_created{engine="0",finished_reason="length",model_name="deepseek-v4-flash"} 1.7959976647617307e+09
+vllm:request_success_created{engine="1",finished_reason="length",model_name="deepseek-v4-flash"} 1.7959976647617345e+09
+vllm:request_success_created{engine="2",finished_reason="length",model_name="deepseek-v4-flash"} 1.795997664761738e+09
+vllm:request_success_created{engine="3",finished_reason="length",model_name="deepseek-v4-flash"} 1.7959976647617416e+09
+vllm:request_success_created{engine="0",finished_reason="abort",model_name="deepseek-v4-flash"} 1.7959976647617464e+09
+vllm:request_success_created{engine="1",finished_reason="abort",model_name="deepseek-v4-flash"} 1.7959976647617505e+09
+vllm:request_success_created{engine="2",finished_reason="abort",model_name="deepseek-v4-flash"} 1.795997664761754e+09
+vllm:request_success_created{engine="3",finished_reason="abort",model_name="deepseek-v4-flash"} 1.795997664761758e+09
+vllm:request_success_created{engine="0",finished_reason="error",model_name="deepseek-v4-flash"} 1.7959976647617629e+09
+vllm:request_success_created{engine="1",finished_reason="error",model_name="deepseek-v4-flash"} 1.7959976647617664e+09
+vllm:request_success_created{engine="2",finished_reason="error",model_name="deepseek-v4-flash"} 1.79599766476177e+09
+vllm:request_success_created{engine="3",finished_reason="error",model_name="deepseek-v4-flash"} 1.7959976647617733e+09
+vllm:request_success_created{engine="0",finished_reason="repetition",model_name="deepseek-v4-flash"} 1.7959976647617779e+09
+vllm:request_success_created{engine="1",finished_reason="repetition",model_name="deepseek-v4-flash"} 1.7959976647617817e+09
+vllm:request_success_created{engine="2",finished_reason="repetition",model_name="deepseek-v4-flash"} 1.7959976647617853e+09
+vllm:request_success_created{engine="3",finished_reason="repetition",model_name="deepseek-v4-flash"} 1.7959976647617888e+09
+# HELP vllm:admission_rejections_total Number of admission attempts rejected by a queue limit, by reason.
+# TYPE vllm:admission_rejections_total counter
+vllm:admission_rejections_total{model_name="deepseek-v4-flash",reason="max_num_queued_reqs"} 0.0
+vllm:admission_rejections_total{model_name="deepseek-v4-flash",reason="max_num_queued_tokens"} 0.0
+# HELP vllm:admission_rejections_created Number of admission attempts rejected by a queue limit, by reason.
+# TYPE vllm:admission_rejections_created gauge
+vllm:admission_rejections_created{model_name="deepseek-v4-flash",reason="max_num_queued_reqs"} 1.795997664761819e+09
+vllm:admission_rejections_created{model_name="deepseek-v4-flash",reason="max_num_queued_tokens"} 1.7959976647618237e+09
+# HELP vllm:request_prompt_tokens Number of prefill tokens processed.
+# TYPE vllm:request_prompt_tokens histogram
+vllm:request_prompt_tokens_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="200.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prompt_tokens_bucket{engine="0",le="500.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prompt_tokens_bucket{engine="0",le="1000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prompt_tokens_bucket{engine="0",le="2000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prompt_tokens_bucket{engine="0",le="5000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_bucket{engine="0",le="10000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_bucket{engine="0",le="20000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_bucket{engine="0",le="50000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_bucket{engine="0",le="100000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_bucket{engine="0",le="200000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prompt_tokens_sum{engine="0",model_name="deepseek-v4-flash"} 65981.0
+vllm:request_prompt_tokens_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="200.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="500.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="1000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="1",le="2000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_prompt_tokens_bucket{engine="1",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="1",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="1",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="1",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="1",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="1",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_sum{engine="1",model_name="deepseek-v4-flash"} 67648.0
+vllm:request_prompt_tokens_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="200.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="500.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="1000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="2000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="2",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="2",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="2",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="2",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="2",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="2",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_sum{engine="2",model_name="deepseek-v4-flash"} 73800.0
+vllm:request_prompt_tokens_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="200.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="500.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="1000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="2000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prompt_tokens_bucket{engine="3",le="5000.0",model_name="deepseek-v4-flash"} 16.0
+vllm:request_prompt_tokens_bucket{engine="3",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="3",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="3",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="3",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="3",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prompt_tokens_sum{engine="3",model_name="deepseek-v4-flash"} 77888.0
+# HELP vllm:request_prompt_tokens_created Number of prefill tokens processed.
+# TYPE vllm:request_prompt_tokens_created gauge
+vllm:request_prompt_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647618601e+09
+vllm:request_prompt_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647618964e+09
+vllm:request_prompt_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.795997664761919e+09
+vllm:request_prompt_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647619386e+09
+# HELP vllm:request_generation_tokens Number of generation tokens processed.
+# TYPE vllm:request_generation_tokens histogram
+vllm:request_generation_tokens_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="100.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_generation_tokens_bucket{engine="0",le="200.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_generation_tokens_bucket{engine="0",le="500.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_generation_tokens_bucket{engine="0",le="1000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_generation_tokens_bucket{engine="0",le="2000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="5000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="10000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="20000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="50000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="100000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="200000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_generation_tokens_sum{engine="0",model_name="deepseek-v4-flash"} 16704.0
+vllm:request_generation_tokens_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="1",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="1",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="1",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="1",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_sum{engine="1",model_name="deepseek-v4-flash"} 16640.0
+vllm:request_generation_tokens_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="2",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="2",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="2",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="2",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_sum{engine="2",model_name="deepseek-v4-flash"} 16640.0
+vllm:request_generation_tokens_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_generation_tokens_bucket{engine="3",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="3",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="3",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_generation_tokens_bucket{engine="3",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_generation_tokens_sum{engine="3",model_name="deepseek-v4-flash"} 16640.0
+# HELP vllm:request_generation_tokens_created Number of generation tokens processed.
+# TYPE vllm:request_generation_tokens_created gauge
+vllm:request_generation_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647619724e+09
+vllm:request_generation_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647619917e+09
+vllm:request_generation_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647620099e+09
+vllm:request_generation_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.795997664762028e+09
+# HELP vllm:iteration_tokens_total Histogram of number of tokens per engine_step.
+# TYPE vllm:iteration_tokens_total histogram
+vllm:iteration_tokens_total_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 3.0
+vllm:iteration_tokens_total_bucket{engine="0",le="8.0",model_name="deepseek-v4-flash"} 62.0
+vllm:iteration_tokens_total_bucket{engine="0",le="16.0",model_name="deepseek-v4-flash"} 84.0
+vllm:iteration_tokens_total_bucket{engine="0",le="32.0",model_name="deepseek-v4-flash"} 89.0
+vllm:iteration_tokens_total_bucket{engine="0",le="64.0",model_name="deepseek-v4-flash"} 116.0
+vllm:iteration_tokens_total_bucket{engine="0",le="128.0",model_name="deepseek-v4-flash"} 314.0
+vllm:iteration_tokens_total_bucket{engine="0",le="256.0",model_name="deepseek-v4-flash"} 315.0
+vllm:iteration_tokens_total_bucket{engine="0",le="512.0",model_name="deepseek-v4-flash"} 315.0
+vllm:iteration_tokens_total_bucket{engine="0",le="1024.0",model_name="deepseek-v4-flash"} 315.0
+vllm:iteration_tokens_total_bucket{engine="0",le="2048.0",model_name="deepseek-v4-flash"} 315.0
+vllm:iteration_tokens_total_bucket{engine="0",le="4096.0",model_name="deepseek-v4-flash"} 315.0
+vllm:iteration_tokens_total_bucket{engine="0",le="8192.0",model_name="deepseek-v4-flash"} 315.0
+vllm:iteration_tokens_total_bucket{engine="0",le="16384.0",model_name="deepseek-v4-flash"} 323.0
+vllm:iteration_tokens_total_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 323.0
+vllm:iteration_tokens_total_count{engine="0",model_name="deepseek-v4-flash"} 323.0
+vllm:iteration_tokens_total_sum{engine="0",model_name="deepseek-v4-flash"} 82685.0
+vllm:iteration_tokens_total_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:iteration_tokens_total_bucket{engine="1",le="8.0",model_name="deepseek-v4-flash"} 31.0
+vllm:iteration_tokens_total_bucket{engine="1",le="16.0",model_name="deepseek-v4-flash"} 46.0
+vllm:iteration_tokens_total_bucket{engine="1",le="32.0",model_name="deepseek-v4-flash"} 51.0
+vllm:iteration_tokens_total_bucket{engine="1",le="64.0",model_name="deepseek-v4-flash"} 72.0
+vllm:iteration_tokens_total_bucket{engine="1",le="128.0",model_name="deepseek-v4-flash"} 274.0
+vllm:iteration_tokens_total_bucket{engine="1",le="256.0",model_name="deepseek-v4-flash"} 274.0
+vllm:iteration_tokens_total_bucket{engine="1",le="512.0",model_name="deepseek-v4-flash"} 274.0
+vllm:iteration_tokens_total_bucket{engine="1",le="1024.0",model_name="deepseek-v4-flash"} 274.0
+vllm:iteration_tokens_total_bucket{engine="1",le="2048.0",model_name="deepseek-v4-flash"} 276.0
+vllm:iteration_tokens_total_bucket{engine="1",le="4096.0",model_name="deepseek-v4-flash"} 276.0
+vllm:iteration_tokens_total_bucket{engine="1",le="8192.0",model_name="deepseek-v4-flash"} 278.0
+vllm:iteration_tokens_total_bucket{engine="1",le="16384.0",model_name="deepseek-v4-flash"} 285.0
+vllm:iteration_tokens_total_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 285.0
+vllm:iteration_tokens_total_count{engine="1",model_name="deepseek-v4-flash"} 285.0
+vllm:iteration_tokens_total_sum{engine="1",model_name="deepseek-v4-flash"} 84288.0
+vllm:iteration_tokens_total_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:iteration_tokens_total_bucket{engine="2",le="8.0",model_name="deepseek-v4-flash"} 40.0
+vllm:iteration_tokens_total_bucket{engine="2",le="16.0",model_name="deepseek-v4-flash"} 58.0
+vllm:iteration_tokens_total_bucket{engine="2",le="32.0",model_name="deepseek-v4-flash"} 68.0
+vllm:iteration_tokens_total_bucket{engine="2",le="64.0",model_name="deepseek-v4-flash"} 92.0
+vllm:iteration_tokens_total_bucket{engine="2",le="128.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="2",le="256.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="2",le="512.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="2",le="1024.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="2",le="2048.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="2",le="4096.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="2",le="8192.0",model_name="deepseek-v4-flash"} 293.0
+vllm:iteration_tokens_total_bucket{engine="2",le="16384.0",model_name="deepseek-v4-flash"} 301.0
+vllm:iteration_tokens_total_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 301.0
+vllm:iteration_tokens_total_count{engine="2",model_name="deepseek-v4-flash"} 301.0
+vllm:iteration_tokens_total_sum{engine="2",model_name="deepseek-v4-flash"} 90440.0
+vllm:iteration_tokens_total_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:iteration_tokens_total_bucket{engine="3",le="8.0",model_name="deepseek-v4-flash"} 40.0
+vllm:iteration_tokens_total_bucket{engine="3",le="16.0",model_name="deepseek-v4-flash"} 54.0
+vllm:iteration_tokens_total_bucket{engine="3",le="32.0",model_name="deepseek-v4-flash"} 59.0
+vllm:iteration_tokens_total_bucket{engine="3",le="64.0",model_name="deepseek-v4-flash"} 84.0
+vllm:iteration_tokens_total_bucket{engine="3",le="128.0",model_name="deepseek-v4-flash"} 281.0
+vllm:iteration_tokens_total_bucket{engine="3",le="256.0",model_name="deepseek-v4-flash"} 281.0
+vllm:iteration_tokens_total_bucket{engine="3",le="512.0",model_name="deepseek-v4-flash"} 281.0
+vllm:iteration_tokens_total_bucket{engine="3",le="1024.0",model_name="deepseek-v4-flash"} 281.0
+vllm:iteration_tokens_total_bucket{engine="3",le="2048.0",model_name="deepseek-v4-flash"} 281.0
+vllm:iteration_tokens_total_bucket{engine="3",le="4096.0",model_name="deepseek-v4-flash"} 281.0
+vllm:iteration_tokens_total_bucket{engine="3",le="8192.0",model_name="deepseek-v4-flash"} 283.0
+vllm:iteration_tokens_total_bucket{engine="3",le="16384.0",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_count{engine="3",model_name="deepseek-v4-flash"} 291.0
+vllm:iteration_tokens_total_sum{engine="3",model_name="deepseek-v4-flash"} 94528.0
+# HELP vllm:iteration_tokens_total_created Histogram of number of tokens per engine_step.
+# TYPE vllm:iteration_tokens_total_created gauge
+vllm:iteration_tokens_total_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647620683e+09
+vllm:iteration_tokens_total_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664762113e+09
+vllm:iteration_tokens_total_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647621288e+09
+vllm:iteration_tokens_total_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647621446e+09
+# HELP vllm:request_max_num_generation_tokens Histogram of maximum number of requested generation tokens.
+# TYPE vllm:request_max_num_generation_tokens histogram
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="100.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="200.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="500.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="1000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="2000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="5000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="10000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="20000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="50000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="100000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="200000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_max_num_generation_tokens_sum{engine="0",model_name="deepseek-v4-flash"} 16704.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_sum{engine="1",model_name="deepseek-v4-flash"} 16640.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_sum{engine="2",model_name="deepseek-v4-flash"} 16640.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_max_num_generation_tokens_sum{engine="3",model_name="deepseek-v4-flash"} 16640.0
+# HELP vllm:request_max_num_generation_tokens_created Histogram of maximum number of requested generation tokens.
+# TYPE vllm:request_max_num_generation_tokens_created gauge
+vllm:request_max_num_generation_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664762173e+09
+vllm:request_max_num_generation_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664762191e+09
+vllm:request_max_num_generation_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647622108e+09
+vllm:request_max_num_generation_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647622285e+09
+# HELP vllm:request_params_n Histogram of the n request parameter.
+# TYPE vllm:request_params_n histogram
+vllm:request_params_n_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_sum{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_n_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_sum{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_sum{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_n_sum{engine="3",model_name="deepseek-v4-flash"} 18.0
+# HELP vllm:request_params_n_created Histogram of the n request parameter.
+# TYPE vllm:request_params_n_created gauge
+vllm:request_params_n_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647622557e+09
+vllm:request_params_n_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647622643e+09
+vllm:request_params_n_created{engine="2",model_name="deepseek-v4-flash"} 1.795997664762273e+09
+vllm:request_params_n_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647622833e+09
+# HELP vllm:request_params_max_tokens Histogram of the max_tokens request parameter.
+# TYPE vllm:request_params_max_tokens histogram
+vllm:request_params_max_tokens_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="100.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_params_max_tokens_bucket{engine="0",le="200.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_params_max_tokens_bucket{engine="0",le="500.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_params_max_tokens_bucket{engine="0",le="1000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_params_max_tokens_bucket{engine="0",le="2000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="5000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="10000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="20000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="50000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="100000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="200000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_params_max_tokens_sum{engine="0",model_name="deepseek-v4-flash"} 16704.0
+vllm:request_params_max_tokens_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="1",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="1",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="1",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="1",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_sum{engine="1",model_name="deepseek-v4-flash"} 16640.0
+vllm:request_params_max_tokens_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="2",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="2",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="2",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="2",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_sum{engine="2",model_name="deepseek-v4-flash"} 16640.0
+vllm:request_params_max_tokens_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_params_max_tokens_bucket{engine="3",le="200.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="3",le="500.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="3",le="1000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_params_max_tokens_bucket{engine="3",le="2000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_params_max_tokens_sum{engine="3",model_name="deepseek-v4-flash"} 16640.0
+# HELP vllm:request_params_max_tokens_created Histogram of the max_tokens request parameter.
+# TYPE vllm:request_params_max_tokens_created gauge
+vllm:request_params_max_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664762304e+09
+vllm:request_params_max_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647623227e+09
+vllm:request_params_max_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647623403e+09
+vllm:request_params_max_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647623575e+09
+# HELP vllm:time_to_first_token_seconds Histogram of time to first token in seconds.
+# TYPE vllm:time_to_first_token_seconds histogram
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.001",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.005",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.02",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.04",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.06",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.08",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.1",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.25",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.75",model_name="deepseek-v4-flash"} 1.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 1.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 3.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 7.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="7.5",model_name="deepseek-v4-flash"} 11.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 17.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="80.0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="160.0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="640.0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="2560.0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:time_to_first_token_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 123.76657342910767
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.001",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.005",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.02",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.04",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.06",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.08",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.1",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.25",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="0.75",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 4.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="7.5",model_name="deepseek-v4-flash"} 9.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 15.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="80.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="160.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="640.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="2560.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 142.4808645248413
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.001",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.005",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.02",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.04",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.06",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.08",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.1",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.25",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="0.75",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 3.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="7.5",model_name="deepseek-v4-flash"} 9.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 15.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="80.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="160.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="640.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="2560.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 145.04923582077026
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.001",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.005",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.02",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.04",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.06",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.08",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.1",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.25",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="0.75",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 2.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="7.5",model_name="deepseek-v4-flash"} 7.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 13.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="80.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="160.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="640.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="2560.0",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:time_to_first_token_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 161.7631013393402
+# HELP vllm:time_to_first_token_seconds_created Histogram of time to first token in seconds.
+# TYPE vllm:time_to_first_token_seconds_created gauge
+vllm:time_to_first_token_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647623875e+09
+vllm:time_to_first_token_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647624133e+09
+vllm:time_to_first_token_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647624364e+09
+vllm:time_to_first_token_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647624853e+09
+# HELP vllm:inter_token_latency_seconds Histogram of inter-token latency in seconds.
+# TYPE vllm:inter_token_latency_seconds histogram
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.025",model_name="deepseek-v4-flash"} 35.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.05",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.075",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.1",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.15",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.2",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.4",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.75",model_name="deepseek-v4-flash"} 3656.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 3694.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 3699.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="7.5",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="80.0",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_count{engine="0",model_name="deepseek-v4-flash"} 3733.0
+vllm:inter_token_latency_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 330.41123077087104
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.025",model_name="deepseek-v4-flash"} 2.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.05",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.075",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.1",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.15",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.2",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.4",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="0.75",model_name="deepseek-v4-flash"} 3612.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 3645.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 3648.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="7.5",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="80.0",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_count{engine="1",model_name="deepseek-v4-flash"} 3679.0
+vllm:inter_token_latency_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 308.5351100373082
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.025",model_name="deepseek-v4-flash"} 17.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.05",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.075",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.1",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.15",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.2",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.4",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="0.75",model_name="deepseek-v4-flash"} 3664.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 3697.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 3700.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="7.5",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="80.0",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_count{engine="2",model_name="deepseek-v4-flash"} 3730.0
+vllm:inter_token_latency_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 307.5412994818762
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.025",model_name="deepseek-v4-flash"} 7.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.05",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.075",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.1",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.15",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.2",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.4",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="0.75",model_name="deepseek-v4-flash"} 3632.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 3660.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 3662.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="7.5",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="80.0",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_count{engine="3",model_name="deepseek-v4-flash"} 3689.0
+vllm:inter_token_latency_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 289.84080171748064
+# HELP vllm:inter_token_latency_seconds_created Histogram of inter-token latency in seconds.
+# TYPE vllm:inter_token_latency_seconds_created gauge
+vllm:inter_token_latency_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647625177e+09
+vllm:inter_token_latency_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647625382e+09
+vllm:inter_token_latency_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647625616e+09
+vllm:inter_token_latency_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647625813e+09
+# HELP vllm:request_time_per_output_token_seconds Histogram of time_per_output_token_seconds per request.
+# TYPE vllm:request_time_per_output_token_seconds histogram
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.025",model_name="deepseek-v4-flash"} 16.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.05",model_name="deepseek-v4-flash"} 17.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.075",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.1",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.15",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.2",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.4",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.75",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="7.5",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="80.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_time_per_output_token_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 0.47697736040569005
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.025",model_name="deepseek-v4-flash"} 16.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.05",model_name="deepseek-v4-flash"} 17.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.075",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.15",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.4",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="0.75",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="7.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="80.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 0.3830254504014878
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.01",model_name="deepseek-v4-flash"} 0.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.025",model_name="deepseek-v4-flash"} 16.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.05",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.075",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.15",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.4",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="0.75",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="7.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="80.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 0.3637007893514886
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.01",model_name="deepseek-v4-flash"} 1.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.025",model_name="deepseek-v4-flash"} 17.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.05",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.075",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.15",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.4",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="0.75",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="7.5",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="80.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_time_per_output_token_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 0.32150801495179127
+# HELP vllm:request_time_per_output_token_seconds_created Histogram of time_per_output_token_seconds per request.
+# TYPE vllm:request_time_per_output_token_seconds_created gauge
+vllm:request_time_per_output_token_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647626274e+09
+vllm:request_time_per_output_token_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647626498e+09
+vllm:request_time_per_output_token_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.795997664762669e+09
+vllm:request_time_per_output_token_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647626894e+09
+# HELP vllm:e2e_request_latency_seconds Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds histogram
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 1.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 1.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="15.0",model_name="deepseek-v4-flash"} 3.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 3.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="30.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="60.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="120.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="240.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="480.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="960.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1920.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="7680.0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:e2e_request_latency_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 454.08702516555786
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="15.0",model_name="deepseek-v4-flash"} 2.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 2.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 450.9374535083771
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="15.0",model_name="deepseek-v4-flash"} 2.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 2.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 452.5280792713165
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="15.0",model_name="deepseek-v4-flash"} 2.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 2.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:e2e_request_latency_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 451.56864762306213
+# HELP vllm:e2e_request_latency_seconds_created Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds_created gauge
+vllm:e2e_request_latency_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647627206e+09
+vllm:e2e_request_latency_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647627413e+09
+vllm:e2e_request_latency_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647627623e+09
+vllm:e2e_request_latency_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647627835e+09
+# HELP vllm:request_queue_time_seconds Histogram of time spent in WAITING phase for request.
+# TYPE vllm:request_queue_time_seconds histogram
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.8",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1.5",model_name="deepseek-v4-flash"} 12.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 12.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 14.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="15.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="30.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="60.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="120.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="240.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="480.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="960.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1920.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="7680.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_queue_time_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 25.77260703011416
+vllm:request_queue_time_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="0.8",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="1.5",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 12.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="15.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 30.74326242064126
+vllm:request_queue_time_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="0.8",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 8.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="1.5",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 10.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 12.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="15.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 30.706278074067086
+vllm:request_queue_time_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 7.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 7.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="0.8",model_name="deepseek-v4-flash"} 7.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 7.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="1.5",model_name="deepseek-v4-flash"} 9.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 9.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 11.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 17.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="15.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_queue_time_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 36.329014582326636
+# HELP vllm:request_queue_time_seconds_created Histogram of time spent in WAITING phase for request.
+# TYPE vllm:request_queue_time_seconds_created gauge
+vllm:request_queue_time_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647628143e+09
+vllm:request_queue_time_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664763146e+09
+vllm:request_queue_time_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.795997664763169e+09
+vllm:request_queue_time_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.79599766476319e+09
+# HELP vllm:request_inference_time_seconds Histogram of time spent in RUNNING phase for request.
+# TYPE vllm:request_inference_time_seconds histogram
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="15.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 7.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="30.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="60.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="120.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="240.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="480.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="960.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1920.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="7680.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_inference_time_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 378.83494810014963
+vllm:request_inference_time_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="15.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 8.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 367.17729903548025
+vllm:request_inference_time_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="15.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 7.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 364.5561056151055
+vllm:request_inference_time_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="15.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 9.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_inference_time_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 354.4507547488902
+# HELP vllm:request_inference_time_seconds_created Histogram of time spent in RUNNING phase for request.
+# TYPE vllm:request_inference_time_seconds_created gauge
+vllm:request_inference_time_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.7959976647632272e+09
+vllm:request_inference_time_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647632513e+09
+vllm:request_inference_time_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647632725e+09
+vllm:request_inference_time_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647632937e+09
+# HELP vllm:request_prefill_time_seconds Histogram of time spent in PREFILL phase for request.
+# TYPE vllm:request_prefill_time_seconds histogram
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.8",model_name="deepseek-v4-flash"} 1.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1.5",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 8.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 11.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="15.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="30.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="60.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="120.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="240.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="480.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="960.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1920.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="7680.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_time_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 48.42371732927859
+vllm:request_prefill_time_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="1.5",model_name="deepseek-v4-flash"} 2.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 7.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 8.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 15.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="15.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 58.64218899817206
+vllm:request_prefill_time_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="1.5",model_name="deepseek-v4-flash"} 2.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 7.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 8.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 16.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="15.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 57.014806133229285
+vllm:request_prefill_time_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="1.5",model_name="deepseek-v4-flash"} 2.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 6.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 8.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 14.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="15.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_time_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 64.60995303140953
+# HELP vllm:request_prefill_time_seconds_created Histogram of time spent in PREFILL phase for request.
+# TYPE vllm:request_prefill_time_seconds_created gauge
+vllm:request_prefill_time_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664763324e+09
+vllm:request_prefill_time_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647633445e+09
+vllm:request_prefill_time_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.795997664763365e+09
+vllm:request_prefill_time_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.795997664763385e+09
+# HELP vllm:request_decode_time_seconds Histogram of time spent in DECODE phase for request.
+# TYPE vllm:request_decode_time_seconds histogram
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="2.5",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="15.0",model_name="deepseek-v4-flash"} 5.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 11.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="30.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="40.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="60.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="120.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="240.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="480.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="960.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1920.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="7680.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_decode_time_seconds_sum{engine="0",model_name="deepseek-v4-flash"} 330.41123077087104
+vllm:request_decode_time_seconds_bucket{engine="1",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="15.0",model_name="deepseek-v4-flash"} 5.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 12.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_sum{engine="1",model_name="deepseek-v4-flash"} 308.5351100373082
+vllm:request_decode_time_seconds_bucket{engine="2",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="1.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="2.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="15.0",model_name="deepseek-v4-flash"} 5.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 12.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_sum{engine="2",model_name="deepseek-v4-flash"} 307.5412994818762
+vllm:request_decode_time_seconds_bucket{engine="3",le="0.3",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="0.5",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="0.8",model_name="deepseek-v4-flash"} 0.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="1.5",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="2.5",model_name="deepseek-v4-flash"} 1.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="15.0",model_name="deepseek-v4-flash"} 6.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 12.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="30.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="40.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="60.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="120.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="240.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="480.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="960.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="1920.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="7680.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_decode_time_seconds_sum{engine="3",model_name="deepseek-v4-flash"} 289.84080171748064
+# HELP vllm:request_decode_time_seconds_created Histogram of time spent in DECODE phase for request.
+# TYPE vllm:request_decode_time_seconds_created gauge
+vllm:request_decode_time_seconds_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664763416e+09
+vllm:request_decode_time_seconds_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647634377e+09
+vllm:request_decode_time_seconds_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647634819e+09
+vllm:request_decode_time_seconds_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647635028e+09
+# HELP vllm:request_num_preemptions Histogram of the number of times a request was preempted.
+# TYPE vllm:request_num_preemptions histogram
+vllm:request_num_preemptions_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="3.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="4.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_num_preemptions_sum{engine="0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_num_preemptions_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="3.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="4.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_sum{engine="1",model_name="deepseek-v4-flash"} 0.0
+vllm:request_num_preemptions_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="3.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="4.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_sum{engine="2",model_name="deepseek-v4-flash"} 0.0
+vllm:request_num_preemptions_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="3.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="4.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_num_preemptions_sum{engine="3",model_name="deepseek-v4-flash"} 0.0
+# HELP vllm:request_num_preemptions_created Histogram of the number of times a request was preempted.
+# TYPE vllm:request_num_preemptions_created gauge
+vllm:request_num_preemptions_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664763533e+09
+vllm:request_num_preemptions_created{engine="1",model_name="deepseek-v4-flash"} 1.795997664763543e+09
+vllm:request_num_preemptions_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647635527e+09
+vllm:request_num_preemptions_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647635646e+09
+# HELP vllm:request_prefill_kv_computed_tokens Histogram of new KV tokens computed during prefill (excluding cached tokens).
+# TYPE vllm:request_prefill_kv_computed_tokens histogram
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="200.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="500.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="1000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="2000.0",model_name="deepseek-v4-flash"} 3.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="5000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="10000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="20000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="50000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="100000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="200000.0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="+Inf",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_count{engine="0",model_name="deepseek-v4-flash"} 19.0
+vllm:request_prefill_kv_computed_tokens_sum{engine="0",model_name="deepseek-v4-flash"} 65981.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="200.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="500.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="1000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="2000.0",model_name="deepseek-v4-flash"} 2.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="1",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_count{engine="1",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_sum{engine="1",model_name="deepseek-v4-flash"} 67648.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="200.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="500.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="1000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="2000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="5000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="2",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_count{engine="2",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_sum{engine="2",model_name="deepseek-v4-flash"} 73800.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="1.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="2.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="5.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="10.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="20.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="50.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="100.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="200.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="500.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="1000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="2000.0",model_name="deepseek-v4-flash"} 0.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="5000.0",model_name="deepseek-v4-flash"} 16.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="10000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="20000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="50000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="100000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="200000.0",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="3",le="+Inf",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_count{engine="3",model_name="deepseek-v4-flash"} 18.0
+vllm:request_prefill_kv_computed_tokens_sum{engine="3",model_name="deepseek-v4-flash"} 77888.0
+# HELP vllm:request_prefill_kv_computed_tokens_created Histogram of new KV tokens computed during prefill (excluding cached tokens).
+# TYPE vllm:request_prefill_kv_computed_tokens_created gauge
+vllm:request_prefill_kv_computed_tokens_created{engine="0",model_name="deepseek-v4-flash"} 1.795997664763585e+09
+vllm:request_prefill_kv_computed_tokens_created{engine="1",model_name="deepseek-v4-flash"} 1.7959976647636034e+09
+vllm:request_prefill_kv_computed_tokens_created{engine="2",model_name="deepseek-v4-flash"} 1.7959976647636395e+09
+vllm:request_prefill_kv_computed_tokens_created{engine="3",model_name="deepseek-v4-flash"} 1.7959976647636583e+09
+# HELP vllm:cache_config_info Information of the LLMEngine CacheConfig
+# TYPE vllm:cache_config_info gauge
+vllm:cache_config_info{_block_size_resolved="True",_extensible_kv_cache_resolved="True",block_size="4",cache_dtype="fp8",cache_hit_alignment_tokens="None",effective_attention_block_size="256",enable_extensible_kv_cache="True",enable_mamba_shared_prefix_checkpoint="False",enable_prefix_caching="True",engine="0",gpu_memory_utilization="0.88",hash_block_size="None",is_attention_free="False",kv_cache_dtype_skip_layers="[]",kv_cache_layout="None",kv_cache_max_concurrency="3.3555716702924823",kv_cache_memory_bytes="None",kv_cache_size_tokens="1099553",kv_offloading_backend="native",kv_offloading_size="None",kv_sharing_fast_prefill="False",mamba_block_size="None",mamba_cache_dtype="auto",mamba_cache_mode="none",mamba_page_size_padded="None",mamba_ssm_cache_dtype="auto",num_cpu_blocks="None",num_gpu_blocks="111056",num_gpu_blocks_override="None",prefix_cache_retention_interval="0",prefix_caching_hash_algo="sha256",prefix_match_unit="None",replayssm_buffer_len="16",simple_cpu_offload_num_blocks="None",skip_page_size_padded="None",sliding_window="None",swa_bounded_replay="True",use_kda_recoverssm="False",use_replayssm="False",user_specified_block_size="True"} 1.0
+vllm:cache_config_info{_block_size_resolved="True",_extensible_kv_cache_resolved="True",block_size="4",cache_dtype="fp8",cache_hit_alignment_tokens="None",effective_attention_block_size="256",enable_extensible_kv_cache="True",enable_mamba_shared_prefix_checkpoint="False",enable_prefix_caching="True",engine="1",gpu_memory_utilization="0.88",hash_block_size="None",is_attention_free="False",kv_cache_dtype_skip_layers="[]",kv_cache_layout="None",kv_cache_max_concurrency="3.3555716702924823",kv_cache_memory_bytes="None",kv_cache_size_tokens="1099553",kv_offloading_backend="native",kv_offloading_size="None",kv_sharing_fast_prefill="False",mamba_block_size="None",mamba_cache_dtype="auto",mamba_cache_mode="none",mamba_page_size_padded="None",mamba_ssm_cache_dtype="auto",num_cpu_blocks="None",num_gpu_blocks="111056",num_gpu_blocks_override="None",prefix_cache_retention_interval="0",prefix_caching_hash_algo="sha256",prefix_match_unit="None",replayssm_buffer_len="16",simple_cpu_offload_num_blocks="None",skip_page_size_padded="None",sliding_window="None",swa_bounded_replay="True",use_kda_recoverssm="False",use_replayssm="False",user_specified_block_size="True"} 1.0
+vllm:cache_config_info{_block_size_resolved="True",_extensible_kv_cache_resolved="True",block_size="4",cache_dtype="fp8",cache_hit_alignment_tokens="None",effective_attention_block_size="256",enable_extensible_kv_cache="True",enable_mamba_shared_prefix_checkpoint="False",enable_prefix_caching="True",engine="2",gpu_memory_utilization="0.88",hash_block_size="None",is_attention_free="False",kv_cache_dtype_skip_layers="[]",kv_cache_layout="None",kv_cache_max_concurrency="3.3555716702924823",kv_cache_memory_bytes="None",kv_cache_size_tokens="1099553",kv_offloading_backend="native",kv_offloading_size="None",kv_sharing_fast_prefill="False",mamba_block_size="None",mamba_cache_dtype="auto",mamba_cache_mode="none",mamba_page_size_padded="None",mamba_ssm_cache_dtype="auto",num_cpu_blocks="None",num_gpu_blocks="111056",num_gpu_blocks_override="None",prefix_cache_retention_interval="0",prefix_caching_hash_algo="sha256",prefix_match_unit="None",replayssm_buffer_len="16",simple_cpu_offload_num_blocks="None",skip_page_size_padded="None",sliding_window="None",swa_bounded_replay="True",use_kda_recoverssm="False",use_replayssm="False",user_specified_block_size="True"} 1.0
+vllm:cache_config_info{_block_size_resolved="True",_extensible_kv_cache_resolved="True",block_size="4",cache_dtype="fp8",cache_hit_alignment_tokens="None",effective_attention_block_size="256",enable_extensible_kv_cache="True",enable_mamba_shared_prefix_checkpoint="False",enable_prefix_caching="True",engine="3",gpu_memory_utilization="0.88",hash_block_size="None",is_attention_free="False",kv_cache_dtype_skip_layers="[]",kv_cache_layout="None",kv_cache_max_concurrency="3.3555716702924823",kv_cache_memory_bytes="None",kv_cache_size_tokens="1099553",kv_offloading_backend="native",kv_offloading_size="None",kv_sharing_fast_prefill="False",mamba_block_size="None",mamba_cache_dtype="auto",mamba_cache_mode="none",mamba_page_size_padded="None",mamba_ssm_cache_dtype="auto",num_cpu_blocks="None",num_gpu_blocks="111056",num_gpu_blocks_override="None",prefix_cache_retention_interval="0",prefix_caching_hash_algo="sha256",prefix_match_unit="None",replayssm_buffer_len="16",simple_cpu_offload_num_blocks="None",skip_page_size_padded="None",sliding_window="None",swa_bounded_replay="True",use_kda_recoverssm="False",use_replayssm="False",user_specified_block_size="True"} 1.0
+# HELP http_requests_total Total number of requests by method, status and handler.
+# TYPE http_requests_total counter
+http_requests_total{handler="/collective_rpc",method="POST",status="2xx"} 3.0
+http_requests_total{handler="/v1/completions",method="POST",status="2xx"} 73.0
+# HELP http_requests_created Total number of requests by method, status and handler.
+# TYPE http_requests_created gauge
+http_requests_created{handler="/collective_rpc",method="POST",status="2xx"} 1.7959976664167278e+09
+http_requests_created{handler="/v1/completions",method="POST",status="2xx"} 1.795997669128265e+09
+# HELP http_request_size_bytes Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes summary
+http_request_size_bytes_count{handler="/collective_rpc"} 3.0
+http_request_size_bytes_sum{handler="/collective_rpc"} 220.0
+http_request_size_bytes_count{handler="/v1/completions"} 73.0
+http_request_size_bytes_sum{handler="/v1/completions"} 1.702978e+06
+# HELP http_request_size_bytes_created Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes_created gauge
+http_request_size_bytes_created{handler="/collective_rpc"} 1.7959976664167526e+09
+http_request_size_bytes_created{handler="/v1/completions"} 1.7959976691282825e+09
+# HELP http_response_size_bytes Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes summary
+http_response_size_bytes_count{handler="/collective_rpc"} 3.0
+http_response_size_bytes_sum{handler="/collective_rpc"} 80740.0
+http_response_size_bytes_count{handler="/v1/completions"} 73.0
+http_response_size_bytes_sum{handler="/v1/completions"} 2.000682e+06
+# HELP http_response_size_bytes_created Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes_created gauge
+http_response_size_bytes_created{handler="/collective_rpc"} 1.7959976664167726e+09
+http_response_size_bytes_created{handler="/v1/completions"} 1.7959976691283e+09
+# HELP http_request_duration_highr_seconds Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds histogram
+http_request_duration_highr_seconds_bucket{le="0.01"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.025"} 3.0
+http_request_duration_highr_seconds_bucket{le="0.05"} 3.0
+http_request_duration_highr_seconds_bucket{le="0.075"} 3.0
+http_request_duration_highr_seconds_bucket{le="0.1"} 3.0
+http_request_duration_highr_seconds_bucket{le="0.25"} 3.0
+http_request_duration_highr_seconds_bucket{le="0.5"} 3.0
+http_request_duration_highr_seconds_bucket{le="0.75"} 3.0
+http_request_duration_highr_seconds_bucket{le="1.0"} 3.0
+http_request_duration_highr_seconds_bucket{le="1.5"} 3.0
+http_request_duration_highr_seconds_bucket{le="2.0"} 3.0
+http_request_duration_highr_seconds_bucket{le="2.5"} 3.0
+http_request_duration_highr_seconds_bucket{le="3.0"} 4.0
+http_request_duration_highr_seconds_bucket{le="3.5"} 4.0
+http_request_duration_highr_seconds_bucket{le="4.0"} 4.0
+http_request_duration_highr_seconds_bucket{le="4.5"} 4.0
+http_request_duration_highr_seconds_bucket{le="5.0"} 4.0
+http_request_duration_highr_seconds_bucket{le="7.5"} 4.0
+http_request_duration_highr_seconds_bucket{le="10.0"} 4.0
+http_request_duration_highr_seconds_bucket{le="30.0"} 76.0
+http_request_duration_highr_seconds_bucket{le="60.0"} 76.0
+http_request_duration_highr_seconds_bucket{le="+Inf"} 76.0
+http_request_duration_highr_seconds_count 76.0
+http_request_duration_highr_seconds_sum 1809.4371781067457
+# HELP http_request_duration_highr_seconds_created Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds_created gauge
+http_request_duration_highr_seconds_created 1.7959976649969246e+09
+# HELP http_request_duration_seconds Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{handler="/collective_rpc",le="0.1",method="POST"} 3.0
+http_request_duration_seconds_bucket{handler="/collective_rpc",le="0.5",method="POST"} 3.0
+http_request_duration_seconds_bucket{handler="/collective_rpc",le="1.0",method="POST"} 3.0
+http_request_duration_seconds_bucket{handler="/collective_rpc",le="+Inf",method="POST"} 3.0
+http_request_duration_seconds_count{handler="/collective_rpc",method="POST"} 3.0
+http_request_duration_seconds_sum{handler="/collective_rpc",method="POST"} 0.040006322087720037
+http_request_duration_seconds_bucket{handler="/v1/completions",le="0.1",method="POST"} 0.0
+http_request_duration_seconds_bucket{handler="/v1/completions",le="0.5",method="POST"} 0.0
+http_request_duration_seconds_bucket{handler="/v1/completions",le="1.0",method="POST"} 0.0
+http_request_duration_seconds_bucket{handler="/v1/completions",le="+Inf",method="POST"} 73.0
+http_request_duration_seconds_count{handler="/v1/completions",method="POST"} 73.0
+http_request_duration_seconds_sum{handler="/v1/completions",method="POST"} 1809.397171784658
+# HELP http_request_duration_seconds_created Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{handler="/collective_rpc",method="POST"} 1.7959976664168184e+09
+http_request_duration_seconds_created{handler="/v1/completions",method="POST"} 1.7959976691283238e+09
+# HELP vllm:request_render_duration_seconds Time spent rendering a request, including chat templating, tokenization, and multimodal preprocessing.
+# TYPE vllm:request_render_duration_seconds histogram
+vllm:request_render_duration_seconds_bucket{le="0.0001",model_name="deepseek-v4-flash",request_type="completion"} 0.0
+vllm:request_render_duration_seconds_bucket{le="0.00025",model_name="deepseek-v4-flash",request_type="completion"} 1.0
+vllm:request_render_duration_seconds_bucket{le="0.0005",model_name="deepseek-v4-flash",request_type="completion"} 2.0
+vllm:request_render_duration_seconds_bucket{le="0.001",model_name="deepseek-v4-flash",request_type="completion"} 5.0
+vllm:request_render_duration_seconds_bucket{le="0.0025",model_name="deepseek-v4-flash",request_type="completion"} 10.0
+vllm:request_render_duration_seconds_bucket{le="0.005",model_name="deepseek-v4-flash",request_type="completion"} 20.0
+vllm:request_render_duration_seconds_bucket{le="0.01",model_name="deepseek-v4-flash",request_type="completion"} 25.0
+vllm:request_render_duration_seconds_bucket{le="0.025",model_name="deepseek-v4-flash",request_type="completion"} 64.0
+vllm:request_render_duration_seconds_bucket{le="0.05",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="0.1",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="0.25",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="0.5",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="1.0",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="2.5",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="5.0",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="10.0",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_bucket{le="+Inf",model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_count{model_name="deepseek-v4-flash",request_type="completion"} 73.0
+vllm:request_render_duration_seconds_sum{model_name="deepseek-v4-flash",request_type="completion"} 1.02238439489156
+# HELP vllm:request_render_duration_seconds_created Time spent rendering a request, including chat templating, tokenization, and multimodal preprocessing.
+# TYPE vllm:request_render_duration_seconds_created gauge
+vllm:request_render_duration_seconds_created{model_name="deepseek-v4-flash",request_type="completion"} 1.7959976665722826e+09

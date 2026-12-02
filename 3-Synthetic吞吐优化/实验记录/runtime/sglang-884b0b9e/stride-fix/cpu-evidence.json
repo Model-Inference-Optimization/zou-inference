@@ -1,0 +1,253 @@
+{
+  "passed": true,
+  "layout_cases": [
+    {
+      "shape": [
+        32,
+        12
+      ],
+      "kind": "rowmajor",
+      "before_stride": [
+        12,
+        1
+      ],
+      "after_stride": [
+        1,
+        32
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        32,
+        12
+      ],
+      "kind": "columnmajor",
+      "before_stride": [
+        1,
+        32
+      ],
+      "after_stride": [
+        1,
+        32
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        32,
+        12
+      ],
+      "kind": "sliced",
+      "before_stride": [
+        48,
+        2
+      ],
+      "after_stride": [
+        1,
+        32
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        32,
+        1
+      ],
+      "kind": "rowmajor",
+      "before_stride": [
+        1,
+        1
+      ],
+      "after_stride": [
+        1,
+        32
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        32,
+        1
+      ],
+      "kind": "columnmajor",
+      "before_stride": [
+        1,
+        1
+      ],
+      "after_stride": [
+        1,
+        32
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        32,
+        1
+      ],
+      "kind": "sliced",
+      "before_stride": [
+        4,
+        2
+      ],
+      "after_stride": [
+        1,
+        32
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        1,
+        12
+      ],
+      "kind": "rowmajor",
+      "before_stride": [
+        12,
+        1
+      ],
+      "after_stride": [
+        1,
+        1
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        1,
+        12
+      ],
+      "kind": "columnmajor",
+      "before_stride": [
+        12,
+        1
+      ],
+      "after_stride": [
+        1,
+        1
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        1,
+        12
+      ],
+      "kind": "sliced",
+      "before_stride": [
+        48,
+        2
+      ],
+      "after_stride": [
+        1,
+        1
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "kind": "rowmajor",
+      "before_stride": [
+        1,
+        1
+      ],
+      "after_stride": [
+        1,
+        1
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "kind": "columnmajor",
+      "before_stride": [
+        1,
+        1
+      ],
+      "after_stride": [
+        1,
+        1
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "kind": "sliced",
+      "before_stride": [
+        4,
+        2
+      ],
+      "after_stride": [
+        1,
+        1
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        7,
+        9
+      ],
+      "kind": "rowmajor",
+      "before_stride": [
+        9,
+        1
+      ],
+      "after_stride": [
+        1,
+        7
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        7,
+        9
+      ],
+      "kind": "columnmajor",
+      "before_stride": [
+        1,
+        7
+      ],
+      "after_stride": [
+        1,
+        7
+      ],
+      "exact_values": true
+    },
+    {
+      "shape": [
+        7,
+        9
+      ],
+      "kind": "sliced",
+      "before_stride": [
+        36,
+        2
+      ],
+      "after_stride": [
+        1,
+        7
+      ],
+      "exact_values": true
+    }
+  ],
+  "oracle": "independent FP32 block dequantized matmul, exact equality",
+  "oracle_shape": [
+    5,
+    4096,
+    1536
+  ],
+  "patch_sha256": "b62cc657eb031ccfdfe36d2205c1a1c46f6662ad4ffa4fc59f7438c36a20eec5",
+  "GPU_calls": 0
+}

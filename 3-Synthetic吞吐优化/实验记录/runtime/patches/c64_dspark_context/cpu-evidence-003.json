@@ -1,0 +1,430 @@
+{
+  "passed": true,
+  "cuda_initialized": false,
+  "source_pins": {
+    "v1/worker/gpu/spec_decode/dflash/speculator.py": "8d817253e260320de95e0bb2a91dcc0083d31c510bfb0161e20a92c06e35d062",
+    "v1/worker/gpu/spec_decode/dspark/speculator.py": "3cae81503c36fa99dff7b8aeb76bb022216125a3bddd83d9e5e9809529c666d3",
+    "models/deepseek_v4/nvidia/dspark.py": "84b575309b606640b972c5f0a9aec0c47d98fb6f57924e01a3f24eb591b3c3e3",
+    "models/deepseek_v4/attention.py": "f39d64f821baf90832dd6a7dccff6027f44eb3fd2b2ee781faf3e60c8aba0487",
+    "models/deepseek_v4/common/ops/cache_utils.py": "7b768172a005067991bda450bad81911adc706bb7ecb77945abcdc99fd2818c6",
+    "v1/worker/gpu/input_batch.py": "ada7b6827bcd5a1df8d7ba855d9d423a073745f3fbde4673417ad203016a4d54"
+  },
+  "visibility_plans": 978,
+  "visibility_vectors": 11736,
+  "visible_keys_checked": 11997255,
+  "negative_policy_cases": 6,
+  "native_controlflow_cases": [
+    {
+      "lengths": [
+        4100
+      ],
+      "rejected": [
+        0
+      ],
+      "graph_rows": 5,
+      "original_overflow": 4095,
+      "compact_overflow": 132,
+      "compared_visible_slots": 384
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "rejected": [
+        0
+      ],
+      "graph_rows": 5,
+      "original_overflow": 4095,
+      "compact_overflow": 132,
+      "compared_visible_slots": 384
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "rejected": [
+        3
+      ],
+      "graph_rows": 5,
+      "original_overflow": 4095,
+      "compact_overflow": 132,
+      "compared_visible_slots": 384
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "rejected": [
+        0
+      ],
+      "graph_rows": 5,
+      "original_overflow": 4095,
+      "compact_overflow": 132,
+      "compared_visible_slots": 384
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "rejected": [
+        3
+      ],
+      "graph_rows": 5,
+      "original_overflow": 4095,
+      "compact_overflow": 132,
+      "compared_visible_slots": 384
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "rejected": [
+        3
+      ],
+      "graph_rows": 5,
+      "original_overflow": 4095,
+      "compact_overflow": 132,
+      "compared_visible_slots": 384
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "rejected": [
+        2,
+        4,
+        0
+      ],
+      "graph_rows": 15,
+      "original_overflow": 4095,
+      "compact_overflow": 137,
+      "compared_visible_slots": 408
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "rejected": [
+        0,
+        2,
+        2
+      ],
+      "graph_rows": 15,
+      "original_overflow": 4095,
+      "compact_overflow": 137,
+      "compared_visible_slots": 408
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "rejected": [
+        1,
+        4,
+        4
+      ],
+      "graph_rows": 15,
+      "original_overflow": 4095,
+      "compact_overflow": 137,
+      "compared_visible_slots": 399
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "rejected": [
+        1,
+        2,
+        4
+      ],
+      "graph_rows": 15,
+      "original_overflow": 4095,
+      "compact_overflow": 137,
+      "compared_visible_slots": 399
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "rejected": [
+        1,
+        4,
+        0
+      ],
+      "graph_rows": 15,
+      "original_overflow": 4095,
+      "compact_overflow": 137,
+      "compared_visible_slots": 411
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "rejected": [
+        1,
+        3,
+        0
+      ],
+      "graph_rows": 15,
+      "original_overflow": 4095,
+      "compact_overflow": 137,
+      "compared_visible_slots": 411
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "rejected": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "graph_rows": 20,
+      "original_overflow": 8190,
+      "compact_overflow": 274,
+      "compared_visible_slots": 777
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "rejected": [
+        2,
+        1,
+        0,
+        4
+      ],
+      "graph_rows": 20,
+      "original_overflow": 8190,
+      "compact_overflow": 274,
+      "compared_visible_slots": 786
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "rejected": [
+        4,
+        0,
+        4,
+        3
+      ],
+      "graph_rows": 20,
+      "original_overflow": 8190,
+      "compact_overflow": 274,
+      "compared_visible_slots": 777
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "rejected": [
+        4,
+        4,
+        2,
+        1
+      ],
+      "graph_rows": 20,
+      "original_overflow": 8190,
+      "compact_overflow": 274,
+      "compared_visible_slots": 789
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "rejected": [
+        1,
+        1,
+        4,
+        2
+      ],
+      "graph_rows": 20,
+      "original_overflow": 8190,
+      "compact_overflow": 274,
+      "compared_visible_slots": 780
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "rejected": [
+        0,
+        4,
+        4,
+        4
+      ],
+      "graph_rows": 20,
+      "original_overflow": 8190,
+      "compact_overflow": 274,
+      "compared_visible_slots": 774
+    },
+    {
+      "lengths": [
+        129,
+        256,
+        4100,
+        1
+      ],
+      "rejected": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "graph_rows": 20,
+      "original_overflow": 4466,
+      "compact_overflow": 374,
+      "compared_visible_slots": 1149
+    },
+    {
+      "lengths": [
+        129,
+        256,
+        4100,
+        1
+      ],
+      "rejected": [
+        4,
+        3,
+        2,
+        0
+      ],
+      "graph_rows": 20,
+      "original_overflow": 4466,
+      "compact_overflow": 374,
+      "compared_visible_slots": 1146
+    },
+    {
+      "lengths": [
+        129,
+        256,
+        4100,
+        1
+      ],
+      "rejected": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "graph_rows": 20,
+      "original_overflow": 4466,
+      "compact_overflow": 374,
+      "compared_visible_slots": 1152
+    },
+    {
+      "lengths": [
+        129,
+        256,
+        4100,
+        1
+      ],
+      "rejected": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "graph_rows": 20,
+      "original_overflow": 4466,
+      "compact_overflow": 374,
+      "compared_visible_slots": 1155
+    },
+    {
+      "lengths": [
+        129,
+        256,
+        4100,
+        1
+      ],
+      "rejected": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "graph_rows": 20,
+      "original_overflow": 4466,
+      "compact_overflow": 374,
+      "compared_visible_slots": 1155
+    },
+    {
+      "lengths": [
+        129,
+        256,
+        4100,
+        1
+      ],
+      "rejected": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "graph_rows": 20,
+      "original_overflow": 4466,
+      "compact_overflow": 374,
+      "compared_visible_slots": 1149
+    }
+  ],
+  "native_fallback_cases": 1,
+  "metadata_guard_positive": 5,
+  "metadata_guard_negatives": 14,
+  "scope": "CPU indexing/native prefix control-flow only; GEMM/GPU/KV quantization/model quality NOT established",
+  "files": {
+    "rankpersist-cpu-evidence-001.json": "7e7c86f84f39573fa3e8417df630700d159670785a02851ae1d39ee2629bd468",
+    "policy.py": "15b2f46bff102ee13a0483dfa3e3ea96b1b638a6de5664019a7fd4b187c8b7dd",
+    "README.md": "9a3562759af43a04249bf4378353287226cedcc091f313666cbb398259e2a6c4",
+    "packed-layout-cpu-evidence-001.json": "bc3adba51c2da752dfd7abb5ca41387b34a9368de844335cc3ccd04b17b98afc",
+    "alias_extension.py": "fecccdc543ba6cfbdbe9b8ffea92071eaa0ddedb392395be9bd0cffad97236da",
+    "pathfix-cpu-evidence-001.json": "1f6fcd58e0212ad5debcfe48603249ba82a5907d56b2d68b20c2a57da9c6a0e2",
+    "runtime.py": "1f0e3407d84c2fc7dbf520ed10ce8d7c2ed524be8961e5e92186ad218b0d4ec3",
+    "gate_extension.py": "7d045dff637b2ebe2bb44048ecce1b15e486c830ae66293aed814b7a46dbcd56",
+    "extension.py": "7edbd05d4fcacf6a5c5fc61f0ef987005c6a7375c935de3fbb4b0f48afc1eeaa",
+    "verify_alias_cpu.py": "ff5e3ef892fc21b3bfc2dba4f862fed679e2fcbb5119587a997a6002b2ae7bb3",
+    "zeroq_extension.py": "91439410930e3a032eb740322c12e0fd4c7d8df8658c4436167360d083e8de5a",
+    "verify_packed_cpu.py": "f5380cc378aca03ad7b2f08d231c4f0e10e878b3bd47a23993179f6d18c4dac2",
+    "cpu-evidence-002.json": "c2bfffd321532ef4678d3f04a4c9c77425863d18fd6be4964581d87b148ebd32",
+    "cache-descriptor-cpu-evidence-001.json": "7fe7c14b8d661121586dcd78b346d91e3ff194f44f80fd7d2bc027d6413ca756",
+    "alias_gate.py": "8cfa211ff24bfb69ae01b5efaa6d800471289b491bce0f06a537bb2c70b5fe44",
+    "describe.py": "65dbe9877094b35905dc8f8326f85d658706e84099bfd8a5a36ddfe1be06a6fb",
+    "gpu_gate.py": "a393d1660bb623700d28002c8ffabde51e43fcabe6217f8c2ecac51d00e945b2",
+    "verify_cpu.py": "4343ae947f63226328ece732a678ec70bdbfec7abe3ba9357a180661a4d24060",
+    "__init__.py": "e5bfff26231cc0e6d7fd5e9d2933d69b6a1ba981605a7ffdf677033e6a446311",
+    "cpu-evidence-001.json": "d3f205837eba8c42070ecf3b8fa44eebf08ab57f7e3df1b1e9bd721403e726fb",
+    "gpu-gate-cpu-evidence-001.json": "727a895c01867b16ac04d9b4e6884719b8b5e99abef7e01de05453e95a66f408",
+    "packed-layout-cpu-evidence-002.json": "03d2de76ec4399d91877a5459c3ee55e7d4da388a9e372979618d4b6ff01678c"
+  }
+}

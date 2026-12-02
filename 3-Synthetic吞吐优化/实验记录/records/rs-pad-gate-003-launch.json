@@ -1,0 +1,23 @@
+{
+  "pid": 952203,
+  "pgid": 952203,
+  "utc": "2026-11-29T06:36:41.329911+00:00",
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc_per_node=4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_rs_pad/gate.py",
+    "--output-dir",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/rs-pad-gate-003"
+  ],
+  "output": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/rs-pad-gate-003"
+}

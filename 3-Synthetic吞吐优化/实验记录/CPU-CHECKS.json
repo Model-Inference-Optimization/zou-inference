@@ -1,0 +1,64 @@
+{
+  "scope": "Synthetic",
+  "python_syntax_files": 1211,
+  "shell_syntax_files": 35,
+  "checks": [
+    {
+      "command": [
+        "3-Synthetic吞吐优化/实验记录/verify.py"
+      ],
+      "passed": true,
+      "stdout_sha256": "5302f3f0eb0948e67c421057e34e2c732f4378bdd032d44ca66304d72a9d5680"
+    },
+    {
+      "command": [
+        "3-Synthetic吞吐优化/container/verify_capacity.py"
+      ],
+      "passed": true,
+      "stdout_sha256": "cb326e38e3355b9942d0a19c107b94a92cd2268504ded525f19c882b0a5d2562"
+    },
+    {
+      "command": [
+        "3-Synthetic吞吐优化/container/test_audit_result.py"
+      ],
+      "passed": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "3-Synthetic吞吐优化/container/launch.py",
+        "--root",
+        "3-Synthetic吞吐优化/source/work"
+      ],
+      "passed": true,
+      "stdout_sha256": "7b3a9578d52f2beaee190ddc69cab3bf983d42e896a442eb7b0339db1ad22390"
+    },
+    {
+      "command": [
+        "3-Synthetic吞吐优化/container/bench_remote.py",
+        "--model-url",
+        "http://127.0.0.1:18011/v1"
+      ],
+      "passed": true,
+      "stdout_sha256": "a8c04c0a33158b17623acb714269aac19014ed68cfb5097685f023fd24a5348a"
+    },
+    {
+      "command": [
+        "3-Synthetic吞吐优化/container/audit_result.py",
+        "3-Synthetic吞吐优化/source/work/results/cohort30s-001/synthetic-c64-01"
+      ],
+      "passed": true,
+      "stdout_sha256": "230f19d8b28321c798e8341ba1f6a699a5455c5fab1e6e1bffa4e9f1ea62ea5d"
+    },
+    {
+      "command": [
+        "3-Synthetic吞吐优化/container/audit_result.py",
+        "3-Synthetic吞吐优化/source/work/results/cohort30s-001/synthetic-c64-02"
+      ],
+      "passed": true,
+      "stdout_sha256": "3b721a0544748c0d1b60c7d0921d3781403685f7f13056f32b55d081fd6dfa7c"
+    }
+  ],
+  "GPU_used": false,
+  "services_started": false
+}

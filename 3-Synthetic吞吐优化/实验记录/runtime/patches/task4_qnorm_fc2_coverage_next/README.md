@@ -1,0 +1,5 @@
+# Qnorm + expanded FC2 launcher coverage (inactive)
+
+Fresh worker extension `task4_qnorm_fc2_coverage_next.extension.QnormFC2CoverageWorkerExtension` installs the retained operator chain via next FC2 loader, then the numerically qualified Qnorm in-place overlay. It never stacks old and next FC2 installers. Requires TASK4_QNORM_FC2_COVERAGE_NEXT=1 and TASK4_FC2_SERVING_NEXT=1 plus retained flags. No context-router change is included.
+
+Prepared during the current Qnorm soak/official measurement work using CPU only. The current service and every captured graph remain untouched. New next-FC2 launcher compositions remain GPU/model/full-suite unqualified even though the underlying FC2 math was separately gated. CPU fixtures only test actual extension hook order and failure guards; they are not GPU execution evidence. Future GPU checks must validate all five launcher origins, fresh compile closure, numerical outputs, changed-input graphs and actual serving counters before a separate same-config official suite.

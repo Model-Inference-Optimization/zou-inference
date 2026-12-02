@@ -1,0 +1,262 @@
+[rank0]:W1129 16:39:43.750000 1419723 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1129 16:39:43.751000 1419723 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1129 16:39:43.751000 1419723 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1129 16:39:43.751000 1419724 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1129 16:39:43.752000 1419724 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1129 16:39:43.752000 1419724 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1129 16:39:43.756000 1419726 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1129 16:39:43.757000 1419726 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1129 16:39:43.757000 1419726 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1129 16:39:43.771000 1419725 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1129 16:39:43.772000 1419725 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1129 16:39:43.772000 1419725 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+{"rank": 0, "counts": [40, 40, 40, 40], "kind": "AG", "timings": {"eager": {"native_us": [43.720000982284546, 39.69280123710632], "candidate_us": [39.08640146255493, 37.990400195121765], "speedup": 1.0822037295975828}, "graph": {"native_us": [39.48160111904144, 39.73119854927063], "candidate_us": [32.83360004425049, 32.56320059299469], "speedup": 1.2112641428394024}}}
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 43, in wrapper
+[rank1]:     return fn(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 2610, in store
+[rank1]:     return _semantic.store(pointer, value, mask, boundary_check, cache_modifier, eviction_policy)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/semantic.py", line 1225, in store
+[rank1]:     raise ValueError("Value argument cannot be block type if pointer argument is not a block")
+[rank1]: ValueError: Value argument cannot be block type if pointer argument is not a block
+
+[rank1]: The above exception was the direct cause of the following exception:
+
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 97, in <module>
+[rank1]:     if __name__=='__main__':main()
+[rank1]:                             ^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 38, in main
+[rank1]:     with torch.cuda.stream(streams[l]):native(l);cand(l)
+[rank1]:                                                  ^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 31, in cand
+[rank1]:     else:reduce_scatterv(comms[l],inputs[l],outs[l],scratch[l],counts,streams[l])
+[rank1]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/kernels.py", line 35, in reduce_scatterv
+[rank1]:     sum4_kernel[(triton.cdiv(out.numel(),1024),)](received,out,out.numel(),B=1024)
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank1]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank1]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 757, in run
+[rank1]:     kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 902, in _do_compile
+[rank1]:     kernel = self.compile(src, target=target, options=options.__dict__)
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 307, in compile
+[rank1]:     module = src.make_ir(target, options, codegen_fns, module_map, context)
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 80, in make_ir
+[rank1]:     return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: triton.compiler.errors.CompilationError: at 5:1:
+[rank1]: def sum4_kernel(src,out,N:tl.constexpr,B:tl.constexpr):
+[rank1]:  x=tl.program_id(0)*B+tl.arange(0,B);m=x<N
+[rank1]:  a=tl.load(src+x,m,0).to(tl.float32);b=tl.load(src+N+x,m,0).to(tl.float32)
+[rank1]:  c=tl.load(src+2*N+x,m,0).to(tl.float32);d=tl.load(src+3*N+x,m,0).to(tl.float32)
+[rank1]:  tl.store(out,((a+b)+c)+d,m)
+[rank1]:  ^
+[rank1]: Value argument cannot be block type if pointer argument is not a block
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 43, in wrapper
+[rank3]:     return fn(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 2610, in store
+[rank3]:     return _semantic.store(pointer, value, mask, boundary_check, cache_modifier, eviction_policy)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/semantic.py", line 1225, in store
+[rank3]:     raise ValueError("Value argument cannot be block type if pointer argument is not a block")
+[rank3]: ValueError: Value argument cannot be block type if pointer argument is not a block
+
+[rank3]: The above exception was the direct cause of the following exception:
+
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 97, in <module>
+[rank3]:     if __name__=='__main__':main()
+[rank3]:                             ^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 38, in main
+[rank3]:     with torch.cuda.stream(streams[l]):native(l);cand(l)
+[rank3]:                                                  ^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 31, in cand
+[rank3]:     else:reduce_scatterv(comms[l],inputs[l],outs[l],scratch[l],counts,streams[l])
+[rank3]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/kernels.py", line 35, in reduce_scatterv
+[rank3]:     sum4_kernel[(triton.cdiv(out.numel(),1024),)](received,out,out.numel(),B=1024)
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank3]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank3]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 757, in run
+[rank3]:     kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 902, in _do_compile
+[rank3]:     kernel = self.compile(src, target=target, options=options.__dict__)
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 307, in compile
+[rank3]:     module = src.make_ir(target, options, codegen_fns, module_map, context)
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 80, in make_ir
+[rank3]:     return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]: triton.compiler.errors.CompilationError: at 5:1:
+[rank3]: def sum4_kernel(src,out,N:tl.constexpr,B:tl.constexpr):
+[rank3]:  x=tl.program_id(0)*B+tl.arange(0,B);m=x<N
+[rank3]:  a=tl.load(src+x,m,0).to(tl.float32);b=tl.load(src+N+x,m,0).to(tl.float32)
+[rank3]:  c=tl.load(src+2*N+x,m,0).to(tl.float32);d=tl.load(src+3*N+x,m,0).to(tl.float32)
+[rank3]:  tl.store(out,((a+b)+c)+d,m)
+[rank3]:  ^
+[rank3]: Value argument cannot be block type if pointer argument is not a block
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 43, in wrapper
+[rank2]:     return fn(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 2610, in store
+[rank2]:     return _semantic.store(pointer, value, mask, boundary_check, cache_modifier, eviction_policy)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/semantic.py", line 1225, in store
+[rank2]:     raise ValueError("Value argument cannot be block type if pointer argument is not a block")
+[rank2]: ValueError: Value argument cannot be block type if pointer argument is not a block
+
+[rank2]: The above exception was the direct cause of the following exception:
+
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 97, in <module>
+[rank2]:     if __name__=='__main__':main()
+[rank2]:                             ^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 38, in main
+[rank2]:     with torch.cuda.stream(streams[l]):native(l);cand(l)
+[rank2]:                                                  ^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 31, in cand
+[rank2]:     else:reduce_scatterv(comms[l],inputs[l],outs[l],scratch[l],counts,streams[l])
+[rank2]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/kernels.py", line 35, in reduce_scatterv
+[rank2]:     sum4_kernel[(triton.cdiv(out.numel(),1024),)](received,out,out.numel(),B=1024)
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank2]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank2]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 757, in run
+[rank2]:     kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 902, in _do_compile
+[rank2]:     kernel = self.compile(src, target=target, options=options.__dict__)
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 307, in compile
+[rank2]:     module = src.make_ir(target, options, codegen_fns, module_map, context)
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 80, in make_ir
+[rank2]:     return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]: triton.compiler.errors.CompilationError: at 5:1:
+[rank2]: def sum4_kernel(src,out,N:tl.constexpr,B:tl.constexpr):
+[rank2]:  x=tl.program_id(0)*B+tl.arange(0,B);m=x<N
+[rank2]:  a=tl.load(src+x,m,0).to(tl.float32);b=tl.load(src+N+x,m,0).to(tl.float32)
+[rank2]:  c=tl.load(src+2*N+x,m,0).to(tl.float32);d=tl.load(src+3*N+x,m,0).to(tl.float32)
+[rank2]:  tl.store(out,((a+b)+c)+d,m)
+[rank2]:  ^
+[rank2]: Value argument cannot be block type if pointer argument is not a block
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 43, in wrapper
+[rank0]:     return fn(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/core.py", line 2610, in store
+[rank0]:     return _semantic.store(pointer, value, mask, boundary_check, cache_modifier, eviction_policy)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/language/semantic.py", line 1225, in store
+[rank0]:     raise ValueError("Value argument cannot be block type if pointer argument is not a block")
+[rank0]: ValueError: Value argument cannot be block type if pointer argument is not a block
+
+[rank0]: The above exception was the direct cause of the following exception:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 97, in <module>
+[rank0]:     if __name__=='__main__':main()
+[rank0]:                             ^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 38, in main
+[rank0]:     with torch.cuda.stream(streams[l]):native(l);cand(l)
+[rank0]:                                                  ^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py", line 31, in cand
+[rank0]:     else:reduce_scatterv(comms[l],inputs[l],outs[l],scratch[l],counts,streams[l])
+[rank0]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/kernels.py", line 35, in reduce_scatterv
+[rank0]:     sum4_kernel[(triton.cdiv(out.numel(),1024),)](received,out,out.numel(),B=1024)
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 374, in <lambda>
+[rank0]:     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+[rank0]:                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 757, in run
+[rank0]:     kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/runtime/jit.py", line 902, in _do_compile
+[rank0]:     kernel = self.compile(src, target=target, options=options.__dict__)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 307, in compile
+[rank0]:     module = src.make_ir(target, options, codegen_fns, module_map, context)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/triton/compiler/compiler.py", line 80, in make_ir
+[rank0]:     return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: triton.compiler.errors.CompilationError: at 5:1:
+[rank0]: def sum4_kernel(src,out,N:tl.constexpr,B:tl.constexpr):
+[rank0]:  x=tl.program_id(0)*B+tl.arange(0,B);m=x<N
+[rank0]:  a=tl.load(src+x,m,0).to(tl.float32);b=tl.load(src+N+x,m,0).to(tl.float32)
+[rank0]:  c=tl.load(src+2*N+x,m,0).to(tl.float32);d=tl.load(src+3*N+x,m,0).to(tl.float32)
+[rank0]:  tl.store(out,((a+b)+c)+d,m)
+[rank0]:  ^
+[rank0]: Value argument cannot be block type if pointer argument is not a block
+W1129 16:39:48.213000 1419573 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 1419723 closing signal SIGTERM
+W1129 16:39:48.215000 1419573 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 1419724 closing signal SIGTERM
+W1129 16:39:48.215000 1419573 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 1419726 closing signal SIGTERM
+E1129 16:39:48.593000 1419573 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 2 (pid: 1419725) of binary: /home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-29_16:39:48
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1419723) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-11-29_16:39:48
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1419724) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-11-29_16:39:48
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1419726) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-29_16:39:48
+  host      : computeinstance-e05jjefvs1rew0z20w
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 1419725) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

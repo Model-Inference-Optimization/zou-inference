@@ -1,0 +1,48 @@
+{
+  "CPU_only": true,
+  "CUDA_initialized": false,
+  "native_manager": true,
+  "workload": "32 requests/replica cold4100 tokens then1024 decode; serialized prefill admission and reclaim, all32resident; no model/token generation; no cache hits",
+  "limitations": "Simulation proves native pool bookkeeping under the supplied schedule, not actual GPU memory profile or worst async interleaving",
+  "results": [
+    {
+      "KV_GiB_stage0": 6,
+      "num_blocks": 12291,
+      "requests": 32,
+      "all32_prefill_decode_1024_fit": true,
+      "failure": null,
+      "peak_blocks": 3113,
+      "final_blocks": 1601,
+      "max_gpu_KV_bytes": 6442450560,
+      "per_block_stage0_bytes": 524160,
+      "peak_stage0_bytes": 1631710080,
+      "CUDA_initialized": false
+    },
+    {
+      "KV_GiB_stage0": 8,
+      "num_blocks": 16388,
+      "requests": 32,
+      "all32_prefill_decode_1024_fit": true,
+      "failure": null,
+      "peak_blocks": 3113,
+      "final_blocks": 1601,
+      "max_gpu_KV_bytes": 8589934080,
+      "per_block_stage0_bytes": 524160,
+      "peak_stage0_bytes": 1631710080,
+      "CUDA_initialized": false
+    },
+    {
+      "KV_GiB_stage0": 10,
+      "num_blocks": 20485,
+      "requests": 32,
+      "all32_prefill_decode_1024_fit": true,
+      "failure": null,
+      "peak_blocks": 3113,
+      "final_blocks": 1601,
+      "max_gpu_KV_bytes": 10737417600,
+      "per_block_stage0_bytes": 524160,
+      "peak_stage0_bytes": 1631710080,
+      "CUDA_initialized": false
+    }
+  ]
+}

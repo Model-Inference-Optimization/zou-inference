@@ -1,0 +1,157 @@
+{
+  "status": "four_rank_fp8_chain_passed",
+  "cases": [
+    {
+      "counts": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "fp8_selected": true,
+      "implementation": "dynamic",
+      "max_relative_l2": 0.009456482715904713,
+      "min_cosine": 0.9999552965164185,
+      "native_atomic_max_l2": 0.009462001733481884,
+      "rank0_ag_ms": {
+        "native": 0.22713600099086761,
+        "fp8": 0.20691199600696564
+      },
+      "rank0_quant_ms": 0.19599999487400055,
+      "rank0_graph_fullchain_ms": {
+        "native": 0.7335341069847345,
+        "fp8": 0.7165160495787859
+      },
+      "max_rank_graph_fullchain_ms": {
+        "native": 1.5262379311025143,
+        "fp8": 0.7165160495787859
+      },
+      "global_AG_operand_bytes": {
+        "native": 1054720,
+        "fp8": 546816
+      }
+    },
+    {
+      "counts": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "fp8_selected": true,
+      "implementation": "dynamic",
+      "max_relative_l2": 0.009304791688919067,
+      "min_cosine": 0.9999566078186035,
+      "native_atomic_max_l2": 0.009279168210923672,
+      "rank0_ag_ms": {
+        "native": 0.27663999795913696,
+        "fp8": 0.2590720057487488
+      },
+      "rank0_quant_ms": 0.17865599691867828,
+      "rank0_graph_fullchain_ms": {
+        "native": 0.9359288960695267,
+        "fp8": 0.8887569420039654
+      },
+      "max_rank_graph_fullchain_ms": {
+        "native": 2.26761307567358,
+        "fp8": 0.8909699972718954
+      },
+      "global_AG_operand_bytes": {
+        "native": 4218880,
+        "fp8": 2187264
+      }
+    },
+    {
+      "counts": [
+        3,
+        17,
+        65,
+        0
+      ],
+      "fp8_selected": true,
+      "implementation": "dynamic",
+      "max_relative_l2": 0.01029672659933567,
+      "min_cosine": 0.9999471306800842,
+      "native_atomic_max_l2": 0.009350954554975033,
+      "rank0_ag_ms": {
+        "native": 0.24969600141048431,
+        "fp8": 0.27849599719047546
+      },
+      "rank0_quant_ms": 0.19286400079727173,
+      "rank0_graph_fullchain_ms": {
+        "native": 1.3895148877054453,
+        "fp8": 0.719830859452486
+      },
+      "max_rank_graph_fullchain_ms": {
+        "native": 2.208742080256343,
+        "fp8": 0.7283210288733244
+      },
+      "global_AG_operand_bytes": {
+        "native": 700400,
+        "fp8": 363120
+      }
+    },
+    {
+      "counts": [
+        0,
+        3,
+        17,
+        65
+      ],
+      "fp8_selected": true,
+      "implementation": "dynamic",
+      "max_relative_l2": 0.010566328652203083,
+      "min_cosine": 0.9999441504478455,
+      "native_atomic_max_l2": 0.009609143249690533,
+      "rank0_ag_ms": {
+        "native": 0.3285439908504486,
+        "fp8": 0.2853440046310425
+      },
+      "rank0_quant_ms": 0.06374400109052658,
+      "rank0_graph_fullchain_ms": {
+        "native": 2.163248136639595,
+        "fp8": 0.7064021192491055
+      },
+      "max_rank_graph_fullchain_ms": {
+        "native": 2.163248136639595,
+        "fp8": 0.7094130851328373
+      },
+      "global_AG_operand_bytes": {
+        "native": 700400,
+        "fp8": 363120
+      }
+    },
+    {
+      "counts": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "fp8_selected": false,
+      "implementation": "micro",
+      "max_relative_l2": 0.0071564712561666965,
+      "min_cosine": 0.9999744296073914,
+      "native_atomic_max_l2": 0.006936617661267519,
+      "rank0_ag_ms": {
+        "native": 0.19523200392723083,
+        "fp8": 0.17715199291706085
+      },
+      "rank0_quant_ms": 0.0,
+      "rank0_graph_fullchain_ms": {
+        "native": 0.18485309556126595,
+        "fp8": 0.16481196507811546
+      },
+      "max_rank_graph_fullchain_ms": {
+        "native": 0.8954301010817289,
+        "fp8": 0.16974494792521
+      },
+      "global_AG_operand_bytes": {
+        "native": 32960,
+        "fp8": 32960
+      }
+    }
+  ],
+  "model_score": null,
+  "scope": "true four-rank synthetic prepare->AgRs->PrequantExperts.apply->original BF16 RS; diagnostic timings only"
+}

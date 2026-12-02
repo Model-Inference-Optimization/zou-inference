@@ -1,0 +1,3766 @@
+{
+  "passed": true,
+  "standalone_only": true,
+  "physical_GPUs": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "topology_eligibility_override": true,
+  "peer_checks": "ipc-peer-gate-001",
+  "records_by_rank": [
+    [
+      {
+        "rank": 0,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2347.9296366373696,
+            2333.7300618489585,
+            2420.5652872721353,
+            2254.0969848632812
+          ],
+          "nccl": [
+            45.87519963582356,
+            40.48213164011637,
+            39.32160139083862,
+            39.04853264490763
+          ]
+        },
+        "speedup": 0.017046034562648176,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2090.1205698649087,
+            2279.6287536621094,
+            2365.747324625651,
+            2139.9210611979165
+          ],
+          "nccl": [
+            48.128000895182296,
+            39.32160139083862,
+            39.80053265889485,
+            39.186131954193115
+          ]
+        },
+        "speedup": 0.01790275873431679,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6007.860310872396,
+            5952.033996582031,
+            5976.50146484375,
+            5971.251424153646
+          ],
+          "nccl": [
+            58.3349347114563,
+            54.71573273340861,
+            53.248000144958496,
+            54.340267181396484
+          ]
+        },
+        "speedup": 0.009127741503193794,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            5942.408752441406,
+            6030.6772867838545,
+            6031.09130859375,
+            6008.968607584636
+          ],
+          "nccl": [
+            61.098666985829674,
+            53.316267331441246,
+            54.47680155436198,
+            55.32906850179036
+          ]
+        },
+        "speedup": 0.00912035711179128,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6421.3673909505205,
+            6497.861226399739,
+            6548.821512858072,
+            6446.900431315104
+          ],
+          "nccl": [
+            53.82826725641886,
+            53.213866551717125,
+            51.20000044504801,
+            51.20000044504801
+          ]
+        },
+        "speedup": 0.008066109655602378,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6557.798258463541,
+            6974.497985839844,
+            6287.394205729167,
+            6448.0255126953125
+          ],
+          "nccl": [
+            55.12533187866211,
+            53.17973295847575,
+            52.87359952926636,
+            51.746133963267006
+          ]
+        },
+        "speedup": 0.008154295671983603,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12385.928344726562,
+            12807.851155598959,
+            12478.463745117188,
+            12437.401326497396
+          ],
+          "nccl": [
+            77.41866906483969,
+            77.03893184661865,
+            77.41440137227376,
+            77.55200068155925
+          ]
+        },
+        "speedup": 0.0062142361901576975,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12417.808024088541,
+            12191.334025065105,
+            12355.003865559896,
+            12667.084757486979
+          ],
+          "nccl": [
+            83.0463965733846,
+            77.00479825337727,
+            76.79999669392903,
+            77.4826685587565
+          ]
+        },
+        "speedup": 0.006236170019790442,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            14108.9111328125,
+            13591.518147786457,
+            13564.518229166668,
+            13591.859944661457
+          ],
+          "nccl": [
+            80.75946966807048,
+            81.30559921264648,
+            80.58880170186362,
+            81.4079999923706
+          ]
+        },
+        "speedup": 0.005961917916513176,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            13576.432291666666,
+            13598.992919921875,
+            13562.880452473959,
+            13683.06376139323
+          ],
+          "nccl": [
+            86.39039993286133,
+            81.2714656194051,
+            81.08053207397461,
+            80.89599609375
+          ]
+        },
+        "speedup": 0.005974221062938408,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25445.340983072918,
+            26064.046223958332,
+            25430.086263020832,
+            25511.322021484375
+          ],
+          "nccl": [
+            138.03413709004718,
+            137.49653498331708,
+            137.16160456339517,
+            138.06932767232257
+          ]
+        },
+        "speedup": 0.0054071569021056625,
+        "passed": true
+      },
+      {
+        "rank": 0,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25256.072998046875,
+            25362.192789713543,
+            25389.49991861979,
+            25410.593668619793
+          ],
+          "nccl": [
+            136.50666872660318,
+            136.407470703125,
+            137.52427101135254,
+            137.3418649037679
+          ]
+        },
+        "speedup": 0.005395850246890498,
+        "passed": true
+      }
+    ],
+    [
+      {
+        "rank": 1,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2347.9296366373696,
+            2333.7300618489585,
+            2420.5652872721353,
+            2254.0969848632812
+          ],
+          "nccl": [
+            45.87519963582356,
+            40.48213164011637,
+            39.32160139083862,
+            39.04853264490763
+          ]
+        },
+        "speedup": 0.017046034562648176,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2090.1205698649087,
+            2279.6287536621094,
+            2365.747324625651,
+            2139.9210611979165
+          ],
+          "nccl": [
+            48.128000895182296,
+            39.32160139083862,
+            39.80053265889485,
+            39.186131954193115
+          ]
+        },
+        "speedup": 0.01790275873431679,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6007.860310872396,
+            5952.033996582031,
+            5976.50146484375,
+            5971.251424153646
+          ],
+          "nccl": [
+            58.3349347114563,
+            54.71573273340861,
+            53.248000144958496,
+            54.340267181396484
+          ]
+        },
+        "speedup": 0.009127741503193794,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            5942.408752441406,
+            6030.6772867838545,
+            6031.09130859375,
+            6008.968607584636
+          ],
+          "nccl": [
+            61.098666985829674,
+            53.316267331441246,
+            54.47680155436198,
+            55.32906850179036
+          ]
+        },
+        "speedup": 0.00912035711179128,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6421.3673909505205,
+            6497.861226399739,
+            6548.821512858072,
+            6446.900431315104
+          ],
+          "nccl": [
+            53.82826725641886,
+            53.213866551717125,
+            51.20000044504801,
+            51.20000044504801
+          ]
+        },
+        "speedup": 0.008066109655602378,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6557.798258463541,
+            6974.497985839844,
+            6287.394205729167,
+            6448.0255126953125
+          ],
+          "nccl": [
+            55.12533187866211,
+            53.17973295847575,
+            52.87359952926636,
+            51.746133963267006
+          ]
+        },
+        "speedup": 0.008154295671983603,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12385.928344726562,
+            12807.851155598959,
+            12478.463745117188,
+            12437.401326497396
+          ],
+          "nccl": [
+            77.41866906483969,
+            77.03893184661865,
+            77.41440137227376,
+            77.55200068155925
+          ]
+        },
+        "speedup": 0.0062142361901576975,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12417.808024088541,
+            12191.334025065105,
+            12355.003865559896,
+            12667.084757486979
+          ],
+          "nccl": [
+            83.0463965733846,
+            77.00479825337727,
+            76.79999669392903,
+            77.4826685587565
+          ]
+        },
+        "speedup": 0.006236170019790442,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            14108.9111328125,
+            13591.518147786457,
+            13564.518229166668,
+            13591.859944661457
+          ],
+          "nccl": [
+            80.75946966807048,
+            81.30559921264648,
+            80.58880170186362,
+            81.4079999923706
+          ]
+        },
+        "speedup": 0.005961917916513176,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            13576.432291666666,
+            13598.992919921875,
+            13562.880452473959,
+            13683.06376139323
+          ],
+          "nccl": [
+            86.39039993286133,
+            81.2714656194051,
+            81.08053207397461,
+            80.89599609375
+          ]
+        },
+        "speedup": 0.005974221062938408,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25445.340983072918,
+            26064.046223958332,
+            25430.086263020832,
+            25511.322021484375
+          ],
+          "nccl": [
+            138.03413709004718,
+            137.49653498331708,
+            137.16160456339517,
+            138.06932767232257
+          ]
+        },
+        "speedup": 0.0054071569021056625,
+        "passed": true
+      },
+      {
+        "rank": 1,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25256.072998046875,
+            25362.192789713543,
+            25389.49991861979,
+            25410.593668619793
+          ],
+          "nccl": [
+            136.50666872660318,
+            136.407470703125,
+            137.52427101135254,
+            137.3418649037679
+          ]
+        },
+        "speedup": 0.005395850246890498,
+        "passed": true
+      }
+    ],
+    [
+      {
+        "rank": 2,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2347.9296366373696,
+            2333.7300618489585,
+            2420.5652872721353,
+            2254.0969848632812
+          ],
+          "nccl": [
+            45.87519963582356,
+            40.48213164011637,
+            39.32160139083862,
+            39.04853264490763
+          ]
+        },
+        "speedup": 0.017046034562648176,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2090.1205698649087,
+            2279.6287536621094,
+            2365.747324625651,
+            2139.9210611979165
+          ],
+          "nccl": [
+            48.128000895182296,
+            39.32160139083862,
+            39.80053265889485,
+            39.186131954193115
+          ]
+        },
+        "speedup": 0.01790275873431679,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6007.860310872396,
+            5952.033996582031,
+            5976.50146484375,
+            5971.251424153646
+          ],
+          "nccl": [
+            58.3349347114563,
+            54.71573273340861,
+            53.248000144958496,
+            54.340267181396484
+          ]
+        },
+        "speedup": 0.009127741503193794,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            5942.408752441406,
+            6030.6772867838545,
+            6031.09130859375,
+            6008.968607584636
+          ],
+          "nccl": [
+            61.098666985829674,
+            53.316267331441246,
+            54.47680155436198,
+            55.32906850179036
+          ]
+        },
+        "speedup": 0.00912035711179128,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6421.3673909505205,
+            6497.861226399739,
+            6548.821512858072,
+            6446.900431315104
+          ],
+          "nccl": [
+            53.82826725641886,
+            53.213866551717125,
+            51.20000044504801,
+            51.20000044504801
+          ]
+        },
+        "speedup": 0.008066109655602378,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6557.798258463541,
+            6974.497985839844,
+            6287.394205729167,
+            6448.0255126953125
+          ],
+          "nccl": [
+            55.12533187866211,
+            53.17973295847575,
+            52.87359952926636,
+            51.746133963267006
+          ]
+        },
+        "speedup": 0.008154295671983603,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12385.928344726562,
+            12807.851155598959,
+            12478.463745117188,
+            12437.401326497396
+          ],
+          "nccl": [
+            77.41866906483969,
+            77.03893184661865,
+            77.41440137227376,
+            77.55200068155925
+          ]
+        },
+        "speedup": 0.0062142361901576975,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12417.808024088541,
+            12191.334025065105,
+            12355.003865559896,
+            12667.084757486979
+          ],
+          "nccl": [
+            83.0463965733846,
+            77.00479825337727,
+            76.79999669392903,
+            77.4826685587565
+          ]
+        },
+        "speedup": 0.006236170019790442,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            14108.9111328125,
+            13591.518147786457,
+            13564.518229166668,
+            13591.859944661457
+          ],
+          "nccl": [
+            80.75946966807048,
+            81.30559921264648,
+            80.58880170186362,
+            81.4079999923706
+          ]
+        },
+        "speedup": 0.005961917916513176,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            13576.432291666666,
+            13598.992919921875,
+            13562.880452473959,
+            13683.06376139323
+          ],
+          "nccl": [
+            86.39039993286133,
+            81.2714656194051,
+            81.08053207397461,
+            80.89599609375
+          ]
+        },
+        "speedup": 0.005974221062938408,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25445.340983072918,
+            26064.046223958332,
+            25430.086263020832,
+            25511.322021484375
+          ],
+          "nccl": [
+            138.03413709004718,
+            137.49653498331708,
+            137.16160456339517,
+            138.06932767232257
+          ]
+        },
+        "speedup": 0.0054071569021056625,
+        "passed": true
+      },
+      {
+        "rank": 2,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25256.072998046875,
+            25362.192789713543,
+            25389.49991861979,
+            25410.593668619793
+          ],
+          "nccl": [
+            136.50666872660318,
+            136.407470703125,
+            137.52427101135254,
+            137.3418649037679
+          ]
+        },
+        "speedup": 0.005395850246890498,
+        "passed": true
+      }
+    ],
+    [
+      {
+        "rank": 3,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2347.9296366373696,
+            2333.7300618489585,
+            2420.5652872721353,
+            2254.0969848632812
+          ],
+          "nccl": [
+            45.87519963582356,
+            40.48213164011637,
+            39.32160139083862,
+            39.04853264490763
+          ]
+        },
+        "speedup": 0.017046034562648176,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 40,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            2090.1205698649087,
+            2279.6287536621094,
+            2365.747324625651,
+            2139.9210611979165
+          ],
+          "nccl": [
+            48.128000895182296,
+            39.32160139083862,
+            39.80053265889485,
+            39.186131954193115
+          ]
+        },
+        "speedup": 0.01790275873431679,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6007.860310872396,
+            5952.033996582031,
+            5976.50146484375,
+            5971.251424153646
+          ],
+          "nccl": [
+            58.3349347114563,
+            54.71573273340861,
+            53.248000144958496,
+            54.340267181396484
+          ]
+        },
+        "speedup": 0.009127741503193794,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 40,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            5942.408752441406,
+            6030.6772867838545,
+            6031.09130859375,
+            6008.968607584636
+          ],
+          "nccl": [
+            61.098666985829674,
+            53.316267331441246,
+            54.47680155436198,
+            55.32906850179036
+          ]
+        },
+        "speedup": 0.00912035711179128,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6421.3673909505205,
+            6497.861226399739,
+            6548.821512858072,
+            6446.900431315104
+          ],
+          "nccl": [
+            53.82826725641886,
+            53.213866551717125,
+            51.20000044504801,
+            51.20000044504801
+          ]
+        },
+        "speedup": 0.008066109655602378,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 80,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            6557.798258463541,
+            6974.497985839844,
+            6287.394205729167,
+            6448.0255126953125
+          ],
+          "nccl": [
+            55.12533187866211,
+            53.17973295847575,
+            52.87359952926636,
+            51.746133963267006
+          ]
+        },
+        "speedup": 0.008154295671983603,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12385.928344726562,
+            12807.851155598959,
+            12478.463745117188,
+            12437.401326497396
+          ],
+          "nccl": [
+            77.41866906483969,
+            77.03893184661865,
+            77.41440137227376,
+            77.55200068155925
+          ]
+        },
+        "speedup": 0.0062142361901576975,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 80,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            12417.808024088541,
+            12191.334025065105,
+            12355.003865559896,
+            12667.084757486979
+          ],
+          "nccl": [
+            83.0463965733846,
+            77.00479825337727,
+            76.79999669392903,
+            77.4826685587565
+          ]
+        },
+        "speedup": 0.006236170019790442,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            14108.9111328125,
+            13591.518147786457,
+            13564.518229166668,
+            13591.859944661457
+          ],
+          "nccl": [
+            80.75946966807048,
+            81.30559921264648,
+            80.58880170186362,
+            81.4079999923706
+          ]
+        },
+        "speedup": 0.005961917916513176,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 160,
+        "kind": "AG",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            13576.432291666666,
+            13598.992919921875,
+            13562.880452473959,
+            13683.06376139323
+          ],
+          "nccl": [
+            86.39039993286133,
+            81.2714656194051,
+            81.08053207397461,
+            80.89599609375
+          ]
+        },
+        "speedup": 0.005974221062938408,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 0,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25445.340983072918,
+            26064.046223958332,
+            25430.086263020832,
+            25511.322021484375
+          ],
+          "nccl": [
+            138.03413709004718,
+            137.49653498331708,
+            137.16160456339517,
+            138.06932767232257
+          ]
+        },
+        "speedup": 0.0054071569021056625,
+        "passed": true
+      },
+      {
+        "rank": 3,
+        "rows_per_rank": 160,
+        "kind": "RS",
+        "lane": 1,
+        "checks": [
+          {
+            "generation": 0,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 0,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 1,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "eager",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          },
+          {
+            "generation": 2,
+            "mode": "graph",
+            "byte_exact": true,
+            "relL2": 0.0,
+            "input_immutable": true,
+            "vs_nccl_exact": true,
+            "passed": true
+          }
+        ],
+        "graph_us": {
+          "ipc": [
+            25256.072998046875,
+            25362.192789713543,
+            25389.49991861979,
+            25410.593668619793
+          ],
+          "nccl": [
+            136.50666872660318,
+            136.407470703125,
+            137.52427101135254,
+            137.3418649037679
+          ]
+        },
+        "speedup": 0.005395850246890498,
+        "passed": true
+      }
+    ]
+  ]
+}

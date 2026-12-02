@@ -1,0 +1,37 @@
+{
+  "CPU_validated": true,
+  "CUDA_initialized": false,
+  "engine_model_created": false,
+  "config_sha256": "d87145b10cd1394b9e8101b0ea2089f34082a9d36dbb7048af02ac1f78a08bef",
+  "replica": 1,
+  "physical_GPUs": [
+    2,
+    3
+  ],
+  "native_topology": {
+    "pp": 2,
+    "dp": 1,
+    "tp": 1,
+    "ep_enabled": false,
+    "effective_MoE_tp": 1,
+    "effective_MoE_dp": 1,
+    "effective_MoE_ep": 1
+  },
+  "native_PP_bounds": [
+    [
+      0,
+      23
+    ],
+    [
+      23,
+      43
+    ]
+  ],
+  "actual_capacity_hook_bytes": 452984832,
+  "seq32": 32,
+  "budget": 8576,
+  "TMPDIR_socket_bound_bytes": 102,
+  "no_cross_replica_groups": true,
+  "weights_fit_GPU_measured": false,
+  "memory_fit_evidence": "rawheaders77.646/78.758GiB plusactualPP4smallretainedoverhead predicts~78.4/79.4GiB;~91.17GiBbudget at0.96;startupmustmeasureKV>=6GiB"
+}

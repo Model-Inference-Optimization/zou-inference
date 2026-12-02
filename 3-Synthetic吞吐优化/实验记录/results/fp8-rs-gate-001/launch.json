@@ -1,0 +1,19 @@
+{
+  "pid": 1567272,
+  "pgid": 1567272,
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc-per-node=4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_fp8_rs/gate.py",
+    "fp8-rs-gate-001"
+  ],
+  "physical_GPUs": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

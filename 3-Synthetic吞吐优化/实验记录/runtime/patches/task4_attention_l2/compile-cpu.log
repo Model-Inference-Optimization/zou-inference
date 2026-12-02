@@ -1,0 +1,207 @@
+/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/../../compute/../arch/mma_sm120_nvfp4.cuh(67): warning #549-D: variable "r" is used before its value is set
+    return r;
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include/flashinfer/attention/sparse_mla_sm120/kernels/fp8_prefill/prefill_sg.cuh(154): warning #177-D: variable "idx_base" was declared but never referenced
+    const int32_t* idx_base = indices + (size_t)s_i * topk;
+                   ^
+          detected during:
+            instantiation of "void sparse_mla_prefill_kernel<MT,QkMode,NUM_HEADS,PAGE_BLOCK_SIZE,GatherSchedule>(const bf16 *, const uint8_t *, const int32_t *, const float *, bf16 *, float *, PrefillColdParams) [with MT=ModelType::DOTS3_SWA, QkMode=QkComputeMode::FP8, NUM_HEADS=8, PAGE_BLOCK_SIZE=64, GatherSchedule=Dsv41PrefillGatherSchedule<ModelType::DSV4_1>]" at line 117 of /home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh
+            instantiation of "flashinfer::sparse_mla_sm120::PrefillLaunchResult flashinfer::sparse_mla_sm120::<unnamed>::launch_prefill_sg<MT,QkMode,NUM_HEADS,PAGE_BLOCK_SIZE,GatherSchedule>(const bf16 *, const uint8_t *, const int32_t *, const float *, bf16 *, float *, cudaStream_t, const PrefillColdParams &) [with MT=ModelType::DOTS3_SWA, QkMode=QkComputeMode::FP8, NUM_HEADS=8, PAGE_BLOCK_SIZE=64, GatherSchedule=Dsv41PrefillGatherSchedule<ModelType::DSV4_1>]" at line 37 of /home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include/flashinfer/attention/sparse_mla_sm120/execution/attention_plan.h
+            instantiation of "flashinfer::sparse_mla_sm120::PrefillLaunchResult flashinfer::sparse_mla_sm120::execution::visit_prefill_heads<MT,Variant,F>(int, F &&) [with MT=ModelType::DOTS3_SWA, Variant=1, F=lambda [](auto)->auto]" at line 306 of /home/zoujiarui/aiinfra/task4/runtime/patches/task4_attention_l2/include/flashinfer/attention/sparse_mla_sm120/execution/prefill_launch.cuh
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+ptxas info    : 1177 bytes gmem
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi64ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi64ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 196.503 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 188.026 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi128ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi128ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 187.504 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi128ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi128ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 184.427 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 191.048 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    8 bytes stack frame, 4 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 220.438 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi32ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi32ELi0ELi0ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    8 bytes stack frame, 4 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 210.622 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi16ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi16ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 112.710 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi16ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi16ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 111.019 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi8ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi8ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 113.338 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi8ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi8ELi0ELi0ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 114.871 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi128ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi128ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 190.026 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi128ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi128ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 191.006 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi64ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi64ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 181.391 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    8 bytes stack frame, 4 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 217.799 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi32ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi32ELi0ELi2ELi2EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    8 bytes stack frame, 4 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 216.508 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi16ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi16ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 112.273 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi16ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi16ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 109.443 ms
+ptxas info    : Compiling entry function '_Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi8ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z33sparse_mla_prefill_mg_dual_kernelIL9ModelType1EL13QkComputeMode1ELi8ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS6_S8_PS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 115.698 ms
+ptxas info    : Compiling entry function '_Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi8ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z42sparse_mla_prefill_mg_dual_fulltile_kernelIL9ModelType1ELi8ELi0ELi2ELi1EEvPK13__nv_bfloat16PKhPKiS5_S7_PS1_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 112.954 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi128ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi128ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 151.816 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi128ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi128ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 169.921 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi64ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi64ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 149.204 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi64ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 168.806 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi32ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi32ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    8 bytes stack frame, 4 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 175.706 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi32ELi0ELi2EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    16 bytes stack frame, 12 bytes spill stores, 48 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers, 16 bytes cumulative stack size
+ptxas info    : Compile time = 195.789 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi16ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi16ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 84.132 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi16ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi16ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 99.814 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi8ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode0ELi8ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 82.105 ms
+ptxas info    : Compiling entry function '_Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi8ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z28sparse_mla_prefill_mg_kernelIL9ModelType1EL13QkComputeMode1ELi8ELi0ELi1EEvPK13__nv_bfloat16PKhPKiPS2_PfPKf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 8 barriers
+ptxas info    : Compile time = 107.748 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi64ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi64ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    8 bytes stack frame, 12 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 247.175 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi64ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi64ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    8 bytes stack frame, 12 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 241.664 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi32ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi32ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    8 bytes stack frame, 12 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 244.554 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi32ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi32ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    8 bytes stack frame, 12 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 241.163 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi16ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi16ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers
+ptxas info    : Compile time = 214.074 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi16ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi16ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers
+ptxas info    : Compile time = 214.259 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi8ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi8ELi0E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers
+ptxas info    : Compile time = 183.112 ms
+ptxas info    : Compiling entry function '_Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi8ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams' for 'sm_120a'
+ptxas info    : Function properties for _Z25sparse_mla_prefill_kernelIL9ModelType4EL13QkComputeMode0ELi8ELi64E26Dsv41PrefillGatherScheduleILS0_5EEEvPK13__nv_bfloat16PKhPKiPKfPS4_Pf17PrefillColdParams
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 11 barriers
+ptxas info    : Compile time = 181.047 ms

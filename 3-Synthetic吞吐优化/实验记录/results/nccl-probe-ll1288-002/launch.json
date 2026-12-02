@@ -1,0 +1,22 @@
+{
+  "pid": 1404006,
+  "pgid": 1404006,
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc_per_node=4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_nccl_probe/probe.py",
+    "nccl-probe-ll1288-002"
+  ],
+  "source_sha256": "df2980ac6cede4500b76e7cd4e1340e47fa70cb9d4a9f6ef3ff1c7abe1f7fbf6",
+  "physical_GPUs": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "utc": "2026-11-29T16:29:30.590361+00:00"
+}

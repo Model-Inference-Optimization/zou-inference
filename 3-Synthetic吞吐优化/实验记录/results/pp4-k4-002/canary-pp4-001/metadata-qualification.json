@@ -1,0 +1,79 @@
+{
+  "labels": "startup-001",
+  "files": [
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp4-k4-002/metadata-startup-001/rank0.json",
+      "sha256": "9b7a99e47b3e2a93179f0b8e39deaa1bc3ec6c14d6de0ff06715b9e082d5cf24"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp4-k4-002/metadata-startup-001/rank1.json",
+      "sha256": "1658af0f075cb2f2cda9a725895e50b459ba9d577f3474febcbce54f4641283a"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp4-k4-002/metadata-startup-001/rank2.json",
+      "sha256": "fd07ebf2eb61186ad463ffa3e27864e518349799447ea3dfad7c64079a94f9c8"
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp4-k4-002/metadata-startup-001/rank3.json",
+      "sha256": "66c942e40501c51567626e430f132a010943ba5e706226472ceb197f7238c272"
+    }
+  ],
+  "last_stage_draft": {
+    "class": "vllm.models.deepseek_v4.nvidia.dspark.DSparkDeepseekV4ForCausalLM",
+    "start_layer": null,
+    "end_layer": null,
+    "aux_hidden_layers": [],
+    "num_layers": 3,
+    "cuda_unique_storage_bytes": 2991552924,
+    "cache_layers": [
+      {
+        "layer": "model.layers.0.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          262080,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.1.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          262080,
+          584,
+          1
+        ]
+      },
+      {
+        "layer": "model.layers.2.attn.swa_cache_layer",
+        "dtype": "torch.uint8",
+        "shape": [
+          128959,
+          64,
+          584
+        ],
+        "stride": [
+          262080,
+          584,
+          1
+        ]
+      }
+    ],
+    "moe_backends": []
+  },
+  "last_stage_target_aux": [
+    41,
+    42,
+    43
+  ]
+}

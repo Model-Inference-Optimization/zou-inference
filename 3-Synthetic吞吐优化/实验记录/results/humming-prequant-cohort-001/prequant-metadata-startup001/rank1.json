@@ -1,0 +1,2789 @@
+{
+  "rank": 1,
+  "layers": [
+    {
+      "name": "model.layers.0.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.1.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.2.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.3.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.4.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.5.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.6.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.7.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.8.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.9.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.10.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.11.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.12.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.13.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.14.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.15.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.16.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.17.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.18.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.19.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.20.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.21.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.22.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.23.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.24.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.25.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.26.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.27.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.28.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.29.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.30.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.31.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.32.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.33.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.34.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.35.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.36.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.37.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.38.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.39.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.40.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.41.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    },
+    {
+      "name": "model.layers.42.ffn.experts.routed_experts",
+      "experts_class": "vllm.model_executor.layers.fused_moe.experts.fused_humming_moe.HummingGroupedExperts",
+      "pf_class": "c64_humming_prequant.pf.HummingMXFP8PrepareFinalize",
+      "quant_identity": true,
+      "python_calls_not_graph_replays": {
+        "post_init_setup": 1,
+        "quantize_python_calls_eager": 42,
+        "local_rows_eager": 18865,
+        "prepare_async_eager_python_calls": 42,
+        "receive_python_calls": 63,
+        "quantize_python_calls_graph": 21,
+        "local_rows_graph": 955,
+        "prepare_sync_python_calls_graph": 21,
+        "prepare_async_capture_python_calls": 21
+      },
+      "observed": {
+        "domain": "graph",
+        "dispatch_dtype": "torch.uint8",
+        "restored_dtype": "torch.float8_e4m3fn",
+        "scale_dtype": "torch.int32",
+        "scale_shape": [
+          1,
+          32
+        ],
+        "scale_layout": "rowmajor fourUE8M0/word",
+        "local_capacity": 8576,
+        "payload_bytes_per_row": 4224,
+        "native_experts_unchanged": true
+      }
+    }
+  ],
+  "status": {
+    "installation": {
+      "source_pins": {
+        "native": {
+          "vllm/model_executor/layers/fused_moe/all2all_utils.py": "74a55f2e62dfb263d668885932928ef1a07afa3413976c7b92a87f51f6034da4",
+          "vllm/model_executor/layers/fused_moe/oracle/base.py": "1b7ca0ab01176bad31f3ee05b0d163c6cfdbc670ed131648218c62427d7c151c",
+          "vllm/model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py": "7c1b41fbfe1a78cab47be466cb152a450fec5e9557d47ad8172e2df8c3d81f8a",
+          "vllm/model_executor/layers/fused_moe/experts/fused_humming_moe.py": "411d19be9975f6311ed3bd1ae7f76572fcd1f4cb42c1ece9daad4bb224f336c8",
+          "vllm/model_executor/layers/quantization/utils/humming/moe.py": "2ba704b9cf61ab4b0f9b0b3c68494f9c23470cd8c5e1e5859a507c45df12bbe2",
+          "vllm/model_executor/layers/fused_moe/moe_permute_unpermute.py": "de4992019d88ef8fa1f162ac55466b0fc8137eecc8fc59292eb282c3af5f167f",
+          "vllm/model_executor/layers/fused_moe/modular_kernel.py": "0692f353e2ba6596c1d4abbad549b533e6838d0f8153b186686a9514c98b9b0a",
+          "vllm/v1/worker/workspace.py": "94f300f4999e7f1872f33cabeb22ccc1276323273d34b6771f0aa284c65c5233",
+          "vllm/v1/worker/ubatching.py": "a5cecb63e1d5ea0f284f5f4e7023ce4ef8df4084b09c03ee7c3259878c464974",
+          "humming/forward.py": "0bacc502c43919cc573505f507af699f33db700f1029c4668fb1c26df9544b36",
+          "humming/ops/input.py": "004c8cbcdd46d9335e6499fd1498d8d520c9e29b441f332347ff5304c15de937",
+          "humming/config/config.py": "00eceae9c35e0402b33a214c24ace7f3079a519f91161332faa3e83fba1297ae",
+          "humming/kernel/process_input.py": "bcc24dd9113b3ec912e7e2f52c4e03f5eda1ac3fa9654e111d53bb088ebfc912",
+          "humming/include/humming/kernel/process_input/quantization.cuh": "42c48fa3b7497f66a93947f6d281433eac14d5cda6dc4dd6698ba7c9bb3ed0e4"
+        },
+        "parent": {
+          "runtime/patches/c64_humming/.___init__.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._agrs.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._aligned_inputs.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._base_scheduler.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._bootstrap.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._cohort_policy.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._context_workspace.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._coordinator.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._core_hook.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._extension.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._immediate.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._integrity.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._mixed_overlay.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._mixed_policy.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._overlay.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._paths.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._phase_policy.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._phase_source.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._policy.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._ragged_overlay.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._ragged_policy.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._scheduler.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._slot_source.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._source.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._token_alignment.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._varlen_core.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._whole_source.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._zero_query.py": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/__init__.py": "11e699e193821d0feccfbfb3687b343705f0820b7e71690c7b3f7e6e153a1f9c",
+          "runtime/patches/c64_humming/agrs.py": "d3a2112ba91a99fe026fe83ccd1d8988c714043a12bf73d6bad5c969fa333e70",
+          "runtime/patches/c64_humming/aligned_inputs.py": "ec22b05dc2529e2dda9d0a7beb7086d38f1d983eb1f70f7536c3e239bfc805f4",
+          "runtime/patches/c64_humming/base_scheduler.py": "b4c6212c9e355ed31f4af11a352dd5a9ee2b7d57ff6c016ddebc17cd24c0568f",
+          "runtime/patches/c64_humming/bootstrap.py": "c699c3b7a15294f653d96fa80d094f639fc7bf95195d241357c90ccb879fcbc9",
+          "runtime/patches/c64_humming/cohort_policy.py": "f63a4fe05130d182c5d81f19e26697d355e5063a97c0207edd2c8dadd3c57478",
+          "runtime/patches/c64_humming/context_workspace.py": "2b97f94e2ab1560565961bbdcaaa412ff3a87e68cf91f01ddc46f4dc2fd1ef02",
+          "runtime/patches/c64_humming/coordinator.py": "83e5f1bfac3a2537d3bb97a65ba8dad3aa55b3df376f06becdeed90d11723f1c",
+          "runtime/patches/c64_humming/core_hook.py": "705a52c63de3dcdc31e59363880419ec4d328d1262ae9b2ad7628e28f6f645a6",
+          "runtime/patches/c64_humming/extension.py": "d17f4b37e294d9267fd9666e0e451dda439ae73e5fbd2c4c93a497c38e00215e",
+          "runtime/patches/c64_humming/immediate.py": "eafb4645a6f03a35c172b53b38c52c97644ceaf5cdcb523d8896556854f4fba3",
+          "runtime/patches/c64_humming/integrity.py": "96fdb77828c299d5ff55d2800d665636b21cb9920e8d401d59a5d198b01b35a8",
+          "runtime/patches/c64_humming/mixed_overlay.py": "a7c69a6ccb046c73aeabcefae48c331b95dca0a5d6aaa58f81c2f599f6116cde",
+          "runtime/patches/c64_humming/mixed_policy.py": "b993155c13fafe982d32e4180244458d083f17e34a5f9611a3e452eae67f02d7",
+          "runtime/patches/c64_humming/overlay.py": "a067e95576c5554ebf10836d36d96d67013cc77aa053141227eaf1118e0f5856",
+          "runtime/patches/c64_humming/paths.py": "ba9fdf933a4c70ecc10a9678717806b6db9ef9fe6b040bf35c3308a6a52be70b",
+          "runtime/patches/c64_humming/phase_policy.py": "0b481fa85dc900d49b2e6dea13760fd83bd52d0ad3e47e59bf7015af94a9c103",
+          "runtime/patches/c64_humming/phase_source.py": "d66d49fff956f6e0c9f8d24444171361bf2fd4c62ffe0fa905a682ced62a24c1",
+          "runtime/patches/c64_humming/policy.py": "3f09d77c6d7072b696b246358568e327b978496c72e55bae7f0c11c39df4f539",
+          "runtime/patches/c64_humming/ragged_overlay.py": "2374718226f52be8f8d3188c5a42caa3d9d596bbb336b80bf88dbd85ddafe2fb",
+          "runtime/patches/c64_humming/ragged_policy.py": "0301a172ff032c1343a65f3b1004ef60c151367f75b738fd81212a857f0bf073",
+          "runtime/patches/c64_humming/scheduler.py": "84de05bd1989b15fb671bf7c32ed375e471605562527dd4d5a3a972d1ea85d7a",
+          "runtime/patches/c64_humming/slot_source.py": "2340384c5634d34d49a05c048d7da4491a1c9d1a46a49c061868fed2f48bceeb",
+          "runtime/patches/c64_humming/source.py": "b4d4d5598e2e1504e01ac83c8647723329691e2096ae1d7b42bbc98b881e922a",
+          "runtime/patches/c64_humming/token_alignment.py": "8d1c38dc25d7f3eaaa4cfe5930d009ee475fd3b3043b711764242683a10735d2",
+          "runtime/patches/c64_humming/varlen_core.py": "40ad81ba1793d6a48611fae304b6b3e452c5aab7df7f8e4166a06d88107a9e9b",
+          "runtime/patches/c64_humming/whole_source.py": "22556b642e737062be323ee2a6d68b38ca9253b6da9d04af6bda822c142782df",
+          "runtime/patches/c64_humming/zero_query.py": "eaab30a0b924c8151f83456064f0e7cf92fde9c1a0d5002d214c61972a244eb2",
+          "runtime/patches/c64_humming/._native-pins.json": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._phase-pins.json": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._proposal-pins.json": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/._ragged-source-pins.json": "7ee7991d1f5d653dfb7b991cadc264e727ce0e85d4e54bc0246e4f41972b62dc",
+          "runtime/patches/c64_humming/native-pins.json": "77d83dfdf7e8fa7c96bff47ab6cc9407d92f3aab6970030ed3b57fb368d0f060",
+          "runtime/patches/c64_humming/phase-pins.json": "48047403ce181182e5b84e3d3cd357a19add956a697a4c315708d59fc22c4e8f",
+          "runtime/patches/c64_humming/proposal-pins.json": "943114c7d77f0325e560cd65ea66512725cd1da0e78ce980856831093a48944f",
+          "runtime/patches/c64_humming/ragged-source-pins.json": "88685af75b87d41575e7fb269bb00eaa041383e442eb5be6bbc21c091bbb0e16",
+          "runtime/patches/c64_humming_service/extension.py": "e1becb3c55749636ff3d2aaf22f2f5d75fe3ecf160d02c619021dc2c0fcba9f9"
+        }
+      },
+      "aliases": [
+        "vllm.model_executor.layers.fused_moe.all2all_utils.maybe_make_prepare_finalize",
+        "vllm.model_executor.layers.fused_moe.oracle.base.maybe_make_prepare_finalize",
+        "vllm.model_executor.layers.quantization.utils.humming.moe.maybe_make_prepare_finalize",
+        "vllm.model_executor.layers.fused_moe.eep_reconfigure.maybe_make_prepare_finalize"
+      ],
+      "native_experts_unchanged": true,
+      "dispatch": "FP8uint8+packedUE8M0int32 rows",
+      "combine": "inherited BF16 native AgRs",
+      "capacity_local": 8576,
+      "pool_schema": [
+        "humming-native-mxfp8",
+        4096,
+        32,
+        "float8e4m3",
+        "float8e8m0",
+        "rowmajor-packed-int32"
+      ],
+      "per_layer_pool": false,
+      "gpu_numerical_qualified": false,
+      "full_model_quality_established": false
+    },
+    "instances": [
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 50,
+          "local_rows_eager": 2828,
+          "prepare_async_eager_python_calls": 50,
+          "receive_python_calls": 82,
+          "quantize_python_calls_graph": 32,
+          "local_rows_graph": 2112,
+          "prepare_sync_python_calls_graph": 32,
+          "prepare_async_capture_python_calls": 32
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            4,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 50,
+          "local_rows_eager": 2828,
+          "prepare_async_eager_python_calls": 50,
+          "receive_python_calls": 82,
+          "quantize_python_calls_graph": 32,
+          "local_rows_graph": 2112,
+          "prepare_sync_python_calls_graph": 32,
+          "prepare_async_capture_python_calls": 32
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            4,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 50,
+          "local_rows_eager": 2828,
+          "prepare_async_eager_python_calls": 50,
+          "receive_python_calls": 82,
+          "quantize_python_calls_graph": 32,
+          "local_rows_graph": 2112,
+          "prepare_sync_python_calls_graph": 32,
+          "prepare_async_capture_python_calls": 32
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            4,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      },
+      {
+        "class": "HummingMXFP8PrepareFinalize",
+        "configured": true,
+        "python_calls_not_graph_replays": {
+          "post_init_setup": 1,
+          "quantize_python_calls_eager": 42,
+          "local_rows_eager": 18865,
+          "prepare_async_eager_python_calls": 42,
+          "receive_python_calls": 63,
+          "quantize_python_calls_graph": 21,
+          "local_rows_graph": 955,
+          "prepare_sync_python_calls_graph": 21,
+          "prepare_async_capture_python_calls": 21
+        },
+        "observed": {
+          "domain": "graph",
+          "dispatch_dtype": "torch.uint8",
+          "restored_dtype": "torch.float8_e4m3fn",
+          "scale_dtype": "torch.int32",
+          "scale_shape": [
+            1,
+            32
+          ],
+          "scale_layout": "rowmajor fourUE8M0/word",
+          "local_capacity": 8576,
+          "payload_bytes_per_row": 4224,
+          "native_experts_unchanged": true
+        }
+      }
+    ],
+    "counters_include_capture_setup_not_replay_executions": true,
+    "numerical_qualified": false,
+    "formal_benchmark": false
+  },
+  "numerical_qualified": false,
+  "full_model_quality_established": false
+}

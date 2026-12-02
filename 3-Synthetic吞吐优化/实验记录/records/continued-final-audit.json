@@ -1,0 +1,181 @@
+{
+  "utc": "2026-11-27T20:07:59.406489+00:00",
+  "groups": {
+    "cohort10s-nooffload-001": {
+      "rounds": 3,
+      "window": [
+        2195.8166666666666,
+        2235.025,
+        2223.1
+      ],
+      "complete": [
+        2232.211858663853,
+        2252.7758905921723,
+        2256.4494068219833
+      ],
+      "ttft_ms": [
+        3197.3203166989965,
+        2997.5548240740723,
+        3271.0111417474745
+      ],
+      "tpot_ms": [
+        20.47869161587173,
+        20.44241724425092,
+        20.402822807498236
+      ],
+      "errors": [
+        0,
+        0,
+        0
+      ],
+      "ok": [
+        299,
+        297,
+        297
+      ]
+    },
+    "cohort10s-selected-001": {
+      "rounds": 1,
+      "window": [
+        2227.125
+      ],
+      "complete": [
+        2239.2316415934497
+      ],
+      "ttft_ms": [
+        3129.614187905405
+      ],
+      "tpot_ms": [
+        20.509477378497262
+      ],
+      "errors": [
+        0
+      ],
+      "ok": [
+        296
+      ]
+    },
+    "cohort30s-001": {
+      "rounds": 2,
+      "window": [
+        2364.9083333333333,
+        2357.5416666666665
+      ],
+      "complete": [
+        2357.7756937023923,
+        2378.464722965273
+      ],
+      "ttft_ms": [
+        3849.282602810897,
+        3964.735763705328
+      ],
+      "tpot_ms": [
+        18.69508022663671,
+        18.91380335380298
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "ok": [
+        312,
+        319
+      ]
+    },
+    "cohort30s-selected-001": {
+      "rounds": 2,
+      "window": [
+        2290.3,
+        2349.975
+      ],
+      "complete": [
+        2332.277550674185,
+        2330.8971205015446
+      ],
+      "ttft_ms": [
+        3856.8069517193576,
+        4087.405345673081
+      ],
+      "tpot_ms": [
+        19.029789197988208,
+        18.702808464179643
+      ],
+      "errors": [
+        0,
+        0
+      ],
+      "ok": [
+        310,
+        312
+      ]
+    },
+    "cohort60s-001": {
+      "rounds": 1,
+      "window": [
+        2362.3416666666667
+      ],
+      "complete": [
+        2249.1750811851493
+      ],
+      "ttft_ms": [
+        4040.71888950645
+      ],
+      "tpot_ms": [
+        18.759045690700972
+      ],
+      "errors": [
+        0
+      ],
+      "ok": [
+        310
+      ]
+    }
+  },
+  "selected": {
+    "service": "cohort30s-selected-001",
+    "launch": {
+      "pid": 3640512,
+      "run": "cohort30s-selected-001",
+      "gpu_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "model_port": 18011,
+      "utc": "2026-11-27T19:21:21.587750+00:00",
+      "config": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/cohort30s-selected-001.json",
+      "log": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/cohort30s-selected-001/service.log"
+    },
+    "workers": [
+      "3642129",
+      "3642127",
+      "3642128",
+      "3642126"
+    ],
+    "idle": [
+      "vllm:num_requests_running{engine=\"0\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_running{engine=\"1\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_running{engine=\"2\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_running{engine=\"3\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_waiting{engine=\"0\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_waiting{engine=\"1\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_waiting{engine=\"2\",model_name=\"deepseek-v4-flash\"} 0.0",
+      "vllm:num_requests_waiting{engine=\"3\",model_name=\"deepseek-v4-flash\"} 0.0"
+    ],
+    "cohort_ms": 30000,
+    "nccl_channels": 8,
+    "cpu_kv_offload": false
+  },
+  "source_integrity": {
+    "copy": {
+      "files": 444,
+      "mismatches": []
+    },
+    "shared": {
+      "files": 444,
+      "mismatches": []
+    }
+  },
+  "scope": "Synthetic C64 subset only"
+}

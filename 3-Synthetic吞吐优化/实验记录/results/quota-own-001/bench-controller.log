@@ -1,0 +1,32 @@
+{"phase": "submitted", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "service": "quota-own-001"}
+{"utc": "2026-11-28T14:20:52.750516+00:00", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 31.031621544, "inflight": 64, "requests_finished": 54, "requests_ok": 0}}
+{"utc": "2026-11-28T14:21:24.444437+00:00", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 63.066165425, "inflight": 64, "requests_finished": 125, "requests_ok": 16}}
+{"utc": "2026-11-28T14:21:55.279856+00:00", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 94.099996855, "inflight": 64, "requests_finished": 208, "requests_ok": 99}}
+{"utc": "2026-11-28T14:22:26.900029+00:00", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "running", "progress": {"phase": "measure", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 125.134063004, "inflight": 64, "requests_finished": 294, "requests_ok": 185}}
+{"utc": "2026-11-28T14:22:57.822770+00:00", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "running", "progress": {"phase": "drain", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 0, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 156.167590418, "inflight": 49, "requests_finished": 376, "requests_ok": 267}}
+{"utc": "2026-11-28T14:23:08.880450+00:00", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "completed", "progress": {"phase": "complete", "model": "deepseek-v4-flash", "backend": "xbench", "points_total": 1, "points_completed": 1, "load": "concurrency=64", "point_index": 0, "dropped_arrivals": 0, "elapsed_s": 166.17827622, "inflight": 0, "requests_finished": 425, "requests_ok": 316, "artifacts_ready": true}}
+{"phase": "collected", "job_id": "bcb90dbef6f248fe8688ebbe500ad179", "status": "completed", "directory": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/quota-own-001/synthetic-c64-01", "artifacts": 8}
+{
+  "service": "quota-own-001",
+  "round": "synthetic-c64-01",
+  "job": "bcb90dbef6f248fe8688ebbe500ad179",
+  "window_tps": 2361.9,
+  "complete_tps": 2361.01478318938,
+  "ok": 316,
+  "err": 0,
+  "warmup_err": 0,
+  "input_tokens": [
+    4100
+  ],
+  "output_tokens": [
+    1024
+  ],
+  "cache_tokens": 0,
+  "artifact_hashes_verified": true,
+  "ttft_mean_ms": 3830.0777834841783,
+  "ttft_p95_ms": 6748.1455445,
+  "tpot_mean_ms": 19.033583124085904,
+  "e2e_p95_s": 28.87189678875,
+  "runner": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392"
+}
+QUALIFIED CANDIDATE FINISHED

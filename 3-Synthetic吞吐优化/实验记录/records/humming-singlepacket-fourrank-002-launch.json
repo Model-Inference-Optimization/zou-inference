@@ -1,0 +1,49 @@
+{
+  "id": "humming-singlepacket-fourrank-002",
+  "pid": 1694648,
+  "pgid": 1694648,
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc_per_node=4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_gate/singlepacket002.py",
+    "--run-gpu",
+    "--output",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/humming-singlepacket-fourrank-002"
+  ],
+  "env": {
+    "LANG": "C.UTF-8",
+    "PATH": "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin:/usr/local/cuda/bin:/usr/local/bin:/usr/bin:/bin",
+    "CUDA_VISIBLE_DEVICES": "0,1,2,3",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "VLLM_NO_USAGE_STATS": "1",
+    "DO_NOT_TRACK": "1",
+    "CPATH": "/home/zoujiarui/aiinfra/task4/runtime/builddeps/python-headers/usr/include/python3.12:/home/zoujiarui/aiinfra/task4/runtime/builddeps/python-headers/usr/include",
+    "CUDA_HOME": "/usr/local/cuda",
+    "HF_HUB_OFFLINE": "1",
+    "XDG_CACHE_HOME": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/xdg",
+    "TRITON_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/triton",
+    "TORCH_EXTENSIONS_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/torch_extensions",
+    "CUDA_CACHE_PATH": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/cuda",
+    "B12X_COMPILE_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/b12x",
+    "HUMMING_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/humming",
+    "HUMMING_TMP_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/htmp",
+    "VLLM_CACHE_ROOT": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/vllm",
+    "DG_JIT_CACHE_DIR": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/cache/humming-singlepacket-fourrank-002/dg",
+    "NCCL_PROTO": "Simple",
+    "NCCL_MIN_NCHANNELS": "8",
+    "NCCL_MAX_NCHANNELS": "8"
+  },
+  "source_sha256": "250b937736bfbc708d7eb665ed6f53549f7fbfb0ad654c2640e8f983a8b7634e",
+  "created_utc": "2026-11-29T23:25:06.038520+00:00",
+  "log": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/records/humming-singlepacket-fourrank-002-controller.log",
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

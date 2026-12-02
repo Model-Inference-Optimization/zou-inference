@@ -1,0 +1,28 @@
+{
+  "id": "deepgemm-local-shard-gate-002",
+  "passed": true,
+  "numeric_cases": 112,
+  "timings": [
+    {
+      "rows": 320,
+      "dtype": "torch.int32",
+      "deepgemm_speedup": 0.7923841791925801
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int64",
+      "deepgemm_speedup": 0.7935814676726485
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int32",
+      "deepgemm_speedup": 0.7742028970789051
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int64",
+      "deepgemm_speedup": 0.771864354259695
+    }
+  ],
+  "formal_score": null
+}

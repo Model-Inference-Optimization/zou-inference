@@ -1,0 +1,11 @@
+{"case": "short", "requests": 1, "errors": []}
+{"case": "heterogeneous", "requests": 8, "errors": []}
+{"case": "c64", "requests": 64, "errors": []}
+{"case": "short-after", "requests": 1, "errors": []}
+{"passed_smoke": true, "requests": 74, "errors": [], "formal_benchmark": false, "input_sha256": "f4a82ddaf449971643dcc59bec17cb08c4adc8f2778dc4c4e0967951059effe4"}
+{"smoke_passed": true, "candidate_executed": true, "rank0_mixed_step_delta": 13, "four_worker_startup_markers": 4, "comparison": [{"case": "short", "requests": 1, "exact_output_matches": 0, "common_prefix_min": 22, "common_prefix_mean": 22.0}, {"case": "heterogeneous", "requests": 8, "exact_output_matches": 0, "common_prefix_min": 0, "common_prefix_mean": 39.375}, {"case": "c64", "requests": 64, "exact_output_matches": 22, "common_prefix_min": 0, "common_prefix_mean": 72.890625}, {"case": "short-after", "requests": 1, "exact_output_matches": 0, "common_prefix_min": 2, "common_prefix_mean": 2.0}], "same_operator_math": true, "formal_benchmark": false}
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/mixed_unsplit_then_bench_20261129.py", line 29, in <module>
+    assert comparison[0]['exact_output_matches']==1 and comparison[-1]['exact_output_matches']==1,'serial output changed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: serial output changed

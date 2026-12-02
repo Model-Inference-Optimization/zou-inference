@@ -1,0 +1,585 @@
+{
+  "passed": true,
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "project_limits": {
+    "relative_l2_max": 0.03,
+    "cosine_min": 0.999
+  },
+  "records_by_rank": [
+    [
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5082143783569335,
+            1.5092320442199707,
+            1.511185646057129,
+            1.5104687690734864,
+            1.5097472190856933,
+            1.5091391563415528
+          ],
+          "32": [
+            1.510264015197754,
+            1.5085247993469237,
+            1.508627223968506,
+            1.5095392227172852,
+            1.5093423843383789,
+            1.510155200958252
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5122063636779786,
+            1.513748836517334,
+            1.5140576362609863,
+            1.5146703720092773,
+            1.5133376121520996,
+            1.5143600463867188
+          ],
+          "32": [
+            1.513334369659424,
+            1.5128175735473632,
+            1.5138511657714844,
+            1.5132304191589356,
+            1.5130191802978517,
+            1.5128255844116212
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 0,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4741071701049804,
+            1.47227201461792,
+            1.4734000205993651,
+            1.473196792602539,
+            1.4729935646057128,
+            1.4736016273498536
+          ],
+          "32": [
+            1.469705581665039,
+            1.469711971282959,
+            1.4700176239013671,
+            1.4707823753356934,
+            1.4706239700317383,
+            1.469918441772461
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 0,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=0), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4744208335876465,
+            1.4745280265808105,
+            1.475233554840088,
+            1.4743167877197265,
+            1.47391357421875,
+            1.4767760276794433
+          ],
+          "32": [
+            1.4708335876464844,
+            1.4707375526428224,
+            1.4715503692626952,
+            1.4711471557617188,
+            1.4711503982543945,
+            1.4720720291137694
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      }
+    ],
+    [
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5083200454711914,
+            1.5092384338378906,
+            1.5113903999328613,
+            1.5102543830871582,
+            1.5097344398498536,
+            1.5093456268310548
+          ],
+          "32": [
+            1.5100576400756835,
+            1.5085136413574218,
+            1.508521556854248,
+            1.5093440055847167,
+            1.509540843963623,
+            1.510153579711914
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.512110424041748,
+            1.5140527725219726,
+            1.5140560150146485,
+            1.5147680282592773,
+            1.513441562652588,
+            1.5146703720092773
+          ],
+          "32": [
+            1.5132368087768555,
+            1.5128239631652831,
+            1.5137311935424804,
+            1.5131343841552733,
+            1.512929630279541,
+            1.5129280090332031
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 1,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4743247985839845,
+            1.472374439239502,
+            1.4732928276062012,
+            1.473095989227295,
+            1.473095989227295,
+            1.473703956604004
+          ],
+          "32": [
+            1.4696016311645508,
+            1.4695103645324707,
+            1.4697168350219727,
+            1.4707391738891602,
+            1.470635223388672,
+            1.4702303886413575
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 1,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=1), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4743167877197265,
+            1.4743247985839845,
+            1.4752464294433594,
+            1.4744272232055664,
+            1.47401762008667,
+            1.4767824172973634
+          ],
+          "32": [
+            1.470740795135498,
+            1.470849609375,
+            1.471455955505371,
+            1.4712512016296386,
+            1.47084321975708,
+            1.4719535827636718
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      }
+    ],
+    [
+      {
+        "rank": 2,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5081119537353516,
+            1.5091312408447266,
+            1.5114848136901855,
+            1.510257625579834,
+            1.5099599838256836,
+            1.5092415809631348
+          ],
+          "32": [
+            1.510155200958252,
+            1.508619213104248,
+            1.5087295532226563,
+            1.509324836730957,
+            1.5095456123352051,
+            1.5101584434509276
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 2,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5121055603027345,
+            1.513697624206543,
+            1.5141504287719727,
+            1.5148655891418457,
+            1.513334369659424,
+            1.5145600318908692
+          ],
+          "32": [
+            1.5134384155273437,
+            1.5128255844116212,
+            1.5137359619140625,
+            1.5131199836730957,
+            1.5128255844116212,
+            1.5129055976867676
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 2,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4742192268371581,
+            1.472379207611084,
+            1.473196792602539,
+            1.4729887962341308,
+            1.473193645477295,
+            1.4736063957214356
+          ],
+          "32": [
+            1.469600009918213,
+            1.4698063850402832,
+            1.469705581665039,
+            1.470736026763916,
+            1.4705264091491699,
+            1.4701135635375977
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 2,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=2), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4743215560913085,
+            1.4742223739624023,
+            1.4755375862121582,
+            1.4744256019592286,
+            1.4741151809692383,
+            1.4769824028015137
+          ],
+          "32": [
+            1.4707103729248048,
+            1.470638370513916,
+            1.471457576751709,
+            1.4711456298828125,
+            1.4711471557617188,
+            1.4719696044921875
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      }
+    ],
+    [
+      {
+        "rank": 3,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5081135749816894,
+            1.509239959716797,
+            1.5112879753112793,
+            1.5103631973266602,
+            1.509727954864502,
+            1.509239959716797
+          ],
+          "32": [
+            1.5098544120788575,
+            1.508625602722168,
+            1.50872802734375,
+            1.509331226348877,
+            1.5096367835998534,
+            1.5102543830871582
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 3,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1920, max_rows=1920, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=183, dynamic_task_capacity=2928)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.5122127532958984,
+            1.5136544227600097,
+            1.5138463973999023,
+            1.5147711753845214,
+            1.5133359909057618,
+            1.5141551971435547
+          ],
+          "32": [
+            1.5135392189025878,
+            1.512721633911133,
+            1.5137455940246582,
+            1.5132255554199219,
+            1.512822437286377,
+            1.5131376266479493
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 3,
+        "rows": 256,
+        "dtype": "torch.int32",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4741151809692383,
+            1.472275161743164,
+            1.4734000205993651,
+            1.473083209991455,
+            1.4732943534851075,
+            1.4737088203430175
+          ],
+          "32": [
+            1.4698047637939453,
+            1.4695088386535644,
+            1.4698063850402832,
+            1.4707391738891602,
+            1.4705231666564942,
+            1.4701184272766112
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      },
+      {
+        "rank": 3,
+        "rows": 256,
+        "dtype": "torch.int64",
+        "events": [
+          {
+            "variant": "ownership",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          },
+          {
+            "variant": "shared_input",
+            "tile": "TPMoEPlan(spec=MoESpec(quant_mode='w4a8_mx', source_format='fp4_e8m0_k32', activation='silu', io_dtype='bfloat16', activation_encoding=<OperandEncoding.MXFP8_E4M3: 'mxfp8_e4m3'>, activation_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_encoding=<OperandEncoding.FP4_E2M1: 'fp4_e2m1'>, source_weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, weight_scale=<ScaleEncoding.E8M0_K32: 'e8m0_k32'>, w13_layout='w31', apply_router_weight_on_input=False, accumulator_dtype='float32'), execution=MoEExecutionPlan(regime=<MoERegime.MATERIALIZED_FUSED: 'materialized_fused'>, route_layout=<RouteLayout.APPEND_ONLY_EXPERT: 'append_only_expert'>, work_availability=<WorkAvailability.PRECOMPUTED: 'precomputed'>, scheduler=<WorkScheduler.ATOMIC_QUEUE: 'atomic_queue'>, graph_partition=<GraphPartition.FUSED: 'fused'>, gemm_engine=<GemmEngine.MXFP8_QMMA: 'mxfp8_qmma'>, weight_layout=<PreparedWeightLayout.QMMA_REPACKED: 'qmma_repacked'>, reduction=<OutputReduction.ATOMIC_SCATTER: 'atomic_scatter'>, tile_m=16, tile_n=128, route_block_rows=None), implementation='dynamic', quant_mode='w4a8_mx', activation='silu', decode_config=MoeDecodeConfig(backend='dynamic', route_planner='internal', max_active_clusters=None, dynamic_tile_m=16, dynamic_route_mode='grouped', w4a16_route_mode=None, nvfp4_share_input=False, nvfp4_materialize_intermediate=False, w4a16_tile_config=None, w4a16_block_size_m=None, w4a16_pipeline_stages=None), swiglu_limit=None, swiglu_alpha=1.0, swiglu_beta=0.0, state_E=64, weight_E=64, routed_rows=1536, max_rows=1536, k=4096, n=2048, num_topk=6, device=device(type='cuda', index=3), dtype=torch.bfloat16, max_tokens_per_launch=86016, dynamic_physical_tiles=159, dynamic_task_capacity=2544)"
+          }
+        ],
+        "timings_ms_two_lanes": {
+          "376": [
+            1.4746208190917969,
+            1.4743167877197265,
+            1.4754416465759277,
+            1.4744159698486328,
+            1.4740063667297363,
+            1.4769743919372558
+          ],
+          "32": [
+            1.4708399772644043,
+            1.470638370513916,
+            1.4717632293701173,
+            1.4710448265075684,
+            1.4710415840148925,
+            1.4721712112426757
+          ]
+        },
+        "checks_passed": true,
+        "comparisons": 120
+      }
+    ]
+  ],
+  "model_quality_established": false,
+  "source_sha256": "652bbb0bada879ff7215a7cdda05f50844896e2b7bb92c5540cc7c4bf2ebfb9b"
+}

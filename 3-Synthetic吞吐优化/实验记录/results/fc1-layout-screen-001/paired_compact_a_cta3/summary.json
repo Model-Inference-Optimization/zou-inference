@@ -1,0 +1,449 @@
+{
+  "status": "phase1_GPU_byte_exact_gate_passed",
+  "variant": "paired_compact_a_cta3",
+  "gpu": 0,
+  "model": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "swiglu_limit": 10.0,
+  "clamp_active_projections_min": 21.0,
+  "cases": [
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_bscale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "expert_tail",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "clamp_active",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 16,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_bscale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "expert_tail",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "clamp_active",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "full",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "partial",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_rows",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "zero_input",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_scale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "mixed_bscale",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "expert_tail",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "clamp_active",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_1",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    },
+    {
+      "source_m": 128,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "case": "graph_live_change_2",
+      "exact_intermediate_bytes": true,
+      "guards": true
+    }
+  ],
+  "timings": [
+    {
+      "source_m": 16,
+      "experts": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "tokens": 1664,
+      "samples": [
+        {
+          "reference_ms": 0.3469626506169637,
+          "candidate_ms": 0.3515733480453491
+        },
+        {
+          "candidate_ms": 0.3515733480453491,
+          "reference_ms": 0.34645334879557294
+        },
+        {
+          "reference_ms": 0.3466240167617798,
+          "candidate_ms": 0.3515733480453491
+        },
+        {
+          "candidate_ms": 0.35148799419403076,
+          "reference_ms": 0.3468773365020752
+        },
+        {
+          "reference_ms": 0.34645334879557294,
+          "candidate_ms": 0.35089067618052167
+        },
+        {
+          "candidate_ms": 0.3516586621602376,
+          "reference_ms": 0.34619732697804767
+        },
+        {
+          "reference_ms": 0.3457733392715454,
+          "candidate_ms": 0.34995198249816895
+        },
+        {
+          "candidate_ms": 0.351146658261617,
+          "reference_ms": 0.3463679949442546
+        },
+        {
+          "reference_ms": 0.34585599104563397,
+          "candidate_ms": 0.3508053223292033
+        }
+      ],
+      "reference_median_ms": 0.34645334879557294,
+      "candidate_median_ms": 0.35148799419403076,
+      "speedup": 0.9856761952566762,
+      "reference_cv": 0.001177491124220288,
+      "candidate_cv": 0.0015985345392746776
+    },
+    {
+      "source_m": 64,
+      "experts": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "tokens": 6656,
+      "samples": [
+        {
+          "reference_ms": 0.4137813250223796,
+          "candidate_ms": 0.7239680290222168
+        },
+        {
+          "candidate_ms": 0.7060480117797852,
+          "reference_ms": 0.40149064858754474
+        },
+        {
+          "reference_ms": 0.40140799681345624,
+          "candidate_ms": 0.6661973396937052
+        },
+        {
+          "candidate_ms": 0.6662826538085938,
+          "reference_ms": 0.40200531482696533
+        },
+        {
+          "reference_ms": 0.40166401863098145,
+          "candidate_ms": 0.6670506795247396
+        },
+        {
+          "candidate_ms": 0.6663680076599121,
+          "reference_ms": 0.40354132652282715
+        },
+        {
+          "reference_ms": 0.40354132652282715,
+          "candidate_ms": 0.6743040084838867
+        },
+        {
+          "candidate_ms": 0.6776320139567057,
+          "reference_ms": 0.4055039882659912
+        },
+        {
+          "reference_ms": 0.40533332029978436,
+          "candidate_ms": 0.6799360116322836
+        }
+      ],
+      "reference_median_ms": 0.40354132652282715,
+      "candidate_median_ms": 0.6743040084838867,
+      "speedup": 0.5984560694369211,
+      "reference_cv": 0.009660657434420033,
+      "candidate_cv": 0.03016780069338178
+    },
+    {
+      "source_m": 128,
+      "experts": 64,
+      "source_tiles": 104,
+      "tile_pattern": "ragged",
+      "tokens": 13312,
+      "samples": [
+        {
+          "reference_ms": 0.7504213651021322,
+          "candidate_ms": 1.3037226994832356
+        },
+        {
+          "candidate_ms": 1.3061119715372722,
+          "reference_ms": 0.7256746292114258
+        },
+        {
+          "reference_ms": 0.7260159651438395,
+          "candidate_ms": 1.310208002726237
+        },
+        {
+          "candidate_ms": 1.328810691833496,
+          "reference_ms": 0.7456426620483398
+        },
+        {
+          "reference_ms": 0.745130697886149,
+          "candidate_ms": 1.3516799608866374
+        },
+        {
+          "candidate_ms": 1.353216012318929,
+          "reference_ms": 0.754858652750651
+        },
+        {
+          "reference_ms": 0.7569066683451334,
+          "candidate_ms": 1.3560187021891277
+        },
+        {
+          "candidate_ms": 1.3583359718322754,
+          "reference_ms": 0.7581013043721517
+        },
+        {
+          "reference_ms": 0.7606613636016846,
+          "candidate_ms": 1.3614080746968586
+        }
+      ],
+      "reference_median_ms": 0.7504213651021322,
+      "candidate_median_ms": 1.3516799608866374,
+      "speedup": 0.5551768072450314,
+      "reference_cv": 0.017593227796708882,
+      "candidate_cv": 0.0182037540454812
+    }
+  ],
+  "source": {
+    "created_utc": "2026-11-21T07:44:07.586402+00:00",
+    "source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+    "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+    "derived_paired_source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/task4_fc1_mainloop/paired_k128.py",
+    "derived_paired_sha256": "c8ace9389d6b5b77c114e18cb4d3adb0b741f3883ae84f6a3eeec1e7e535fe52",
+    "variants": {
+      "compact_a.py": "9d0854c15a9d4f7a538973cfd7a4b386bf59d38552b6855852a9139016b004a9",
+      "paired_compact_a.py": "0957cf2f390778942e653581b75ee4cb0e6bd4d5a48303a24d2e610248ce9ce7",
+      "paired_compact_a_cta3.py": "72952cd542195770c317cb7b68af3955ea9e133c67f8c05a7f73e077cd27fbeb"
+    },
+    "GPU_tested": false,
+    "active": false,
+    "intent": "Remove half-empty A shared rows with bijective 4-vector XOR; preserve MMA operand bits and accumulation order; combine paired loop and higher occupancy",
+    "helper_source": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/materialized_fc1_regquant_20261115/register_quant.py",
+    "helper_sha256": "93fcdfa3c52b6c025fd1316a0238f4ed70b5d2735ad6a339425d770e58e9445e",
+    "gate_sources": {
+      "gate_gpu.py": "94d6430b9df0c8e65d22468554f98f1e06bd86f164da3d149676fa7f97ef326c",
+      "gate_launch.py": "25562fe1150c8272fcc28bdb4e3773e76a4e8881a07681aa89964b35a2d381be",
+      "run_screen.py": "515057a7fb162c7dea51ef97d0b0b09e672057715de111246461bcc77a654381",
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verify_cpu.py": "f3d51e79bf7434cfb9275437f9ca5312c22b9f294cf910b305737b5363638fcb"
+    },
+    "authorized_gpu_adaptation": {
+      "from": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "to": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source_gate_sha256": "427abcdc7fd908796fc0e5478716d02839eaa0de7c0d51c471f533970ec6ada7",
+      "changes": [
+        "authorizedGPUrange",
+        "moduleimportnamespace",
+        "modelconfigreadonlyabsolutepath"
+      ],
+      "candidate_math_unchanged": true
+    }
+  },
+  "model_or_collective_test": false,
+  "formal_throughput_claim": null
+}

@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "fixtures": [
+    {
+      "lengths": [
+        5
+      ],
+      "active": false,
+      "saved": 0
+    },
+    {
+      "lengths": [
+        128
+      ],
+      "active": false,
+      "saved": 0
+    },
+    {
+      "lengths": [
+        132
+      ],
+      "active": false,
+      "saved": 0
+    },
+    {
+      "lengths": [
+        256
+      ],
+      "active": true,
+      "saved": 119
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "active": true,
+      "saved": 3963
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "active": true,
+      "saved": 3958
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "active": true,
+      "saved": 7916
+    }
+  ],
+  "production_descriptor_assignments": [],
+  "torch_imported": false,
+  "cuda_initialized": false,
+  "limitation": "static harness checks only; GPU RPC not invoked",
+  "root": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127",
+  "output": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-projection-gate-002",
+  "loader_replace_path_verified": true,
+  "prior_nested_evidence": [
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank2.json",
+      "summary": {
+        "passed": false,
+        "physical_gpu": 2,
+        "error_type": "RuntimeError",
+        "error": "Gate only supports actual contiguous FP8 or packed V4 cache",
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank3.claim.json",
+      "summary": {
+        "physical_gpu": 3,
+        "pid": 1005342,
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank1.json",
+      "summary": {
+        "passed": false,
+        "physical_gpu": 1,
+        "error_type": "RuntimeError",
+        "error": "Gate only supports actual contiguous FP8 or packed V4 cache",
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank3.json",
+      "summary": {
+        "passed": false,
+        "physical_gpu": 3,
+        "error_type": "RuntimeError",
+        "error": "Gate only supports actual contiguous FP8 or packed V4 cache",
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank0.json",
+      "summary": {
+        "passed": false,
+        "physical_gpu": 0,
+        "error_type": "RuntimeError",
+        "error": "Gate only supports actual contiguous FP8 or packed V4 cache",
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank0.claim.json",
+      "summary": {
+        "physical_gpu": 0,
+        "pid": 1005345,
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank2.claim.json",
+      "summary": {
+        "physical_gpu": 2,
+        "pid": 1005340,
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    },
+    {
+      "path": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/work/syn-c64-gpu0123-20261127/results/zeroq-packed-002/context-projection-gate-001/rank1.claim.json",
+      "summary": {
+        "physical_gpu": 1,
+        "pid": 1005341,
+        "source_sha256": "71b7b0d721641fac9f816c36bc21955a7687f92e0a4c5a977af98975c020e062"
+      }
+    }
+  ],
+  "source_sha256": {
+    "gpu_gate.py": "ae14e43a93f5f3f4a9b1b35052ad0aa66a936d2cefe968aba76b52a8a9ef29cb",
+    "describe.py": "65dbe9877094b35905dc8f8326f85d658706e84099bfd8a5a36ddfe1be06a6fb"
+  }
+}

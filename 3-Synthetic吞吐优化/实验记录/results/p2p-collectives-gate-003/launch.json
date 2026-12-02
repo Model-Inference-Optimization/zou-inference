@@ -1,0 +1,28 @@
+{
+  "pid": 1452702,
+  "pgid": 1452702,
+  "argv": [
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--standalone",
+    "--nproc_per_node=4",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_p2p_collectives/gate.py",
+    "p2p-collectives-gate-003"
+  ],
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "utc": "2026-11-29T17:06:22.987087+00:00",
+  "sources": {
+    "runtime.py": "0d377a1a33cef6cf3a3f9fde2e2952b6c512efb76f7d6c046953c3262bdf32c2",
+    "extension.py": "0231bc30918b33a610a651c82c6530043de313ea8eeb564b3920f7f71a7ee3dc",
+    "kernels.py": "f05c5e6d351a01bb9c8e5a2258dd1407fe179bd47773e9d8af6c5441b3949db5",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gate.py": "b409302cb2ff1acd519b5bd81e9369706d551df3e0fe909a26e3d46b34062828"
+  }
+}

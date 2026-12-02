@@ -1,0 +1,811 @@
+{
+  "passed_smoke": true,
+  "errors": [],
+  "requests": 74,
+  "extra_direct_proxy_requests": 4,
+  "repeat_token_ids_equal": false,
+  "direct_proxy_each_replica_equal": [
+    false,
+    false
+  ],
+  "baseline_comparisons": [
+    {
+      "case": "short",
+      "index": 0,
+      "equal": false,
+      "first_difference": 2,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/short/0.json",
+      "baseline_sha256": "1d15cec84b009a2569ba8c218df2f8b3d9a848c8675c9b868ee79b909b59e278"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 0,
+      "equal": false,
+      "first_difference": 21,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/0.json",
+      "baseline_sha256": "45188dbf8c18495482674d2fa3d48a99ef1943aae3f949a8ccec8b963c98d10e"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 1,
+      "equal": false,
+      "first_difference": 0,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/1.json",
+      "baseline_sha256": "7c1dbb2cd0b7e7e0a728a361c82d382ee8409ffa85c1930da013fc34a83d3bfe"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 2,
+      "equal": false,
+      "first_difference": 4,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/2.json",
+      "baseline_sha256": "cca9c2ea06a563d23aeff2f4a81631bc98d9bc52495875984e01f9e4f7fc690e"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 3,
+      "equal": false,
+      "first_difference": 39,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/3.json",
+      "baseline_sha256": "bba9b2a32bc3900ed510bfe5f9e3403afbcef859774becae333aaf750ad38e94"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 4,
+      "equal": false,
+      "first_difference": 12,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/4.json",
+      "baseline_sha256": "b64637fad55c0627da64bc3cfe23865074fd20e96c978231b4dd514fdc3f61f3"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 5,
+      "equal": false,
+      "first_difference": 39,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/5.json",
+      "baseline_sha256": "085368d834e06a72fb58bf8e7e11190c02a10eca448596aa2006e2592a05605f"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 6,
+      "equal": false,
+      "first_difference": 17,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/6.json",
+      "baseline_sha256": "71536bc7c3a33685ed41715a29b532700f64fa249e0861f12f341dd45212e560"
+    },
+    {
+      "case": "heterogeneous",
+      "index": 7,
+      "equal": false,
+      "first_difference": 8,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/heterogeneous/7.json",
+      "baseline_sha256": "cbb73092b4d2172c67ef6970ebe9384eaba52ec18676f84312ae6672bf8ac907"
+    },
+    {
+      "case": "c64",
+      "index": 0,
+      "equal": false,
+      "first_difference": 96,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/0.json",
+      "baseline_sha256": "f7558f842fadbdfb2f8e9f48b247861bf795836942cb29c13ac88161e3b4bcb0"
+    },
+    {
+      "case": "c64",
+      "index": 1,
+      "equal": false,
+      "first_difference": 61,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/1.json",
+      "baseline_sha256": "23ad27de2f64026d53497ccd2cd8846a6a55a8660a2a666688b567367a6bc3db"
+    },
+    {
+      "case": "c64",
+      "index": 2,
+      "equal": false,
+      "first_difference": 22,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/2.json",
+      "baseline_sha256": "de2c2e1f92863f6b278d64e1df72d056b3706618d259869d6c085ee761918eda"
+    },
+    {
+      "case": "c64",
+      "index": 3,
+      "equal": false,
+      "first_difference": 18,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/3.json",
+      "baseline_sha256": "c9a6b5f54e375340f7ba277fcc8d676cf0d03564df511df844022bd9aabade1f"
+    },
+    {
+      "case": "c64",
+      "index": 4,
+      "equal": false,
+      "first_difference": 5,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/4.json",
+      "baseline_sha256": "894c95a60da94228be1457af44fb9d074970ff64077eff6a30aa58d4eaaaa77f"
+    },
+    {
+      "case": "c64",
+      "index": 5,
+      "equal": false,
+      "first_difference": 9,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/5.json",
+      "baseline_sha256": "0432d5b4c35d70074a4371cf2617bf482cec23c3ea8e3e19b260f99a5a7a39a5"
+    },
+    {
+      "case": "c64",
+      "index": 6,
+      "equal": false,
+      "first_difference": 112,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/6.json",
+      "baseline_sha256": "5360c9a682a5b1f0dc0258382eb0b083ef277777fb53b43a5bc9c29b118c7efc"
+    },
+    {
+      "case": "c64",
+      "index": 7,
+      "equal": false,
+      "first_difference": 25,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/7.json",
+      "baseline_sha256": "555c36d98614a2a62768a468bc66f02a66c8b052b34b6657365d06077aea9df7"
+    },
+    {
+      "case": "c64",
+      "index": 8,
+      "equal": false,
+      "first_difference": 50,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/8.json",
+      "baseline_sha256": "d321d733acb8a86fb703ffff7dca15dc1a1085c512e0eb6b682257cebadcb9b3"
+    },
+    {
+      "case": "c64",
+      "index": 9,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/9.json",
+      "baseline_sha256": "c372a9cce6527df685ebe8ba58eb0a63d18a1429eec74d853c31b0297327b13f"
+    },
+    {
+      "case": "c64",
+      "index": 10,
+      "equal": false,
+      "first_difference": 1,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/10.json",
+      "baseline_sha256": "85b35e27bf7616fd4d06ff8c8797755c59d761b2db866f83e16e5c4061ab86c9"
+    },
+    {
+      "case": "c64",
+      "index": 11,
+      "equal": false,
+      "first_difference": 1,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/11.json",
+      "baseline_sha256": "510ba47235603ad5ac5705c0410d0c6d1b30e164deb7103ef77bee6a5df97d2d"
+    },
+    {
+      "case": "c64",
+      "index": 12,
+      "equal": false,
+      "first_difference": 39,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/12.json",
+      "baseline_sha256": "db62e9adb06576867d0a5d72fca9d07bd6fe05b9d79666ac36561c4b134b9d6c"
+    },
+    {
+      "case": "c64",
+      "index": 13,
+      "equal": false,
+      "first_difference": 66,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/13.json",
+      "baseline_sha256": "8113ac642c5739a27ecc8e750e5b9468c68b2f2abab23d3a573368b04bf4bd5e"
+    },
+    {
+      "case": "c64",
+      "index": 14,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/14.json",
+      "baseline_sha256": "79f2081b05086cc15f816eb74252bb4b71147c17042a6fdbc696237973635dc4"
+    },
+    {
+      "case": "c64",
+      "index": 15,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/15.json",
+      "baseline_sha256": "4da0e72c14a450163795bef087c727e8960bc51fdd85dcbcea4a40819b31a20d"
+    },
+    {
+      "case": "c64",
+      "index": 16,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/16.json",
+      "baseline_sha256": "a4d09482156b934bd504b40c0531469d30090b381d611f251c237af817a8ae22"
+    },
+    {
+      "case": "c64",
+      "index": 17,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/17.json",
+      "baseline_sha256": "cc4008c743a2c321047dd5b071ea6d2ff01792ceddfecac25551023f1dde15de"
+    },
+    {
+      "case": "c64",
+      "index": 18,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/18.json",
+      "baseline_sha256": "119d2968f00412da5fcdb013a425677dc7eab50f759a3eca1aa8287e949736d1"
+    },
+    {
+      "case": "c64",
+      "index": 19,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/19.json",
+      "baseline_sha256": "189ca61f52bcb9bbe17114121a44ba488b4ab5cf6a326b1ff9b335d92d1c9f6a"
+    },
+    {
+      "case": "c64",
+      "index": 20,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/20.json",
+      "baseline_sha256": "48ed47a0ae44067b1dd77eda29ee2b57e50f99ec574b161b9a04c417b12aee12"
+    },
+    {
+      "case": "c64",
+      "index": 21,
+      "equal": false,
+      "first_difference": 124,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/21.json",
+      "baseline_sha256": "4f9801d18c1fd43a79b0def1934e932eaba1f646710ab141b8d08616c39b496b"
+    },
+    {
+      "case": "c64",
+      "index": 22,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/22.json",
+      "baseline_sha256": "d8a24953d0cd4df1af84032e7213f74935050c635226d65d2aa8028aeb41ebf4"
+    },
+    {
+      "case": "c64",
+      "index": 23,
+      "equal": false,
+      "first_difference": 118,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/23.json",
+      "baseline_sha256": "504217f7d022c7476ec42d2f5577c9f65ec36d111ded9ed406ede86ccb7ea306"
+    },
+    {
+      "case": "c64",
+      "index": 24,
+      "equal": false,
+      "first_difference": 5,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/24.json",
+      "baseline_sha256": "ef02dabbc16edfe04fffe9631f7a41bb1d0c64f4f0c1acd4696b0ab90e474b27"
+    },
+    {
+      "case": "c64",
+      "index": 25,
+      "equal": false,
+      "first_difference": 16,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/25.json",
+      "baseline_sha256": "3c865410c6f2dd3fcb741d550568acf294e74e2fa01f35884355f8792d9208f2"
+    },
+    {
+      "case": "c64",
+      "index": 26,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/26.json",
+      "baseline_sha256": "5c5f05996e1099d63c1bac9f78c14aa4121f2351531434cab0a68ffacf61ebde"
+    },
+    {
+      "case": "c64",
+      "index": 27,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/27.json",
+      "baseline_sha256": "3be602d8c03312a4b03158d62c63c4c63f5a896103acc8bf0eacd17444544332"
+    },
+    {
+      "case": "c64",
+      "index": 28,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/28.json",
+      "baseline_sha256": "a9d69d2b80a649114f2706fb6d78e3611288d3d7fc4be4f900848f93e0320948"
+    },
+    {
+      "case": "c64",
+      "index": 29,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/29.json",
+      "baseline_sha256": "bdc133d5d23cb7603c458d6af622d56c3a515153eaa2fd699971f49bbca9c831"
+    },
+    {
+      "case": "c64",
+      "index": 30,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/30.json",
+      "baseline_sha256": "582967a358ba203c222ffd6603d6c0821c63e2bd7d4eb95321b101c4f5aa8cb8"
+    },
+    {
+      "case": "c64",
+      "index": 31,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/31.json",
+      "baseline_sha256": "dcbdde7932bc86f4eca82b3395dcc9c17faf00cd801b94c333230bd28335cfa9"
+    },
+    {
+      "case": "c64",
+      "index": 32,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/32.json",
+      "baseline_sha256": "7ef93c6312c53b228af2914d0ecd4eefe401cc62f71a39fe8e195ecc0520c4ce"
+    },
+    {
+      "case": "c64",
+      "index": 33,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/33.json",
+      "baseline_sha256": "cefc62b91c4e828a624fa83bfadd7652278f56df72870d2fff46d208161cfc1a"
+    },
+    {
+      "case": "c64",
+      "index": 34,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/34.json",
+      "baseline_sha256": "213d77da35b3cfbb21e2bd4f334de33d68370660dce474964260151774454e80"
+    },
+    {
+      "case": "c64",
+      "index": 35,
+      "equal": false,
+      "first_difference": 21,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/35.json",
+      "baseline_sha256": "04a7af5a3c9751069187d30eb1f17b29e496f3bed9c3f42445af1eee53ab0c3d"
+    },
+    {
+      "case": "c64",
+      "index": 36,
+      "equal": false,
+      "first_difference": 64,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/36.json",
+      "baseline_sha256": "c3833465de2b4ff313816b09c8c24a7ba142b66684bb7ccf9570309640a51f5e"
+    },
+    {
+      "case": "c64",
+      "index": 37,
+      "equal": false,
+      "first_difference": 0,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/37.json",
+      "baseline_sha256": "6f079d6ae5d4f3e5a80a76d7df9575dba85505244112aadb16089ca4e36cb285"
+    },
+    {
+      "case": "c64",
+      "index": 38,
+      "equal": false,
+      "first_difference": 41,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/38.json",
+      "baseline_sha256": "dee1e4686f4e167ffe4186e765f0b7ee0445fdf6af443d4e23444efee7865b24"
+    },
+    {
+      "case": "c64",
+      "index": 39,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/39.json",
+      "baseline_sha256": "36d0c2ae94fee1988bf809406dd5f34889f7a9766b8209690ed0a1a4ff4653ee"
+    },
+    {
+      "case": "c64",
+      "index": 40,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/40.json",
+      "baseline_sha256": "543bf38555bf71689b76dcdc3bcbe689b68d081df79bf0d6cfb88e9dbb1efb83"
+    },
+    {
+      "case": "c64",
+      "index": 41,
+      "equal": false,
+      "first_difference": 89,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/41.json",
+      "baseline_sha256": "dae55b0e1f10c9061b4d258261194533632f547ed2355525bc29ce69bc2d763c"
+    },
+    {
+      "case": "c64",
+      "index": 42,
+      "equal": false,
+      "first_difference": 44,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/42.json",
+      "baseline_sha256": "54c870ab459862d917832aa27cd9094e6cb6f5ce100db2b76a4d3ebdc29755ed"
+    },
+    {
+      "case": "c64",
+      "index": 43,
+      "equal": false,
+      "first_difference": 33,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/43.json",
+      "baseline_sha256": "162a3cb2cbf65c9e66ec47fc4d16d9ed401e68ee22ebc881d302e2a9846db0ab"
+    },
+    {
+      "case": "c64",
+      "index": 44,
+      "equal": false,
+      "first_difference": 26,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/44.json",
+      "baseline_sha256": "025a2c56c689a8ba4200bd0822d69ceb04ed63dce5a98275c59a9c1ee63085aa"
+    },
+    {
+      "case": "c64",
+      "index": 45,
+      "equal": false,
+      "first_difference": 38,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/45.json",
+      "baseline_sha256": "9867948636cd8a72c9049e54a1f61bd6cfd645786b9cc594e82db60abe367c41"
+    },
+    {
+      "case": "c64",
+      "index": 46,
+      "equal": false,
+      "first_difference": 45,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/46.json",
+      "baseline_sha256": "26d71517e2acaeba12142864ecdb8ea5f189c60bf8965712f8826bb7f089fbdf"
+    },
+    {
+      "case": "c64",
+      "index": 47,
+      "equal": false,
+      "first_difference": 6,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/47.json",
+      "baseline_sha256": "8f3199d422061ce2995abdc983a0856e39471cb27f1585253cbfaa067823fe47"
+    },
+    {
+      "case": "c64",
+      "index": 48,
+      "equal": false,
+      "first_difference": 50,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/48.json",
+      "baseline_sha256": "d3929e2d02c21fdc5c4ea396ce4ffb6fbbda7f86144220dfd1aee4c51de54898"
+    },
+    {
+      "case": "c64",
+      "index": 49,
+      "equal": false,
+      "first_difference": 15,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/49.json",
+      "baseline_sha256": "d117b231ed7aa5b3994678ea448055ad3adb968c50d9fde6a1640b2088ffcd36"
+    },
+    {
+      "case": "c64",
+      "index": 50,
+      "equal": false,
+      "first_difference": 2,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/50.json",
+      "baseline_sha256": "0325283b3967b89e015c34c137f7482431af218554c5c421e1426802aeb58458"
+    },
+    {
+      "case": "c64",
+      "index": 51,
+      "equal": false,
+      "first_difference": 58,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/51.json",
+      "baseline_sha256": "13112ba8c15a8e516025b7f888ebc13e079eb8a6f5fbef0e2f02db9cbf97da83"
+    },
+    {
+      "case": "c64",
+      "index": 52,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/52.json",
+      "baseline_sha256": "9345c0cc7e17db6ce133516f44de4dd3029bfc8acdd0c0cf42b68a2046c3bac5"
+    },
+    {
+      "case": "c64",
+      "index": 53,
+      "equal": false,
+      "first_difference": 3,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/53.json",
+      "baseline_sha256": "2cc2fced54051dd01911bd04eedcc1522bd2a096df32419d407b0a2b5f56d993"
+    },
+    {
+      "case": "c64",
+      "index": 54,
+      "equal": false,
+      "first_difference": 7,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/54.json",
+      "baseline_sha256": "12075569887562af186ba22b8a93a2d6a676fa7b90cca8d88974256a465d7f90"
+    },
+    {
+      "case": "c64",
+      "index": 55,
+      "equal": true,
+      "first_difference": null,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/55.json",
+      "baseline_sha256": "ea65180026eed2a3419dacc9bb4b2ccb65eb696f187ac32b38ca48e7e89d6e8a"
+    },
+    {
+      "case": "c64",
+      "index": 56,
+      "equal": false,
+      "first_difference": 0,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/56.json",
+      "baseline_sha256": "0b7bce966d13c8344648ef730520e3364c77a687cc0f938f611106aebd007f60"
+    },
+    {
+      "case": "c64",
+      "index": 57,
+      "equal": false,
+      "first_difference": 18,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/57.json",
+      "baseline_sha256": "e1b7fcb8975c6158492701e883fa116b2643ee23653b43208a5d832a825b45b7"
+    },
+    {
+      "case": "c64",
+      "index": 58,
+      "equal": false,
+      "first_difference": 31,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/58.json",
+      "baseline_sha256": "813e168f19c4c6d29994869ae43f04d5b1e45e4c16b957d633886eb5199ec79c"
+    },
+    {
+      "case": "c64",
+      "index": 59,
+      "equal": false,
+      "first_difference": 7,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/59.json",
+      "baseline_sha256": "10a2565a6ecf1c355954475a2a67bf059db713338e35f17406ded4a6b7c6edc2"
+    },
+    {
+      "case": "c64",
+      "index": 60,
+      "equal": false,
+      "first_difference": 11,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/60.json",
+      "baseline_sha256": "2d44a3f53fae2795df7c647cdd99129f0159a459676cadb1c8b9a38e4a195227"
+    },
+    {
+      "case": "c64",
+      "index": 61,
+      "equal": false,
+      "first_difference": 12,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/61.json",
+      "baseline_sha256": "413fbb00c9772c508b09539460f9c4e0f30dae54bd9beb54d7697bfafa316ed4"
+    },
+    {
+      "case": "c64",
+      "index": 62,
+      "equal": false,
+      "first_difference": 5,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/62.json",
+      "baseline_sha256": "bd30974b8030ead79c4e963995aaf6ad364dc149c9ab3f633663aedb59eed33e"
+    },
+    {
+      "case": "c64",
+      "index": 63,
+      "equal": false,
+      "first_difference": 12,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/c64/63.json",
+      "baseline_sha256": "f59e28565dd4b45d84f9f084f53cf70bb1b78bb5d079be49f9216f546761aff9"
+    },
+    {
+      "case": "short-after",
+      "index": 0,
+      "equal": false,
+      "first_difference": 0,
+      "baseline": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/context-alias-001/mixed-correctness-01/short-after/0.json",
+      "baseline_sha256": "2a0a12e629beefc48e3efe6939099faf6313834a493697052f4f7797c6b41e3c"
+    }
+  ],
+  "input_sha256": "f4a82ddaf449971643dcc59bec17cb08c4adc8f2778dc4c4e0967951059effe4",
+  "identity": {
+    "UTC": "2026-11-29T18:34:33.350152+00:00",
+    "run": "true-replicas-ep2-k4-001",
+    "pid": 1511223,
+    "pgid": 1511223,
+    "gpu_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "config": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/true-replicas-ep2-k4-001.json",
+    "config_sha256": "8a652c31e43c19a44070033a3cfb5583d4c5527bd2ee3d6206adbcd1c1ad860a",
+    "children": [
+      {
+        "role": "replica0",
+        "pid": 1511221,
+        "pgid": 1511221,
+        "argv": [
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/vllm",
+          "serve",
+          "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18021",
+          "--served-model-name",
+          "deepseek-v4-flash",
+          "--trust-remote-code",
+          "--distributed-executor-backend",
+          "mp",
+          "--tensor-parallel-size",
+          "2",
+          "--data-parallel-size",
+          "1",
+          "--kv-cache-dtype",
+          "fp8",
+          "--block-size",
+          "256",
+          "--enable-prefix-caching",
+          "--enable-chunked-prefill",
+          "--enable-prompt-tokens-details",
+          "--max-model-len",
+          "327680",
+          "--max-num-seqs",
+          "32",
+          "--max-num-batched-tokens",
+          "8576",
+          "--gpu-memory-utilization",
+          "0.96",
+          "--attention_config.indexer_kv_dtype",
+          "fp8",
+          "--attention-backend",
+          "FLASHINFER_MLA_SPARSE_DSV4",
+          "--moe-backend",
+          "b12x",
+          "--disable-uvicorn-access-log",
+          "--api-server-count",
+          "1",
+          "--compilation-config",
+          "{\"cudagraph_mode\": \"FULL_DECODE_ONLY\", \"prefill_cudagraph_capture_token_sizes\": [], \"decode_cudagraph_capture_request_sizes\": [1, 2, 4, 8, 12, 16, 20, 24, 28, 32], \"max_decode_cudagraph_capture_requests\": 32, \"max_decode_cudagraph_capture_tokens\": 160}",
+          "--no-enable-flashinfer-autotune",
+          "--speculative-config",
+          "{\"method\": \"dspark\", \"num_speculative_tokens\": 4, \"draft_sample_method\": \"greedy\", \"disable_eagle_block_drop\": false}",
+          "--sse-keep-alive-interval",
+          "10",
+          "--master-port",
+          "29641",
+          "--pipeline-parallel-size",
+          "1",
+          "--enable-expert-parallel",
+          "--no-enable-dbo",
+          "--ubatch-size",
+          "1",
+          "--async-scheduling",
+          "--worker-extension-cls",
+          "c64_ep2_replicas.extension.EP2ReplicaExtension",
+          "--profiler-config",
+          "{\"profiler\": \"torch\", \"torch_profiler_dir\": \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/true-replicas-ep2-k4-001/replica0/profiles\", \"ignore_frontend\": true, \"torch_profiler_activities\": [\"CPU\", \"CUDA\"], \"torch_profiler_with_stack\": false, \"torch_profiler_record_shapes\": false, \"torch_profiler_with_memory\": false, \"torch_profiler_with_flops\": false, \"torch_profiler_use_gzip\": true, \"capture_torch_profiler\": false, \"delay_iterations\": 0, \"max_iterations\": 8}",
+          "--data-parallel-size-local",
+          "1",
+          "--data-parallel-rpc-port",
+          "29642",
+          "--all2all-backend",
+          "allgather_reducescatter"
+        ],
+        "physical_GPUs": [
+          0,
+          1
+        ],
+        "port": 18021,
+        "config_sha256": "975ed98f4a70b085c89361804f083e660f22d51d600fab8706928f5b6c86937b",
+        "UTC": "2026-11-29T18:34:33.346907+00:00"
+      },
+      {
+        "role": "replica1",
+        "pid": 1511222,
+        "pgid": 1511222,
+        "argv": [
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/vllm",
+          "serve",
+          "/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18022",
+          "--served-model-name",
+          "deepseek-v4-flash",
+          "--trust-remote-code",
+          "--distributed-executor-backend",
+          "mp",
+          "--tensor-parallel-size",
+          "2",
+          "--data-parallel-size",
+          "1",
+          "--kv-cache-dtype",
+          "fp8",
+          "--block-size",
+          "256",
+          "--enable-prefix-caching",
+          "--enable-chunked-prefill",
+          "--enable-prompt-tokens-details",
+          "--max-model-len",
+          "327680",
+          "--max-num-seqs",
+          "32",
+          "--max-num-batched-tokens",
+          "8576",
+          "--gpu-memory-utilization",
+          "0.96",
+          "--attention_config.indexer_kv_dtype",
+          "fp8",
+          "--attention-backend",
+          "FLASHINFER_MLA_SPARSE_DSV4",
+          "--moe-backend",
+          "b12x",
+          "--disable-uvicorn-access-log",
+          "--api-server-count",
+          "1",
+          "--compilation-config",
+          "{\"cudagraph_mode\": \"FULL_DECODE_ONLY\", \"prefill_cudagraph_capture_token_sizes\": [], \"decode_cudagraph_capture_request_sizes\": [1, 2, 4, 8, 12, 16, 20, 24, 28, 32], \"max_decode_cudagraph_capture_requests\": 32, \"max_decode_cudagraph_capture_tokens\": 160}",
+          "--no-enable-flashinfer-autotune",
+          "--speculative-config",
+          "{\"method\": \"dspark\", \"num_speculative_tokens\": 4, \"draft_sample_method\": \"greedy\", \"disable_eagle_block_drop\": false}",
+          "--sse-keep-alive-interval",
+          "10",
+          "--master-port",
+          "29643",
+          "--pipeline-parallel-size",
+          "1",
+          "--enable-expert-parallel",
+          "--no-enable-dbo",
+          "--ubatch-size",
+          "1",
+          "--async-scheduling",
+          "--worker-extension-cls",
+          "c64_ep2_replicas.extension.EP2ReplicaExtension",
+          "--profiler-config",
+          "{\"profiler\": \"torch\", \"torch_profiler_dir\": \"/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/true-replicas-ep2-k4-001/replica1/profiles\", \"ignore_frontend\": true, \"torch_profiler_activities\": [\"CPU\", \"CUDA\"], \"torch_profiler_with_stack\": false, \"torch_profiler_record_shapes\": false, \"torch_profiler_with_memory\": false, \"torch_profiler_with_flops\": false, \"torch_profiler_use_gzip\": true, \"capture_torch_profiler\": false, \"delay_iterations\": 0, \"max_iterations\": 8}",
+          "--data-parallel-size-local",
+          "1",
+          "--data-parallel-rpc-port",
+          "29644",
+          "--all2all-backend",
+          "allgather_reducescatter"
+        ],
+        "physical_GPUs": [
+          2,
+          3
+        ],
+        "port": 18022,
+        "config_sha256": "511f92b94ab3fb448b15e82f4419cac14d5abe1495a50308ce0fcfa06cef0983",
+        "UTC": "2026-11-29T18:34:33.348493+00:00"
+      },
+      {
+        "role": "proxy",
+        "pid": 1511223,
+        "pgid": 1511223,
+        "argv": [
+          "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+          "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/true_replicas_proxy_001.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "18011",
+          "--upstreams",
+          "http://127.0.0.1:18021",
+          "http://127.0.0.1:18022"
+        ],
+        "physical_GPUs": [],
+        "port": 18011,
+        "UTC": "2026-11-29T18:34:33.350144+00:00"
+      }
+    ],
+    "source_manifest_sha256": "d95a530a396c113ca9fd75b45236bf17fa170635dc20f6e79a6ff00dd8335c48",
+    "proxy_transparent": true,
+    "health_requires_both_replicas": true
+  },
+  "script_sha256": "20f047947f44c7afa936907d4bce01fb945137e53759fc5efebd5c1b763f23d8",
+  "formal_benchmark": false,
+  "model_quality_established": false,
+  "actual_graph_dispatch_instrumented": false,
+  "all_requests_through_native_TP_sampling": true
+}

@@ -1,0 +1,89 @@
+{
+  "id": "humming-4warp-local-gate-003",
+  "passed": true,
+  "numeric_cases": 112,
+  "timings": [
+    {
+      "rows": 160,
+      "dtype": "torch.int32",
+      "lanes": 1,
+      "median_ms": {
+        "native_8warp": 0.5485919952392578,
+        "candidate_4warp_n256": 0.5484048128128052
+      },
+      "candidate_speedup": 1.0003413216333616
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int32",
+      "lanes": 2,
+      "median_ms": {
+        "native_8warp": 1.0411439895629884,
+        "candidate_4warp_n256": 1.0407023906707764
+      },
+      "candidate_speedup": 1.0004243277388143
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int64",
+      "lanes": 1,
+      "median_ms": {
+        "native_8warp": 0.55032320022583,
+        "candidate_4warp_n256": 0.5502079963684082
+      },
+      "candidate_speedup": 1.0002093823757237
+    },
+    {
+      "rows": 160,
+      "dtype": "torch.int64",
+      "lanes": 2,
+      "median_ms": {
+        "native_8warp": 1.0440272331237792,
+        "candidate_4warp_n256": 1.0429935932159424
+      },
+      "candidate_speedup": 1.0009910318860633
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int32",
+      "lanes": 1,
+      "median_ms": {
+        "native_8warp": 0.5609919786453247,
+        "candidate_4warp_n256": 0.5608464002609252
+      },
+      "candidate_speedup": 1.0002595690804679
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int32",
+      "lanes": 2,
+      "median_ms": {
+        "native_8warp": 1.0725584030151367,
+        "candidate_4warp_n256": 1.0723423957824707
+      },
+      "candidate_speedup": 1.0002014349460728
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int64",
+      "lanes": 1,
+      "median_ms": {
+        "native_8warp": 0.5627215862274171,
+        "candidate_4warp_n256": 0.5634080171585083
+      },
+      "candidate_speedup": 0.9987816450774819
+    },
+    {
+      "rows": 320,
+      "dtype": "torch.int64",
+      "lanes": 2,
+      "median_ms": {
+        "native_8warp": 1.0755887985229493,
+        "candidate_4warp_n256": 1.0773839950561523
+      },
+      "candidate_speedup": 0.9983337449401135
+    }
+  ],
+  "selected": false,
+  "formal_score": null
+}

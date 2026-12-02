@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-21T16:12:21.445160+00:00",
+  "status": "compiled CPU only; not GPU-qualified",
+  "upstream_revision": "be47189f3",
+  "upstream_sha256": "e62cb06956b306f72374dbc54fc48af4b111fed3be4f5b9006438b2ebcdcab06",
+  "kernel_lines": [
+    97,
+    786
+  ],
+  "retained_math_body": true,
+  "q_alias_qualifier_change": "Remove restrict on Q input/output only; all other source math/control retained",
+  "ABI": "BF16 contiguous[N,64,512], uint8 pagedcache, int64 contiguousslots/positions, float32phase, oneGPU, eageronly",
+  "sources": {
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/native_inplace.cu": "824ea8e5b1fa3e7fdbb17f373f072bda7da5b56da3007a301e781b61e72feb94",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/upstream.cu": "e62cb06956b306f72374dbc54fc48af4b111fed3be4f5b9006438b2ebcdcab06",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/csrc/core/cuda_compat.h": "7049d1b472a61113e654c8a1432668496182454772f6dfa2689dcbf989e667d6",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/csrc/dispatch_utils.h": "0397432fab9020f2b39f3053d019f8b4fee78d78f4ac41c72490dd1b84a41fed",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/csrc/torch_utils.h": "f619e1943039a67a3254f7e0679e1f3e0faa9d8fccae795f3b20df9e91a8a429",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/csrc/type_convert.cuh": "9274a7464c53de92976f6b5a19cc548b315f5d85e68b825515a6ff1fd73be4ca",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/compile_cpu.py": "391731752d7b720c394ea7a54087d3730d936685cc55b4c6895a2f7543aa68af",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/integration.py": "2cc1ed14b9366ff0902d0a9efc2905d7835b7cd93e0afa836c2709eec18b4cec",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/gate_gpu.py": "fe92f936459ce3f4ab0cc2c107240aadcfbfad9a075cd2fe53244b26ce0c4971",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/verify_cpu.py": "c059da64e7e8de693ee8e853ce4cee4f17dc4283123ea02ec00cea7eb29bfd2c"
+  },
+  "library_sha256": "6f2cb97a833e8eed965dc85fcebd116d294baa6c36251ebd736268be1616c210",
+  "GPU_qualified": false,
+  "model_qualified": false,
+  "formal_performance_claim": null,
+  "runtime_link": "shared CUDA13 same package as serving PyTorch; no static cudart",
+  "caller_source_pins": {
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/models/deepseek_v4/attention.py": "f39d64f821baf90832dd6a7dccff6027f44eb3fd2b2ee781faf3e60c8aba0487"
+  }
+}

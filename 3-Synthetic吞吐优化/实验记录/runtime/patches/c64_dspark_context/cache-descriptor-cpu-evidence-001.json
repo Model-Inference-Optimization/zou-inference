@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "fixtures": [
+    {
+      "lengths": [
+        5
+      ],
+      "active": false,
+      "saved": 0
+    },
+    {
+      "lengths": [
+        128
+      ],
+      "active": false,
+      "saved": 0
+    },
+    {
+      "lengths": [
+        132
+      ],
+      "active": false,
+      "saved": 0
+    },
+    {
+      "lengths": [
+        256
+      ],
+      "active": true,
+      "saved": 119
+    },
+    {
+      "lengths": [
+        4100
+      ],
+      "active": true,
+      "saved": 3963
+    },
+    {
+      "lengths": [
+        5,
+        4100,
+        5
+      ],
+      "active": true,
+      "saved": 3958
+    },
+    {
+      "lengths": [
+        4100,
+        4100,
+        5,
+        5
+      ],
+      "active": true,
+      "saved": 7916
+    }
+  ],
+  "production_descriptor_assignments": [],
+  "torch_imported": false,
+  "cuda_initialized": false,
+  "limitation": "static harness checks only; GPU RPC not invoked",
+  "metadata_descriptor_has_no_cuda_or_sync_calls": true,
+  "positive_native_blocksize_only": true,
+  "source_sha256": {
+    "gpu_gate.py": "340254a59d59700ecce389c23268a6c32f804532bc73c7f66d5195617dd08cef",
+    "describe.py": "60c2099d449af939388cc9733c6431a37b4526231ecbca70053968a2c6d9dfc8",
+    "extension.py": "7edbd05d4fcacf6a5c5fc61f0ef987005c6a7375c935de3fbb4b0f48afc1eeaa",
+    "zeroq_extension.py": "91439410930e3a032eb740322c12e0fd4c7d8df8658c4436167360d083e8de5a"
+  }
+}

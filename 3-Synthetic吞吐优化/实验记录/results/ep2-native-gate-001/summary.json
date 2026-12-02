@@ -1,0 +1,4775 @@
+{
+  "passed": true,
+  "gpus": [
+    0,
+    1
+  ],
+  "records_by_rank": [
+    [
+      {
+        "rank": 0,
+        "rows": 1,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.010341881774365902,
+            "cosine": 0.9999464750289917,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01030064094811678,
+            "cosine": 0.9999471306800842,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01002977043390274,
+            "cosine": 0.9999496340751648,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010000372305512428,
+            "cosine": 0.9999499917030334,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010187333449721336,
+            "cosine": 0.9999481439590454,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.00984317809343338,
+            "cosine": 0.9999514222145081,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010442201048135757,
+            "cosine": 0.9999454617500305,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010861544869840145,
+            "cosine": 0.9999411106109619,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009706112556159496,
+            "cosine": 0.9999529123306274,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010006841272115707,
+            "cosine": 0.999950110912323,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009679935872554779,
+            "cosine": 0.9999530911445618,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009638776071369648,
+            "cosine": 0.9999535083770752,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 1,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.010443889535963535,
+            "cosine": 0.9999454617500305,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009886987507343292,
+            "cosine": 0.9999511241912842,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009891538880765438,
+            "cosine": 0.9999511241912842,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010136669501662254,
+            "cosine": 0.9999486804008484,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009965729899704456,
+            "cosine": 0.9999504685401917,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009987018071115017,
+            "cosine": 0.9999500513076782,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01034315675497055,
+            "cosine": 0.9999464750289917,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01031634584069252,
+            "cosine": 0.9999467730522156,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009746767580509186,
+            "cosine": 0.999952495098114,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010007686913013458,
+            "cosine": 0.999950110912323,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009655742906033993,
+            "cosine": 0.9999532699584961,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009762834757566452,
+            "cosine": 0.9999523162841797,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 5,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.014263438060879707,
+            "cosine": 0.9998983144760132,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01439377199858427,
+            "cosine": 0.9998964071273804,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015071863308548927,
+            "cosine": 0.9998865127563477,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015190443024039268,
+            "cosine": 0.9998847842216492,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014920568093657494,
+            "cosine": 0.9998887777328491,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014875123277306557,
+            "cosine": 0.9998893737792969,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014057123102247715,
+            "cosine": 0.999901294708252,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014045259915292263,
+            "cosine": 0.9999013543128967,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014984790235757828,
+            "cosine": 0.9998877644538879,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015098207630217075,
+            "cosine": 0.9998860359191895,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015055841766297817,
+            "cosine": 0.999886691570282,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014921536669135094,
+            "cosine": 0.9998886585235596,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 5,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.01441088505089283,
+            "cosine": 0.9998961687088013,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014215861447155476,
+            "cosine": 0.9998988509178162,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014870285987854004,
+            "cosine": 0.9998894929885864,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015013817697763443,
+            "cosine": 0.9998873472213745,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015182745642960072,
+            "cosine": 0.9998846054077148,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015099694952368736,
+            "cosine": 0.9998860359191895,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014146995730698109,
+            "cosine": 0.9998999834060669,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014309801161289215,
+            "cosine": 0.9998975396156311,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01492614671587944,
+            "cosine": 0.9998884797096252,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014916573651134968,
+            "cosine": 0.9998887181282043,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01493771467357874,
+            "cosine": 0.9998883605003357,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014978626742959023,
+            "cosine": 0.9998879432678223,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 16,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.013216190040111542,
+            "cosine": 0.9999127984046936,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013252174481749535,
+            "cosine": 0.9999122619628906,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012052631936967373,
+            "cosine": 0.9999275207519531,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01221490278840065,
+            "cosine": 0.999925434589386,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012189888395369053,
+            "cosine": 0.9999257922172546,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012229600921273232,
+            "cosine": 0.9999252557754517,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013225957751274109,
+            "cosine": 0.9999125599861145,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013226651586592197,
+            "cosine": 0.999912679195404,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01270783320069313,
+            "cosine": 0.9999191761016846,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012545043602585793,
+            "cosine": 0.9999213814735413,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012550863437354565,
+            "cosine": 0.9999213218688965,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012455681338906288,
+            "cosine": 0.999922513961792,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 16,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.013291364535689354,
+            "cosine": 0.9999117851257324,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013209458440542221,
+            "cosine": 0.999912679195404,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01218079961836338,
+            "cosine": 0.9999258518218994,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01220290269702673,
+            "cosine": 0.999925434589386,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01211151760071516,
+            "cosine": 0.9999265670776367,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01228906586766243,
+            "cosine": 0.9999244809150696,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0132137481123209,
+            "cosine": 0.9999127388000488,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013146847486495972,
+            "cosine": 0.9999135136604309,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012587614357471466,
+            "cosine": 0.9999208450317383,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012566720135509968,
+            "cosine": 0.9999211430549622,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012474190443754196,
+            "cosine": 0.9999220967292786,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012701344676315784,
+            "cosine": 0.9999194145202637,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 40,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.013171964325010777,
+            "cosine": 0.9999133348464966,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013152061961591244,
+            "cosine": 0.9999134540557861,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012131430208683014,
+            "cosine": 0.9999263882637024,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012262442149221897,
+            "cosine": 0.999924898147583,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012214800342917442,
+            "cosine": 0.9999254941940308,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012146499939262867,
+            "cosine": 0.9999262690544128,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013186604715883732,
+            "cosine": 0.9999130368232727,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013179211877286434,
+            "cosine": 0.9999132752418518,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012057445012032986,
+            "cosine": 0.9999274611473083,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012151972390711308,
+            "cosine": 0.9999260902404785,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012170097790658474,
+            "cosine": 0.999925971031189,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01221467088907957,
+            "cosine": 0.9999254941940308,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 40,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.013240198604762554,
+            "cosine": 0.9999122619628906,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013282434083521366,
+            "cosine": 0.9999118447303772,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01212268602102995,
+            "cosine": 0.9999266266822815,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01229571271687746,
+            "cosine": 0.99992436170578,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012235851027071476,
+            "cosine": 0.9999251365661621,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012317935936152935,
+            "cosine": 0.9999241232872009,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013219204731285572,
+            "cosine": 0.9999127388000488,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013111545704305172,
+            "cosine": 0.9999141097068787,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012129081413149834,
+            "cosine": 0.9999265074729919,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0122328856959939,
+            "cosine": 0.9999251365661621,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012104474939405918,
+            "cosine": 0.999926745891571,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0122387008741498,
+            "cosine": 0.9999250769615173,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 80,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.01283204834908247,
+            "cosine": 0.9999176859855652,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012880370952188969,
+            "cosine": 0.9999170303344727,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011826390400528908,
+            "cosine": 0.9999300837516785,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011941861361265182,
+            "cosine": 0.9999288320541382,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01184646226465702,
+            "cosine": 0.9999298453330994,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011847899295389652,
+            "cosine": 0.9999299049377441,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012832925654947758,
+            "cosine": 0.9999176263809204,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012877163477241993,
+            "cosine": 0.9999171495437622,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011697685346007347,
+            "cosine": 0.9999315738677979,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011677788570523262,
+            "cosine": 0.9999319911003113,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011838308535516262,
+            "cosine": 0.9999299049377441,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011797066777944565,
+            "cosine": 0.9999304413795471,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 80,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.012824364006519318,
+            "cosine": 0.9999178647994995,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012838473543524742,
+            "cosine": 0.9999174475669861,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011890668421983719,
+            "cosine": 0.9999293684959412,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011813679710030556,
+            "cosine": 0.9999303221702576,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011775816790759563,
+            "cosine": 0.999930739402771,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01181750651448965,
+            "cosine": 0.9999302625656128,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012826318852603436,
+            "cosine": 0.99991774559021,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012849309481680393,
+            "cosine": 0.9999173283576965,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01160886138677597,
+            "cosine": 0.9999326467514038,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01169494166970253,
+            "cosine": 0.9999315738677979,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011737729422748089,
+            "cosine": 0.9999312162399292,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011637565679848194,
+            "cosine": 0.9999322891235352,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 160,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.013113918714225292,
+            "cosine": 0.9999141693115234,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01305006630718708,
+            "cosine": 0.9999148845672607,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011752051301300526,
+            "cosine": 0.9999309778213501,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01188493799418211,
+            "cosine": 0.9999294281005859,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011794894933700562,
+            "cosine": 0.9999305009841919,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011928106658160686,
+            "cosine": 0.999928891658783,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0131294596940279,
+            "cosine": 0.99991375207901,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01313095074146986,
+            "cosine": 0.9999136924743652,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012092030607163906,
+            "cosine": 0.9999268651008606,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012017917819321156,
+            "cosine": 0.9999278783798218,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012005656026303768,
+            "cosine": 0.9999278783798218,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01197989471256733,
+            "cosine": 0.9999282956123352,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 160,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.013059563934803009,
+            "cosine": 0.9999148845672607,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01309006568044424,
+            "cosine": 0.9999143481254578,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011848442256450653,
+            "cosine": 0.9999297857284546,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011871958151459694,
+            "cosine": 0.9999294877052307,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011852160096168518,
+            "cosine": 0.9999297261238098,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011865862645208836,
+            "cosine": 0.9999296069145203,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01314543653279543,
+            "cosine": 0.9999135732650757,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013121639378368855,
+            "cosine": 0.9999139904975891,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01218855008482933,
+            "cosine": 0.9999257326126099,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011993695050477982,
+            "cosine": 0.9999280571937561,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012024914845824242,
+            "cosine": 0.9999276399612427,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012030617333948612,
+            "cosine": 0.9999276399612427,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.012922274880111217,
+            "cosine": 0.9999164342880249,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012943803332746029,
+            "cosine": 0.9999162554740906,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011624990031123161,
+            "cosine": 0.9999324679374695,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011570814065635204,
+            "cosine": 0.9999331831932068,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011614032089710236,
+            "cosine": 0.9999325275421143,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011592410504817963,
+            "cosine": 0.9999327659606934,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01291383896023035,
+            "cosine": 0.9999165534973145,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012942641973495483,
+            "cosine": 0.9999163150787354,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011609897948801517,
+            "cosine": 0.9999327659606934,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011589834466576576,
+            "cosine": 0.9999328255653381,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011667059734463692,
+            "cosine": 0.9999319314956665,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01168561726808548,
+            "cosine": 0.9999317526817322,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 0,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.012922083027660847,
+            "cosine": 0.9999165534973145,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012918354012072086,
+            "cosine": 0.9999164938926697,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011586188338696957,
+            "cosine": 0.9999328255653381,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011600920930504799,
+            "cosine": 0.9999327063560486,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011535567231476307,
+            "cosine": 0.9999335408210754,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011512522585690022,
+            "cosine": 0.999933660030365,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012913311831653118,
+            "cosine": 0.9999167323112488,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012932703830301762,
+            "cosine": 0.9999164938926697,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011578559875488281,
+            "cosine": 0.9999328255653381,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011553733609616756,
+            "cosine": 0.9999332427978516,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01173292938619852,
+            "cosine": 0.9999312162399292,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011661789380013943,
+            "cosine": 0.9999319911003113,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      }
+    ],
+    [
+      {
+        "rank": 1,
+        "rows": 1,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.01011208537966013,
+            "cosine": 0.9999489188194275,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009809196926653385,
+            "cosine": 0.9999520182609558,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010077529586851597,
+            "cosine": 0.9999491572380066,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010234187357127666,
+            "cosine": 0.999947726726532,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010229305364191532,
+            "cosine": 0.9999476671218872,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.00980016216635704,
+            "cosine": 0.9999518990516663,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01032274030148983,
+            "cosine": 0.9999467730522156,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010396042838692665,
+            "cosine": 0.9999460577964783,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009687293320894241,
+            "cosine": 0.9999530911445618,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009584096260368824,
+            "cosine": 0.9999539852142334,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009741446934640408,
+            "cosine": 0.999952495098114,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.00971151515841484,
+            "cosine": 0.9999529123306274,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 1,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.01031301449984312,
+            "cosine": 0.9999469518661499,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010281305760145187,
+            "cosine": 0.9999471306800842,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.00974039826542139,
+            "cosine": 0.9999525547027588,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009955141693353653,
+            "cosine": 0.9999504685401917,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010021843947470188,
+            "cosine": 0.9999498724937439,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009822549298405647,
+            "cosine": 0.9999517202377319,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010363591834902763,
+            "cosine": 0.9999463558197021,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.010235318914055824,
+            "cosine": 0.9999476671218872,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.00966072641313076,
+            "cosine": 0.9999531507492065,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009913813322782516,
+            "cosine": 0.9999508261680603,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009647550992667675,
+            "cosine": 0.9999534487724304,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.009708154015243053,
+            "cosine": 0.9999529123306274,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 5,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.014400511980056763,
+            "cosine": 0.9998963475227356,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014317795634269714,
+            "cosine": 0.9998974800109863,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014987105503678322,
+            "cosine": 0.9998877048492432,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01511820126324892,
+            "cosine": 0.9998857975006104,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015084202401340008,
+            "cosine": 0.9998862743377686,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01510676834732294,
+            "cosine": 0.9998857378959656,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013735453598201275,
+            "cosine": 0.9999057650566101,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013985846191644669,
+            "cosine": 0.9999022483825684,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014962036162614822,
+            "cosine": 0.9998881220817566,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01495453529059887,
+            "cosine": 0.9998881816864014,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015006217174232006,
+            "cosine": 0.9998875260353088,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014855979010462761,
+            "cosine": 0.9998896718025208,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 5,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.014393751509487629,
+            "cosine": 0.9998963475227356,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014462124556303024,
+            "cosine": 0.999895453453064,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015105212107300758,
+            "cosine": 0.9998859167098999,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015084601007401943,
+            "cosine": 0.9998863339424133,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015193257480859756,
+            "cosine": 0.9998845458030701,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01509871520102024,
+            "cosine": 0.9998860955238342,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013902062550187111,
+            "cosine": 0.9999034404754639,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01410587877035141,
+            "cosine": 0.9999004602432251,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015128565952181816,
+            "cosine": 0.9998854398727417,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.015058689750730991,
+            "cosine": 0.999886691570282,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014978340826928616,
+            "cosine": 0.9998878836631775,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.014967764727771282,
+            "cosine": 0.9998880624771118,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 16,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.013202638365328312,
+            "cosine": 0.9999128580093384,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013347013853490353,
+            "cosine": 0.9999111294746399,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012224256992340088,
+            "cosine": 0.9999253153800964,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012246486730873585,
+            "cosine": 0.9999250173568726,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012257511727511883,
+            "cosine": 0.9999249577522278,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012152549810707569,
+            "cosine": 0.9999262094497681,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013177771121263504,
+            "cosine": 0.9999131560325623,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013193842954933643,
+            "cosine": 0.9999129772186279,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012642644345760345,
+            "cosine": 0.999920129776001,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012472209520637989,
+            "cosine": 0.9999222159385681,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012617580592632294,
+            "cosine": 0.9999204277992249,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012398160062730312,
+            "cosine": 0.9999231696128845,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 16,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.013243179768323898,
+            "cosine": 0.9999123811721802,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013195212930440903,
+            "cosine": 0.9999129772186279,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01210909616202116,
+            "cosine": 0.9999266266822815,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01207866333425045,
+            "cosine": 0.9999269247055054,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012168807908892632,
+            "cosine": 0.999925971031189,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012251954525709152,
+            "cosine": 0.9999249577522278,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013162164017558098,
+            "cosine": 0.9999134540557861,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01310497522354126,
+            "cosine": 0.9999139904975891,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01273716427385807,
+            "cosine": 0.9999187588691711,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012625250034034252,
+            "cosine": 0.9999203085899353,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012379089370369911,
+            "cosine": 0.9999234676361084,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012549441307783127,
+            "cosine": 0.9999213814735413,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 40,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.01319519616663456,
+            "cosine": 0.9999129176139832,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013200913555920124,
+            "cosine": 0.9999128580093384,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012086665257811546,
+            "cosine": 0.9999270439147949,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012145744636654854,
+            "cosine": 0.9999262690544128,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012160916812717915,
+            "cosine": 0.9999260306358337,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012148597277700901,
+            "cosine": 0.9999262690544128,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013240250758826733,
+            "cosine": 0.9999123811721802,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013160631991922855,
+            "cosine": 0.9999135136604309,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012092776596546173,
+            "cosine": 0.9999269843101501,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012053530663251877,
+            "cosine": 0.9999273419380188,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01222904585301876,
+            "cosine": 0.9999251961708069,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012199304066598415,
+            "cosine": 0.9999256730079651,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 40,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.01318355742841959,
+            "cosine": 0.9999129772186279,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013207758776843548,
+            "cosine": 0.9999127388000488,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012304289266467094,
+            "cosine": 0.9999243021011353,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012178941629827023,
+            "cosine": 0.9999257922172546,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012074187397956848,
+            "cosine": 0.9999270439147949,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012185696512460709,
+            "cosine": 0.9999257326126099,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013172684237360954,
+            "cosine": 0.9999133348464966,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013080454431474209,
+            "cosine": 0.9999144077301025,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012081434950232506,
+            "cosine": 0.9999270439147949,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01218903437256813,
+            "cosine": 0.9999257922172546,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012174255214631557,
+            "cosine": 0.9999258518218994,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012213104404509068,
+            "cosine": 0.9999253749847412,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 80,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.012870794162154198,
+            "cosine": 0.999917209148407,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012828433886170387,
+            "cosine": 0.9999176859855652,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011879010125994682,
+            "cosine": 0.9999294281005859,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011956158094108105,
+            "cosine": 0.9999285936355591,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011940766125917435,
+            "cosine": 0.9999287128448486,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011840478517115116,
+            "cosine": 0.9999299049377441,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012885765172541142,
+            "cosine": 0.9999171495437622,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012843910604715347,
+            "cosine": 0.9999175667762756,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011640439741313457,
+            "cosine": 0.9999322891235352,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011704704724252224,
+            "cosine": 0.9999315738677979,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01170238945633173,
+            "cosine": 0.9999316334724426,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01173511240631342,
+            "cosine": 0.9999311566352844,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 80,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.012788943015038967,
+            "cosine": 0.9999182224273682,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012881805188953876,
+            "cosine": 0.9999170303344727,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011926554143428802,
+            "cosine": 0.9999288320541382,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011886203661561012,
+            "cosine": 0.9999293684959412,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011772028170526028,
+            "cosine": 0.999930739402771,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01181209646165371,
+            "cosine": 0.9999302625656128,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012855838984251022,
+            "cosine": 0.9999173283576965,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01284553948789835,
+            "cosine": 0.9999173879623413,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011697365902364254,
+            "cosine": 0.9999315142631531,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011709521524608135,
+            "cosine": 0.9999314546585083,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011649117805063725,
+            "cosine": 0.9999322295188904,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011666894890367985,
+            "cosine": 0.9999318718910217,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 160,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.013112073764204979,
+            "cosine": 0.9999140501022339,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013079552911221981,
+            "cosine": 0.9999145865440369,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011797800660133362,
+            "cosine": 0.9999304413795471,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011824590153992176,
+            "cosine": 0.9999301433563232,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011866990476846695,
+            "cosine": 0.9999294877052307,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011908807791769505,
+            "cosine": 0.9999290704727173,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013116930611431599,
+            "cosine": 0.9999141097068787,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01313117053359747,
+            "cosine": 0.9999136924743652,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012036214582622051,
+            "cosine": 0.9999275207519531,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01205606572329998,
+            "cosine": 0.9999274611473083,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011982972733676434,
+            "cosine": 0.9999282956123352,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01204701792448759,
+            "cosine": 0.9999274015426636,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 160,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.013053443282842636,
+            "cosine": 0.9999149441719055,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013098644092679024,
+            "cosine": 0.9999143481254578,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011965601705014706,
+            "cosine": 0.9999282956123352,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011842571198940277,
+            "cosine": 0.9999297857284546,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011831019073724747,
+            "cosine": 0.9999299645423889,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011821082793176174,
+            "cosine": 0.999930202960968,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013170314952731133,
+            "cosine": 0.9999132752418518,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.013161435723304749,
+            "cosine": 0.9999135136604309,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012127429246902466,
+            "cosine": 0.9999264478683472,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012009400874376297,
+            "cosine": 0.9999277591705322,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011944251134991646,
+            "cosine": 0.9999286532402039,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012080292217433453,
+            "cosine": 0.9999270439147949,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int32",
+        "checks": [
+          {
+            "relL2": 0.012920930050313473,
+            "cosine": 0.9999164938926697,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012910082936286926,
+            "cosine": 0.999916672706604,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01164141297340393,
+            "cosine": 0.9999324083328247,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011546147987246513,
+            "cosine": 0.9999334216117859,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011584463529288769,
+            "cosine": 0.9999329447746277,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011593041941523552,
+            "cosine": 0.9999327659606934,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012970177456736565,
+            "cosine": 0.9999157190322876,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012940737418830395,
+            "cosine": 0.9999163746833801,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01153463777154684,
+            "cosine": 0.999933660030365,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011585252359509468,
+            "cosine": 0.9999327659606934,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011674974113702774,
+            "cosine": 0.999931812286377,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01167270727455616,
+            "cosine": 0.9999317526817322,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      },
+      {
+        "rank": 1,
+        "rows": 320,
+        "dtype": "torch.int64",
+        "checks": [
+          {
+            "relL2": 0.012921891175210476,
+            "cosine": 0.9999164342880249,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012936650775372982,
+            "cosine": 0.9999164342880249,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0116145433858037,
+            "cosine": 0.9999325275421143,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011576593853533268,
+            "cosine": 0.9999330043792725,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011548683978617191,
+            "cosine": 0.9999333024024963,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.01159619353711605,
+            "cosine": 0.9999328255653381,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 0,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012928363867104053,
+            "cosine": 0.9999163150787354,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.012945263646543026,
+            "cosine": 0.9999162554740906,
+            "finite": true,
+            "passed": true,
+            "route": "random",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011554203927516937,
+            "cosine": 0.9999332427978516,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011570319533348083,
+            "cosine": 0.9999331831932068,
+            "finite": true,
+            "passed": true,
+            "route": "left",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011728378012776375,
+            "cosine": 0.9999312162399292,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.011697947047650814,
+            "cosine": 0.9999316930770874,
+            "finite": true,
+            "passed": true,
+            "route": "right",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "eager",
+            "immutable": true
+          },
+          {
+            "relL2": 0.0,
+            "cosine": 1.0,
+            "finite": true,
+            "passed": true,
+            "route": "zero",
+            "generation": 1,
+            "mode": "graph",
+            "immutable": true
+          }
+        ],
+        "all_rank_pass": true,
+        "reference": "original completeE256 B12X sameunquantizedinput,allweights;candidateE128partition plusNCCLSUM",
+        "independent_dequant_oracle": false
+      }
+    ]
+  ],
+  "full_model_qualified": false,
+  "independent_dequant_oracle": false
+}

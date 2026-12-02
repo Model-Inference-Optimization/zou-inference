@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-v4-flash",
+  "temperature": 0,
+  "seed": 42,
+  "ignore_eos": true,
+  "cache_salt_prefix": "canary-pp4-001",
+  "c64_input_tokens": 4100,
+  "c64_output_tokens": 512,
+  "cases": [
+    "short",
+    "short-repeat",
+    "heterogeneous",
+    "c64",
+    "short-after-c64"
+  ],
+  "note": "Variable prompt lengths, output lengths, and staggered C64 admission exercise decode-only and mixed-eligible transitions; this client does not instrument or prove actual graph dispatch."
+}

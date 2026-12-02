@@ -1,0 +1,124 @@
+{
+  "CPU_validated": true,
+  "CUDA_initialized": false,
+  "model_created": false,
+  "negative_context_cases": 5,
+  "native_max_model_len": 327680,
+  "hf_max_position_embeddings": 1048576,
+  "hf_config_sha256": "3f2b9293c30b9780ebdff390e66e0264b1818d338efd66d916778fd09e73d29d",
+  "state": {
+    "profile": "syn-c64-k4-prefill-b1-budget4288-v1",
+    "local_rows": 4288,
+    "global_rows": 17152,
+    "cohort_capacity": 1,
+    "max_num_seqs": 32,
+    "speculative_tokens": 4,
+    "target_query_bound": 5,
+    "max_target_decode_rows": 160,
+    "max_whole_prefill_rows": 4096,
+    "num_dbo_lanes": 2,
+    "cohort_max_wait_ms": 30000,
+    "min_positive_quota": true,
+    "transforms": [
+      {
+        "module": "balanced_k4_20261115.overlay",
+        "cls": null,
+        "name": "eligible",
+        "replacements": [
+          {
+            "anchor": "(sch.max_num_seqs,sch.max_num_batched_tokens)==(32,8576)",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "50a4f7a8b7f120291022eed2d18368009b026d796e6851015712d0d191bbb727"
+      },
+      {
+        "module": "balanced_k4_20261115.mixed_overlay",
+        "cls": null,
+        "name": "install_worker",
+        "replacements": [
+          {
+            "anchor": "(4, 1, 1, 32, 8576)",
+            "count": 1
+          },
+          {
+            "anchor": "seq32 budget8576",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "e1aed431f5dbc11983c7a59f2a119eb9cf84d005be9d62ec6d290fd1b7d1919e"
+      },
+      {
+        "module": "balanced_k4_20261115.ragged_policy",
+        "cls": null,
+        "name": "plan",
+        "replacements": [
+          {
+            "anchor": "n>8576",
+            "count": 1
+          },
+          {
+            "anchor": "0..8576",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "316b9679a24d29dc9f27afb2f055a5ccbad46cefab3fe3ad525c93caab349432"
+      },
+      {
+        "module": "balanced_k4_20261115.binding",
+        "cls": null,
+        "name": "install",
+        "replacements": [
+          {
+            "anchor": "8576",
+            "count": 4
+          }
+        ],
+        "compiled_source_sha256": "19fc690bb7b15d28b8573e160068eabe092a433762e6619aca1ffc44392af4dd"
+      },
+      {
+        "module": "balanced_k4_20261115.cohort_policy",
+        "cls": null,
+        "name": "choose_cohort",
+        "replacements": [
+          {
+            "anchor": "token_budget=8576",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "0163b2b4e77fb29514d5fd55a7cce071a6edfec3c3e03e26e899c2ee424d1658"
+      },
+      {
+        "module": "balanced_k4_20261115.policy",
+        "cls": null,
+        "name": "choose_cohort",
+        "replacements": [
+          {
+            "anchor": "token_budget=8576",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "2432b56841f43febad0000ee7cc4bd827297eb4b62eb67817f5a7daeeb21e3e2"
+      },
+      {
+        "module": "balanced_k4_20261115.policy",
+        "cls": null,
+        "name": "admission_quota",
+        "replacements": [
+          {
+            "anchor": "token_budget=8576",
+            "count": 1
+          }
+        ],
+        "compiled_source_sha256": "731ca913acdc6bdea44254e5d3b1f68a3086e709e4ac31f9a2f80f36583528f1"
+      }
+    ],
+    "source_manifest_sha256": "6f185325f3be4e0cde3f073d421388084a35315da459b68bdfb9aa73dc147aeb",
+    "source_files": 63,
+    "GPU_qualified": false,
+    "model_math": "unchanged; native scheduler/payload/math sources retained",
+    "gather_capacity_rows": 17152,
+    "gather_cache_bytes": 1073741824
+  },
+  "config_sha256": "56a016090fb800f1a0634658d362f65397cf33998a3b0c40c56fe930e51388a5"
+}

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "actual_CLI_roundtrip": true,
+  "CUDA_initialized": false,
+  "CUDA_lazy_init_forbidden": true,
+  "config_SHA256": "11b35fcd3f0aef09a3ff5a6a1a8a924f54043a683fabaaf9865cb12d33d205c8",
+  "existing_AgRs_config_loader_SHA256": "e0d91df40b0592938b0008815ab3814f0a2c300775373793b5bb3a6fda275824",
+  "existing_pinned_vllm_config_source_SHA256": "cbf7bf7715a95bc927082b025b0bb5a0b0bfcc1d23719287542ad0cb08f031b8",
+  "resolved": {
+    "speculative_method": "dspark",
+    "K": 1,
+    "target_uniform_decode_query_len": 2,
+    "TP": 1,
+    "DP": 4,
+    "PP": 1,
+    "EP": true,
+    "DBO": true,
+    "graph_max_tokens": 64
+  },
+  "scope": "Exact argv + existing source-pinned config compatibility loader only. Full runtime sitecustomize/transport and model math not initialized.",
+  "engine_created": false,
+  "model_created": false
+}

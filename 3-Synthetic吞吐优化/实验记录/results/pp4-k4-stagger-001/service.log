@@ -1,0 +1,86 @@
+W1129 09:08:58.593000 1089822 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1129 09:08:58.594000 1089822 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1129 09:08:58.594000 1089822 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:38] 
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:38]        █     █     █▄   ▄█
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.34.0rc1.dev302+gbe47189f3
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:38]   █▄█▀ █     █     █     █  model   /home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:38] 
+(APIServer pid=1089822) INFO 11-29 09:09:04 [startup.py:96] non-default args: {'model_tag': '/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731', 'enable_prompt_tokens_details': True, 'sse_keep_alive_interval': 10, 'host': '127.0.0.1', 'port': 18011, 'disable_uvicorn_access_log': True, 'model': '/home/zoujiarui/aiinfra/models/DeepSeek-V4-Flash-0731', 'trust_remote_code': True, 'max_model_len': 327680, 'served_model_name': ['deepseek-v4-flash'], 'attention_backend': 'FLASHINFER_MLA_SPARSE_DSV4', 'distributed_executor_backend': 'mp', 'pipeline_parallel_size': 4, 'master_port': 29611, 'ubatch_size': 1, 'worker_extension_cls': 'c64_pp_stagger.metadata.PPWorkspaceExtension', 'block_size': 256, 'gpu_memory_utilization': 0.88, 'kv_cache_dtype': 'fp8', 'enable_prefix_caching': True, 'max_num_batched_tokens': 8576, 'max_num_seqs': 64, 'enable_chunked_prefill': True, 'scheduler_cls': 'c64_pp_stagger.scheduler.StaggeredAsyncScheduler', 'async_scheduling': True, 'enable_flashinfer_autotune': False, 'moe_backend': 'b12x', 'speculative_config': {'method': 'dspark', 'num_speculative_tokens': 4, 'draft_sample_method': 'greedy', 'disable_eagle_block_drop': False}, 'compilation_config': {'mode': None, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': [], 'ir_enable_torch_wrap': None, 'splitting_ops': None, 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': None, 'compile_ranges_endpoints': None, 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_DECODE_ONLY: (2, 0)>, 'use_breakable_cudagraph': None, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': None, 'prefill_cudagraph_capture_token_sizes': [], 'max_prefill_cudagraph_capture_tokens': None, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8, 12, 16, 20, 24, 28, 32, 40, 48, 56, 64], 'max_decode_cudagraph_capture_requests': 64, 'max_decode_cudagraph_capture_tokens': 320, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': None, 'pass_config': {}, 'max_cudagraph_capture_size': None, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': None, 'static_all_moe_layers': []}, 'attention_config': AttentionConfig(backend=None, minimax_m3_msa_decode_backend='cutlass', backend_per_kind={}, flash_attn_version=None, flash_attn_max_num_splits_for_cuda_graph=32, tokenspeed_mla_min_split_kv=1, tq_max_kv_splits_for_cuda_graph=32, use_trtllm_attention=None, disable_flashinfer_q_quantization=False, mla_prefill_backend=None, use_prefill_query_quantization=False, trtllm_ragged_backend='trtllm-gen', indexer_kv_dtype='fp8', indexer_decode_cp=False, indexer_sparse_logits=None, indexer_logits_dtype='auto', indexer_tp_shard_min_rows=None, sparse_mla_shard_q=True, sparse_mla_shard_q_min_tokens=1024, minimax_m3_indexer_cp=False, hisparse_config=None, use_non_causal=False, sparse_mla_force_mqa=False, sparse_mla_prefill_workspace_factor=None, flex_attn_block_m=None, flex_attn_block_n=None, flex_attn_q_block_size=None, flex_attn_kv_block_size=None), 'profiler_config': ProfilerConfig(profiler='torch', torch_profiler_dir='/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/pp4-k4-stagger-001/profiles', torch_profiler_activities=['CPU', 'CUDA'], proton_profiler_dir='', proton_context='shadow', proton_data='tree', proton_backend=None, proton_mode=None, proton_hook=None, proton_output_format=None, proton_graph_attribution=False, torch_profiler_with_stack=False, torch_profiler_with_flops=False, torch_profiler_use_gzip=True, torch_profiler_dump_cuda_time_total=True, torch_profiler_record_shapes=False, torch_profiler_with_memory=False, capture_torch_profiler=False, detailed_trace_annotation=False, ignore_frontend=True, delay_iterations=0, max_iterations=8, warmup_iterations=0, active_iterations=5, wait_iterations=0)}
+(APIServer pid=1089822) WARNING 11-29 09:09:04 [interface.py:1526] VLLM_USE_V2_MODEL_RUNNER=1 is redundant and can be unset: Model Runner V1 has been removed.
+(APIServer pid=1089822) INFO 11-29 09:09:04 [config.py:1016] Detected quantization_config.scale_fmt=ue8m0; enabling UE8M0 for DeepGEMM.
+(APIServer pid=1089822) INFO 11-29 09:09:04 [model.py:764] Resolved architecture: DeepseekV4ForCausalLM
+(APIServer pid=1089822) INFO 11-29 09:09:04 [model.py:792] Defaulting to tokenizer_mode='deepseek_v4' for DeepseekV4ForCausalLM
+(APIServer pid=1089822) INFO 11-29 09:09:04 [model.py:2203] Using max model len 327680
+(APIServer pid=1089822) INFO 11-29 09:09:05 [cache.py:516] Using fp8 data type to store kv cache. It reduces the GPU memory footprint and boosts the performance. Meanwhile, it may cause accuracy drop without a proper scaling factor
+(APIServer pid=1089822) INFO 11-29 09:09:05 [model.py:764] Resolved architecture: DeepSeekV4MTPModel
+(APIServer pid=1089822) INFO 11-29 09:09:05 [model.py:2203] Using max model len 1048576
+(APIServer pid=1089822) INFO 11-29 09:09:05 [speculative.py:1599] Overriding draft model max model len from 1048576 to 327680
+(APIServer pid=1089822) INFO 11-29 09:09:05 [scheduler.py:368] Chunked prefill is enabled with max_num_batched_tokens=8576.
+(APIServer pid=1089822) INFO 11-29 09:09:05 [vllm.py:819] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(APIServer pid=1089822) INFO 11-29 09:09:05 [kernel.py:530] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=1089822) INFO 11-29 09:09:05 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+Traceback (most recent call last):
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/vllm", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py", line 117, in main
+    args.dispatch_function(args)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/entrypoints/cli/serve.py", line 156, in cmd
+    uvloop.run(run_server(args))
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/uvloop/__init__.py", line 96, in run
+    return __asyncio.run(
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+    return await main
+           ^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 176, in run_server
+    await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 190, in run_server_worker
+    async with build_async_engine_client(
+  File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 60, in build_async_engine_client
+    async with build_async_engine_client_from_engine_args(
+  File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+    async_llm = AsyncLLM.from_vllm_config(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 265, in from_vllm_config
+    return cls(
+           ^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 194, in __init__
+    self.engine_core = EngineCoreClient.make_async_mp_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 183, in make_async_mp_client
+    return AsyncMPClient(
+           ^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1198, in __init__
+    super().__init__(
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 709, in __init__
+    self.input_socket = self.resources.input_socket = make_zmq_socket(
+                                                      ^^^^^^^^^^^^^^^^
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/utils/network_utils.py", line 402, in make_zmq_socket
+    socket.bind(path)
+  File "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/zmq/sugar/socket.py", line 322, in bind
+    super().bind(addr)
+  File "zmq/backend/cython/_zmq.py", line 1002, in zmq.backend.cython._zmq.Socket.bind
+zmq.error.ZMQError: ipc path "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/pp4stagger/d8460ce6-5d9e-4a08-8c72-5c3afd11aa10" is longer than 107 characters (sizeof(sockaddr_un.sun_path)). zmq.IPC_PATH_MAX_LEN constant can be used to check addr length (if it is defined). (addr='ipc:///home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/t/pp4stagger/d8460ce6-5d9e-4a08-8c72-5c3afd11aa10')

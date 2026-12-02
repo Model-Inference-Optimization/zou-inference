@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-21T16:45:31.104713+00:00",
+  "status": "CPUguardresearchonly; noGPUorservicedeployment",
+  "sources": {
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_guarded_next/integration.py": "0ff6b75fe8e174e8a67d7b2778e950fadc1ac87d1f65cd5243a44d754f0b4542",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/integration.py": "2cc1ed14b9366ff0902d0a9efc2905d7835b7cd93e0afa836c2709eec18b4cec",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/manifest.json": "bdda3e5029cadae4503d92097bb64ac6b895d3a6e78facfa56bee52ca9a8fa31",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/native_inplace.cu": "824ea8e5b1fa3e7fdbb17f373f072bda7da5b56da3007a301e781b61e72feb94",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_out_research/build/libtask4_qnorm_native.so": "6f2cb97a833e8eed965dc85fcebd116d294baa6c36251ebd736268be1616c210",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_guarded_next/gate_gpu.py": "453a4965e31ddd7b3aab55378d5fba1d3d1fe62820e5f591c46ab1314841401d",
+    "/home/zoujiarui/aiinfra/task4/runtime/patches/task4_qnorm_native_guarded_next/verify_cpu.py": "34bdeddbefab7dd2f42926574c24f642d0598317acf73160f0aa6ad65623ab7b"
+  },
+  "range_invariants": "Engine owns valid positions/slots and unique nonnegative slots. No per-call GPU synchronization or silent fallback after launch.",
+  "GPU_qualified": false,
+  "model_qualified": false
+}

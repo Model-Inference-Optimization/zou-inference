@@ -1,0 +1,7 @@
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_humming_singlepacket/integrity.py", line 15, in verify
+    if hashlib.sha256((HERE/name).read_bytes()).hexdigest()!=want:raise RuntimeError('Singlepacket source drift '+name)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Singlepacket source drift pf.py

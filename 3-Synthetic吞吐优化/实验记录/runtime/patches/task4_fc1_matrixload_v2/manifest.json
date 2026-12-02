@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-11-21T07:27:44.540293+00:00",
+  "source": "/home/zoujiarui/aiinfra/task4/runtime/patches/materialized_fc1_regquant_20261115/phase1_register.py",
+  "source_sha256": "15f7def0817fe0235212f5deec996efdb1d991b3c0124d4d5f4853ec6f1a0b8d",
+  "variants": {
+    "matrix_a.py": "acc9c68fd4173242375ce00593c17a0cc5b83cecdae30cfc9ee425e469bda205",
+    "paired_matrix_a.py": "afeca505fa1584719e1d303fe2f17a507b8244de227d801e011d7e2204f9b1b0"
+  },
+  "GPU_tested": false,
+  "active": false,
+  "intent": "Correct b16 ldmatrix to FP8 MMA lane grouping through explicit warp shuffles"
+}

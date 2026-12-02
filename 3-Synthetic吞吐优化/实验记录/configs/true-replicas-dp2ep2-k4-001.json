@@ -1,0 +1,39 @@
+{
+  "id": "true-replicas-dp2ep2-k4-001",
+  "cwd": "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127",
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "replicas": [
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/true-replicas-dp2ep2-k4-001-replica0.json",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/configs/true-replicas-dp2ep2-k4-001-replica1.json"
+  ],
+  "listen": "127.0.0.1:18011",
+  "upstreams": [
+    "http://127.0.0.1:18021",
+    "http://127.0.0.1:18022"
+  ],
+  "benchmark_contract": {
+    "profile": "synthetic-v1",
+    "concurrency": 64,
+    "window_seconds": 120,
+    "input_tokens": 4100,
+    "output_tokens": 1024,
+    "cached_tokens": 0
+  },
+  "changes": [
+    "Two independent DP2TP1PP1EP2 groups with transparent native proxy",
+    "Each E128, nativeNaiveDPEPAgRs, attentionTP1, originalweights and rejection",
+    "Original gateway/bench protocol4100/1024/cache0 unchanged"
+  ],
+  "memory_gate": {
+    "required_available_KV_GiB_each_worker": 3,
+    "utilization": 0.96,
+    "source": "GPU startup profiling and metadata must establish actual fit",
+    "qualified": false
+  },
+  "created_utc": null
+}

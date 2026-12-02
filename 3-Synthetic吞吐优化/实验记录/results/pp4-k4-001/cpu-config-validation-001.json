@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "CPU_only": true,
+  "cuda_initialized_before": false,
+  "cuda_initialized_after": false,
+  "topology": {
+    "pp": 4,
+    "tp": 1,
+    "dp": 1,
+    "ep": false,
+    "dbo": false,
+    "ubatching": false
+  },
+  "scheduler": {
+    "class": "None",
+    "async": true,
+    "max_num_seqs": 64,
+    "max_num_batched_tokens": 8576
+  },
+  "speculative": {
+    "method": "dspark",
+    "K": 4,
+    "draft_tp": 1,
+    "draft_pp": 1
+  },
+  "cache": {
+    "dtype": "fp8",
+    "block_size": 256
+  },
+  "graph": {
+    "mode": "FULL_DECODE_ONLY",
+    "max_tokens": 320
+  },
+  "backend": {
+    "attention": "AttentionBackendEnum.FLASHINFER_MLA_SPARSE_DSV4",
+    "moe": "b12x"
+  },
+  "worker_extension": "c64_pp_native.metadata.PPMetadataExtension",
+  "max_concurrent_batches": 5,
+  "model_max_len": 327680
+}

@@ -1,0 +1,34 @@
+{
+  "preparedUTC": "2026-11-29T10:59:28.992683+00:00",
+  "CPU_validated": true,
+  "launched": false,
+  "no_model_GPU_API_calls_by_preparation": true,
+  "native_CPU_config_both_replicas": true,
+  "effective_MoE_TP_DP": {
+    "TP": 1,
+    "DP": 1,
+    "EP": 1,
+    "use_EP": false
+  },
+  "proxy_mock_tests_passed": 5,
+  "proxy_mock_endpoints": "ephemerallocalhostonly,norealmodelports",
+  "runtime_memory_fit_measured": false,
+  "startup_memory_requirement": "actualavailableKV>=6GiB/card;nativePP2DP1load~79GiB/cardpredicted,notmeasured",
+  "pins": {
+    "configs/true-replicas-pp2-k4-001.json": "b8bb27426aa6954707208ebd7dc00e62bcfedf5e53b1c0b800f7b3370aac9466",
+    "configs/true-replicas-pp2-k4-001-replica0.json": "b4f7fa41b7683ecc7ac02ebbb3a1e81c7f51db4c2225434173cead04fddc95ea",
+    "configs/true-replicas-pp2-k4-001-replica1.json": "d87145b10cd1394b9e8101b0ea2089f34082a9d36dbb7048af02ac1f78a08bef",
+    "scripts/true_replicas_proxy_001.py": "08ad0de222c4c7fe1f301e4e8b2883a337f93370be2248534869366040fa7cf9",
+    "scripts/test_true_replicas_proxy_001.py": "2adeb1eea5716bdc1d515ab8c8854ac1b9d8506e994d3c0b5b8d6e1e0f0681dd",
+    "scripts/true_replicas_qualify_001.py": "1e48bb431f7abd490a80574b26f6c19a0743e548c698e0ac6696c5f6e46988c5",
+    "scripts/true_replicas_lifecycle_001.py": "0b346f81bdf64345a7dd0efe128894d3c18efb5998e76f8baf693f1f5b982d1d",
+    "scripts/validate_true_replicas_cpu.py": "8bac35d798a1c9dca3cf6e1f2569b8cd983c63014b9500e31518f1e3703f5d56",
+    "runtime/patches/c64_true_replicas/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime/patches/c64_true_replicas/metadata.py": "955dc028a243d422d699cd42aede7935369680cd55abbec8b0a94ae649dd1f91",
+    "runtime/patches/c64_true_replicas/capacity.py": "4e1f3fdf74c90b89f0f85754212db6261ed03815c9cd744ec425a3b352fea820",
+    "results/true-replicas-pp2-k4-001/replica0/cpu-validation-001.json": "df2cb73506932b1358fff389c89f621ad94a2075affedada5a8330a261e6a58d",
+    "results/true-replicas-pp2-k4-001/replica1/cpu-validation-001.json": "d1310ea08148d8bc81c796307bd09a2cd2c763eac3ad9ce1c9d3b52f063a699c",
+    "results/true-replicas-pp2-k4-001/proxy-mock-tests-001.txt": "baf04ad63cd1676f99981018ec39b3a0f1f862125a4321dd9b0e220d46a8b62e"
+  },
+  "benchmark": "bench_c64.pyunchanged;aggregateconfig+proxylaunch.jsoncompatible;4GPUsalwayssameoriginalprofile"
+}

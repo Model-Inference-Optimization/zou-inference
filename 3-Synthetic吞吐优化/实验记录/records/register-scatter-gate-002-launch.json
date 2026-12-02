@@ -1,0 +1,34 @@
+{
+  "pid": 978887,
+  "argv": [
+    "taskset",
+    "-c",
+    "0-95",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-u",
+    "-B",
+    "-m",
+    "torch.distributed.run",
+    "--nproc_per_node=4",
+    "--master_port=29615",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/scripts/register_scatter_gpu_gate_v2.py"
+  ],
+  "utc": "2026-11-29T07:10:43.429477+00:00",
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "env_changes": {
+    "TASK4_RUNTIME": "0",
+    "TASK3_PHASE_COORD": "0"
+  },
+  "reason": "disable automatic service bootstrap; gate installs own exact overlay",
+  "package_sha256": {
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_register_scatter/runtime.py": "a95d8e7a54e07aafbe87ff834e63fbd760242d40ea59a37b07ecc4d2f7faafbb",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_register_scatter/dynamic.py": "bbccaad1bc0997b785d7f4f85c384ff84e6f18bd14ee7e32fe0257915765b274",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_register_scatter/silu.py": "ad35a93deeed0c4bd20119fcd9c871d9a8aa86d7fcfbf318f49ece13a3f99bba",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_register_scatter/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "humming-prequant-fourrank-mixed-002",
+  "ranks": [
+    {
+      "rank": 0,
+      "passed": true,
+      "numeric_cases": 192,
+      "all_passed": true
+    },
+    {
+      "rank": 1,
+      "passed": true,
+      "numeric_cases": 192,
+      "all_passed": true
+    },
+    {
+      "rank": 2,
+      "passed": true,
+      "numeric_cases": 192,
+      "all_passed": true
+    },
+    {
+      "rank": 3,
+      "passed": true,
+      "numeric_cases": 192,
+      "all_passed": true
+    }
+  ],
+  "timings": [
+    {
+      "counts": [
+        4175,
+        4175,
+        4175,
+        4175
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "deferred": 19.478886413574216,
+        "prequant": 16.358441162109376
+      },
+      "prequant_speedup": 1.190754438063001
+    },
+    {
+      "counts": [
+        4175,
+        4175,
+        4175,
+        4175
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "deferred": 19.492848205566407,
+        "prequant": 16.312934112548827
+      },
+      "prequant_speedup": 1.1949320748234624
+    },
+    {
+      "counts": [
+        4175,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int32",
+      "median_ms": {
+        "deferred": 6.452358245849609,
+        "prequant": 5.841108703613282
+      },
+      "prequant_speedup": 1.104646150799798
+    },
+    {
+      "counts": [
+        4175,
+        80,
+        80,
+        80
+      ],
+      "dtype": "torch.int64",
+      "median_ms": {
+        "deferred": 6.460662078857421,
+        "prequant": 5.842329597473144
+      },
+      "prequant_speedup": 1.1058366309308723
+    }
+  ],
+  "formal_score": null
+}

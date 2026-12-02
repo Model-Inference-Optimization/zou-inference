@@ -1,0 +1,150 @@
+{
+  "utc": "2026-11-29T10:21:18.725268+00:00",
+  "pid": 1145538,
+  "pp_rank": 1,
+  "native_source": "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py",
+  "native_source_sha256": "6db441e2e26f5ee03d07c596c2770df5106bd48de12b691a98bde5be9081c8a3",
+  "old_bytes": 134217728,
+  "capacity": {
+    "source": "native variant0 chunks=ceil(primary/64)+ceil(extra/64), scratchheads rounded16, bf16partial512+fp32partialLSE+fp32outputLSE",
+    "exact_upper_bound_bytes": 442163200,
+    "reserved_bytes": 452984832,
+    "rounding_bytes": 16777216,
+    "routes": [
+      {
+        "route": "target-swa",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 0,
+        "chunks": 2,
+        "requirements": [
+          [
+            [
+              10485760
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              20480
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 21094400
+      },
+      {
+        "route": "target-c4",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 512,
+        "chunks": 10,
+        "requirements": [
+          [
+            [
+              52428800
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              102400
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 105308160
+      },
+      {
+        "route": "target-c128",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 128,
+        "extra_topk": 2560,
+        "chunks": 42,
+        "requirements": [
+          [
+            [
+              220200960
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              430080
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 442163200
+      },
+      {
+        "route": "draft-swa",
+        "tokens": 160,
+        "heads": 64,
+        "primary_topk": 192,
+        "extra_topk": 0,
+        "chunks": 3,
+        "requirements": [
+          [
+            [
+              15728640
+            ],
+            2,
+            16
+          ],
+          [
+            [
+              30720
+            ],
+            4,
+            16
+          ],
+          [
+            [
+              160,
+              64
+            ],
+            4,
+            4
+          ]
+        ],
+        "bytes": 31621120
+      }
+    ]
+  },
+  "cuda_workspace_allocated_by_hook": false,
+  "operator_math_modified": false
+}

@@ -1,0 +1,115 @@
+{
+  "CPU_only": true,
+  "CUDA_initialized": false,
+  "spec_basis": "Native KVCacheSpec constructors from installed attention.py/compressor.py/sparse_swa.py and actual original compress_ratios; runtime fp8_ds_mla observed PP4 metadata",
+  "target_layer_partition": [
+    23,
+    20
+  ],
+  "draft_swa_layers": 3,
+  "results": [
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 4,
+      "error": "ValueError(\"To serve at least one request with the model's max seq len (327680), (5.74 GiB KV cache is needed, which is larger than the available KV cache memory (4.0 GiB). Based on the available memory, the estimated maximum model length is 19964. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.96; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. Decreasing `max_model_len` also reduces what is needed. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.\")"
+    },
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 6,
+      "groups": 5,
+      "num_blocks": 12291,
+      "concurrency_each_stage": [
+        1.0453308385779894,
+        1.0453308385779894
+      ],
+      "bytes_each_stage": [
+        6442450560,
+        5876081280
+      ]
+    },
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 8,
+      "groups": 5,
+      "num_blocks": 16388,
+      "concurrency_each_stage": [
+        1.3937744514373194,
+        1.3937744514373194
+      ],
+      "bytes_each_stage": [
+        8589934080,
+        7834775040
+      ]
+    },
+    {
+      "max_model_len": 327680,
+      "KV_GiB_each_stage": 10,
+      "groups": 5,
+      "num_blocks": 20485,
+      "concurrency_each_stage": [
+        1.7422180642966492,
+        1.7422180642966492
+      ],
+      "bytes_each_stage": [
+        10737417600,
+        9793468800
+      ]
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 4,
+      "groups": 5,
+      "num_blocks": 8194,
+      "concurrency_each_stage": [
+        3.885253674727359,
+        3.885253674727359
+      ],
+      "bytes_each_stage": [
+        4294967040,
+        3917387520
+      ]
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 6,
+      "groups": 5,
+      "num_blocks": 12291,
+      "concurrency_each_stage": [
+        5.827880512091038,
+        5.827880512091038
+      ],
+      "bytes_each_stage": [
+        6442450560,
+        5876081280
+      ]
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 8,
+      "groups": 5,
+      "num_blocks": 16388,
+      "concurrency_each_stage": [
+        7.770507349454718,
+        7.770507349454718
+      ],
+      "bytes_each_stage": [
+        8589934080,
+        7834775040
+      ]
+    },
+    {
+      "max_model_len": 5124,
+      "KV_GiB_each_stage": 10,
+      "groups": 5,
+      "num_blocks": 20485,
+      "concurrency_each_stage": [
+        9.713134186818397,
+        9.713134186818397
+      ],
+      "bytes_each_stage": [
+        10737417600,
+        9793468800
+      ]
+    }
+  ]
+}

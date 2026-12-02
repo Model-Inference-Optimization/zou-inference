@@ -1,0 +1,21 @@
+
+[91m[1merror:[0m CUDA_ERROR_NOT_INITIALIZED (error code: 3) 
+[91m❌ CUDA context not initialized.[0m
+
+ 
+
+[0m
+  [94m= note:[0m error code 3
+  [94m= note:[0m 
+- [1mError name: CUDA_ERROR_NOT_INITIALIZED
+- Error code: 3
+- CUDA_TOOLKIT_PATH: not set
+- Target SM ARCH: sm_120a (from env manager)[0m
+
+[94m📊 GPU Information:[0m
+- No devices available
+
+  [92msuggestion:[0m 1. Check CUDA driver installation
+  [92msuggestion:[0m 2. call `cuda.cuInit(0)` before any other CUDA operation
+  [92msuggestion:[0m 3. Run nvidia-smi to confirm GPU status
+

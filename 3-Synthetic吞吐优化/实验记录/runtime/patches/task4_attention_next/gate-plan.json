@@ -1,0 +1,242 @@
+{
+  "status": "prepared_not_executed",
+  "GPU_launched": false,
+  "cases": [
+    {
+      "id": "c4_fulltile-long-r64",
+      "mode": "c4_fulltile",
+      "rows": 64,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        32,
+        32
+      ],
+      "ratio": 4,
+      "extra_page": 64,
+      "extra_width": 512
+    },
+    {
+      "id": "c4_fulltile-long-r129",
+      "mode": "c4_fulltile",
+      "rows": 129,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        64,
+        65
+      ],
+      "ratio": 4,
+      "extra_page": 64,
+      "extra_width": 512
+    },
+    {
+      "id": "c4_fulltile-long-r1024",
+      "mode": "c4_fulltile",
+      "rows": 1024,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        512,
+        512
+      ],
+      "ratio": 4,
+      "extra_page": 64,
+      "extra_width": 512
+    },
+    {
+      "id": "c4_fulltile-long-r4288",
+      "mode": "c4_fulltile",
+      "rows": 4288,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        2144,
+        2144
+      ],
+      "ratio": 4,
+      "extra_page": 64,
+      "extra_width": 512
+    },
+    {
+      "id": "c4_fulltile-boundaries",
+      "mode": "c4_fulltile",
+      "rows": 65,
+      "prefixes": [
+        123,
+        255
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": false,
+      "lengths": [
+        32,
+        33
+      ],
+      "ratio": 4,
+      "extra_page": 64,
+      "extra_width": 512
+    },
+    {
+      "id": "c4_fulltile-no-sink",
+      "mode": "c4_fulltile",
+      "rows": 65,
+      "prefixes": [
+        0,
+        127
+      ],
+      "sink": false,
+      "empty_first": true,
+      "holes": false,
+      "lengths": [
+        32,
+        33
+      ],
+      "ratio": 4,
+      "extra_page": 64,
+      "extra_width": 512
+    },
+    {
+      "id": "c128_masked-long-r64",
+      "mode": "c128_masked",
+      "rows": 64,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        32,
+        32
+      ],
+      "ratio": 128,
+      "extra_page": 2,
+      "extra_width": 2048
+    },
+    {
+      "id": "c128_masked-long-r129",
+      "mode": "c128_masked",
+      "rows": 129,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        64,
+        65
+      ],
+      "ratio": 128,
+      "extra_page": 2,
+      "extra_width": 2048
+    },
+    {
+      "id": "c128_masked-long-r1024",
+      "mode": "c128_masked",
+      "rows": 1024,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        512,
+        512
+      ],
+      "ratio": 128,
+      "extra_page": 2,
+      "extra_width": 2048
+    },
+    {
+      "id": "c128_masked-long-r4288",
+      "mode": "c128_masked",
+      "rows": 4288,
+      "prefixes": [
+        126976,
+        258048
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": true,
+      "lengths": [
+        2144,
+        2144
+      ],
+      "ratio": 128,
+      "extra_page": 2,
+      "extra_width": 2048
+    },
+    {
+      "id": "c128_masked-boundaries",
+      "mode": "c128_masked",
+      "rows": 65,
+      "prefixes": [
+        123,
+        255
+      ],
+      "sink": true,
+      "empty_first": true,
+      "holes": false,
+      "lengths": [
+        32,
+        33
+      ],
+      "ratio": 128,
+      "extra_page": 2,
+      "extra_width": 64
+    },
+    {
+      "id": "c128_masked-no-sink",
+      "mode": "c128_masked",
+      "rows": 65,
+      "prefixes": [
+        0,
+        127
+      ],
+      "sink": false,
+      "empty_first": true,
+      "holes": false,
+      "lengths": [
+        32,
+        33
+      ],
+      "ratio": 128,
+      "extra_page": 2,
+      "extra_width": 64
+    }
+  ],
+  "rows_contract": "two disjoint histories; same raw inputs for both modules",
+  "modes": [
+    "C4 no lengths => FullTile",
+    "C128 explicit lengths => masked MG dual"
+  ],
+  "correctness": "exact output and LSE bytes, guard rows, empty rows, history isolation, changed graph inputs",
+  "timing": "alternating AB/BA CUDA-event samples; eager and CUDA graph; compile/warmup excluded",
+  "activation": "none; raw module handles used without runtime monkeypatching"
+}

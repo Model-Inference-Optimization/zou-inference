@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-29T09:50:24.925963+00:00",
+  "physical_gpus": [
+    0
+  ],
+  "command": [
+    "taskset",
+    "-c",
+    "0-31",
+    "/home/zoujiarui/aiinfra/task3/runtime/venvs/vllm-nightly-be47189f3/bin/python",
+    "-B",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/runtime/patches/c64_nvfp4_proto/probe.py",
+    "--output",
+    "/home/zoujiarui/aiinfra/task4/work/syn-c64-gpu0123-20261127/results/nvfp4-prototype-gate-001",
+    "--experts",
+    "64",
+    "--routes",
+    "ep-quarter",
+    "--rows",
+    "80",
+    "160",
+    "320",
+    "--iterations",
+    "10",
+    "--oracle-rows",
+    "2"
+  ],
+  "source_hashes": {
+    "verify_probe_cpu.py": "141599af3ecd6766e0c7f4a798f1a2950454d0d1bd0e5f0fdedef220999c2446",
+    "cpu_verify.py": "3afb727e27ffaffac7002ed3675031ef1c7cd792071ac157c6be22268aeb484a",
+    "__init__.py": "8f1364182b561dc93f05478bf027e495e6f66e653f6eccbed5e1fb4fd1b9f6c0",
+    "scales.py": "97d2428f5a90b86a3b215308dbfb7a1195cb6d27457e86d2de4a618c7779ece1",
+    "probe.py": "28fc9c27860ba5c1489f93c7cb2a76b835b18be610297db3e04e6971625d6572"
+  },
+  "precision_change": "FP4 activations; weights scale-only equivalent conversion; notqualityqualified",
+  "pid": 1117515,
+  "pgid": 1117515
+}
