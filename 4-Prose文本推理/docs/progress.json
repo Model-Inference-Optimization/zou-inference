@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "title": "Prose 文本推理",
-  "subtitle": "C64 · 当前最好配置 · TP4 / EP4 + DSpark K2",
+  "subtitle": "C64 · TP4 / EP4 + DSpark K2 + INT8 分块通信",
   "metric": "120秒窗口输出吞吐",
   "secondary_metric": "含排空完整请求吞吐",
   "unit": "tok/s",
   "timezone": "Asia/Shanghai",
   "points": [
     {
-      "time": "2026-12-01T00:36:16+08:00",
-      "configuration": "TP4 / EP4 · K2",
-      "mechanism": "解码优先4096 · 前缀保留1024",
-      "output_tps": 846.2666666666667,
-      "complete_tps": 862.6328590212285,
+      "time": "2026-12-02T08:21:26+08:00",
+      "configuration": "TP4 / EP4 · INT8 G8",
+      "mechanism": "解码优先4096 · 前缀保留4096",
+      "output_tps": 958.7916666666666,
+      "complete_tps": 969.041582719891,
       "metric_key": "output_tps_window",
       "sources": [
-        "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/result.json"
+        "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/result.json"
       ],
-      "formal_success": 390,
-      "formal_total": 390
+      "formal_success": 435,
+      "formal_total": 435
     }
   ],
-  "footer": "正式390/390成功；非正式1条超时。单次最高测量，尚待重复与完整质量验证。"
+  "footer": "正式435/435，预热73/73成功；检索12/12，混合探针4/4。一次正式测量。"
 }

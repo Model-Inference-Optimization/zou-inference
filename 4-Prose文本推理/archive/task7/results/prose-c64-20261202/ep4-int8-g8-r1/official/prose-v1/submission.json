@@ -1,0 +1,42 @@
+{
+  "id": "fabc075709034e89985276022fb1ab94",
+  "status": "queued",
+  "created": 1796170721.3289397,
+  "updated": 1796170721.3289397,
+  "spec": {
+    "url": "https://petite-mrna-instrumental-giant.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "prose-v1",
+    "suite": "prose",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_s": 30.0,
+    "duration_s": 120.0,
+    "drain_s": 120.0,
+    "cooldown_s": 10.0,
+    "think_scale": 0.0,
+    "output_mode": "exact",
+    "gpus": 4,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "progress": {},
+  "error": null,
+  "links": {
+    "self": "/v1/jobs/fabc075709034e89985276022fb1ab94",
+    "result": "/v1/jobs/fabc075709034e89985276022fb1ab94/result",
+    "cancel": "/v1/jobs/fabc075709034e89985276022fb1ab94/cancel"
+  },
+  "artifacts": {}
+}

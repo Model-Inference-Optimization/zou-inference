@@ -23,14 +23,40 @@
     "cudagraph_mode": "FULL_AND_PIECEWISE",
     "max_prefill_cudagraph_capture_tokens": 8192
   },
-  "prefix_cache_retention_interval": 1024,
+  "prefix_cache_retention_interval": 4096,
   "environment": {
     "VLLM_USE_BREAKABLE_CUDAGRAPH": "1",
     "NCCL_PROTO": "AllReduce:Simple",
     "NCCL_MIN_NCHANNELS": "16",
-    "NCCL_MAX_NCHANNELS": "16"
+    "NCCL_MAX_NCHANNELS": "16",
+    "PROSE_FP8_TP_SUM": "1",
+    "PROSE_FP8_SUM_SITE": "both",
+    "PROSE_FP8_SUM_MIN_ROWS": "1024"
   },
   "enable_force_include_usage": true,
   "enable_prompt_tokens_details": true,
-  "continuous_usage": false
+  "continuous_usage": false,
+  "activation_communication": {
+    "dtype": "INT8",
+    "group_size": 8,
+    "per_rank_quantized_range": [
+      -31,
+      31
+    ],
+    "four_rank_sum_range": [
+      -124,
+      124
+    ],
+    "minimum_rows": 1024,
+    "width": 4096,
+    "shared_scale_dtype": "BF16",
+    "scale_collective": "MAX",
+    "integer_collective": "SUM",
+    "sites": [
+      "attention wo_b",
+      "MoERunner final output"
+    ],
+    "small_shapes": "native BF16 AllReduce"
+  },
+  "middleware": "prose_admin.CacheReset"
 }

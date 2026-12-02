@@ -49,7 +49,7 @@ class BestEntryTests(unittest.TestCase):
         plan, sources = self.plan()
         cmd, env = plan['command'], plan['environment']
         for flag, value in {'--tensor-parallel-size': '4', '--max-num-batched-tokens': '8192',
-                            '--prefix-cache-retention-interval': '1024',
+                            '--prefix-cache-retention-interval': '4096',
                             '--scheduler-cls': 'prose_tuning_scheduler.TunableDecodeFirstScheduler',
                             '--all2all-backend': 'allgather_reducescatter'}.items():
             self.assertEqual(cmd[cmd.index(flag) + 1], value)
@@ -71,8 +71,8 @@ class BestEntryTests(unittest.TestCase):
         self.assertNotIn('MODEL_API_KEY', env)
         self.assertNotIn('BENCH_API_TOKEN', env)
         self.assertNotIn('/untrusted', json.dumps(plan))
-        self.assertEqual(len(plan['native_source_pins']), 13)
-        self.assertEqual(len(sources), 6)
+        self.assertEqual(len(plan['native_source_pins']), 16)
+        self.assertEqual(len(sources), 17)
         self.assertFalse(Path(plan['run']).exists())
 
     def test_dryrun_does_not_execute_missing_python_read_keys_or_probe(self):
@@ -202,8 +202,16 @@ class BestEntryTests(unittest.TestCase):
         self.assertEqual(captured['env']['VLLM_API_KEY'],'test-secret-never-publish')
         self.assertEqual(json.loads((run/'control.json').read_text()),launcher.CONTROL)
         transformed=json.loads(receipt)['overlay_transformations']
-        self.assertEqual(sum(row['runtime_path_only_relocated'] for row in transformed),1)
+        self.assertEqual(sum(row['runtime_path_only_relocated'] for row in transformed),2)
         self.assertEqual((run/'overlay/tuning/tuning_control.py').read_bytes(),sources['tuning/tuning_control.py'])
+        self.assertEqual(captured['env']['PROSE_FP8_TP_SUM'], '1')
+        self.assertEqual((run/'overlay/int8-g8/int8_transport.py').read_bytes(), sources['int8-g8/int8_transport.py'])
+        original = sources['int8-g8/fp8_bootstrap.py']
+        relocated = (run/'overlay/int8-g8/fp8_bootstrap.py').read_bytes()
+        before = ('RUNTIME = Path(' + repr(launcher.HISTORICAL_SITE + '/vllm') + ')').encode()
+        after = ('RUNTIME = Path(' + repr(str(purelib / 'vllm')) + ')').encode()
+        self.assertEqual(relocated.replace(after, before, 1), original)
+
         for args,kwargs in calls:
             self.assertNotIn('VLLM_API_KEY',kwargs['env'])
             self.assertNotIn('PYTHONPATH',kwargs['env'])

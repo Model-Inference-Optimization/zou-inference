@@ -1,0 +1,65 @@
+{
+  "id": "28cf33c32a4740949a03bd2a7f79697a",
+  "status": "completed",
+  "created": 1796171074.327676,
+  "updated": 1796171257.1444793,
+  "spec": {
+    "url": "https://petite-mrna-instrumental-giant.trycloudflare.com/v1",
+    "model": "deepseek-v4-flash",
+    "profile": "prose-v1",
+    "suite": "prose",
+    "mode": "concurrency",
+    "concurrency": [
+      64
+    ],
+    "rate": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arrival": "poisson",
+    "max_inflight": 128,
+    "warmup_s": 30.0,
+    "duration_s": 120.0,
+    "drain_s": 120.0,
+    "cooldown_s": 10.0,
+    "think_scale": 0.0,
+    "output_mode": "exact",
+    "gpus": 4,
+    "thinking": false,
+    "temperature": 0.0,
+    "seed": 42,
+    "has_api_key": true
+  },
+  "progress": {
+    "phase": "complete",
+    "model": "deepseek-v4-flash",
+    "backend": "xbench",
+    "points_total": 1,
+    "points_completed": 1,
+    "load": "concurrency=64",
+    "point_index": 0,
+    "dropped_arrivals": 0,
+    "elapsed_s": 181.194256631,
+    "inflight": 0,
+    "requests_finished": 487,
+    "requests_ok": 423,
+    "artifacts_ready": true
+  },
+  "error": null,
+  "links": {
+    "self": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a",
+    "result": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/result",
+    "cancel": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/cancel"
+  },
+  "artifacts": {
+    "result.json": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/result.json",
+    "runner.json": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/runner.json",
+    "requests.jsonl": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/requests.jsonl",
+    "runner.log": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/runner.log",
+    "chart.png": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/chart.png",
+    "report.html": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/report.html",
+    "config.toml": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/config.toml",
+    "benchmark.json": "/v1/jobs/28cf33c32a4740949a03bd2a7f79697a/artifacts/benchmark.json"
+  }
+}

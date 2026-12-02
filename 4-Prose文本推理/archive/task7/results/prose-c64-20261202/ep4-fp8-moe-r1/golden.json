@@ -1,0 +1,246 @@
+[
+  {
+    "request": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 17 multiplied by 23? Give only the integer."
+        }
+      ],
+      "max_tokens": 96,
+      "temperature": 0,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-824d8ee320825f17",
+      "object": "chat.completion",
+      "created": 1796170227,
+      "model": "deepseek-v4-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "391",
+            "refusal": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null,
+          "weight_versions": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+      "usage": {
+        "prompt_tokens": 18,
+        "total_tokens": 20,
+        "completion_tokens": 2,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "ec_transfer_params": null,
+      "metrics": null
+    },
+    "exact_content": false
+  },
+  {
+    "request": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write a Python function that returns the longest common prefix of a list of strings."
+        }
+      ],
+      "max_tokens": 96,
+      "temperature": 0,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-a7acce632ac69fc9",
+      "object": "chat.completion",
+      "created": 1796170227,
+      "model": "deepseek-v4-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "Here's a Python function that finds the longest common prefix of a list of strings:\n\n```python\ndef longest_common_prefix(strs):\n    \"\"\"\n    Find the longest common prefix among a list of strings.\n    \n    Args:\n        strs (list): A list of strings\n    \n    Returns:\n        str: The longest common prefix, or empty string if none exists\n    \"\"\"\n    if not strs:\n        return \"\"\n    \n    # Start with the first string as the initial prefix",
+            "refusal": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null,
+          "weight_versions": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 116,
+        "completion_tokens": 96,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "ec_transfer_params": null,
+      "metrics": null
+    },
+    "exact_content": false
+  },
+  {
+    "request": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Summarize in two sentences: A coastal town restored its wetlands to reduce flood risk. The project also improved water quality and created a habitat for migratory birds."
+        }
+      ],
+      "max_tokens": 96,
+      "temperature": 0,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-86b55648675fb594",
+      "object": "chat.completion",
+      "created": 1796170228,
+      "model": "deepseek-v4-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "The coastal town's wetland restoration project successfully reduced flood risk while simultaneously enhancing water quality. Additionally, the initiative created a vital habitat for migratory birds, yielding multiple environmental benefits.",
+            "refusal": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null,
+          "weight_versions": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+      "usage": {
+        "prompt_tokens": 35,
+        "total_tokens": 70,
+        "completion_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "ec_transfer_params": null,
+      "metrics": null
+    },
+    "exact_content": true
+  },
+  {
+    "request": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Translate into Chinese: Reliable experiments compare the same workload and preserve both successful and failed measurements."
+        }
+      ],
+      "max_tokens": 96,
+      "temperature": 0,
+      "chat_template_kwargs": {
+        "thinking": false
+      }
+    },
+    "response": {
+      "id": "chatcmpl-830bd32c2cb0ab43",
+      "object": "chat.completion",
+      "created": 1796170228,
+      "model": "deepseek-v4-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "可靠的实验会比较相同的工作负载，并同时保留成功和失败的测量结果。",
+            "refusal": null,
+            "audio": null,
+            "function_call": null,
+            "reasoning": null
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": null,
+          "token_ids": null,
+          "routed_experts": null,
+          "weight_versions": null
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": "vllm-0.34.0-tp4-ep-8d586d81",
+      "usage": {
+        "prompt_tokens": 23,
+        "total_tokens": 40,
+        "completion_tokens": 17,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "completion_tokens_details": null
+      },
+      "prompt_logprobs": null,
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "kv_transfer_params": null,
+      "ec_transfer_params": null,
+      "metrics": null
+    },
+    "exact_content": true
+  }
+]

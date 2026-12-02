@@ -1,683 +1,1256 @@
 {
-  "scope": "Current Prose C64 best120s window configuration, source and raw evidence; replaces older published configurations",
+  "scope": "Current Prose C64 INT8 G8 source and measured results",
   "files": [
     {
       "path": "archive/task7/installed-source/b12x/__init__.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/b12x/__init__.py",
       "bytes": 1727,
       "sha256": "3123655c56fc9ef44adb0db1863dea3b7d6119bbf893503a432f7b45b883df93",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/b12x/__init__.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/flashinfer/experimental/b12x/moe/fused_moe/_compat.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/flashinfer/experimental/b12x/moe/fused_moe/_compat.py",
       "bytes": 3608,
       "sha256": "0cd3beafc6e283290ebe3c953f02af84ff4334fa8351333a7a96ff38c2a77d50",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/flashinfer/experimental/b12x/moe/fused_moe/_compat.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/flashinfer/experimental/b12x/moe/fused_moe/_impl.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/flashinfer/experimental/b12x/moe/fused_moe/_impl.py",
       "bytes": 546218,
       "sha256": "8329746c3eb8b4de751e256d4a8a2a5ede7a2e11be58659080a1d1103ea24d3c",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/flashinfer/experimental/b12x/moe/fused_moe/_impl.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/flashinfer_python-0.7.3.dist-info/METADATA",
-      "source": "previously published dependency source",
       "bytes": 12955,
       "sha256": "bf3d91d4e5ec5498ff227a1fd9e2c27d4209a80b378bb0be596ff1af3c4b9dcb",
+      "source": "previously published dependency source",
       "role": "retained exact runtime prerequisite"
     },
     {
       "path": "archive/task7/installed-source/flashinfer_python-0.7.3.dist-info/RECORD",
-      "source": "previously published dependency source",
       "bytes": 1585500,
       "sha256": "223a52872e3346316b3d60264e37a48ea2d27359d073aef3e13e11d9ec4f38bc",
+      "source": "previously published dependency source",
       "role": "retained exact runtime prerequisite"
     },
     {
       "path": "archive/task7/installed-source/vllm/distributed/device_communicators/all2all.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/distributed/device_communicators/all2all.py",
       "bytes": 51682,
       "sha256": "ec8d15ebb35569b9f3fff341ff1be88363ee69587227aa6e115f0eef9ecfdadf",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/distributed/device_communicators/all2all.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
+      "path": "archive/task7/installed-source/vllm/distributed/device_communicators/pynccl.py",
+      "bytes": 24647,
+      "sha256": "346cb2bbc501d45ca7b4bf1db093d336d17832fd7a889900d0651f2e98b0d866",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/distributed/device_communicators/pynccl.py",
+      "source_sha256": "346cb2bbc501d45ca7b4bf1db093d336d17832fd7a889900d0651f2e98b0d866",
+      "credentials_redacted": false,
+      "role": "native source pinned by INT8 overlay"
+    },
+    {
+      "path": "archive/task7/installed-source/vllm/distributed/device_communicators/pynccl_wrapper.py",
+      "bytes": 23576,
+      "sha256": "3caa616958b89744620b2309212e4f2c270ada68cb29ab1f148cfce89e294e22",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/distributed/device_communicators/pynccl_wrapper.py",
+      "source_sha256": "3caa616958b89744620b2309212e4f2c270ada68cb29ab1f148cfce89e294e22",
+      "credentials_redacted": false,
+      "role": "native source pinned by INT8 overlay"
+    },
+    {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/all2all_utils.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/all2all_utils.py",
       "bytes": 19301,
       "sha256": "27c43d4b063c925cb29d3cc373b9c6397a30a705cd347d1d70221017a000e8de",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/all2all_utils.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/b12x.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/b12x.py",
       "bytes": 28827,
       "sha256": "ad14c7eb3a9c83161de6b4e568085e6e7acc1a5dcc9b01e502bd66a1f8bd2a40",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/b12x.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/config.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/config.py",
       "bytes": 60456,
       "sha256": "5cef7f9dfc8020a1822f5f6c5f0694659bc48d2e62e622e4d431f7b3745279f3",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/config.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/expert_map_manager.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/expert_map_manager.py",
       "bytes": 19117,
       "sha256": "c00b240b4ff48894f653a24c3a24c14cb72ed45b6292c1e975077fa4c02de382",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/expert_map_manager.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/modular_kernel.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py",
       "bytes": 73025,
       "sha256": "06e56aab1719285ae2dd70fd78ea7834a8790f608c464672a314cb138ba2c227",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/modular_kernel.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/prepare_finalize/no_dp_ep.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/prepare_finalize/no_dp_ep.py",
       "bytes": 5210,
       "sha256": "b9c6f59fadafd389599045083abb2729de6d6b0e52d7f4c8240c736436001163",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/prepare_finalize/no_dp_ep.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/routed_experts.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/routed_experts.py",
       "bytes": 63400,
       "sha256": "bc9875385ee6c39fb80ead5c19b1ffb8f72f739c8d692cd1b1703c1e7c5fb1b6",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/routed_experts.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/model_executor/layers/fused_moe/runner/moe_runner.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py",
       "bytes": 42330,
       "sha256": "d5172e7973de8ac9d57af11c59c6c856748b9303e716236d06465e2a71a5dcd9",
-      "role": "exact native dependency pinned by TP4 EP bootstrap"
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/runner/moe_runner.py",
+      "role": "native source pinned by INT8 overlay",
+      "source_sha256": "d5172e7973de8ac9d57af11c59c6c856748b9303e716236d06465e2a71a5dcd9",
+      "credentials_redacted": false
+    },
+    {
+      "path": "archive/task7/installed-source/vllm/model_executor/layers/linear.py",
+      "bytes": 73774,
+      "sha256": "8d60067354890c880174f225d19f1b405bf86158587067f2fa86d8ee00cdd2f2",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/model_executor/layers/linear.py",
+      "source_sha256": "8d60067354890c880174f225d19f1b405bf86158587067f2fa86d8ee00cdd2f2",
+      "credentials_redacted": false,
+      "role": "native source pinned by INT8 overlay"
     },
     {
       "path": "archive/task7/installed-source/vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py",
-      "source": "previously published dependency source",
       "bytes": 40638,
       "sha256": "d5721a284bd7ebd9c5478813de32659d95759916dacfecec9594eb9f9e57c5c8",
+      "source": "previously published dependency source",
       "role": "retained exact runtime prerequisite"
     },
     {
       "path": "archive/task7/installed-source/vllm/models/deepseek_v4/nvidia/model.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/model.py",
       "bytes": 56555,
       "sha256": "38ec5686051722ddf3741cfdb720d009165174a8387d0e4902e67602b69bf799",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/models/deepseek_v4/nvidia/model.py",
       "role": "exact native dependency pinned by TP4 EP bootstrap"
     },
     {
       "path": "archive/task7/installed-source/vllm/v1/core/sched/async_scheduler.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/v1/core/sched/async_scheduler.py",
       "bytes": 2302,
       "sha256": "b797541a3f4eada0d3efaa5c143901f2e579c9d32a57fba22cefd6ee9a5733ee",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/v1/core/sched/async_scheduler.py",
       "role": "native scheduler source used by the custom scheduler"
     },
     {
       "path": "archive/task7/installed-source/vllm/v1/core/sched/scheduler.py",
-      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py",
       "bytes": 187480,
       "sha256": "8f5bd5d0a4ee344d23466fdb842716042673f6c9a081d5c80bae565a9d514b41",
+      "source": "/home/zoujiarui/aiinfra/task7/runtime/vllm-0.34.0-managed/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py",
       "role": "native scheduler source used by the custom scheduler"
     },
     {
       "path": "archive/task7/installed-source/vllm-0.34.0.dist-info/METADATA",
-      "source": "previously published dependency source",
       "bytes": 11705,
       "sha256": "e49898cce18b89b041bb28b90154c9737d9ae0856a0edca8ef96c27c2963d581",
+      "source": "previously published dependency source",
       "role": "retained exact runtime prerequisite"
     },
     {
       "path": "archive/task7/installed-source/vllm-0.34.0.dist-info/RECORD",
-      "source": "previously published dependency source",
       "bytes": 764626,
       "sha256": "2fee5f6ed9e8d1da2314fae511056918cfcd291479b9d9b096884e7d2b536afa",
+      "source": "previously published dependency source",
       "role": "retained exact runtime prerequisite"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/cleanup.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/cleanup.json",
-      "bytes": 282,
-      "sha256": "945168e340fd43aa57775aeef767ce32a6a53d3f48c6588c3f589226eb6c3474",
-      "role": "component qualification; not full model validation"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-fp8-moe-r1/extended-quality.json",
+      "bytes": 443965,
+      "sha256": "282342da521cd414b655e51c25f4380ad293818314db789664d0343561bc5341",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-fp8-moe-r1/extended-quality.json",
+      "source_sha256": "282342da521cd414b655e51c25f4380ad293818314db789664d0343561bc5341",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/launch.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/launch.json",
-      "bytes": 574,
-      "sha256": "9c69db099b5bef353d751b201587d9b2ff04e3f427a0a26a8149401b8d351d83",
-      "role": "component qualification; not full model validation"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-fp8-moe-r1/golden.json",
+      "bytes": 7344,
+      "sha256": "7004033410021fc1a36a3d64304850c3e39388e63969538d4368c948be796f78",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-fp8-moe-r1/golden.json",
+      "source_sha256": "7004033410021fc1a36a3d64304850c3e39388e63969538d4368c948be796f78",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/result.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/result.json",
-      "bytes": 10434,
-      "sha256": "67e45db99c3fe0948739845890c36c36dbb05e75854925be93d985bd42192910",
-      "role": "component qualification; not full model validation"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-fp8-moe-r1/launch.json",
+      "bytes": 1481,
+      "sha256": "6d4b4021c7ee576d54ae8a635965942f6b1d81a6bd3b4ce656205f0aca6ca770",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-fp8-moe-r1/launch.json",
+      "source_sha256": "6d4b4021c7ee576d54ae8a635965942f6b1d81a6bd3b4ce656205f0aca6ca770",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/run.log",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-linear-r1/run.log",
-      "bytes": 13037,
-      "sha256": "d9015a58557966f7bdb86c269107ae3629dc4771e949b73b844b3fdc1bf11dd1",
-      "role": "component qualification; not full model validation"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-fp8sum1024-r1/extended-quality.json",
+      "bytes": 443965,
+      "sha256": "a24091e6634efda6450e5ad270644eed292fad2fddb3ae47e2548dd6008237ea",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-fp8sum1024-r1/extended-quality.json",
+      "source_sha256": "a24091e6634efda6450e5ad270644eed292fad2fddb3ae47e2548dd6008237ea",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-roundrobin-r1/cleanup.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-roundrobin-r1/cleanup.json",
-      "bytes": 282,
-      "sha256": "d1addb09a6fd0246e17b707c1eab9fc7940a3b80b30582c778c5f94c327d04b4",
-      "role": "component qualification; not full model validation"
-    },
-    {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-roundrobin-r1/result.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-roundrobin-r1/result.json",
-      "bytes": 10444,
-      "sha256": "5496af76b107c810653ba740a2423b8c61e86ff3eca76f46cba34d0d8438906a",
-      "role": "component qualification; not full model validation"
-    },
-    {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep-component-roundrobin-r1/run.log",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep-component-roundrobin-r1/run.log",
-      "bytes": 11819,
-      "sha256": "1a94c2661124858ea906a3284c650b2707609c8c7f70ac49e8d6b650b59c5346",
-      "role": "component qualification; not full model validation"
-    },
-    {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/bench-exit.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/bench-exit.json",
-      "bytes": 49,
-      "sha256": "accdc93a1a2d158fabe80f823f65fd5ddb46b85654616ecf18152279d07da278",
-      "role": "winner raw result, request accounting, service/quality evidence"
-    },
-    {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/golden.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/golden.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-fp8sum1024-r1/golden.json",
       "bytes": 7323,
-      "sha256": "72b350349d200f72b849f1e7853b5962366cb9b3c89caaac9f8b7110699aa2d3",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "sha256": "9a9fd63620b9e0f52e3e192f4f6402d43b717a7513d477174233e4d1a98a1890",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-fp8sum1024-r1/golden.json",
+      "source_sha256": "9a9fd63620b9e0f52e3e192f4f6402d43b717a7513d477174233e4d1a98a1890",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/launch.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/launch.json",
-      "bytes": 991,
-      "sha256": "5a3994dcd431ba47fdff10b554f664ea7cee96330bacbcbd693a26e3c33f9676",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-fp8sum1024-r1/launch.json",
+      "bytes": 1444,
+      "sha256": "15ff9f3df9c1a5cca9149c1d3ea167446e33790d05d6501b97cf5d0e644e9e88",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-fp8sum1024-r1/launch.json",
+      "source_sha256": "15ff9f3df9c1a5cca9149c1d3ea167446e33790d05d6501b97cf5d0e644e9e88",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/metrics-after.txt",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/metrics-after.txt",
-      "bytes": 65057,
-      "sha256": "b42290432fe706769a7b4e6912263ef877fcba540592b3ad8e87dfd0cf03f645",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/bench-exit.json",
+      "bytes": 56,
+      "sha256": "291885f38b1f11595edcb860cecf170f5142ea1f5cb763fe77d4de5261e4780e",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/bench-exit.json",
+      "source_sha256": "291885f38b1f11595edcb860cecf170f5142ea1f5cb763fe77d4de5261e4780e",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/metrics-before.txt",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/metrics-before.txt",
-      "bytes": 64409,
-      "sha256": "7e6335ebea2aad078456a3185a2857e22d0d322903bf6955482415c68cf2b807",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/cache-reset.txt",
+      "bytes": 16,
+      "sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/cache-reset.txt",
+      "source_sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/plan.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/plan.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/metrics-after.txt",
+      "bytes": 65360,
+      "sha256": "77cfdcfba53b69f6b6c35a66e99488debcee1651c6c4d19525332e311a947ad7",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/metrics-after.txt",
+      "source_sha256": "77cfdcfba53b69f6b6c35a66e99488debcee1651c6c4d19525332e311a947ad7",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/metrics-before.txt",
+      "bytes": 65338,
+      "sha256": "a5e3e90c8962e34ec53216e50afab33dcaba7c5684fce6c0a9ea89d580feb697",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/metrics-before.txt",
+      "source_sha256": "a5e3e90c8962e34ec53216e50afab33dcaba7c5684fce6c0a9ea89d580feb697",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/plan.json",
       "bytes": 976,
       "sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/plan.json",
+      "source_sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/artifacts.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/artifacts.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/artifacts.json",
       "bytes": 196,
-      "sha256": "2c4996b73c90fe363eab231d414d35b2425fd4719f863eb4ee80fb9472061d29",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "sha256": "3be15273b958b39d3ce2b2d39df3611fe260ab2b80e78113d13616fed6438072",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/artifacts.json",
+      "source_sha256": "3be15273b958b39d3ce2b2d39df3611fe260ab2b80e78113d13616fed6438072",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/benchmark.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/benchmark.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/benchmark.json",
       "bytes": 983,
       "sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/benchmark.json",
+      "source_sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/chart.png",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/chart.png",
-      "bytes": 136486,
-      "sha256": "84aa30084dfcf226f55fbff878db43a9f917481a20ad2250d291f3098d4bee91",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/chart.png",
+      "bytes": 121786,
+      "sha256": "3b04b4beab40385c6a902443c2f8f9f35a4ebbb34f1c49bc9bc331ed680eaa4a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/chart.png",
+      "source_sha256": "3b04b4beab40385c6a902443c2f8f9f35a4ebbb34f1c49bc9bc331ed680eaa4a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/config.toml",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/config.toml",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/config.toml",
       "bytes": 993,
-      "sha256": "8a7add8c6b212942cbf6f480daae4eca28da92890b109923d14389dbbf7f1115",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "sha256": "3a039b39f882b5913f528403c48b75a7ba4940cded776c096ac931af470fe5ce",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/config.toml",
+      "source_sha256": "3a039b39f882b5913f528403c48b75a7ba4940cded776c096ac931af470fe5ce",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/report.html",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/report.html",
-      "bytes": 185604,
-      "sha256": "e26bf428c5a756659b9e4121a0068d0adba2f4b2ea30af1c0c564d81fe948d2f",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/report.html",
+      "bytes": 166004,
+      "sha256": "c4c57052741705e15bea62bacd27b6f3ce64095c0692efc361c4d89b55268998",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/report.html",
+      "source_sha256": "c4c57052741705e15bea62bacd27b6f3ce64095c0692efc361c4d89b55268998",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/requests.jsonl",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/requests.jsonl",
-      "bytes": 282429,
-      "sha256": "a59297cfc7e2d25da19e630aff593e2dbc83c894eda3c11dc635ea550581f30a",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/requests.jsonl",
+      "bytes": 307050,
+      "sha256": "6b87a13b359a9c3a0001fcfd470d4b9716a950e9aea80ea48351723a332f8e09",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/requests.jsonl",
+      "source_sha256": "6b87a13b359a9c3a0001fcfd470d4b9716a950e9aea80ea48351723a332f8e09",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/result.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/result.json",
-      "bytes": 13332,
-      "sha256": "dcb60668825fb9e0477152e00ebea80b436566ac2a27bc4388e53526c756e0ab",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/result.json",
+      "bytes": 13348,
+      "sha256": "91cf9adcd2ab3cdf73b5fde4ffce1e78910f7689eb1e9049927f2eb82378caf6",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/result.json",
+      "source_sha256": "e1041b6be785fd38bde69ffb993146445be097a2297fd3f2ab40fa037ee0ca4e",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/runner.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/runner.json",
-      "bytes": 6417,
-      "sha256": "6a829de1f9ccc4ddf58ec4df7970266ffcd944f0ecd522c7994d39d17b4c95a0",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/runner.json",
+      "bytes": 9259,
+      "sha256": "3c1b9ccd9c662199525cfcbb83fc765ada1655283434c5cd659346ab4252a5ce",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/runner.json",
+      "source_sha256": "07454bbbd214957054fabac21079bd9aa5edcffc8fd516bb9f3bcc3a973f69c9",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/runner.log",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/runner.log",
-      "bytes": 41604,
-      "sha256": "cd144d8d239fec31c9ae9c330f35048c6f8fd268b2743b2c76c9a3d7d3b4c68a",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/runner.log",
+      "bytes": 46914,
+      "sha256": "6156c04e0767db1e15ac0185382a57bf82b0542130b21cf23e4455b9b1bdb8ea",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/runner.log",
+      "source_sha256": "6156c04e0767db1e15ac0185382a57bf82b0542130b21cf23e4455b9b1bdb8ea",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/status.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/status.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/status.json",
+      "bytes": 2032,
+      "sha256": "e489ed21953a9cb26d7615da56127a7968e31d4a325df966a2dbb86b694fcf5c",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/status.json",
+      "source_sha256": "e489ed21953a9cb26d7615da56127a7968e31d4a325df966a2dbb86b694fcf5c",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/submission.json",
+      "bytes": 984,
+      "sha256": "56598393ad4872b09b0274bd6bbe0c3daaa0e2616b661b9e01cd6bf35a6b6486",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/official/prose-v1/submission.json",
+      "source_sha256": "56598393ad4872b09b0274bd6bbe0c3daaa0e2616b661b9e01cd6bf35a6b6486",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/scheduler-applied.json",
+      "bytes": 523,
+      "sha256": "e2415cc6dcc11232c59d5c10050abf41ccc53c6ab038c5fa4468f87aedc9404b",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/scheduler-applied.json",
+      "source_sha256": "e2415cc6dcc11232c59d5c10050abf41ccc53c6ab038c5fa4468f87aedc9404b",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/settings.json",
+      "bytes": 96,
+      "sha256": "1f4874d01333197954e99ce807fa1cb1ed2bc09140e717c5a207c2ccbc51dce6",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/settings.json",
+      "source_sha256": "1f4874d01333197954e99ce807fa1cb1ed2bc09140e717c5a207c2ccbc51dce6",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/summary.json",
+      "bytes": 861,
+      "sha256": "002b16621ec7b8ff00288778cc213180d00b6923b6c218707bd982c3e0eebeab",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b3072-r1/summary.json",
+      "source_sha256": "002b16621ec7b8ff00288778cc213180d00b6923b6c218707bd982c3e0eebeab",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/bench-exit.json",
+      "bytes": 56,
+      "sha256": "78001929be6a4acbe2003abd940cc2162eb9a3721bcd36e60a98b8db13447834",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/bench-exit.json",
+      "source_sha256": "78001929be6a4acbe2003abd940cc2162eb9a3721bcd36e60a98b8db13447834",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/cache-reset.txt",
+      "bytes": 16,
+      "sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/cache-reset.txt",
+      "source_sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/metrics-after.txt",
+      "bytes": 65294,
+      "sha256": "39ce8865e6c9197529572d8a4cc31601a0bdf8ae0afc108bffc5cdc75eef70ae",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/metrics-after.txt",
+      "source_sha256": "39ce8865e6c9197529572d8a4cc31601a0bdf8ae0afc108bffc5cdc75eef70ae",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/metrics-before.txt",
+      "bytes": 65091,
+      "sha256": "0ab068bef971b8bb43e30917413c55ccf064edcb0a4d87abb65ee0a08b3e39d5",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/metrics-before.txt",
+      "source_sha256": "0ab068bef971b8bb43e30917413c55ccf064edcb0a4d87abb65ee0a08b3e39d5",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/plan.json",
+      "bytes": 976,
+      "sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/plan.json",
+      "source_sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/artifacts.json",
+      "bytes": 196,
+      "sha256": "7863a3fb1287aa09e12b83c86e192559036fce103bb48e7170c3075ccf426b59",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/artifacts.json",
+      "source_sha256": "7863a3fb1287aa09e12b83c86e192559036fce103bb48e7170c3075ccf426b59",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/benchmark.json",
+      "bytes": 983,
+      "sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/benchmark.json",
+      "source_sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/chart.png",
+      "bytes": 131742,
+      "sha256": "9a083bf09c2f1d9862f36e95b832d7be0807776b5ddf64aa02d27831ac920961",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/chart.png",
+      "source_sha256": "9a083bf09c2f1d9862f36e95b832d7be0807776b5ddf64aa02d27831ac920961",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/config.toml",
+      "bytes": 993,
+      "sha256": "d7d7ef7a1b98f62707b184641c1ed7864a2de0be97f34fd0ef301fdec1249d4c",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/config.toml",
+      "source_sha256": "d7d7ef7a1b98f62707b184641c1ed7864a2de0be97f34fd0ef301fdec1249d4c",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/report.html",
+      "bytes": 179393,
+      "sha256": "7bee8c60484dace1bc1c901744cef8bee2c5fb355b510aabb9d2ff27759ccf0a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/report.html",
+      "source_sha256": "7bee8c60484dace1bc1c901744cef8bee2c5fb355b510aabb9d2ff27759ccf0a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/requests.jsonl",
+      "bytes": 302587,
+      "sha256": "5c16b33412a5a3e90366f9c0c4cb47c02b17f3dca1840c62ff7ee94e78c5f2da",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/requests.jsonl",
+      "source_sha256": "5c16b33412a5a3e90366f9c0c4cb47c02b17f3dca1840c62ff7ee94e78c5f2da",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/result.json",
+      "bytes": 13631,
+      "sha256": "79a85d6747f2443d9e1c3c6eeec040d44b27db7fe6220f3ed94405073aeca23b",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/result.json",
+      "source_sha256": "fb2937b75542ef5d6f4d7b9e48b32aaa3fe2a9cef41277a1fb308cfdb72813bc",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/runner.json",
+      "bytes": 9418,
+      "sha256": "bc9fc871c0c2988f036a76808ffb33b1829daa77d918ab3ac433fa9c420426dd",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/runner.json",
+      "source_sha256": "d86a74799c298181196126b0caa19f07659c2bf5e583906b7670e4447e045f0c",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/runner.log",
+      "bytes": 41261,
+      "sha256": "8d9fef485949a7e5d0ca06698ec1a12d322c9a28ba7d14a2dfe6bf653a06fbb9",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/runner.log",
+      "source_sha256": "8d9fef485949a7e5d0ca06698ec1a12d322c9a28ba7d14a2dfe6bf653a06fbb9",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/status.json",
       "bytes": 2031,
-      "sha256": "f549e0506e43c46873465484fa1850f29ee26abea8427cc980add32abe7840a4",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "sha256": "442d93cd4b5cc28e397cdd13021526ca35288eb305ab794f131564098a0ec24a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/status.json",
+      "source_sha256": "442d93cd4b5cc28e397cdd13021526ca35288eb305ab794f131564098a0ec24a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/submission.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1/submission.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/submission.json",
       "bytes": 982,
-      "sha256": "ed16c99696cb6d2ae1d9fb5cab443a0f55d1a32d592e6ec9868aa192fdd33c9e",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "sha256": "4ac0ce9d1c910728a7a1d8c3d22139763a4ea7f94ab04c7fb26b5dace88f1e67",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/official/prose-v1/submission.json",
+      "source_sha256": "4ac0ce9d1c910728a7a1d8c3d22139763a4ea7f94ab04c7fb26b5dace88f1e67",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0001.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0001.json",
-      "bytes": 4921,
-      "sha256": "24c9d9b5e19e290a0a5c448966b33535f6449743a0e2771ae5841e0017924ec0",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/scheduler-applied.json",
+      "bytes": 523,
+      "sha256": "83dbd08e71ef3b5bc76409510649bdc3a3a5d0320c1963cebf1291ac6c38433a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/scheduler-applied.json",
+      "source_sha256": "83dbd08e71ef3b5bc76409510649bdc3a3a5d0320c1963cebf1291ac6c38433a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0002.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0002.json",
-      "bytes": 3568,
-      "sha256": "0162fae9fb97f9c11b205f119d2f53ca857e8e0d1e43c8008202b3ad75b581ac",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/settings.json",
+      "bytes": 96,
+      "sha256": "8f7714b5e819b72ba91bd50eabcc20d2a7fbf06b4964bd20cf7a211399f556b3",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/settings.json",
+      "source_sha256": "8f7714b5e819b72ba91bd50eabcc20d2a7fbf06b4964bd20cf7a211399f556b3",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0003.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0003.json",
-      "bytes": 8272,
-      "sha256": "1338fc9fb33bb2f14d5ac86a266e315c40c76d5cd66d08f20b6b666d9cc32eb3",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/summary.json",
+      "bytes": 848,
+      "sha256": "e8db8ee559907af7344b385102371bec52ae807c31cc6fa40fe85b18d9488d4a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b6144-r1/summary.json",
+      "source_sha256": "e8db8ee559907af7344b385102371bec52ae807c31cc6fa40fe85b18d9488d4a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0004.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0004.json",
-      "bytes": 4860,
-      "sha256": "ab636fcd656908471ff10ea3add1cec3bc8f190ec4545b1dee707ce46d955c10",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/bench-exit.json",
+      "bytes": 56,
+      "sha256": "12dad64c59eb98eb4dc0a40a05b03a1088145c40e2ac0f9ce18eb59ac1cc42a7",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/bench-exit.json",
+      "source_sha256": "12dad64c59eb98eb4dc0a40a05b03a1088145c40e2ac0f9ce18eb59ac1cc42a7",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0005.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0005.json",
-      "bytes": 3460,
-      "sha256": "53aa36a744eb96151fdd41f0d5b031f3f04cee0d81fe449c5ee4a87d02a05804",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/cache-reset.txt",
+      "bytes": 16,
+      "sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/cache-reset.txt",
+      "source_sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0006.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0006.json",
-      "bytes": 8106,
-      "sha256": "0d84927ec5a1c8998a2af7fe5404bdf064e54a413311fc1f44983bb42f4f91f2",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/metrics-after.txt",
+      "bytes": 65338,
+      "sha256": "6056d3420678edf3a9d7f492642b4c06ce8cc45c1a28062d409a497642a11758",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/metrics-after.txt",
+      "source_sha256": "6056d3420678edf3a9d7f492642b4c06ce8cc45c1a28062d409a497642a11758",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0007.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0007.json",
-      "bytes": 4917,
-      "sha256": "ba3350e807b04c6a850a2f6a0dd69d315eee5be547c44e6d59b78aa46eef8abf",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/metrics-before.txt",
+      "bytes": 65294,
+      "sha256": "7332b5ec08edd8dc223e4e2a531352d1cb410452b8290fd253f311bc31a111c4",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/metrics-before.txt",
+      "source_sha256": "7332b5ec08edd8dc223e4e2a531352d1cb410452b8290fd253f311bc31a111c4",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0008.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0008.json",
-      "bytes": 3358,
-      "sha256": "3314c92bf3f80d71f954a53ec2f4ab07358cd06868c5566cf4f6c4742ac69367",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/plan.json",
+      "bytes": 976,
+      "sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/plan.json",
+      "source_sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0009.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0009.json",
-      "bytes": 3497,
-      "sha256": "1943e6126500479eb17d9c45ea4b675c1f1b454393f3b42b22b69de860a4d229",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/artifacts.json",
+      "bytes": 196,
+      "sha256": "f80b7721c364c4589b84fae084996764ebf855881aae2186801beed0f4343406",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/artifacts.json",
+      "source_sha256": "f80b7721c364c4589b84fae084996764ebf855881aae2186801beed0f4343406",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0010.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0010.json",
-      "bytes": 3464,
-      "sha256": "17181c3dee7b2eeebf750ab52ee997161b0d2e151dfcc1bbfaf4e911748c765c",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/benchmark.json",
+      "bytes": 983,
+      "sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/benchmark.json",
+      "source_sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0011.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0011.json",
-      "bytes": 3571,
-      "sha256": "b57b8efd2f48836ee1e47a770ee7af3eaae84f81ba2069e38706d11259375109",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/chart.png",
+      "bytes": 129609,
+      "sha256": "5369700a14d564bde68712c1527ebaba63abe1246f46f89fca2a12767e5eefd6",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/chart.png",
+      "source_sha256": "5369700a14d564bde68712c1527ebaba63abe1246f46f89fca2a12767e5eefd6",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0012.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0012.json",
-      "bytes": 3655,
-      "sha256": "5c9e4a58696e456cd88c6b013bcbe341ef23d6f67f4f178cb1a40c0cebe84e43",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/config.toml",
+      "bytes": 993,
+      "sha256": "573140a917ac6c95726771c4e6d2ce180a91518c08cf67b147c7dcec83c0cdde",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/config.toml",
+      "source_sha256": "573140a917ac6c95726771c4e6d2ce180a91518c08cf67b147c7dcec83c0cdde",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0013.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0013.json",
-      "bytes": 3670,
-      "sha256": "0f541678343d440d136f49dacb6814a18a09c3aecfab11c8e83c6b57bb6c11a7",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/report.html",
+      "bytes": 176432,
+      "sha256": "f52a0c173475496a40026f52789e94d0cc0ff7aef372a21fdf60085c86d4f804",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/report.html",
+      "source_sha256": "f52a0c173475496a40026f52789e94d0cc0ff7aef372a21fdf60085c86d4f804",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0014.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0014.json",
-      "bytes": 3719,
-      "sha256": "52fb28bececb747cd82d220329fd4ed59d83a68baed7cb890da094fdfbbe3108",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/requests.jsonl",
+      "bytes": 300194,
+      "sha256": "185f5d2a416af6eeaafa10d4025d7082d8f5f9c53c2176efed14eb3a65b4e694",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/requests.jsonl",
+      "source_sha256": "185f5d2a416af6eeaafa10d4025d7082d8f5f9c53c2176efed14eb3a65b4e694",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0015.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0015.json",
-      "bytes": 3789,
-      "sha256": "968c71754a1275ff48f8a2775063dc4e947f233f947edcb2cd40dd554f6c462a",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/result.json",
+      "bytes": 13295,
+      "sha256": "612541b75435393441e78a0e1bdb6d6b47f8463bb7925da3919f6de05ea33712",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/result.json",
+      "source_sha256": "1e371ad35c8e8e083219fd8640b2fe968015bf9d9ce57c72dfc4934aa4b37861",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0016.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0016.json",
-      "bytes": 24049,
-      "sha256": "dc5a52bbd21202dbbbc534a07e79a8dfe09035f65986fa066e13619e9c4fd50f",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/runner.json",
+      "bytes": 9218,
+      "sha256": "1e3e69b5b44fabee9e345157dbdb950dc577d7693e380e73bc2b329e9cf8f139",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/runner.json",
+      "source_sha256": "74728e26f6535ed2d41b10ec23c37e0b640b25bf56a7521cc263284172272cc6",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0017.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0017.json",
-      "bytes": 4798,
-      "sha256": "a22647185f10abb0aaff955663bdaf31d639d5ef8811c58548ce896131c12dde",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/runner.log",
+      "bytes": 45915,
+      "sha256": "4bf51b7fb9c9a01a0316e2b6056ce97439676469203bf80c335380b57696726f",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/runner.log",
+      "source_sha256": "4bf51b7fb9c9a01a0316e2b6056ce97439676469203bf80c335380b57696726f",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0018.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0018.json",
-      "bytes": 3371,
-      "sha256": "716300d48ca963a0b65abe811f679a5dec6bd6a553508af75cff49fa1c9e5285",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/status.json",
+      "bytes": 2031,
+      "sha256": "55810d56542c76cc190a0ecf8fbf37cf6bd314a7b1f7702c0b8069c9e6c6e50f",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/status.json",
+      "source_sha256": "55810d56542c76cc190a0ecf8fbf37cf6bd314a7b1f7702c0b8069c9e6c6e50f",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0019.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0019.json",
-      "bytes": 3394,
-      "sha256": "620d2620e0921519360586eb1772a059f8155c8fd9ca1d65fc1dbef9c50e53cc",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/submission.json",
+      "bytes": 982,
+      "sha256": "b038d7c5f46835acc148e495c277a186b644b89124a9b22d2bf5e42df65d647c",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/official/prose-v1/submission.json",
+      "source_sha256": "b038d7c5f46835acc148e495c277a186b644b89124a9b22d2bf5e42df65d647c",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0020.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0020.json",
-      "bytes": 3463,
-      "sha256": "c3725d04de97054d83100414aebf19e1c81cedd6588c2deacd47e95f6145606c",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/scheduler-applied.json",
+      "bytes": 523,
+      "sha256": "455f76a227e2258ece7f49f192830644c730b249de18818e5e678a2de5fcdfb1",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/scheduler-applied.json",
+      "source_sha256": "455f76a227e2258ece7f49f192830644c730b249de18818e5e678a2de5fcdfb1",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0021.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0021.json",
-      "bytes": 3473,
-      "sha256": "42060c884f2a173f106ba40020c0dafb74fdfe473ac80c4e7484789520576372",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/settings.json",
+      "bytes": 96,
+      "sha256": "f5de610aa0a1a4f28a24d3d953b1f15dff07ff04e306fd57584297cc633ebb7a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/settings.json",
+      "source_sha256": "f5de610aa0a1a4f28a24d3d953b1f15dff07ff04e306fd57584297cc633ebb7a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0022.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0022.json",
-      "bytes": 3389,
-      "sha256": "a26047e0193a6216c6d61e0592c7180474a252726abe45026f877b90364f9345",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/summary.json",
+      "bytes": 863,
+      "sha256": "7f04153fc9f3fdfe37fd3b11670f72d65a5cd4009ddb337a4a4b7daeafbc415b",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-b8192-r1/summary.json",
+      "source_sha256": "7f04153fc9f3fdfe37fd3b11670f72d65a5cd4009ddb337a4a4b7daeafbc415b",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0023.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0023.json",
-      "bytes": 3592,
-      "sha256": "e95d6ec373251a38152cd5deff8cdd2cd96e05a4b3547285b63b6f652cedcf1f",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/bench-exit.json",
+      "bytes": 56,
+      "sha256": "889b6d936b8f3a2325fcea17de0fedbf8433bbcaabd932b7b97a02266dea2f2e",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/bench-exit.json",
+      "source_sha256": "889b6d936b8f3a2325fcea17de0fedbf8433bbcaabd932b7b97a02266dea2f2e",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0024.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0024.json",
-      "bytes": 3680,
-      "sha256": "5d5846fc06b3d0aa441f6888512cf713e31d0d1c189e4a327e89fc6ff972c70a",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/cache-reset.txt",
+      "bytes": 16,
+      "sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/cache-reset.txt",
+      "source_sha256": "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0025.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/http-0025.json",
-      "bytes": 22019,
-      "sha256": "fe9a4d35974b6863383c2f455b90f100e6c0eb00adae925fcaf56cabe277bb37",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/extended-quality.json",
+      "bytes": 443972,
+      "sha256": "dbd1e1eaec1f70e2d3a9428ec2d646605d4d94b1797f9c66728c5bc4e917a0fe",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/extended-quality.json",
+      "source_sha256": "dbd1e1eaec1f70e2d3a9428ec2d646605d4d94b1797f9c66728c5bc4e917a0fe",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/manifest.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/manifest.json",
-      "bytes": 2092,
-      "sha256": "dc388d7e4f10687aad25260ed0a07983699ad079ac8b38e41d80513a3b91bcf7",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/golden.json",
+      "bytes": 7361,
+      "sha256": "74b6a80cca4fecac54818cac7408d8952ced01e7b5099de161c625d13268071d",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/golden.json",
+      "source_sha256": "74b6a80cca4fecac54818cac7408d8952ced01e7b5099de161c625d13268071d",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/result.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target/result.json",
-      "bytes": 174130,
-      "sha256": "ba81827f1ff2636411b9316e7caa0c7b400757aaf10d2b94c7821efe8f65821b",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/launch.json",
+      "bytes": 1482,
+      "sha256": "41f90945c75c0eedc2170712e8aabdddaf09febcb7a810cb198385c5797f6abe",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/launch.json",
+      "source_sha256": "41f90945c75c0eedc2170712e8aabdddaf09febcb7a810cb198385c5797f6abe",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target.log",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/quality-target.log",
-      "bytes": 508,
-      "sha256": "84e51ed0bbff9ea6cf4fbe4c3cdbb0eaee6201d5457fbe0bd393f95f964aef77",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/metrics-after.txt",
+      "bytes": 65091,
+      "sha256": "febd61aa9b6b1631cc390e32b4a405ddb8dfc790885e129726693834724de2f6",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/metrics-after.txt",
+      "source_sha256": "febd61aa9b6b1631cc390e32b4a405ddb8dfc790885e129726693834724de2f6",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/scheduler-applied.json",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/scheduler-applied.json",
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/metrics-before.txt",
+      "bytes": 64687,
+      "sha256": "9714bbb90281c3d531c611edec6c92cf7734cebdf33c0aff0b4e02a9fc0fc7a4",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/metrics-before.txt",
+      "source_sha256": "9714bbb90281c3d531c611edec6c92cf7734cebdf33c0aff0b4e02a9fc0fc7a4",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/mixed-canary.json",
+      "bytes": 530443,
+      "sha256": "03900edcf9fc730ca8941ae54d7e4a3b262694da533411cd880a6b9ce5a0ae73",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/mixed-canary.json",
+      "source_sha256": "c9d2595e707acfdb91a61dd0eb6ab2510f7a67caa314b57504a0f7f10e8dc65b",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/plan.json",
+      "bytes": 976,
+      "sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/plan.json",
+      "source_sha256": "dcf3d1c262efccf5efea839a8816f40e36ccb96731a810a91178fca5cff150fe",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/artifacts.json",
+      "bytes": 196,
+      "sha256": "ca34d67f6df40f6eae986effb3022b6866cd28281f0dd8181a8d9970fedbf451",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/artifacts.json",
+      "source_sha256": "ca34d67f6df40f6eae986effb3022b6866cd28281f0dd8181a8d9970fedbf451",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/benchmark.json",
+      "bytes": 983,
+      "sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/benchmark.json",
+      "source_sha256": "31d06c196f0e460effce94319e9f837e5216e530f7675730c70adb1170dc8315",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/chart.png",
+      "bytes": 125250,
+      "sha256": "35b98393479be62f730eaaacd6723e550e58eda9ccdbf58aedfff4f4132a75c4",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/chart.png",
+      "source_sha256": "35b98393479be62f730eaaacd6723e550e58eda9ccdbf58aedfff4f4132a75c4",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/config.toml",
+      "bytes": 993,
+      "sha256": "592fac5412600db883dc6cc61d01b0f7191e3baaca76bb3805a91baf4d9c2c4a",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/config.toml",
+      "source_sha256": "592fac5412600db883dc6cc61d01b0f7191e3baaca76bb3805a91baf4d9c2c4a",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/report.html",
+      "bytes": 170620,
+      "sha256": "36530a43524f768583f550f004c37742f738061e591dbe4591dcf0963e5f27ca",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/report.html",
+      "source_sha256": "36530a43524f768583f550f004c37742f738061e591dbe4591dcf0963e5f27ca",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/requests.jsonl",
+      "bytes": 313225,
+      "sha256": "79c77ba8c383a9ff8091cb5d21307538ba0f43aecec117e1785cfe0d23d33160",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/requests.jsonl",
+      "source_sha256": "79c77ba8c383a9ff8091cb5d21307538ba0f43aecec117e1785cfe0d23d33160",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/result.json",
+      "bytes": 13272,
+      "sha256": "a1f812c0e0369ba062b8f3d7e29328c6b7cf1f647e02771d9fe1665ca437cc25",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/result.json",
+      "source_sha256": "435e980d74fcac88b9b22954407016475322ad1a9368d3e14f3ddf36e235e903",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/runner.json",
+      "bytes": 9204,
+      "sha256": "ca7e41aec6034a86022a8cd208e83f202427427407e75bd927a0008191c77cbd",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/runner.json",
+      "source_sha256": "7d2cdd5513def85965cc371a334c726c5eb61773f00209f569998d396ef05b73",
+      "credentials_redacted": true,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/runner.log",
+      "bytes": 41871,
+      "sha256": "8183adc430c52ed49ed331859f1c0cbbc4dae926577bbc5d54f287a337692d23",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/runner.log",
+      "source_sha256": "8183adc430c52ed49ed331859f1c0cbbc4dae926577bbc5d54f287a337692d23",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/status.json",
+      "bytes": 2032,
+      "sha256": "911e91ead06685cd7e6ad33d2b4e1afc4674db9e77ae5cbc3fa1c824bcd4afc5",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/status.json",
+      "source_sha256": "911e91ead06685cd7e6ad33d2b4e1afc4674db9e77ae5cbc3fa1c824bcd4afc5",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/submission.json",
+      "bytes": 984,
+      "sha256": "7ba57b5029a902c7f9408b66681245e5192f39a6ceb19ed06e6fac8f58f06e51",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1/submission.json",
+      "source_sha256": "7ba57b5029a902c7f9408b66681245e5192f39a6ceb19ed06e6fac8f58f06e51",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/scheduler-applied.json",
       "bytes": 517,
-      "sha256": "b114890cb0cb02e4cf756963c4655209163e5ee8be20bbccc6fd127c82bb7e8c",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "sha256": "2c3ea0edaf552daf073eff4af78995d8ec24451fd6fe4e8663bd518d0e7131e9",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/scheduler-applied.json",
+      "source_sha256": "2c3ea0edaf552daf073eff4af78995d8ec24451fd6fe4e8663bd518d0e7131e9",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/service.log",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/service.log",
-      "bytes": 194284,
-      "sha256": "8c9b1e2129d97dc9fb457b11393dc0ecd894b2196a90a1f8fadbbc876a0801b8",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/service.log",
+      "bytes": 269640,
+      "sha256": "7309e488b9ae2bd11092113fea1842b88f4c920ebf897e6ace564b3102efeff1",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/service.log",
+      "source_sha256": "7309e488b9ae2bd11092113fea1842b88f4c920ebf897e6ace564b3102efeff1",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
     },
     {
-      "path": "archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/start.sh",
-      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/start.sh",
-      "bytes": 1202,
-      "sha256": "c9defc04933e2f6e5b73b66c0645e3a5bb25a0f109ba38cd080f8b9e0a1bc145",
-      "role": "winner raw result, request accounting, service/quality evidence"
+      "path": "archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/summary.json",
+      "bytes": 854,
+      "sha256": "03cbc400f4bc09364606b6ff84082abe7a662ba802f637744e6a215231e015a3",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-int8-g8-r1/summary.json",
+      "source_sha256": "03cbc400f4bc09364606b6ff84082abe7a662ba802f637744e6a215231e015a3",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-native-quality-control/extended-quality.json",
+      "bytes": 444237,
+      "sha256": "f3b5933e2e232865058d7e700e93d3632779aca30f55c36015af99c8e4cce28c",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-native-quality-control/extended-quality.json",
+      "source_sha256": "f3b5933e2e232865058d7e700e93d3632779aca30f55c36015af99c8e4cce28c",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-native-quality-control/golden.json",
+      "bytes": 7323,
+      "sha256": "7f25399bc30ee9acee96f15e60d800c0ba2f9c988d9be97b51bb0b8eeb86c004",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-native-quality-control/golden.json",
+      "source_sha256": "7f25399bc30ee9acee96f15e60d800c0ba2f9c988d9be97b51bb0b8eeb86c004",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/ep4-native-quality-control/launch.json",
+      "bytes": 1307,
+      "sha256": "ebfd4552ba22dd31bc2d573104a7a40b01a04919199938fef1e625c04c26769b",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/ep4-native-quality-control/launch.json",
+      "source_sha256": "ebfd4552ba22dd31bc2d573104a7a40b01a04919199938fef1e625c04c26769b",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/fp8-native-quality-comparison.json",
+      "bytes": 108,
+      "sha256": "0ad7ceda852380ee74998107bca8edf536a8b148b113e011c1bd38eac756f75c",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/fp8-native-quality-comparison.json",
+      "source_sha256": "0ad7ceda852380ee74998107bca8edf536a8b148b113e011c1bd38eac756f75c",
+      "credentials_redacted": false,
+      "role": "native versus FP8 quality comparison"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/int8-g8-r1/exit.json",
+      "bytes": 52,
+      "sha256": "273db3ee24a8579b68f51029733d04ac5d6b6e095ed70c456b303ff014a4cbb3",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/int8-g8-r1/exit.json",
+      "source_sha256": "273db3ee24a8579b68f51029733d04ac5d6b6e095ed70c456b303ff014a4cbb3",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/int8-g8-r1/probe.log",
+      "bytes": 2917,
+      "sha256": "4f071c56b5a61410d2c244884510cb8d8997dc7643345ef8eeb877b5adc9891f",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/int8-g8-r1/probe.log",
+      "source_sha256": "4f071c56b5a61410d2c244884510cb8d8997dc7643345ef8eeb877b5adc9891f",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/int8-g8-r1/result.json",
+      "bytes": 3810,
+      "sha256": "89ce9040e15d3ed71f0e82c753c3bd3dc1b02573f64d0bc9ba35543608eabbd3",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261202/int8-g8-r1/result.json",
+      "source_sha256": "89ce9040e15d3ed71f0e82c753c3bd3dc1b02573f64d0bc9ba35543608eabbd3",
+      "credentials_redacted": false,
+      "role": "formal result, request ledger, quality evidence or failed alternative"
+    },
+    {
+      "path": "archive/task7/results/prose-c64-20261202/quality-reference/golden.json",
+      "bytes": 6643,
+      "sha256": "1aef75c6481a1b918a83a38bd3fb51fb3468092eb3b79dd7f7e65c9b858744fd",
+      "source": "/home/zoujiarui/aiinfra/task7/results/prose-c64-20261130/baseline-r1/golden.json",
+      "source_sha256": "1aef75c6481a1b918a83a38bd3fb51fb3468092eb3b79dd7f7e65c9b858744fd",
+      "credentials_redacted": false,
+      "role": "short-answer reference; arithmetic reference answer was incorrect"
     },
     {
       "path": "archive/task7/stock-source/flashinfer_sparse.py",
-      "source": "previously published dependency source",
       "bytes": 40638,
       "sha256": "29a01318054fadbe9bf0764fc3c7fe0dcfd202134f9d97dad96202290115a01f",
+      "source": "previously published dependency source",
       "role": "retained exact runtime prerequisite"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/experiment.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/experiment.py",
-      "bytes": 4274,
-      "sha256": "e69befc386808e464f4b3fca652dc2ccd1f543d15e2fe9afc6c2abb58fc2ecd0",
-      "role": "original winner launch/quality source; historical paths retained"
+      "path": "archive/task7/work/prose-c64-20261202/admin/prose_admin.py",
+      "bytes": 1054,
+      "sha256": "e8b565efd5fc1728cdb233363aa6d6f2bb187ec5437db22b4ecde5760416f3fc",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/prose_admin.py",
+      "source_sha256": "e8b565efd5fc1728cdb233363aa6d6f2bb187ec5437db22b4ecde5760416f3fc",
+      "credentials_redacted": false,
+      "role": "authenticated idle cache reset"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/quality_canary.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/quality_canary.py",
-      "bytes": 2132,
-      "sha256": "e8db138a87d82cf68a265601e937dcab597ca54efc883685adf061528946aa49",
-      "role": "original winner launch/quality source; historical paths retained"
+      "path": "archive/task7/work/prose-c64-20261202/experiment/experiment.py",
+      "bytes": 6847,
+      "sha256": "52a76930051675caf1e635bd248cd684373a960f38231300705c96df19fad17f",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/experiment.py",
+      "source_sha256": "52a76930051675caf1e635bd248cd684373a960f38231300705c96df19fad17f",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/quality_target.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/quality_target.py",
-      "bytes": 15891,
-      "sha256": "ab96053733bfe326981ffb63420953d74e4dc70dfb611d513f3194ab6b1944a4",
-      "role": "original winner launch/quality source; historical paths retained"
+      "path": "archive/task7/work/prose-c64-20261202/experiment/mixed_quality.py",
+      "bytes": 1446,
+      "sha256": "fd1c7503e36d6cfdd1183660c1d8c23d52386e52b1bbc9f230cb635bee7c11dc",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/mixed_quality.py",
+      "source_sha256": "fd1c7503e36d6cfdd1183660c1d8c23d52386e52b1bbc9f230cb635bee7c11dc",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/run-tp4ep.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/run-tp4ep.py",
-      "bytes": 1266,
-      "sha256": "fba34aa37fc667c0bf7a1c6acfee8dd6bd38bb910d1d79130f391233c84b1d9b",
-      "role": "original winner launch/quality source; historical paths retained"
+      "path": "archive/task7/work/prose-c64-20261202/experiment/run-int8-g8-probe.py",
+      "bytes": 1429,
+      "sha256": "a8244bddda9905647287b0f9ed61c4d5f5a687fbd996bfc40675129e8929004b",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/run-int8-g8-probe.py",
+      "source_sha256": "a8244bddda9905647287b0f9ed61c4d5f5a687fbd996bfc40675129e8929004b",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/start.sh",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/start.sh",
+      "path": "archive/task7/work/prose-c64-20261202/experiment/run-int8-model.py",
+      "bytes": 2244,
+      "sha256": "25d542639e84c3695ec032f89fdaf75ce37a7cee692354ee7c148441a528c8ae",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/run-int8-model.py",
+      "source_sha256": "25d542639e84c3695ec032f89fdaf75ce37a7cee692354ee7c148441a528c8ae",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/experiment/run-int8-probe.py",
+      "bytes": 1956,
+      "sha256": "0f679803150bb45dc30db939505e225c78d5daca4e164a48996ad4d91893ad46",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/run-int8-probe.py",
+      "source_sha256": "0f679803150bb45dc30db939505e225c78d5daca4e164a48996ad4d91893ad46",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/experiment/shutdown-receipt.json",
+      "bytes": 298,
+      "sha256": "2b3afffdaa195a79ae38b4fdd5076dad146752de501dacdfbc3b4c70ae7018cf",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/shutdown-receipt.json",
+      "source_sha256": "2b3afffdaa195a79ae38b4fdd5076dad146752de501dacdfbc3b4c70ae7018cf",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/experiment/start.sh",
       "bytes": 1202,
-      "sha256": "c9defc04933e2f6e5b73b66c0645e3a5bb25a0f109ba38cd080f8b9e0a1bc145",
-      "role": "original winner launch/quality source; historical paths retained"
+      "sha256": "f25e03e209d57f3d63e9e2c72e72e366874cda29e2c4dbde04cf435c6987d2f7",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/start.sh",
+      "source_sha256": "f25e03e209d57f3d63e9e2c72e72e366874cda29e2c4dbde04cf435c6987d2f7",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tp4-ep/probe_tp4_ep.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/probe_tp4_ep.py",
-      "bytes": 10325,
-      "sha256": "e1f5a64f38e224f74a1a48bf496a1b5ec9ea8a851725cda695d00d9a743e62f3",
-      "role": "TP4 EP adapter, bootstrap, warmup and component verification"
+      "path": "archive/task7/work/prose-c64-20261202/experiment/sweep-int8.py",
+      "bytes": 1550,
+      "sha256": "bc90766799562f0a79ee8f59087219ba29f92aed8e81c0db6a224aa9f731ca61",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/sweep-int8.py",
+      "source_sha256": "bc90766799562f0a79ee8f59087219ba29f92aed8e81c0db6a224aa9f731ca61",
+      "credentials_redacted": false,
+      "role": "original experiment orchestration or closeout receipt"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tp4-ep/sitecustomize.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/sitecustomize.py",
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/fp8_bootstrap.py",
+      "bytes": 4155,
+      "sha256": "df621e2f6a157f040c0583d886893927ae542a8ee5034bf97853de42d0bdaa24",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/fp8_bootstrap.py",
+      "source_sha256": "df621e2f6a157f040c0583d886893927ae542a8ee5034bf97853de42d0bdaa24",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/int8_transport.py",
+      "bytes": 2011,
+      "sha256": "b41125f9f13bf7ab737c4aaa9e96c93d4c9dc93d08c92de39ceb41ac285cdd6e",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/int8_transport.py",
+      "source_sha256": "b41125f9f13bf7ab737c4aaa9e96c93d4c9dc93d08c92de39ceb41ac285cdd6e",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/probe.py",
+      "bytes": 5040,
+      "sha256": "a4a832b2d67fa46cb1ef6c3a88c540a3a3f04f11d69ff138b282086f56b7aefd",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/probe.py",
+      "source_sha256": "a4a832b2d67fa46cb1ef6c3a88c540a3a3f04f11d69ff138b282086f56b7aefd",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/probe_gather.py",
+      "bytes": 5095,
+      "sha256": "99df1a53df8fa1c5bc25fb693b246545acc073e5fe9bc06c6ff9f0282960a608",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/probe_gather.py",
+      "source_sha256": "99df1a53df8fa1c5bc25fb693b246545acc073e5fe9bc06c6ff9f0282960a608",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/probe_int8.py",
+      "bytes": 5058,
+      "sha256": "77957a8bb055cfc54451aaad0f89813c9c8c5f51daa538bfb994c526715a3a07",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/probe_int8.py",
+      "source_sha256": "77957a8bb055cfc54451aaad0f89813c9c8c5f51daa538bfb994c526715a3a07",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/sitecustomize.py",
+      "bytes": 471,
+      "sha256": "954ccffa04805338cfb03506601edaf8b13b7f6c95715a5e69092dc8780ea5e0",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/sitecustomize.py",
+      "source_sha256": "954ccffa04805338cfb03506601edaf8b13b7f6c95715a5e69092dc8780ea5e0",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/source-manifest.json",
+      "bytes": 791,
+      "sha256": "a1250361ef9db8c6c971f712ad0d5f1ab1cf32cd2c35dd2594084045f7d58945",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/source-manifest.json",
+      "source_sha256": "a1250361ef9db8c6c971f712ad0d5f1ab1cf32cd2c35dd2594084045f7d58945",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/source_pins.json",
+      "bytes": 474,
+      "sha256": "90298632d3aef3b60d5908ba3f17a092bce6636cb7508df8d0ba8024832b757f",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/source_pins.json",
+      "source_sha256": "90298632d3aef3b60d5908ba3f17a092bce6636cb7508df8d0ba8024832b757f",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/sum_op.py",
+      "bytes": 1919,
+      "sha256": "65843e90c6bd91c57bdb6c3dc7778f92cb7a031477847b52845320a78ea5693e",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/sum_op.py",
+      "source_sha256": "65843e90c6bd91c57bdb6c3dc7778f92cb7a031477847b52845320a78ea5693e",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/int8-g8/transport.py",
+      "bytes": 3408,
+      "sha256": "ab929577c0429b3caef8bcea1a289e4b54183f8cc08245fcd092e027af624c76",
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1/transport.py",
+      "source_sha256": "ab929577c0429b3caef8bcea1a289e4b54183f8cc08245fcd092e027af624c76",
+      "credentials_redacted": false,
+      "role": "immutable measured INT8 G8 snapshot"
+    },
+    {
+      "path": "archive/task7/work/prose-c64-20261202/tp4-ep/sitecustomize.py",
       "bytes": 388,
       "sha256": "ed2d3f00056804e13bb1998cf3a0730131d64b220f3227d068ba4773ef8f4642",
-      "role": "TP4 EP adapter, bootstrap, warmup and component verification"
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/sitecustomize.py",
+      "source_sha256": "ed2d3f00056804e13bb1998cf3a0730131d64b220f3227d068ba4773ef8f4642",
+      "credentials_redacted": false,
+      "role": "TP4 EP adapter or scheduling source used by current run"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_adapter.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_adapter.py",
+      "path": "archive/task7/work/prose-c64-20261202/tp4-ep/tp4_ep_adapter.py",
       "bytes": 15626,
       "sha256": "e01fc7ce50c7a7f37892fedd4af9f3210e395becd4c69bfd6fd76341ba80b8ad",
-      "role": "TP4 EP adapter, bootstrap, warmup and component verification"
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_adapter.py",
+      "source_sha256": "e01fc7ce50c7a7f37892fedd4af9f3210e395becd4c69bfd6fd76341ba80b8ad",
+      "credentials_redacted": false,
+      "role": "TP4 EP adapter or scheduling source used by current run"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_bootstrap.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_bootstrap.py",
+      "path": "archive/task7/work/prose-c64-20261202/tp4-ep/tp4_ep_bootstrap.py",
       "bytes": 3817,
       "sha256": "ca50f0a30e2ece67a91244d1572a3f26d50ec14cb3e9eff6e80b02ee6af66b91",
-      "role": "TP4 EP adapter, bootstrap, warmup and component verification"
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_bootstrap.py",
+      "source_sha256": "ca50f0a30e2ece67a91244d1572a3f26d50ec14cb3e9eff6e80b02ee6af66b91",
+      "credentials_redacted": false,
+      "role": "TP4 EP adapter or scheduling source used by current run"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_warmup.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_warmup.py",
+      "path": "archive/task7/work/prose-c64-20261202/tp4-ep/tp4_ep_warmup.py",
       "bytes": 10027,
       "sha256": "33551b03d8b86c149e5662372e4ee6957acba021e86713a9c0379fdc9a689545",
-      "role": "TP4 EP adapter, bootstrap, warmup and component verification"
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/tp4_ep_warmup.py",
+      "source_sha256": "33551b03d8b86c149e5662372e4ee6957acba021e86713a9c0379fdc9a689545",
+      "credentials_redacted": false,
+      "role": "TP4 EP adapter or scheduling source used by current run"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tp4-ep/verify_cpu.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep/verify_cpu.py",
-      "bytes": 7817,
-      "sha256": "3fd8389322c438fe1c90cfc2d5019aa97cea676c1550662e38ae317454b20123",
-      "role": "TP4 EP adapter, bootstrap, warmup and component verification"
-    },
-    {
-      "path": "archive/task7/work/prose-c64-20261130/tuning/prose_tuning_scheduler.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning/prose_tuning_scheduler.py",
+      "path": "archive/task7/work/prose-c64-20261202/tuning/prose_tuning_scheduler.py",
       "bytes": 1768,
       "sha256": "c1238e6f6ffeeebc7ff88f06de251f5d94748777b1cf9a8c92f821192062961c",
-      "role": "decode-first scheduling and exact4096 control"
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning/prose_tuning_scheduler.py",
+      "source_sha256": "c1238e6f6ffeeebc7ff88f06de251f5d94748777b1cf9a8c92f821192062961c",
+      "credentials_redacted": false,
+      "role": "TP4 EP adapter or scheduling source used by current run"
     },
     {
-      "path": "archive/task7/work/prose-c64-20261130/tuning/test_tuning_cpu.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning/test_tuning_cpu.py",
-      "bytes": 12214,
-      "sha256": "fd71fe9326bc18a914e247644017ba6b7df3b82e1f43f2b2ddd970fd641ef61f",
-      "role": "decode-first scheduling and exact4096 control"
-    },
-    {
-      "path": "archive/task7/work/prose-c64-20261130/tuning/tp4ep-control.json",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning/tp4ep-control.json",
-      "bytes": 85,
-      "sha256": "d08497168a65d44aa0e49780c00f9ec71060633d76192cc6cb5b17f964c69787",
-      "role": "decode-first scheduling and exact4096 control"
-    },
-    {
-      "path": "archive/task7/work/prose-c64-20261130/tuning/tuning_control.py",
-      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning/tuning_control.py",
+      "path": "archive/task7/work/prose-c64-20261202/tuning/tuning_control.py",
       "bytes": 6842,
       "sha256": "2be526916e8db6c3efe4292a40d56d77357929e2a4f37e5f89739e7965ddbddf",
-      "role": "decode-first scheduling and exact4096 control"
+      "source": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning/tuning_control.py",
+      "source_sha256": "2be526916e8db6c3efe4292a40d56d77357929e2a4f37e5f89739e7965ddbddf",
+      "credentials_redacted": false,
+      "role": "TP4 EP adapter or scheduling source used by current run"
     }
   ],
-  "file_count": 91,
-  "bytes": 5082496,
-  "bench_identity": {
-    "profile": "prose-v1",
-    "profile_sha256": "6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0",
-    "profile_overrides": {
-      "concurrency": [
-        64
-      ]
-    },
-    "parameters": {
-      "suite": "prose",
-      "mode": "concurrency",
-      "concurrency": [
-        64
-      ],
-      "rate": [
-        0.5,
-        1.0,
-        2.0
-      ],
-      "arrival": "poisson",
-      "max_inflight": 128,
-      "warmup_s": 30.0,
-      "duration_s": 120.0,
-      "drain_s": 120.0,
-      "cooldown_s": 10.0,
-      "think_scale": 0.0,
-      "output_mode": "exact",
-      "thinking": false,
-      "temperature": 0.0,
-      "seed": 42
-    },
-    "parameters_sha256": "643cbb2deba5199a140c9be29b0e26aa1b2622c4c0ce5d2b672635991df61aa5",
-    "assets_sha256": {
-      "prose/suite.jsonl": "51a9a7fbc18ce21a79ac0bf197ca5a268ef7811f354fbb3979355ade28b33f6c"
-    },
-    "runner_sha256": "6a60e58c39762baec885e394e8648ee6ebb18fa82d868888c4eb8ab9b9c39392",
-    "fingerprint": "3419773d266ae1d1c209ca4d86540a81d5f0d624f25108d85db015d5cb0349f3"
-  },
+  "file_count": 143,
+  "bytes": 9691759,
+  "bench_identity": "6f0866116544c8504fb9d3ade43a29854172a2a21af660d24b0c70212b363af0",
   "GPU_operations_performed_for_publication": false
 }

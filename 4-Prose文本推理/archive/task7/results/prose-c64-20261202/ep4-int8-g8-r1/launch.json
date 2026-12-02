@@ -1,0 +1,41 @@
+{
+  "args": [
+    "bash",
+    "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/start.sh",
+    "--enable-force-include-usage",
+    "--enable-prompt-tokens-details",
+    "--scheduler-cls",
+    "prose_tuning_scheduler.TunableDecodeFirstScheduler",
+    "--compilation-config",
+    "{\"mode\": 0, \"cudagraph_mode\": \"FULL_AND_PIECEWISE\", \"max_prefill_cudagraph_capture_tokens\": 8192}",
+    "--prefix-cache-retention-interval",
+    "1024",
+    "--enable-expert-parallel",
+    "--all2all-backend",
+    "allgather_reducescatter",
+    "--middleware",
+    "prose_admin.CacheReset",
+    "--prefix-cache-retention-interval",
+    "4096"
+  ],
+  "env": {
+    "PROSE_PATCH_PATH": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/int8-g8-snapshot-r1:/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202:/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tp4-ep:/home/zoujiarui/aiinfra/task7/work/prose-c64-20261130/tuning",
+    "PROSE_ENABLE_B12X_TP4_EP": "1",
+    "PROSE_SCHED_CONTROL": "/home/zoujiarui/aiinfra/task7/work/prose-c64-20261202/scheduler.json",
+    "VLLM_USE_BREAKABLE_CUDAGRAPH": "1",
+    "NCCL_PROTO": "AllReduce:Simple",
+    "NCCL_MIN_NCHANNELS": "16",
+    "NCCL_MAX_NCHANNELS": "16",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PROSE_FP8_TP_SUM": "1",
+    "PROSE_FP8_SUM_SITE": "both",
+    "PROSE_FP8_SUM_MIN_ROWS": "1024"
+  },
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "start_sha256": "f25e03e209d57f3d63e9e2c72e72e366874cda29e2c4dbde04cf435c6987d2f7"
+}

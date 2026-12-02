@@ -11,11 +11,11 @@
 | 1 | [单流推理](1-单流推理/README.md) | **294.50 tok/s** | C1；169 输入 / 512 输出；前缀缓存命中 0 | 六轮完整请求吞吐中位数，含 TTFT |
 | 2 | [高并发推理](2-高并发推理/README.md) | **3,044.50 tok/s** | C128；131,072 输入 / 1,024 输出；每请求复用 126,976 tokens | 256 条请求完整批次 |
 | 3 | [Synthetic 吞吐优化](3-Synthetic吞吐优化/README.md) | **2,361.225 tok/s** | C64；实际 4,100 输入 / 1,024 输出；缓存命中 0 | 两轮 120 秒窗口均值 |
-| 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **846.27 tok/s** | C64；六类多轮文本，实际缓存命中率76.10% | 120秒正式窗口；390/390正式成功 |
+| 4 | [Prose 文本推理](4-Prose文本推理/README.md) | **958.79 tok/s** | C64；六类多轮文本，实际缓存命中率76.33% | 120秒正式窗口；435/435正式成功 |
 | 5 | [AgentX 长上下文推理](5-AgentX长上下文推理/README.md) | **1,632.767 tok/s** | C64；长历史、多轮与子任务；实际缓存命中率 94.46% | 1,200 秒窗口 |
 | 6 | [DeepInfer 八卡推理优化](6-DeepInfer八卡推理优化/README.md) | **1,146.30 tok/s** | V4.1-Flash-1017；8 卡；synthetic-v1 C64；4096 输入 / 1024 输出 | 单轮完整请求吞吐；128/128 成功，仍需重复与质量验证 |
 
-单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 含排空的完整请求吞吐为 **862.63 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
+单流六轮均值为 **293.81 tok/s**，传统 TPOT 倒数约 **302.06 tok/s**。Prose 含排空的完整请求吞吐为 **969.04 tok/s**。各项目 README 给出计时边界、请求计数和原始结果位置。
 
 ### 计量定义
 
@@ -41,7 +41,7 @@
 
 ### Prose：匹配多轮文本的批处理路径
 
-使用独立 vLLM 0.34.0 环境、TP4 / EP4、FlashInfer 内嵌 B12X、DSpark K2 和 batch-sharded sampling。采用解码优先调度，runner容量8192、实际预算4096；prefill graph8192、前缀保留1024，NCCL AllReduce Simple16，workspace512MiB。实现见 [Prose 项目](4-Prose文本推理/README.md)。
+使用独立 vLLM 0.34.0 环境、TP4 / EP4、FlashInfer 内嵌 B12X、DSpark K2 和 batch-sharded sampling。采用解码优先调度，runner容量8192、实际预算4096；prefill graph8192、前缀保留4096；大形状激活用8元素分块INT8归约，小形状保留BF16，NCCL AllReduce Simple16，workspace512MiB。实现见 [Prose 项目](4-Prose文本推理/README.md)。
 
 ### AgentX：减少历史重算与 KV 等待
 

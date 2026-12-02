@@ -76,15 +76,15 @@ class AuditTests(unittest.TestCase):
             self.assertFalse(json.loads(proc.stdout)['accepted'])
 
     def test_published_best_archive(self):
-        path = TOOLS.parent/'archive/task7/results/prose-c64-20261130/tp4-ep4-k2-simple16/official/prose-v1'
+        path = TOOLS.parent/'archive/task7/results/prose-c64-20261202/ep4-int8-g8-r1/official/prose-v1'
         self.assertTrue(path.is_dir(), 'Current best archive is required')
         report = audit_result.audit_directory(path)
-        self.assertFalse(report['accepted'])
-        self.assertEqual(report['validation_errors'], ['concurrency=64: formal or nonmeasured request failed the stream/usage/exact-output contract'])
+        self.assertTrue(report['accepted'])
+        self.assertEqual(report['validation_errors'], [])
         point = report['points'][0]
-        self.assertEqual((point['formal'], point['success'], point['nonmeasured'], point['nonmeasured_errors']), (390,390,68,1))
-        self.assertAlmostEqual(point['output_tps'], 862.6328590212285)
-        self.assertAlmostEqual(point['output_tps_window'], 846.2666666666667)
+        self.assertEqual((point['formal'], point['success'], point['nonmeasured'], point['nonmeasured_errors']), (435,435,73,0))
+        self.assertAlmostEqual(point['output_tps'], 969.041582719891)
+        self.assertAlmostEqual(point['output_tps_window'], 958.7916666666666)
         self.assertTrue(point['cache_usage_known'])
         self.assertFalse(point['zero_cache_established'])
 
