@@ -19,14 +19,11 @@
 ## 自写源码与上游版本
 
 - src/online_server.py：FastAPI/OpenAI SSE 网关，把请求 round-robin 分到八个 DeepInfer rank，转发逐 token 事件和 usage。仅实现 synthetic-v1 所需的 chat completion 子集；当前版本移除了每个 engine step 的输出数量日志。
-- serve.sh：NCCL、nextn0、YoCo140 的当前启动配置，从环境变量读取模型目录和 API 密钥。
+- serve.sh：NCCL、nextn0、YoCo140 的当前启动配置，从环境变量读取模型目录和 API 密钥。服务器的基线启动配置使用相同参数。
 - build.sh 与 smoke.sh：固定 SM120 环境中的上游构建和离线冒烟入口。
 - bench/bench_remote.py：调用组织评测服务，保存结果，认证信息从环境变量读取。
 - bench/local_service_check.py：本地流式接口、usage 和并发冒烟；不是正式吞吐分数。
 - bench/matched_offline.py：实际完成 token 的离线诊断脚本，尚未产出可宣称的官方复现分数。
-- docs/技术面试讲义.md 和同名 PDF：架构、术语、结果口径与面试追问。
-- docs/拟用简历原文.md：按本项目实证工作量设计的三条拟用简历描述，不是已投递简历原文；docs/技术面试讲义.md 按三条原文逐句讲解，附 DeepInfer 与 NVIDIA 官方原图及证据边界。
-- docs/chapters/模型-DeepSeek-V4.1-Flash.md 与 docs/chapters/框架-DeepInfer.md：两个可单独编辑的专题章节，分别基于 DeepSeek 官方技术报告和固定提交的 DeepInfer 源码/文档；对应图件在 docs/images/，整册为 docs/技术面试讲义.pdf。
 
 上游 DeepInfer 源码保持原样，不将 481 MB 构建树复制入库。恢复时检出上游提交 78f57c13f6425ab99d86fa1d9240c90bc69418dd 并初始化子模块；服务器使用的 DeepGEMM-sm120 子模块为 b64107f2b9599ca76445b7f62eedf66bae1d095b。依赖与许可证见根目录 THIRD_PARTY.md。
 
@@ -44,6 +41,6 @@
     bash "$PROJECT/build.sh"
     bash "$PROJECT/serve.sh"
 
-服务默认只绑定 127.0.0.1:18081。远程评测需自行配置受控隧道。服务先完成八个 rank ready 和本地冒烟，再提交官方 C64；不要把未就绪当作高并发性能差。bench_remote.py 需要 BENCH_URL、BENCH_API_TOKEN、MODEL_URL、MODEL_API_KEY 环境变量。评测请求的原始逐条文本没有公开，保留的聚合 JSON 足以复查已报告数值。
+服务默认只绑定 127.0.0.1:18081。远程评测需自行配置受控隧道。服务先完成八个 rank ready 和本地冒烟，再提交官方 C64；不要把未就绪当作高并发性能差。bench_remote.py 需要 BENCH_URL、BENCH_API_TOKEN、MODEL_URL、MODEL_API_KEY 环境变量。默认运行 synthetic-v1，可用 --profiles 选择评测服务提供的其他负载。评测请求的原始逐条文本没有公开，保留的聚合 JSON 足以复查已报告数值。
 
 后续工作：同配置至少三轮重复、YoCo 输出质量对照、GPU/CPU profiler 分解 MoE 通信与服务开销、上游离线匹配复现、与公开结果同口径比较。只有吞吐、延迟、成功率和质量都匹配后才讨论超越 SOTA。

@@ -136,6 +136,8 @@ def parse_args():
     parser.add_argument("--warmup", type=float, help="Time-based warmup seconds per point")
     parser.add_argument("--drain", type=float, help="Drain seconds per point")
     parser.add_argument("--seed", type=int)
+    parser.add_argument("--agentx-doc-defaults", action="store_true",
+                        help="Use the AgentX 120 s warmup and 600 s measurement")
     parser.add_argument("--model-url", help="OpenAI base URL; or set MODEL_URL")
     parser.add_argument("--model", default="deepseek-v4-flash")
     parser.add_argument("--out", type=Path, help="Output directory; existing job IDs resume polling")
@@ -156,6 +158,9 @@ def load_settings(model_url):
 
 def make_payload(profile, model_url, args):
     overrides = {}
+    if args.agentx_doc_defaults and profile == "agentx-256k-v1":
+        overrides.update(warmup_s=120, duration_s=600, warmup_requests_per_lane=None,
+                         warmup_timeout_s=None)
     if args.warmup is not None:
         overrides.update(warmup_s=args.warmup, warmup_requests_per_lane=None,
                          warmup_timeout_s=None)

@@ -49,7 +49,7 @@
 
 ### DeepInfer 八卡：V4.1-Flash 在线 C64
 
-在 8 × RTX PRO 6000 Blackwell 上自建最小 OpenAI 流式网关，比较 NCCL MoE、nextn、YoCo compact 与 prefill batch。当前单轮最佳 1,146.30 输出 tok/s，比重复基线 1,140.41 高约 0.52%；尚不能宣称稳定优化或 SOTA。源码、配置、结果与讲义见 [项目六](6-DeepInfer八卡推理优化/README.md)。
+在 8 × RTX PRO 6000 Blackwell 上自建最小 OpenAI 流式网关，比较 NCCL MoE、nextn、YoCo compact 与 prefill batch。当前单轮最佳 1,146.30 输出 tok/s，比重复基线 1,140.41 高约 0.52%；尚不能宣称稳定优化或 SOTA。源码、配置和评测结果见 [项目六](6-DeepInfer八卡推理优化/README.md)。
 
 ## 软件环境
 
