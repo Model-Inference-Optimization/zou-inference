@@ -1,0 +1,254 @@
+{
+  "cache_isolation": {
+    "enabled": true,
+    "points": [
+      {
+        "load": "concurrency=64",
+        "point_index": 0
+      }
+    ]
+  },
+  "config": {
+    "api": {
+      "base_url": "http://127.0.0.1:18081/v1",
+      "continuous_usage": false,
+      "endpoint": "chat",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "thinking": false
+        },
+        "temperature": 0.0
+      },
+      "headers": {},
+      "model": "deepseek-v4-flash",
+      "sub_model": "",
+      "timeout_s": 1800.0
+    },
+    "load": {
+      "arrival": "poisson",
+      "concurrency": [
+        64
+      ],
+      "cooldown_s": 10.0,
+      "drain_s": 120.0,
+      "duration_s": 120.0,
+      "max_inflight": 128,
+      "max_requests": 0,
+      "mode": "concurrency",
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "seed": 42,
+      "warmup_requests_per_lane": null,
+      "warmup_s": 30.0,
+      "warmup_timeout_s": 1800.0
+    },
+    "output": {
+      "max_osl": 0,
+      "natural_cap": 0,
+      "osl_mode": "exact",
+      "send_min_tokens": true
+    },
+    "report": {
+      "gpus": 8.0,
+      "interval_s": 1.0,
+      "json_out": "runner.json",
+      "label": "c64-best-repeat-20261201",
+      "percentiles": [
+        50.0,
+        90.0,
+        95.0,
+        99.0
+      ],
+      "requests_out": "requests.jsonl"
+    },
+    "sla": {
+      "checks": [],
+      "goodput": []
+    },
+    "workload": {
+      "block_tokens": 64,
+      "cache_bust": true,
+      "history": "recorded",
+      "isl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 4096.0
+      },
+      "kind": "synthetic",
+      "max_isl": 0,
+      "max_traces": 0,
+      "min_main_requests": 2,
+      "osl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 1024.0
+      },
+      "primer": true,
+      "scenario_weights": {},
+      "scenarios": [],
+      "shared_prefix": 0.0,
+      "start_ratio_max": 1.0,
+      "start_ratio_min": 0.0,
+      "subagents": true,
+      "think_cap_s": 300.0,
+      "think_scale": 0.0
+    }
+  },
+  "generated_unix": 1796123594,
+  "points": [
+    {
+      "agg": {
+        "avg_concurrency": 63.63050282478259,
+        "cache_hit": null,
+        "cache_usage_requests": 0.0,
+        "drain_elapsed_s": 26.786153823999996,
+        "dropped_arrivals": 0.0,
+        "error_rate": 0.0,
+        "finish_length_frac": 1.0,
+        "input_tps": 4596.16377688356,
+        "input_usage_requests": 128.0,
+        "measurement_duration_s": 120.0,
+        "output_tps": 1140.4099121707693,
+        "output_tps_per_gpu": 142.55123902134616,
+        "output_tps_window": null,
+        "output_usage_requests": 128.0,
+        "overflow_rate": 0.0,
+        "req_rate": 1.113681554854267,
+        "total_tps": 5736.573689054329,
+        "total_tps_per_gpu": 717.0717111317912,
+        "uncached_input_tps": null
+      },
+      "by_tag": {},
+      "context_overflow": 0,
+      "dist": {
+        "decode_tps": {
+          "max": 20.577261301815316,
+          "mean": 19.77254636768753,
+          "min": 18.602320835694183,
+          "n": 128,
+          "p": {
+            "p50": 19.824953676131184,
+            "p90": 18.814723410495002,
+            "p95": 18.770772005514523,
+            "p99": 18.708068752836205
+          }
+        },
+        "e2e": {
+          "max": 57.854619864,
+          "mean": 57.135275831257815,
+          "min": 56.300055646,
+          "n": 128,
+          "p": {
+            "p50": 57.1398714585,
+            "p90": 57.411350886099996,
+            "p95": 57.468688518549996,
+            "p99": 57.73487486158
+          }
+        },
+        "eff_tps": {
+          "max": 18.18825911005566,
+          "mean": 17.9226773748111,
+          "min": 17.6995372609333,
+          "n": 128,
+          "p": {
+            "p50": 17.920936465915197,
+            "p90": 17.83619415038059,
+            "p95": 17.818398669616712,
+            "p99": 17.736302895312004
+          }
+        },
+        "isl": {
+          "max": 4127.0,
+          "mean": 4127.0,
+          "min": 4127.0,
+          "n": 128,
+          "p": {
+            "p50": 4127.0,
+            "p90": 4127.0,
+            "p95": 4127.0,
+            "p99": 4127.0
+          }
+        },
+        "itl": {
+          "max": 6.330841541290283,
+          "mean": 0.05099963791085461,
+          "min": 1.3979999948787736e-06,
+          "n": 129965,
+          "p": {
+            "p50": 0.039455533027648926,
+            "p90": 0.06425785273313525,
+            "p95": 0.2496922135353088,
+            "p99": 0.36867454648017894
+          }
+        },
+        "itl_max": {
+          "max": 6.330841541290283,
+          "mean": 3.183192719705403,
+          "min": 1.3183517456054688,
+          "n": 128,
+          "p": {
+            "p50": 2.9855754375457764,
+            "p90": 5.757518720626831,
+            "p95": 5.791433048248291,
+            "p99": 6.203215928077698
+          }
+        },
+        "osl": {
+          "max": 1024.0,
+          "mean": 1024.0,
+          "min": 1024.0,
+          "n": 128,
+          "p": {
+            "p50": 1024.0,
+            "p90": 1024.0,
+            "p95": 1024.0,
+            "p99": 1024.0
+          }
+        },
+        "tpot": {
+          "max": 0.05375673330400781,
+          "mean": 0.05061834021701645,
+          "min": 0.04859733204203324,
+          "n": 128,
+          "p": {
+            "p50": 0.05044147979081134,
+            "p90": 0.053149866281818184,
+            "p95": 0.05327431404335289,
+            "p99": 0.05345289152242424
+          }
+        },
+        "ttft": {
+          "max": 7.149355837,
+          "mean": 5.329314645789061,
+          "min": 2.614046854,
+          "n": 128,
+          "p": {
+            "p50": 5.551327297,
+            "p90": 6.9269314952,
+            "p95": 7.0607856202,
+            "p99": 7.10904405133
+          }
+        }
+      },
+      "error_rate": 0.0,
+      "errors_by_kind": {},
+      "label": "c64-best-repeat-20261201",
+      "load": "concurrency=64",
+      "requests_err": 0,
+      "requests_ok": 128,
+      "requests_sent": 128,
+      "sla": [],
+      "sla_pass": true,
+      "window_s": 114.934111499
+    }
+  ]
+}

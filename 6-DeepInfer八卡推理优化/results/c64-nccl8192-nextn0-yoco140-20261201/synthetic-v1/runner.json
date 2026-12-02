@@ -1,0 +1,254 @@
+{
+  "cache_isolation": {
+    "enabled": true,
+    "points": [
+      {
+        "load": "concurrency=64",
+        "point_index": 0
+      }
+    ]
+  },
+  "config": {
+    "api": {
+      "base_url": "http://127.0.0.1:18081/v1",
+      "continuous_usage": false,
+      "endpoint": "chat",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "thinking": false
+        },
+        "temperature": 0.0
+      },
+      "headers": {},
+      "model": "deepseek-v4-flash",
+      "sub_model": "",
+      "timeout_s": 1800.0
+    },
+    "load": {
+      "arrival": "poisson",
+      "concurrency": [
+        64
+      ],
+      "cooldown_s": 10.0,
+      "drain_s": 120.0,
+      "duration_s": 120.0,
+      "max_inflight": 128,
+      "max_requests": 0,
+      "mode": "concurrency",
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "seed": 42,
+      "warmup_requests_per_lane": null,
+      "warmup_s": 30.0,
+      "warmup_timeout_s": 1800.0
+    },
+    "output": {
+      "max_osl": 0,
+      "natural_cap": 0,
+      "osl_mode": "exact",
+      "send_min_tokens": true
+    },
+    "report": {
+      "gpus": 8.0,
+      "interval_s": 1.0,
+      "json_out": "runner.json",
+      "label": "c64-nccl8192-nextn0-yoco140-20261201",
+      "percentiles": [
+        50.0,
+        90.0,
+        95.0,
+        99.0
+      ],
+      "requests_out": "requests.jsonl"
+    },
+    "sla": {
+      "checks": [],
+      "goodput": []
+    },
+    "workload": {
+      "block_tokens": 64,
+      "cache_bust": true,
+      "history": "recorded",
+      "isl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 4096.0
+      },
+      "kind": "synthetic",
+      "max_isl": 0,
+      "max_traces": 0,
+      "min_main_requests": 2,
+      "osl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 1024.0
+      },
+      "primer": true,
+      "scenario_weights": {},
+      "scenarios": [],
+      "shared_prefix": 0.0,
+      "start_ratio_max": 1.0,
+      "start_ratio_min": 0.0,
+      "subagents": true,
+      "think_cap_s": 300.0,
+      "think_scale": 0.0
+    }
+  },
+  "generated_unix": 1796122348,
+  "points": [
+    {
+      "agg": {
+        "avg_concurrency": 63.55659107183789,
+        "cache_hit": null,
+        "cache_usage_requests": 0.0,
+        "drain_elapsed_s": 27.275998603000005,
+        "dropped_arrivals": 0.0,
+        "error_rate": 0.0,
+        "finish_length_frac": 1.0,
+        "input_tps": 4581.906517091551,
+        "input_usage_requests": 128.0,
+        "measurement_duration_s": 120.0,
+        "output_tps": 1136.8723706086137,
+        "output_tps_per_gpu": 142.1090463260767,
+        "output_tps_window": null,
+        "output_usage_requests": 128.0,
+        "overflow_rate": 0.0,
+        "req_rate": 1.1102269244224743,
+        "total_tps": 5718.778887700165,
+        "total_tps_per_gpu": 714.8473609625206,
+        "uncached_input_tps": null
+      },
+      "by_tag": {},
+      "context_overflow": 0,
+      "dist": {
+        "decode_tps": {
+          "max": 20.797470796701226,
+          "mean": 19.73932426690576,
+          "min": 17.97430305608457,
+          "n": 128,
+          "p": {
+            "p50": 19.791480511616506,
+            "p90": 18.78274154644818,
+            "p95": 18.734698162275343,
+            "p99": 18.693825426133248
+          }
+        },
+        "e2e": {
+          "max": 61.187648354,
+          "mean": 57.24648688816407,
+          "min": 54.098337018,
+          "n": 128,
+          "p": {
+            "p50": 57.218301233,
+            "p90": 57.5456784609,
+            "p95": 57.62413077875,
+            "p99": 58.443557481060004
+          }
+        },
+        "eff_tps": {
+          "max": 18.928493119100633,
+          "mean": 17.889121135532807,
+          "min": 16.735403754621636,
+          "n": 128,
+          "p": {
+            "p50": 17.89637193220254,
+            "p90": 17.794559514375727,
+            "p95": 17.77033351770938,
+            "p99": 17.521546070443094
+          }
+        },
+        "isl": {
+          "max": 4127.0,
+          "mean": 4127.0,
+          "min": 4127.0,
+          "n": 128,
+          "p": {
+            "p50": 4127.0,
+            "p90": 4127.0,
+            "p95": 4127.0,
+            "p99": 4127.0
+          }
+        },
+        "itl": {
+          "max": 6.235891819000244,
+          "mean": 0.05106391637900744,
+          "min": 1.3720000424655154e-06,
+          "n": 130032,
+          "p": {
+            "p50": 0.04136129654943943,
+            "p90": 0.061732846125960354,
+            "p95": 0.24281574115157126,
+            "p99": 0.3295884251594549
+          }
+        },
+        "itl_max": {
+          "max": 6.235891819000244,
+          "mean": 3.144052009098232,
+          "min": 0.9321626424789429,
+          "n": 128,
+          "p": {
+            "p50": 2.9748098850250244,
+            "p90": 5.7954826831817625,
+            "p95": 5.840478444099427,
+            "p99": 5.993026986122132
+          }
+        },
+        "osl": {
+          "max": 1024.0,
+          "mean": 1024.0,
+          "min": 1024.0,
+          "n": 128,
+          "p": {
+            "p50": 1024.0,
+            "p90": 1024.0,
+            "p95": 1024.0,
+            "p99": 1024.0
+          }
+        },
+        "tpot": {
+          "max": 0.05563498049853372,
+          "mean": 0.05070826595663029,
+          "min": 0.04808276976441838,
+          "n": 128,
+          "p": {
+            "p50": 0.05052679103079179,
+            "p90": 0.05324036511710655,
+            "p95": 0.05337690008802542,
+            "p99": 0.0534935990569697
+          }
+        },
+        "ttft": {
+          "max": 7.340647391,
+          "mean": 5.344835474453123,
+          "min": 2.648605412,
+          "n": 128,
+          "p": {
+            "p50": 5.5462896960000005,
+            "p90": 6.9743104893,
+            "p95": 7.10580086605,
+            "p99": 7.33126253867
+          }
+        }
+      },
+      "error_rate": 0.0,
+      "errors_by_kind": {},
+      "label": "c64-nccl8192-nextn0-yoco140-20261201",
+      "load": "concurrency=64",
+      "requests_err": 0,
+      "requests_ok": 128,
+      "requests_sent": 128,
+      "sla": [],
+      "sla_pass": true,
+      "window_s": 115.291745484
+    }
+  ]
+}

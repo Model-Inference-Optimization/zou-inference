@@ -1,0 +1,212 @@
+{
+  "cache_isolation": {
+    "enabled": true,
+    "points": [
+      {
+        "load": "concurrency=64",
+        "point_index": 0
+      }
+    ]
+  },
+  "config": {
+    "api": {
+      "base_url": "http://127.0.0.1:18081/v1",
+      "continuous_usage": false,
+      "endpoint": "chat",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "thinking": false
+        },
+        "temperature": 0.0
+      },
+      "headers": {},
+      "model": "deepseek-v4-flash",
+      "sub_model": "",
+      "timeout_s": 1800.0
+    },
+    "load": {
+      "arrival": "poisson",
+      "concurrency": [
+        64
+      ],
+      "cooldown_s": 10.0,
+      "drain_s": 120.0,
+      "duration_s": 120.0,
+      "max_inflight": 128,
+      "max_requests": 0,
+      "mode": "concurrency",
+      "rate": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "seed": 42,
+      "warmup_requests_per_lane": null,
+      "warmup_s": 30.0,
+      "warmup_timeout_s": 1800.0
+    },
+    "output": {
+      "max_osl": 0,
+      "natural_cap": 0,
+      "osl_mode": "exact",
+      "send_min_tokens": true
+    },
+    "report": {
+      "gpus": 8.0,
+      "interval_s": 1.0,
+      "json_out": "runner.json",
+      "label": "c64-baseline-20261201",
+      "percentiles": [
+        50.0,
+        90.0,
+        95.0,
+        99.0
+      ],
+      "requests_out": "requests.jsonl"
+    },
+    "sla": {
+      "checks": [],
+      "goodput": []
+    },
+    "workload": {
+      "block_tokens": 64,
+      "cache_bust": true,
+      "history": "recorded",
+      "isl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 4096.0
+      },
+      "kind": "synthetic",
+      "max_isl": 0,
+      "max_traces": 0,
+      "min_main_requests": 2,
+      "osl": {
+        "dist": "fixed",
+        "max": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "value": 1024.0
+      },
+      "primer": true,
+      "scenario_weights": {},
+      "scenarios": [],
+      "shared_prefix": 0.0,
+      "start_ratio_max": 1.0,
+      "start_ratio_min": 0.0,
+      "subagents": true,
+      "think_cap_s": 300.0,
+      "think_scale": 0.0
+    }
+  },
+  "generated_unix": 1796114711,
+  "points": [
+    {
+      "agg": {
+        "avg_concurrency": 32.93208698754714,
+        "cache_hit": null,
+        "cache_usage_requests": 0.0,
+        "drain_elapsed_s": 114.98985652700003,
+        "dropped_arrivals": 0.0,
+        "error_rate": 1.0,
+        "finish_length_frac": 0.0,
+        "input_tps": null,
+        "input_usage_requests": 0.0,
+        "measurement_duration_s": 120.0,
+        "output_tps": null,
+        "output_tps_per_gpu": null,
+        "output_tps_window": null,
+        "output_usage_requests": 0.0,
+        "overflow_rate": 0.0,
+        "req_rate": 0.0,
+        "total_tps": null,
+        "total_tps_per_gpu": null,
+        "uncached_input_tps": null
+      },
+      "by_tag": {},
+      "context_overflow": 0,
+      "dist": {
+        "decode_tps": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "e2e": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "eff_tps": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "isl": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "itl": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "itl_max": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "osl": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "tpot": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        },
+        "ttft": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "n": 0,
+          "p": {}
+        }
+      },
+      "error_rate": 1.0,
+      "errors_by_kind": {
+        "http_error": 36,
+        "request_timeout": 45
+      },
+      "label": "c64-baseline-20261201",
+      "load": "concurrency=64",
+      "requests_err": 81,
+      "requests_ok": 0,
+      "requests_sent": 81,
+      "sla": [],
+      "sla_pass": false,
+      "window_s": 233.74425232600004
+    }
+  ]
+}

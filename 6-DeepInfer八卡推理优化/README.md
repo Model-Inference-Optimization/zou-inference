@@ -16,6 +16,13 @@
 
 上游约 6000 prefill tok/s/GPU 的离线参考与在线输出 tok/s 不同口径。我们尚未完成官方 SM120 离线 benchmark 的复现，也没有同口径 SOTA 证据。
 
+## 运行资产
+
+- [环境快照](configs/environment.json) 记录服务器上安装的包版本、DeepInfer 与子模块提交、模型配置和权重索引的 SHA256，以及八卡 PCIe / NUMA 拓扑。
+- [C64 启动配置快照](configs/c64-8192-quiet.json) 记录最高单轮对应的引擎参数和环境变量。启动入口为 [serve.sh](serve.sh)。
+- [评测归档](results/) 保存九轮 C64。每轮的 plan.json、benchmark.json 和 result.json 记录评测计划、评测器指纹和聚合结果。config.toml、runner.json 和 requests.jsonl 保留评测器配置与逐请求计时、tokens、HTTP 状态和错误类别。公开副本将服务端点替换为本地地址，重编号会话，并移除认证信息和错误正文。run-status.json 分别记录任务状态和测量有效性。
+- [4096 冒烟](results/local-4096-smoke-20261202.jsonl)与 [8192 冒烟](results/local-8192-quiet-smoke-20261202.jsonl)记录本地并发流式检查，每次八个请求。
+
 ## 自写源码与上游版本
 
 - src/online_server.py：FastAPI/OpenAI SSE 网关，把请求 round-robin 分到八个 DeepInfer rank，转发逐 token 事件和 usage。仅实现 synthetic-v1 所需的 chat completion 子集；当前版本移除了每个 engine step 的输出数量日志。
@@ -41,6 +48,6 @@
     bash "$PROJECT/build.sh"
     bash "$PROJECT/serve.sh"
 
-服务默认只绑定 127.0.0.1:18081。远程评测需自行配置受控隧道。服务先完成八个 rank ready 和本地冒烟，再提交官方 C64；不要把未就绪当作高并发性能差。bench_remote.py 需要 BENCH_URL、BENCH_API_TOKEN、MODEL_URL、MODEL_API_KEY 环境变量。默认运行 synthetic-v1，可用 --profiles 选择评测服务提供的其他负载。评测请求的原始逐条文本没有公开，保留的聚合 JSON 足以复查已报告数值。
+服务默认只绑定 127.0.0.1:18081。远程评测需自行配置受控隧道。服务先完成八个 rank ready 和本地冒烟，再提交官方 C64；不要把未就绪当作高并发性能差。bench_remote.py 需要 BENCH_URL、BENCH_API_TOKEN、MODEL_URL、MODEL_API_KEY 环境变量。默认运行 synthetic-v1，可用 --profiles 选择评测服务提供的其他负载。逐请求归档包含计时和用量，可与聚合结果交叉核对。
 
 后续工作：同配置至少三轮重复、YoCo 输出质量对照、GPU/CPU profiler 分解 MoE 通信与服务开销、上游离线匹配复现、与公开结果同口径比较。只有吞吐、延迟、成功率和质量都匹配后才讨论超越 SOTA。

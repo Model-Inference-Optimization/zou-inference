@@ -1,0 +1,31 @@
+{
+  "entrypoint": "serve.sh",
+  "benchmark_result": "results/c64-nccl8192-quiet-20261202/synthetic-v1/result.json",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "0,1,2,3,4,5,6,7",
+    "WORLD_SIZE": 1,
+    "RANK": 0,
+    "DEEPINFER_ACCELERATOR": "nvidia",
+    "DEEPINFER_NVIDIA_ARCH": "sm120",
+    "DEEPINFER_SM120_EP_BACKEND": "nccl",
+    "DEEPINFER_ENABLE_MTP_VARLEN": 0,
+    "DEEPINFER_USE_NEXTN_DECODE": 0,
+    "DEEPINFER_YOCO_PREFILL_TRUNCATION_MODE": "compact",
+    "DEEPINFER_YOCO_PREFILL_KEEP_TOKENS": 140,
+    "DEEPINFER_MAX_BACKTRACKING_TOKENS": 1,
+    "DEEPINFER_PREFILL_STORE_EXTRA_STATE": 1,
+    "DEEPINFER_EXPERT_REARRANGEMENT_STEP_INTERVAL": 1000,
+    "TASK8_MAX_BATCH_TOKENS": 8192
+  },
+  "engine": {
+    "data_parallel_size": 8,
+    "expert_parallel_size": 8,
+    "context_parallel_size": 1,
+    "max_model_len": 32768,
+    "max_num_seqs": 64,
+    "gpu_memory_utilization": 0.85,
+    "expert_parallel_load_balancing": true,
+    "sampler_force_topk": 1024,
+    "per_step_output_count_logging": false
+  }
+}
